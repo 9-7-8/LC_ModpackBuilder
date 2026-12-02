@@ -2,3 +2,4 @@ SPEC-raw.md
 __pycache__/
 bin/
 obj/
+tests/runs/
