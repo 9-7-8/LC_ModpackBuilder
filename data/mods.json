@@ -4221,6 +4221,3207 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Calist",
+   "namespace": "Magic_Wesley",
+   "name": "Calist",
+   "description": "Calist was a beautiful foresty moon.",
+   "downloads": 136392,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Calist-3.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Asteroid14",
+   "namespace": "Magic_Wesley",
+   "name": "Asteroid14",
+   "description": "Asteroid-14 is buzzing with joy",
+   "downloads": 126933,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Asteroid14-4.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Alcatras",
+   "namespace": "Magic_Wesley",
+   "name": "Alcatras",
+   "description": "Alcatras is a dangerous moon set on a prison island.",
+   "downloads": 101830,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Alcatras-3.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "hazards"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Hyx",
+   "namespace": "Magic_Wesley",
+   "name": "Hyx",
+   "description": "He is watching.",
+   "downloads": 83719,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Hyx-3.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "hazards"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Utril",
+   "namespace": "Magic_Wesley",
+   "name": "Utril",
+   "description": "Utril is a dark and dangerous moon.",
+   "downloads": 81614,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Utril-3.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "hazards"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Motra",
+   "namespace": "Magic_Wesley",
+   "name": "Motra",
+   "description": "Motra is a buyer of Mortor's Mortars.",
+   "downloads": 76082,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Motra-2.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "hazards"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Trite",
+   "namespace": "Magic_Wesley",
+   "name": "Trite",
+   "description": "Here are the fallen cities of Trite.",
+   "downloads": 67973,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Trite-3.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "hazards"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Faith",
+   "namespace": "Magic_Wesley",
+   "name": "Faith",
+   "description": "A moon of nature.",
+   "downloads": 66968,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Faith-2.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Empra",
+   "namespace": "Magic_Wesley",
+   "name": "Empra",
+   "description": "Empra is the moon with the Golden City.",
+   "downloads": 64717,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Empra-3.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Filitrios",
+   "namespace": "Magic_Wesley",
+   "name": "Filitrios",
+   "description": "Filitrios is home to a whole world of fun.",
+   "downloads": 58267,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Filitrios-3.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Demetrica",
+   "namespace": "Magic_Wesley",
+   "name": "Demetrica",
+   "description": "Demetrica is a very friendly moon.",
+   "downloads": 57548,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Demetrica-3.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Cubatres",
+   "namespace": "Magic_Wesley",
+   "name": "Cubatres",
+   "description": "Cubatres is a strange moon.",
+   "downloads": 55514,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Cubatres-3.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "hazards"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Lecaro",
+   "namespace": "Magic_Wesley",
+   "name": "Lecaro",
+   "description": "The mines of Lecaro yearns for its victims.",
+   "downloads": 53006,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Lecaro-3.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "hazards"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Repress",
+   "namespace": "Magic_Wesley",
+   "name": "Repress",
+   "description": "The company shipyard.",
+   "downloads": 52841,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Repress-2.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Thalasso",
+   "namespace": "Magic_Wesley",
+   "name": "Thalasso",
+   "description": "Thalasso is a large ocean with deep mysteries.",
+   "downloads": 48772,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Thalasso-3.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Galetry",
+   "namespace": "Magic_Wesley",
+   "name": "Galetry",
+   "description": "Galetry is a beautiful new Company moon.",
+   "downloads": 46246,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Galetry-4.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Dreck",
+   "namespace": "Magic_Wesley",
+   "name": "Dreck",
+   "description": "A moon made of salt.",
+   "downloads": 39543,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Dreck-2.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Core",
+   "namespace": "Magic_Wesley",
+   "name": "Core",
+   "description": "A new moon covered in ash.",
+   "downloads": 36556,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Core-2.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Crowd",
+   "namespace": "Magic_Wesley",
+   "name": "Crowd",
+   "description": "A suburban moon.",
+   "downloads": 35127,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Crowd-2.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Release",
+   "namespace": "Magic_Wesley",
+   "name": "Release",
+   "description": "An autumn based forest moon.",
+   "downloads": 31494,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Release-2.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Narcotic",
+   "namespace": "Magic_Wesley",
+   "name": "Narcotic",
+   "description": "A swamp moon.",
+   "downloads": 29868,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Narcotic-1.1.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Extort",
+   "namespace": "Magic_Wesley",
+   "name": "Extort",
+   "description": "A snowy forest moon.",
+   "downloads": 28959,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Extort-2.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Berunah",
+   "namespace": "Magic_Wesley",
+   "name": "Berunah",
+   "description": "The sands of berunah span far and wide.",
+   "downloads": 27062,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Berunah-1.1.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Roart",
+   "namespace": "Magic_Wesley",
+   "name": "Roart",
+   "description": "The jungle runs deep.",
+   "downloads": 24967,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Roart-2.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Cosmocos_Last_Known_Position",
+   "namespace": "Magic_Wesley",
+   "name": "Cosmocos_Last_Known_Position",
+   "description": "Where is Cosmocos?",
+   "downloads": 24723,
+   "last_updated": "2026-09-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Cosmocos_Last_Known_Position-2.0.3.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Descent",
+   "namespace": "Magic_Wesley",
+   "name": "Descent",
+   "description": "A desert mining moon.",
+   "downloads": 19284,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Descent-1.1.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Facto",
+   "namespace": "Magic_Wesley",
+   "name": "Facto",
+   "description": "Embark on an epic quest inspired by Crocs' iconic Classic Clog, inside a whole new factory level in Facto. Are you brave enough to conquer it?",
+   "downloads": 15895,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Facto-1.2.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/MorvDonalds",
+   "namespace": "Magic_Wesley",
+   "name": "MorvDonalds",
+   "description": "Mrov bought McDonalds.",
+   "downloads": 14534,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-MorvDonalds-1.1.1.png",
+   "thunderstore_tags": [
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Xenphir",
+   "namespace": "Magic_Wesley",
+   "name": "Xenphir",
+   "description": "An anomalous location.",
+   "downloads": 4659,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Xenphir-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Vindict",
+   "namespace": "Magic_Wesley",
+   "name": "Vindict",
+   "description": "Vindict is the infested side of Utril",
+   "downloads": 4348,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Vindict-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Carnate",
+   "namespace": "Magic_Wesley",
+   "name": "Carnate",
+   "description": "A totally normal circus full of joy and whimsey",
+   "downloads": 4232,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Carnate-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Heap",
+   "namespace": "Magic_Wesley",
+   "name": "Heap",
+   "description": "An anomalous location.",
+   "downloads": 4129,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Heap-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Centrus",
+   "namespace": "Magic_Wesley",
+   "name": "Centrus",
+   "description": "The white city",
+   "downloads": 4006,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Centrus-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Glace",
+   "namespace": "Magic_Wesley",
+   "name": "Glace",
+   "description": "The glacier in the frozen swamp of Polarus",
+   "downloads": 3933,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Glace-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Spine",
+   "namespace": "Magic_Wesley",
+   "name": "Spine",
+   "description": "A tropical island covered in remains of the leviathans which came before",
+   "downloads": 3785,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Spine-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Chasm",
+   "namespace": "Magic_Wesley",
+   "name": "Chasm",
+   "description": "A deep ravine within the jungles",
+   "downloads": 3752,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Chasm-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Dormant",
+   "namespace": "Magic_Wesley",
+   "name": "Dormant",
+   "description": "A radioactive wasteland with unstable remains of war.",
+   "downloads": 3725,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Dormant-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Selector",
+   "namespace": "Magic_Wesley",
+   "name": "Selector",
+   "description": "A hidden armory within the snowy mountains",
+   "downloads": 3544,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Selector-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Dune",
+   "namespace": "Magic_Wesley",
+   "name": "Dune",
+   "description": "An endless desert of sandflats and dunes",
+   "downloads": 2983,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Dune-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Glimmer",
+   "namespace": "Magic_Wesley",
+   "name": "Glimmer",
+   "description": "The location of the third facility",
+   "downloads": 1980,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Glimmer-1.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Budapest",
+   "namespace": "Tolian",
+   "name": "Budapest",
+   "description": "(LLL) adds new moons a game. by PandaHUN&Tolian!",
+   "downloads": 128303,
+   "last_updated": "2026-07-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Budapest-1.5.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Redfen",
+   "namespace": "Tolian",
+   "name": "Redfen",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 98083,
+   "last_updated": "2026-07-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Redfen-1.0.7.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Nimbus",
+   "namespace": "Tolian",
+   "name": "Nimbus",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 88098,
+   "last_updated": "2024-07-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Nimbus-0.5.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Mazon_moon",
+   "namespace": "DemonMae",
+   "name": "Mazon_moon",
+   "description": "Middle tier Moon modeled after the map of the same name from Unreal.",
+   "downloads": 120433,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Mazon_moon-2.5.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Rockwell_moon",
+   "namespace": "DemonMae",
+   "name": "Rockwell_moon",
+   "description": "An alpine moon with a cruiser friendly drive.",
+   "downloads": 103725,
+   "last_updated": "2026-10-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Rockwell_moon-2.7.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Lithium_moon",
+   "namespace": "DemonMae",
+   "name": "Lithium_moon",
+   "description": "A Luminous endgame moon.",
+   "downloads": 94205,
+   "last_updated": "2026-10-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Lithium_moon-2.5.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Praetor_moon",
+   "namespace": "DemonMae",
+   "name": "Praetor_moon",
+   "description": "A lategame moon ravaged by its proximity to its planet, scorched and barely held together.",
+   "downloads": 80239,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Praetor_moon-2.3.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Flicker_moon",
+   "namespace": "DemonMae",
+   "name": "Flicker_moon",
+   "description": "A Privately owned Drive in theater with a dark secret.",
+   "downloads": 78691,
+   "last_updated": "2026-10-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Flicker_moon-1.3.4.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Makron_moon",
+   "namespace": "DemonMae",
+   "name": "Makron_moon",
+   "description": "A mid tier wasteland moon ravaged by industrial pollution.",
+   "downloads": 70607,
+   "last_updated": "2026-10-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Makron_moon-2.4.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Calypso_moon",
+   "namespace": "DemonMae",
+   "name": "Calypso_moon",
+   "description": "A mountainous moon with windswept peaks and fog.",
+   "downloads": 69518,
+   "last_updated": "2026-10-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Calypso_moon-3.0.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Baykal_moon",
+   "namespace": "DemonMae",
+   "name": "Baykal_moon",
+   "description": "An early game swamp moon bathed in Indigo.",
+   "downloads": 57406,
+   "last_updated": "2026-10-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Baykal_moon-2.5.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Pareidolia_moon",
+   "namespace": "DemonMae",
+   "name": "Pareidolia_moon",
+   "description": "An industrial megaplex, A long road, and Crimson night.",
+   "downloads": 54885,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Pareidolia_moon-1.2.4.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Ultimatum_moon",
+   "namespace": "DemonMae",
+   "name": "Ultimatum_moon",
+   "description": "An endgame moon stricken with Nuclear Winter, housing a Titan.",
+   "downloads": 44612,
+   "last_updated": "2026-10-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Ultimatum_moon-2.4.4.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Hometown_Moon",
+   "namespace": "DemonMae",
+   "name": "Hometown_Moon",
+   "description": "Deltarunes Hometown, as a playable moon.",
+   "downloads": 40724,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Hometown_Moon-1.3.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Lament_moon",
+   "namespace": "DemonMae",
+   "name": "Lament_moon",
+   "description": "A Portside Mine where the shipment's come alive.",
+   "downloads": 30852,
+   "last_updated": "2026-11-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Lament_moon-1.2.7.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/The_Iris_moon",
+   "namespace": "DemonMae",
+   "name": "The_Iris_moon",
+   "description": "It welcomes you.",
+   "downloads": 27281,
+   "last_updated": "2026-05-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-The_Iris_moon-1.1.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Esoterica_Moon",
+   "namespace": "DemonMae",
+   "name": "Esoterica_Moon",
+   "description": "An endgame Cruiser focused moon taking place on a wartorn wasteland, abandoned and desolate.",
+   "downloads": 23399,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Esoterica_Moon-1.2.6.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Trepidation_moon",
+   "namespace": "DemonMae",
+   "name": "Trepidation_moon",
+   "description": "Easy tier Ocean moon on a large metal platform town.",
+   "downloads": 21278,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Trepidation_moon-0.2.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Silence_moon",
+   "namespace": "DemonMae",
+   "name": "Silence_moon",
+   "description": "Be Very Quiet...",
+   "downloads": 20888,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Silence_moon-1.1.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Vigilance_moon",
+   "namespace": "DemonMae",
+   "name": "Vigilance_moon",
+   "description": "Cabins in the woods, a rustling in the brush..",
+   "downloads": 20379,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Vigilance_moon-1.2.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Syndication_moon",
+   "namespace": "DemonMae",
+   "name": "Syndication_moon",
+   "description": "Later Game Moon host to recording studios and film sets.",
+   "downloads": 19751,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Syndication_moon-1.0.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Amantia_Moon",
+   "namespace": "DemonMae",
+   "name": "Amantia_Moon",
+   "description": "An Mid-Early game Cruiser focused moon taking place in Autumnal Wooded Mountains exploited by enormous Fungi.",
+   "downloads": 18064,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Amantia_Moon-1.2.4.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Scald_moon",
+   "namespace": "DemonMae",
+   "name": "Scald_moon",
+   "description": "Mid game Volcanic moon with dry canyons and hotsprings.",
+   "downloads": 15868,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Scald_moon-1.1.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Abaddon_moon",
+   "namespace": "DemonMae",
+   "name": "Abaddon_moon",
+   "description": "They cannot contain the uncontainable, or the smell of Copper.",
+   "downloads": 15647,
+   "last_updated": "2026-05-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Abaddon_moon-1.2.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Goetia_Moon",
+   "namespace": "DemonMae",
+   "name": "Goetia_Moon",
+   "description": "An early game Cruiser focused moon taking place in darkened woods with Worms, and the Skittering of Insects.",
+   "downloads": 15439,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Goetia_Moon-1.3.4.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Riptide_Moon",
+   "namespace": "DemonMae",
+   "name": "Riptide_Moon",
+   "description": "An Late game Cruiser focused moon on a windswept coastal Island.",
+   "downloads": 15313,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Riptide_Moon-1.2.4.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Pandoramus_moon",
+   "namespace": "DemonMae",
+   "name": "Pandoramus_moon",
+   "description": "The Moon with no Identity.",
+   "downloads": 14791,
+   "last_updated": "2026-08-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Pandoramus_moon-1.3.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Cabal_moon",
+   "namespace": "DemonMae",
+   "name": "Cabal_moon",
+   "description": "A desolate road reeking with the smell of Rotten Meat.",
+   "downloads": 14652,
+   "last_updated": "2026-05-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Cabal_moon-1.1.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Consternation_moon",
+   "namespace": "DemonMae",
+   "name": "Consternation_moon",
+   "description": "Early game Arctic Moon.",
+   "downloads": 14460,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Consternation_moon-1.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Kaleidos_moon",
+   "namespace": "DemonMae",
+   "name": "Kaleidos_moon",
+   "description": "An oddball moon rife with Barbers.",
+   "downloads": 8199,
+   "last_updated": "2026-07-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Kaleidos_moon-1.2.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/DOM_Condemned_Moon",
+   "namespace": "DemonMae",
+   "name": "DOM_Condemned_Moon",
+   "description": "A fairly faithful recreation of Unreal Tournaments map, DOM-Condemned.",
+   "downloads": 7391,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-DOM_Condemned_Moon-1.1.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Shutter_moon",
+   "namespace": "DemonMae",
+   "name": "Shutter_moon",
+   "description": "An alternate Company moon, and Flickers original concept.",
+   "downloads": 5383,
+   "last_updated": "2026-08-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Shutter_moon-1.2.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/CTF_Face_Moon",
+   "namespace": "DemonMae",
+   "name": "CTF_Face_Moon",
+   "description": "A fairly faithful recreation of Unreal Tournaments most Iconic Capture the flag Map.",
+   "downloads": 5201,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-CTF_Face_Moon-1.2.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Zeta_moon",
+   "namespace": "DemonMae",
+   "name": "Zeta_moon",
+   "description": "A Lategame Volcanic Moon.",
+   "downloads": 4192,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Zeta_moon-1.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/DM_Morpheus_Moon",
+   "namespace": "DemonMae",
+   "name": "DM_Morpheus_Moon",
+   "description": "A fairly faithful recreation of Unreal Tournaments map, DM-Morpheus.",
+   "downloads": 4085,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-DM_Morpheus_Moon-1.1.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Frahg_Moon",
+   "namespace": "DemonMae",
+   "name": "Frahg_Moon",
+   "description": "It is what you think it is.",
+   "downloads": 1984,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Frahg_Moon-1.1.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Jotunn_moon",
+   "namespace": "DemonMae",
+   "name": "Jotunn_moon",
+   "description": "A Middling difficulty Wintery Cruiser Moon.",
+   "downloads": 1930,
+   "last_updated": "2026-08-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Jotunn_moon-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Occipitas_moon",
+   "namespace": "DemonMae",
+   "name": "Occipitas_moon",
+   "description": "In a lonely graveyard, the dead stir when the bell tolls.",
+   "downloads": 1191,
+   "last_updated": "2026-10-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Occipitas_moon-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Whisper_moon",
+   "namespace": "DemonMae",
+   "name": "Whisper_moon",
+   "description": "A Middling difficulty Wintery Cruiser Moon.",
+   "downloads": 743,
+   "last_updated": "2026-10-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Whisper_moon-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/290_Summit",
+   "namespace": "RosiePies",
+   "name": "290_Summit",
+   "description": "[1.0.6] A snowy and mountainous moon, seems to be related to Old Birds..?",
+   "downloads": 92204,
+   "last_updated": "2024-12-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-290_Summit-1.0.6.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/26_Feign",
+   "namespace": "RosiePies",
+   "name": "26_Feign",
+   "description": "[0.0.1] A snowy tundra covered in smog, seems to be the origin of the old birds?",
+   "downloads": 43329,
+   "last_updated": "2024-12-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-26_Feign-0.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/127_Eden",
+   "namespace": "RosiePies",
+   "name": "127_Eden",
+   "description": "[0.0.1] A moon growing with strange mold, brackens live in abundance.",
+   "downloads": 30141,
+   "last_updated": "2024-12-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-127_Eden-0.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/813_Penumbra",
+   "namespace": "RosiePies",
+   "name": "813_Penumbra",
+   "description": "[0.0.1] Eldritch mystery eminates from this point, something is very wrong.",
+   "downloads": 14579,
+   "last_updated": "2024-12-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-813_Penumbra-0.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/87_Haul",
+   "namespace": "RosiePies",
+   "name": "87_Haul",
+   "description": "[0.0.2] A grassy plains moon, a Halden storehouse, and a giant hotspot.",
+   "downloads": 10041,
+   "last_updated": "2024-12-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-87_Haul-0.0.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/576_Soreal",
+   "namespace": "RosiePies",
+   "name": "576_Soreal",
+   "description": "[0.0.1] We Dream.",
+   "downloads": 4899,
+   "last_updated": "2024-12-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-576_Soreal-0.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/707_Idiosyn",
+   "namespace": "RosiePies",
+   "name": "707_Idiosyn",
+   "description": "[0.0.1] Watching through the darkness. Ancient civilizations long lost.",
+   "downloads": 4162,
+   "last_updated": "2024-12-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-707_Idiosyn-0.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/42_Kiri",
+   "namespace": "rectorado",
+   "name": "42_Kiri",
+   "description": "A japanese style moon engulfed by fog",
+   "downloads": 76919,
+   "last_updated": "2026-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-42_Kiri-1.2.7.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/01_Lua",
+   "namespace": "rectorado",
+   "name": "01_Lua",
+   "description": "A familiar celestial body",
+   "downloads": 74117,
+   "last_updated": "2026-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-01_Lua-1.2.6.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/84_Ascension",
+   "namespace": "rectorado",
+   "name": "84_Ascension",
+   "description": "A cold and montainous vanilla+ exoplanet",
+   "downloads": 62418,
+   "last_updated": "2026-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-84_Ascension-1.4.7.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/65_Nostalgia",
+   "namespace": "rectorado",
+   "name": "65_Nostalgia",
+   "description": "The summertime moon of your life!",
+   "downloads": 50926,
+   "last_updated": "2026-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-65_Nostalgia-1.3.9.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/74_Allure",
+   "namespace": "rectorado",
+   "name": "74_Allure",
+   "description": "A coastal forest moon with a lighthouse",
+   "downloads": 47953,
+   "last_updated": "2026-11-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-74_Allure-1.1.9.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/13_Dejection",
+   "namespace": "rectorado",
+   "name": "13_Dejection",
+   "description": "A cruiser friendly vanilla+ forest moon",
+   "downloads": 41852,
+   "last_updated": "2026-11-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-13_Dejection-1.3.8.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/476_Taldor",
+   "namespace": "rectorado",
+   "name": "476_Taldor",
+   "description": "A lush and humid moon where territorial creatures lurk",
+   "downloads": 39980,
+   "last_updated": "2026-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-476_Taldor-2.0.2.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/164_Hollowed",
+   "namespace": "rectorado",
+   "name": "164_Hollowed",
+   "description": "A destroyed city exoplanet",
+   "downloads": 35372,
+   "last_updated": "2026-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-164_Hollowed-1.1.7.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/30_Row",
+   "namespace": "rectorado",
+   "name": "30_Row",
+   "description": "A very hard military mesa moon",
+   "downloads": 34148,
+   "last_updated": "2026-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-30_Row-1.3.4.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/113_Kiln",
+   "namespace": "rectorado",
+   "name": "113_Kiln",
+   "description": "A hard vertical volcano moon",
+   "downloads": 29207,
+   "last_updated": "2026-11-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-113_Kiln-1.1.10.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/25_Manuland",
+   "namespace": "rectorado",
+   "name": "25_Manuland",
+   "description": "Auurf ow ow",
+   "downloads": 14758,
+   "last_updated": "2026-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-25_Manuland-1.1.11.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/154_Thrive",
+   "namespace": "rectorado",
+   "name": "154_Thrive",
+   "description": "A lush and intoxicating moon",
+   "downloads": 8735,
+   "last_updated": "2026-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-154_Thrive-1.0.8.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/37_Alacrity",
+   "namespace": "rectorado",
+   "name": "37_Alacrity",
+   "description": "An icy moon for those up for a challenge",
+   "downloads": 3015,
+   "last_updated": "2026-11-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-37_Alacrity-1.0.4.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/99_Subsidence",
+   "namespace": "rectorado",
+   "name": "99_Subsidence",
+   "description": "(Taldor Legacy) A lush and humid exoplanet where territorial creatures lurk",
+   "downloads": 2296,
+   "last_updated": "2026-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-99_Subsidence-1.6.9.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "rectorado/200_Devotion",
+   "namespace": "rectorado",
+   "name": "200_Devotion",
+   "description": "A dark forest moon with a church",
+   "downloads": 1471,
+   "last_updated": "2026-11-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-200_Devotion-1.0.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Generic_GMD/GC_Cordillera",
+   "namespace": "Generic_GMD",
+   "name": "GC_Cordillera",
+   "description": "A Japanese themed company moon up in the snowy mountains. Includes built in Wesleys Moons support.",
+   "downloads": 9317,
+   "last_updated": "2026-07-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-GC_Cordillera-1.1.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Generic_GMD/Generic_Gordion_Overhaul",
+   "namespace": "Generic_GMD",
+   "name": "Generic_Gordion_Overhaul",
+   "description": "Overhauls the vanilla company building a bit more to my liking. Also includes Wesley's moons compat.",
+   "downloads": 8380,
+   "last_updated": "2026-08-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-Generic_Gordion_Overhaul-1.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moon-fixes",
+   "why_here": "Reworks the Company building.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Generic_GMD/GM_Collateral",
+   "namespace": "Generic_GMD",
+   "name": "GM_Collateral",
+   "description": "Adds in Collateral, an abandoned company junkyard hidden deep in the woods. Icon by BBAPepsiMan.",
+   "downloads": 6686,
+   "last_updated": "2026-01-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-GM_Collateral-2.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Generic_GMD/GM_Hydro",
+   "namespace": "Generic_GMD",
+   "name": "GM_Hydro",
+   "description": "Adds in Hydro, a wet moon with a massive hydrodam. Icon by BBAPepsiMan.",
+   "downloads": 5796,
+   "last_updated": "2026-01-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-GM_Hydro-1.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Generic_GMD/GM_Vaporization",
+   "namespace": "Generic_GMD",
+   "name": "GM_Vaporization",
+   "description": "Adds in Vaporization, an abandoned mineshaft with boiling pools of water. Icon by BBAPepsiMan.",
+   "downloads": 2596,
+   "last_updated": "2026-01-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-GM_Vaporization-1.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Generic_GMD/GM_Devastation",
+   "namespace": "Generic_GMD",
+   "name": "GM_Devastation",
+   "description": "Adds in a destroyed and obliterated moon, with rolling dust clouds. Icon by BBAPepsiMan.",
+   "downloads": 2206,
+   "last_updated": "2026-01-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-GM_Devastation-1.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Generic_GMD/GM_Deluge",
+   "namespace": "Generic_GMD",
+   "name": "GM_Deluge",
+   "description": "Adds in Deluge, which holds a chain of forested islands. Icon by BBAPepsiMan.",
+   "downloads": 1361,
+   "last_updated": "2026-01-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-GM_Deluge-1.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Generic_GMD/Legacy_Collateral",
+   "namespace": "Generic_GMD",
+   "name": "Legacy_Collateral",
+   "description": "Adds in the original Collateral that was removed from the main Generic Moons pack. Renamed to Legacy for compatibility. Icon by BBAPepsiMan.",
+   "downloads": 1256,
+   "last_updated": "2026-01-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-Legacy_Collateral-1.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Generic_GMD/GM_Incineration",
+   "namespace": "Generic_GMD",
+   "name": "GM_Incineration",
+   "description": "Adds in Incineration, a burnt scarred military outpost. Icon by BBAPepsiMan.",
+   "downloads": 1077,
+   "last_updated": "2026-03-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-GM_Incineration-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Generic_GMD/GM_Landslide",
+   "namespace": "Generic_GMD",
+   "name": "GM_Landslide",
+   "description": "Adds in Landslide, a bunker hidden in a large swamp. Icon by BBAPepsiMan.",
+   "downloads": 961,
+   "last_updated": "2026-01-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-GM_Landslide-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Generic_GMD/GM_Burrow",
+   "namespace": "Generic_GMD",
+   "name": "GM_Burrow",
+   "description": "Adds in Burrow, a late game desert that is littered with damaging cacti. Icon by BBAPepsiMan.",
+   "downloads": 934,
+   "last_updated": "2026-01-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-GM_Burrow-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/69_Kanie",
+   "namespace": "TheWildSkelaah",
+   "name": "69_Kanie",
+   "description": "69-Kanie is a green moon, full of lush forests. It was previously known for its cultivating properties of Cannabis sativa.",
+   "downloads": 112572,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-69_Kanie-3.4.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/47Chronos",
+   "namespace": "TheWildSkelaah",
+   "name": "47Chronos",
+   "description": "47-Chronos is a late-game snowy moon orbiting a black hole, where time flows in an unpredictable rate...",
+   "downloads": 98734,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-47Chronos-2.4.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/615Noctis",
+   "namespace": "TheWildSkelaah",
+   "name": "615Noctis",
+   "description": "615-Noctis is a mysterious moon, shrouded in complete darkness...",
+   "downloads": 92196,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-615Noctis-1.1.6.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/3Bilge",
+   "namespace": "TheWildSkelaah",
+   "name": "3Bilge",
+   "description": "3-Bilge is a mid-game oceanic moon, with changing tides that can wash away your chances of survival",
+   "downloads": 85171,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-3Bilge-2.4.9.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/81Deadlock",
+   "namespace": "TheWildSkelaah",
+   "name": "81Deadlock",
+   "description": "81-Deadlock is a mid game oriented gas giant, where a massive fully automative factory with large railways was built",
+   "downloads": 67116,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-81Deadlock-1.6.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/28Terra",
+   "namespace": "TheWildSkelaah",
+   "name": "28Terra",
+   "description": "28-Terra is an early-game jagged, rocky moon with a forest of massive stone pillars.",
+   "downloads": 52808,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-28Terra-1.3.7.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/303Acheron",
+   "namespace": "TheWildSkelaah",
+   "name": "303Acheron",
+   "description": "303-Acheron is a small early-game obsidian moon, covered in rivers of scorching lava.",
+   "downloads": 52517,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-303Acheron-2.1.5.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/02PhobosDeimos",
+   "namespace": "TheWildSkelaah",
+   "name": "02PhobosDeimos",
+   "description": "Twin moons of Mars, merged together into a single being",
+   "downloads": 43525,
+   "last_updated": "2026-07-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-02PhobosDeimos-1.1.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/874Obscura",
+   "namespace": "TheWildSkelaah",
+   "name": "874Obscura",
+   "description": "874-Obscura was a city-like safehaven in a glass dome, made by The Company for retiring and resting employees.",
+   "downloads": 34940,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-874Obscura-1.2.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/412Fracture",
+   "namespace": "TheWildSkelaah",
+   "name": "412Fracture",
+   "description": "412-Fracture is a massive mountain valley moon, housing a zipline park as a tourist attraction.",
+   "downloads": 26418,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-412Fracture-1.0.10.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/103Shift",
+   "namespace": "TheWildSkelaah",
+   "name": "103Shift",
+   "description": "103-Shift is a moon covered entirely in a vast swampy areas, where the ground tends to disappear from beneath your feet!",
+   "downloads": 6625,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-103Shift-1.0.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TheWildSkelaah/396Tesla",
+   "namespace": "TheWildSkelaah",
+   "name": "396Tesla",
+   "description": "396-Tesla is a mid-game oceanic moon, plagued by constant thunderstorms; with its facilities powered by gigantic lightning catchers.",
+   "downloads": 2809,
+   "last_updated": "2026-11-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-396Tesla-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/32_Viscera",
+   "namespace": "Beaniebe",
+   "name": "32_Viscera",
+   "description": "A volcanic Artifice tier moon made of flesh.",
+   "downloads": 85432,
+   "last_updated": "2026-02-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-32_Viscera-1.0.4.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/23_Symbiosis",
+   "namespace": "Beaniebe",
+   "name": "23_Symbiosis",
+   "description": "A Vanilla-Themed swamp industrial moon, filled with a variety of enemies (v80)",
+   "downloads": 75069,
+   "last_updated": "2026-11-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-23_Symbiosis-1.3.5.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/74_Veld",
+   "namespace": "Beaniebe",
+   "name": "74_Veld",
+   "description": "A Vanilla-Themed 60 cost forest moon with three unique forest biomes",
+   "downloads": 61601,
+   "last_updated": "2026-09-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-74_Veld-1.3.2.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/85_Reign",
+   "namespace": "Beaniebe",
+   "name": "85_Reign",
+   "description": "A Vanilla-Themed, 0 cost frozen mountain planet. Watch your step, its steep up there...",
+   "downloads": 47213,
+   "last_updated": "2026-10-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-85_Reign-1.3.4.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/93_Thallasic",
+   "namespace": "Beaniebe",
+   "name": "93_Thallasic",
+   "description": "A Vanilla-Themed 0 cost tropical/ocean moon with vibrant fauna!",
+   "downloads": 39550,
+   "last_updated": "2026-09-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-93_Thallasic-1.2.2.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/61_Ingression",
+   "namespace": "Beaniebe",
+   "name": "61_Ingression",
+   "description": "A 0 cost birch forest moon with a large structure to explore.",
+   "downloads": 36882,
+   "last_updated": "2026-11-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-61_Ingression-1.0.6.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/52_Desperation",
+   "namespace": "Beaniebe",
+   "name": "52_Desperation",
+   "description": "A Vanilla-Themed industrial and desert-like modded moon. The exterior is small, but deadly...",
+   "downloads": 24133,
+   "last_updated": "2025-03-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-52_Desperation-1.2.6.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/5_Halcyon",
+   "namespace": "Beaniebe",
+   "name": "5_Halcyon",
+   "description": "A Vanilla plus themed 300 cost grassland moon",
+   "downloads": 11422,
+   "last_updated": "2026-09-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-5_Halcyon-1.0.5.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/42_Nephrite",
+   "namespace": "Beaniebe",
+   "name": "42_Nephrite",
+   "description": "A Vanilla plus themed 1000 cost crystal moon similar to embrion (Update!)",
+   "downloads": 8269,
+   "last_updated": "2025-07-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-42_Nephrite-1.0.5.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/109_Intervention",
+   "namespace": "Beaniebe",
+   "name": "109_Intervention",
+   "description": "A 600 cost desolate and snowy city moon!",
+   "downloads": 5054,
+   "last_updated": "2026-11-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-109_Intervention-1.0.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/82_Solitude",
+   "namespace": "Beaniebe",
+   "name": "82_Solitude",
+   "description": "A Vanilla-Themed 0 cost desert and oasis moon!",
+   "downloads": 4469,
+   "last_updated": "2026-09-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-82_Solitude-1.0.2.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/81_Atrophy",
+   "namespace": "Beaniebe",
+   "name": "81_Atrophy",
+   "description": "An 800 cost abandoned battlefield moon. Watch out for unexploded ordnance!",
+   "downloads": 3630,
+   "last_updated": "2026-09-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-81_Atrophy-1.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/45_Brine",
+   "namespace": "Beaniebe",
+   "name": "45_Brine",
+   "description": "A 500 cost oilrig moon set on an endless turbulent sea!",
+   "downloads": 1707,
+   "last_updated": "2026-11-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-45_Brine-1.0.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Beaniebe/301_Hearth",
+   "namespace": "Beaniebe",
+   "name": "301_Hearth",
+   "description": "A 0 cost autumnal forest moon!",
+   "downloads": 1237,
+   "last_updated": "2026-10-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-301_Hearth-1.0.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Autumnis/Asteroid16",
+   "namespace": "Autumnis",
+   "name": "Asteroid16",
+   "description": "Asteroid-16 is prepared for your arrival.",
+   "downloads": 2939,
+   "last_updated": "2025-09-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Autumnis-Asteroid16-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Autumnis/355_Victory",
+   "namespace": "Autumnis",
+   "name": "355_Victory",
+   "description": "One new moon, Victory.",
+   "downloads": 2681,
+   "last_updated": "2025-08-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Autumnis-355_Victory-1.2.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Autumnis/StandaloneProminence",
+   "namespace": "Autumnis",
+   "name": "StandaloneProminence",
+   "description": "Standalone version of Prominence from Harvest Moons.",
+   "downloads": 214,
+   "last_updated": "2026-09-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Autumnis-StandaloneProminence-0.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Autumnis/StandaloneFray",
+   "namespace": "Autumnis",
+   "name": "StandaloneFray",
+   "description": "Standalone version of Fray from Harvest Moons.",
+   "downloads": 137,
+   "last_updated": "2026-09-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Autumnis-StandaloneFray-0.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Autumnis/StandaloneTemper",
+   "namespace": "Autumnis",
+   "name": "StandaloneTemper",
+   "description": "Standalone version of Temper from Harvest Moons.",
+   "downloads": 132,
+   "last_updated": "2026-09-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Autumnis-StandaloneTemper-0.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Autumnis/StandaloneCambrian",
+   "namespace": "Autumnis",
+   "name": "StandaloneCambrian",
+   "description": "Standalone version of Cambrian from Harvest Moons.",
+   "downloads": 128,
+   "last_updated": "2026-09-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Autumnis-StandaloneCambrian-0.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Autumnis/StandaloneSierra",
+   "namespace": "Autumnis",
+   "name": "StandaloneSierra",
+   "description": "Standalone version of Sierra from Harvest Moons.",
+   "downloads": 118,
+   "last_updated": "2026-09-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Autumnis-StandaloneSierra-0.0.1.png",
+   "thunderstore_tags": [
+    "monsters",
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DistinctBlaze/24_Detritus",
+   "namespace": "DistinctBlaze",
+   "name": "24_Detritus",
+   "description": "[v81] Adds a new amethyst moon to Lethal Company.",
+   "downloads": 30687,
+   "last_updated": "2026-05-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DistinctBlaze-24_Detritus-3.0.5.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DistinctBlaze/16_Attenuation",
+   "namespace": "DistinctBlaze",
+   "name": "16_Attenuation",
+   "description": "[v81] Adds a new canyon moon to Lethal Company.",
+   "downloads": 26077,
+   "last_updated": "2026-05-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DistinctBlaze-16_Attenuation-3.0.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DistinctBlaze/77_Volition",
+   "namespace": "DistinctBlaze",
+   "name": "77_Volition",
+   "description": "[v81] Adds a new forest moon to Lethal Company.",
+   "downloads": 15448,
+   "last_updated": "2026-05-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DistinctBlaze-77_Volition-3.0.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DistinctBlaze/98_Retinue",
+   "namespace": "DistinctBlaze",
+   "name": "98_Retinue",
+   "description": "[v81] Adds a new wasteland moon to Lethal Company.",
+   "downloads": 15297,
+   "last_updated": "2026-05-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DistinctBlaze-98_Retinue-3.0.4.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "single-moons-of-compilations"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -4264,6 +7465,34 @@
   {
    "id": "Beaniebe/Beanies_Moons",
    "why": "Compilation; the author uploads these moons one by one. "
+  },
+  {
+   "id": "Magic_Wesley/Crocs_Inspired_Lethal_Company_Experience",
+   "why": "Older upload of the same moon as Facto."
+  },
+  {
+   "id": "DemonMae/Expeditious_Cruisin_Moons",
+   "why": "Compilation of 4 of her cruiser moons, each also uploaded alone."
+  },
+  {
+   "id": "RosiePies/Anomaly_Saga",
+   "why": "Saga pack of several of her moons."
+  },
+  {
+   "id": "RosiePies/Gordion_Saga",
+   "why": "Saga pack of several of her moons."
+  },
+  {
+   "id": "RosiePies/Raven_Saga",
+   "why": "Saga pack of several of her moons."
+  },
+  {
+   "id": "rectorado/Kenjis_Moons_Taldor_Saga",
+   "why": "Compilation of 3 moons, also uploaded alone."
+  },
+  {
+   "id": "Tolian/Tolian_Interiors",
+   "why": "Compilation of 3 interiors; the singles are listed."
   }
  ]
 }
