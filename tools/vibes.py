@@ -29,6 +29,7 @@ MEME = {
 # her third tag (2026-12-01): anything that references another property (games, films, comics, SCP, internet memes),
 # on top of immersive or meme. Moons in the pop-culture sub-section get it automatically.
 POP = {
+    "Kittenji/Maxwell_ScrapItem", "Badham_Mods/CirnoFumoScrap", "silhygames/FumoCompany", "AinaVT/YippeeScrap",
     "Vulf/GokuBracken", "OrtonLongGaming/FreddyBracken", "Kittenji/Herobrine", "Ccode_lang/SirenHead", "Kittenji/Football",
     "reindogfan1372/ReindogAndFriends", "Sparble/FacelessStalker", "Kittenji/Dont_Touch_Me", "MadCows/LinkStatue",
     "swaptzy/SonicThumper", "raydenoir/WeepingAngels", "347956/JPOGTrex", "raydenoir/SCP173CoilheadSFX",

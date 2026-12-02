@@ -4,3 +4,6 @@ bin/
 obj/
 tests/runs/
 tools/smoketest/solo.txt
+tools/smoketest/bisect-*.txt
+tools/smoketest/oldest*.txt
+QUEUE.md

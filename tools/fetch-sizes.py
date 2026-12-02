@@ -13,11 +13,14 @@ def get(key):
     for attempt in range(4):
         try:
             with urllib.request.urlopen(urllib.request.Request(f"https://thunderstore.io/api/experimental/package/{ns}/{nm}/", headers=UA), timeout=60) as r:
-                v = json.load(r)["latest"]
+                pkg = json.load(r)
+            v = pkg["latest"]
             req = urllib.request.Request(v["download_url"].rstrip("/") + "/", headers=UA, method="HEAD")
             with urllib.request.urlopen(req, timeout=60) as h:   # follows the redirect to the CDN
                 size = int(h.headers.get("Content-Length") or 0)
-            return key, {"size": size, "version": v["version_number"],
+            return key, {"size": size, "version": v["version_number"], "created": pkg.get("date_created", "")[:10],
+                         "updated": pkg.get("date_updated", "")[:10], "downloads": pkg.get("total_downloads", 0),
+                         "deprecated": pkg.get("is_deprecated", False), "description": v.get("description", ""), "icon": v.get("icon", ""),
                          "deps": [x.rsplit("-", 1)[0] for x in v["dependencies"]]}
         except Exception as e:
             err = e; time.sleep(2 + attempt * 3)

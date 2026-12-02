@@ -4,7 +4,8 @@ Recomputes the fields in data/mods.json that come from other data. Run it after 
   "errors" (has test_flags). New tags also need an entry in TAGS in index.html.
 - broken_via: listed mods it depends on (at any depth) that are broken_v81; the page turns those rows red too.
 - game_names: in-game moon names from data/moon-names.json (moons only)."""
-import json, os
+import json, os, datetime
+NEW_SINCE = (datetime.date.today() - datetime.timedelta(days=365)).isoformat()
 
 d = json.load(open("data/mods.json", encoding="utf-8"))
 pk = json.load(open("data/packages.json", encoding="utf-8")) if os.path.exists("data/packages.json") else {}
@@ -26,6 +27,10 @@ for m in d["mods"]:
     else: m.pop("broken_via", None)
     tags = list(m.get("kind", []))   # CONTENT / TWEAK always first (her rule, 2026-12-01)
     tags += m.get("vibe", [])   # then IMMERSIVE / MEME (+ POP CULTURE), only on mods players see
+    # her rule (2026-12-01): popular = 10k+ downloads; new = first published in the last 12 months
+    if m.get("downloads", 0) >= 10000: tags.append("popular")
+    if pk.get(key, {}).get("created", "") >= NEW_SINCE: tags.append("new")
+    if m.get("deprecated") or pk.get(key, {}).get("deprecated"): tags.append("deprecated")
     if m.get("ours_mod"): tags.append("mine")
     if m.get("broken_v81") or m.get("broken_via"): tags.append("broken")
     if m.get("test_flags") and not m.get("broken_v81"): tags.append("errors")
@@ -37,4 +42,8 @@ for m in d["mods"]:
     else: m.pop("game_names", None)
 json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
 moons = [m for m in d["mods"] if m["section"] == "moons"]
+neither = [m["id"] for m in d["mods"] if "popular" not in m["tags"] and "new" not in m["tags"]]
+d["neither_popular_nor_new"] = neither
+json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
+print("popular:", sum("popular" in m["tags"] for m in d["mods"]), "| new:", sum("new" in m["tags"] for m in d["mods"]), "| neither:", len(neither))
 print("lll:", sum("lll" in m["tags"] for m in d["mods"]), "| moons with names:", sum(bool(m.get("game_names")) for m in moons), "of", len(moons))

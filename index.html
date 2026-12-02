@@ -168,6 +168,9 @@ const TAGS = {
   "immersive": { label: "IMMERSIVE", color: "#c9b48a", title: "Fits the game's tone." },
   "meme":    { label: "MEME",     color: "#ffd23f", title: "A joke, parody or silly swap." },
   "pop-culture": { label: "POP CULTURE", color: "#8ab4ff", title: "A reference to another game, film, show, comic, SCP or meme." },
+  "popular": { label: "POPULAR", color: "#ff8f5a", title: "10,000+ downloads." },
+  "new":     { label: "NEW",     color: "#9cf06b", title: "First published in the last 12 months." },
+  "deprecated": { label: "DEPRECATED", color: "#8a8a8a", title: "Its author marked it deprecated on Thunderstore." },
   "mine":    { label: "OUR MOD",  color: "#ffffff", title: "Made by us." },
   "broken":  { label: "broken on v81", color: "#e06c6c", title: "Broken on v81 in our tests, or needs a mod that is." },
   "errors":  { label: "errors on v81", color: "#e06c6c", title: "Showed errors in our v81 test. See the note under it." },
@@ -280,32 +283,48 @@ function render() {
   }
   const inGroup = {};
   for (const [gk, g] of Object.entries(data.section_groups || {})) for (const k of g.sections) inGroup[k] = gk;
-  const done = new Set();
-  for (const key of data.sections) {
-    const gk = inGroup[key];
-    if (!gk) {
-      const [label] = SECTION_INFO[key] || [key];
+  const filtering = hiddenTags.size || hideOld || hideUntested || hideUntestedOld || q || shown.size < Object.keys(STATUS).length;
+  const keep = k => secCount[k] > 0 || !filtering;
+  const entries = [];
+  for (const key of data.sections) if (!inGroup[key]) entries.push([(SECTION_INFO[key] || [key])[0], key, null]);
+  for (const [gk, g] of Object.entries(data.section_groups || {})) entries.push([g.label, null, gk]);
+  entries.sort((a, b) => a[0].localeCompare(b[0]));
+  for (const [label, key, gk] of entries) {
+    if (key) {
+      if (!keep(key)) continue;
       tocHtml += `<a href="#${key}">${esc(label)}<span class="n">${secCount[key]}</span></a>`;
       html += secHtml[key];
       continue;
     }
-    if (done.has(gk)) continue;
-    done.add(gk);
     const g = data.section_groups[gk], fk = "group:" + gk;
     const n = g.sections.reduce((a, k) => a + (secCount[k] || 0), 0);
+    if (!n && filtering) continue;
     tocHtml += `<a href="#${fk}">${esc(g.label)}<span class="n">${n}</span></a>`;
     html += `<section id="${fk}" class="group${closed.has(fk) ? " closed" : ""}"><h2><span class="fold" data-fold="${fk}" role="button" tabindex="0" aria-expanded="${!closed.has(fk)}">${esc(g.label)}<span class="n">${n}</span></span></h2>` +
-      `<div class="groupbody">${g.blurb ? `<p class="blurb">${esc(g.blurb)}</p>` : ""}${g.sections.map(k => secHtml[k]).join("")}</div></section>`;
+      `<div class="groupbody">${g.blurb ? `<p class="blurb">${esc(g.blurb)}</p>` : ""}${g.sections.filter(keep).map(k => secHtml[k]).join("")}</div></section>`;
   }
   list.innerHTML = html;
   toc.innerHTML = tocHtml;
   tray();
 }
 
+function addWithDeps(id) {
+  const byKey = Object.fromEntries(data.mods.map(m => [m.id.replace("/", "-"), m.id]));
+  const stack = [id], seen = new Set();
+  while (stack.length) {
+    const cur = stack.pop();
+    if (seen.has(cur)) continue;
+    seen.add(cur); picked.add(cur);
+    const m = data.mods.find(x => x.id === cur);
+    const key = (m?.install_instead || cur).replace("/", "-");
+    for (const dep of (pkgs[key]?.deps || [])) if (byKey[dep] && !seen.has(byKey[dep])) stack.push(byKey[dep]);
+  }
+}
 document.addEventListener("change", e => {
   if (!e.target.classList.contains("pick")) return;
   const id = e.target.dataset.id;
-  e.target.checked ? picked.add(id) : picked.delete(id);
+  if (e.target.checked) { const before = picked.size; addWithDeps(id); save(); if (picked.size > before + 1) { render(); return; } }
+  else picked.delete(id);
   e.target.closest(".mod").classList.toggle("picked", e.target.checked);
   save(); tray();
 });
@@ -321,7 +340,7 @@ document.addEventListener("click", e => {
   }
   const all = e.target.dataset && e.target.dataset.all, none = e.target.dataset && e.target.dataset.none;
   if (!all && !none) return;
-  for (const id of visible[all || none] || []) all ? picked.add(id) : picked.delete(id);
+  for (const id of visible[all || none] || []) all ? addWithDeps(id) : picked.delete(id);
   save(); render();
 });
 
@@ -336,11 +355,14 @@ Promise.all([
   data = d; pkgs = p;
   for (const [gk, g] of Object.entries(d.section_groups || {}))
     if (g.collapsed && !seenGroups.has(gk)) { closed.add("group:" + gk); seenGroups.add(gk); }
+  for (const k of d.default_closed || [])
+    if (!seenGroups.has("section:" + k)) { closed.add(k); seenGroups.add("section:" + k); }
   localStorage.setItem("mb-groups-seen", JSON.stringify([...seenGroups]));
   localStorage.setItem("mb-closed", JSON.stringify([...closed]));
   document.getElementById("ver").textContent = d.game_version;
   const f = document.getElementById("filters");
   for (const [k, label] of Object.entries(STATUS)) {
+    if (k === "broken") continue;   // "Show broken on v81" covers these (and mods that need them)
     const n = d.mods.filter(m => m.status === k).length;
     const b = document.createElement("button");
     b.textContent = `${label} (${n})`;
@@ -369,7 +391,7 @@ Promise.all([
   }
   toggle("Hide untested pre v81", d.mods.filter(m => m.status === "untested" && m.pre_v81).length, () => hideUntestedOld, v => hideUntestedOld = v);
   toggle("Hide untested", d.mods.filter(m => m.status === "untested").length, () => hideUntested, v => hideUntested = v);
-  for (const [t, label] of [["content", "Hide content"], ["tweak", "Hide tweaks"], ["immersive", "Hide immersive"], ["meme", "Hide meme"], ["pop-culture", "Hide pop culture"]])
+  for (const [t, label] of [["popular", "Hide popular"], ["new", "Hide new"], ["content", "Hide content"], ["tweak", "Hide tweaks"], ["immersive", "Hide immersive"], ["meme", "Hide meme"], ["pop-culture", "Hide pop culture"]])
     toggle(label, d.mods.filter(m => (m.tags || []).includes(t)).length, () => hiddenTags.has(t), v => v ? hiddenTags.add(t) : hiddenTags.delete(t));
   toggle("Hide pre v81", d.mods.filter(m => m.pre_v81).length, () => hideOld, v => hideOld = v);
   // Broken mods are hidden by default, so "Check all" never picks them unless someone chooses to show them.
