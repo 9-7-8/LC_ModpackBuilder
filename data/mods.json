@@ -3,6 +3,7 @@
  "game_version": "v81",
  "sections": [
   "moons",
+  "moon-fixes",
   "interiors",
   "interior-fixes",
   "new-monsters",
@@ -43,7 +44,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "ebkr/r2modman",
@@ -62,7 +66,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "notnotnotswipez/MoreCompany",
@@ -81,7 +88,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Evaisa/LethalLib",
@@ -101,7 +111,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "FlipMods/ReservedItemSlotCore",
@@ -122,7 +135,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Rune580/LethalCompany_InputUtils",
@@ -141,7 +157,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "FlipMods/TooManyEmotes",
@@ -161,7 +180,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "x753/More_Suits",
@@ -181,7 +203,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "FlipMods/ReservedFlashlightSlot",
@@ -201,7 +226,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "x753/Mimics",
@@ -220,7 +248,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "IAmBatby/LethalLevelLoader",
@@ -248,7 +279,11 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100",
+    "moons-top100"
+   ]
   },
   {
    "id": "FlipMods/ReservedWalkieSlot",
@@ -268,7 +303,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "malco/Lategame_Upgrades",
@@ -288,7 +326,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Evaisa/HookGenPatcher",
@@ -309,7 +350,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "BunyaPineTree/ModelReplacementAPI",
@@ -331,7 +375,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "loaforc/loaforcsSoundAPI",
@@ -355,6 +402,9 @@
    "pre_v81": false,
    "test_flags": [
     "2026-12-01 test: its Lethal Company add-on (loaforcsSoundAPI_LethalCompany 1.0.2) had one patch fail while the interior was built (TypeLoadException, report only). Sounds still loaded."
+   ],
+   "sources": [
+    "top100"
    ]
   },
   {
@@ -375,7 +425,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "AinaVT/LethalConfig",
@@ -396,7 +449,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Hamunii/DetourContext_Dispose_Fix",
@@ -413,7 +469,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Hamunii/AutoHookGenPatcher",
@@ -432,7 +491,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Verity/TooManySuits",
@@ -452,7 +514,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Gemumoddo/LethalEmotesAPI",
@@ -472,7 +537,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Evaisa/FixPluginTypesSerialization",
@@ -493,7 +561,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "EliteMasterEric/Coroner",
@@ -513,7 +584,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "MonoDetour/MonoDetour",
@@ -532,7 +606,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "MonoDetour/MonoDetour_BepInEx_5",
@@ -551,7 +628,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "xilophor/LethalNetworkAPI",
@@ -572,7 +652,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "FlipMods/BetterStamina",
@@ -592,7 +675,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "NotAtomicBomb/TerminalApi",
@@ -612,7 +698,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "AudioKnight/StarlancerAIFix",
@@ -629,7 +718,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "qwbarch/Mirage",
@@ -651,7 +743,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "fumiko/CullFactory",
@@ -671,7 +766,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Jordo/NeedyCats",
@@ -692,7 +790,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "AllToasters/SpectateEnemies",
@@ -713,7 +814,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Lordfirespeed/OdinSerializer",
@@ -734,7 +838,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "FlipMods/HotbarPlus",
@@ -759,6 +866,9 @@
    "pre_v81": true,
    "test_flags": [
     "2026-12-01 test: threw an error while the game saved on quitting (HotbarPlus.SaveManager.OnSaveGameValues). Could interfere with saving; check before trusting it."
+   ],
+   "sources": [
+    "top100"
    ]
   },
   {
@@ -779,7 +889,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "sfDesat/Orion",
@@ -798,7 +911,11 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100",
+    "moons-top100"
+   ]
   },
   {
    "id": "Hardy/LCMaxSoundsFix",
@@ -819,7 +936,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "MegaPiggy/BuyableShotgunShells",
@@ -839,7 +959,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Renegades/FlashlightToggle",
@@ -858,7 +981,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Sigurd/CSync",
@@ -877,7 +1003,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "MaxWasUnavailable/LethalModDataLib",
@@ -899,7 +1028,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "JacobG5/JLL",
@@ -918,7 +1050,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "loaforc/FacilityMeltdown",
@@ -940,7 +1075,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "MegaPiggy/BuyableShotgun",
@@ -960,7 +1098,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "KoderTeh/Boombox_Controller",
@@ -979,7 +1120,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "ButteryStancakes/EnemySoundFixes",
@@ -1002,7 +1146,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "sfDesat/Aquatis",
@@ -1021,7 +1168,11 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100",
+    "moons-top100"
+   ]
   },
   {
    "id": "FlipMods/FasterItemDropship",
@@ -1040,7 +1191,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "mrgrm7/LethalCasino",
@@ -1065,6 +1219,9 @@
    "pre_v81": true,
    "test_flags": [
     "2026-12-01 test: its main-menu patch calls a game method v81 removed (MissingMethodException, twice). The casino itself wasn't tried."
+   ],
+   "sources": [
+    "top100"
    ]
   },
   {
@@ -1084,7 +1241,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "LethalResonance/LETHALRESONANCE",
@@ -1104,7 +1264,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "KlutzyBubbles/BetterEmotes",
@@ -1125,7 +1288,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Gemumoddo/BadAssCompany",
@@ -1144,7 +1310,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "WhiteSpike/Interactive_Terminal_API",
@@ -1163,7 +1332,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "mrov/MrovLib",
@@ -1183,7 +1355,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Hexnet111/SuitSaver",
@@ -1202,7 +1377,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Renegades/WalkieUse",
@@ -1221,7 +1399,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Zaggy1024/OpenBodyCams",
@@ -1241,7 +1422,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "KayNetsua/E_Gypt_Moon",
@@ -1263,7 +1447,11 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100",
+    "moons-top100"
+   ]
   },
   {
    "id": "Pooble/LCBetterSaves",
@@ -1284,6 +1472,9 @@
    "pre_v81": true,
    "test_flags": [
     "2026-12-01 test: its save menu fails to set up on the main menu (5 errors: panel, delete button, save list, files panel, init). Likely broken on v81."
+   ],
+   "sources": [
+    "top100"
    ]
   },
   {
@@ -1303,7 +1494,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "willis81808/LethalSettings",
@@ -1324,7 +1518,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Zingar/SecretLabs",
@@ -1343,7 +1540,11 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100",
+    "moons-top100"
+   ]
   },
   {
    "id": "TheFluff/FairAI",
@@ -1366,7 +1567,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "ShaosilGaming/GeneralImprovements",
@@ -1387,29 +1591,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
-  },
-  {
-   "id": "Magic_Wesley/Wesleys_Moons",
-   "namespace": "Magic_Wesley",
-   "name": "Wesleys_Moons",
-   "description": "All of my moons & progression story mode.",
-   "downloads": 3244479,
-   "last_updated": "2026-10-24",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Wesleys_Moons-7.0.18.png",
-   "thunderstore_tags": [
-    "items",
-    "moons",
-    "interiors",
-    "hazards"
-   ],
-   "rank": 68,
-   "section": "moons",
-   "why_here": "Moons plus a progression story mode.",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Bobbie/NAudio",
@@ -1429,7 +1614,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Zingar/Atlas_Abyss",
@@ -1448,7 +1636,11 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100",
+    "moons-top100"
+   ]
   },
   {
    "id": "Magic_Wesley/WesleysInteriors",
@@ -1468,7 +1660,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "FlipMods/MoreBlood",
@@ -1487,7 +1682,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "matsuura/HealthMetrics",
@@ -1507,7 +1705,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Entity378/SellBodiesFixed",
@@ -1528,7 +1729,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "xilophor/StaticNetcodeLib",
@@ -1549,7 +1753,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "IntegrityChaos/Diversity",
@@ -1573,6 +1780,9 @@
    "pre_v81": true,
    "test_flags": [
     "2026-12-01 test: its DiversityDungeonGen.dll never loads (the mod looks for it in the wrong folder, a packaging bug). The rest loaded; no monster was met."
+   ],
+   "sources": [
+    "top100"
    ]
   },
   {
@@ -1592,7 +1802,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "mattymatty/AsyncLoggers",
@@ -1611,7 +1824,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Vulf/GokuBracken",
@@ -1633,7 +1849,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Steven/Custom_Boombox_Music",
@@ -1653,7 +1872,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "quackandcheese/MirrorDecor",
@@ -1674,7 +1896,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "ButteryStancakes/MaskFixes",
@@ -1698,7 +1923,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Alice/DungeonGenerationPlus",
@@ -1719,7 +1947,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Kittenji/Herobrine",
@@ -1738,7 +1969,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "mrov/WeatherRegistry",
@@ -1761,7 +1995,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Zaggy1024/PathfindingLib",
@@ -1782,7 +2019,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "FutureSavior/Hold_Scan_Button",
@@ -1802,7 +2042,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "TeamXiaolan/DawnLib",
@@ -1824,7 +2067,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "BatTeam/LethalFashion",
@@ -1845,7 +2091,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "zealsprince/Locker",
@@ -1866,7 +2115,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Yorimor/CustomStoryLogs",
@@ -1887,6 +2139,9 @@
    "pre_v81": true,
    "test_flags": [
     "2026-12-01 test: crashes while starting up (NullReferenceException in its Awake, inside LethalNetworkAPI). Its logs probably don't work."
+   ],
+   "sources": [
+    "top100"
    ]
   },
   {
@@ -1909,7 +2164,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Bobbie/UniTask",
@@ -1928,7 +2186,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "Alice/ScarletDevilMansion",
@@ -1950,7 +2211,11 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100",
+    "moons-top100"
+   ]
   },
   {
    "id": "HGG/JigglePhysicsPlugin",
@@ -1971,7 +2236,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "mrov/TerminalFormatter",
@@ -1992,7 +2260,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "EladNLG/EladsHUD",
@@ -2011,7 +2282,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "DiFFoZ/BepInEx_Faster_Load_AssetBundles_Patcher",
@@ -2033,7 +2307,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "IntegrityChaos/LCCutscene",
@@ -2055,7 +2332,10 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": []
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
   },
   {
    "id": "sunnobunno/LandMineFartReverb",
@@ -2075,8 +2355,1915 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
+   "test_flags": [],
+   "sources": [
+    "top100"
+   ]
+  },
+  {
+   "id": "sfDesat/Celest",
+   "namespace": "sfDesat",
+   "name": "Celest",
+   "description": "A new moon. [The Vanilla Update]",
+   "downloads": 2128841,
+   "last_updated": "2025-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/sfDesat-Celest-1.1.8.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "IAmBatby/LethalToolbox",
+   "namespace": "IAmBatby",
+   "name": "LethalToolbox",
+   "description": "A Lethal Company Mod & Editor Tool to provide custom content creators with easily accessible ways to implement features and mechanics without then need for custom code.",
+   "downloads": 2058236,
+   "last_updated": "2024-07-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/IAmBatby-LethalToolbox-1.0.4.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "misc",
+    "serverside",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Infernis",
+   "namespace": "Magic_Wesley",
+   "name": "Infernis",
+   "description": "Infernis is a new volcanic moon.",
+   "downloads": 1982253,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Infernis-7.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "LethalMatt/Bozoros",
+   "namespace": "LethalMatt",
+   "name": "Bozoros",
+   "description": "[v81] A custom clown / circus themed moon. Featuring custom music, weather events, an interior, enemies, mechanics, and a firework show!",
+   "downloads": 1760713,
+   "last_updated": "2026-11-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LethalMatt-Bozoros-3.0.4.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Tomb",
+   "namespace": "Tolian",
+   "name": "Tomb",
+   "description": "adds new interior a game. by KayNetsua/tolian!",
+   "downloads": 1511296,
+   "last_updated": "2026-07-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Tomb-0.3.5.png",
+   "thunderstore_tags": [
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "interiors",
+   "why_here": "Adds an interior (tagged moons too).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Maritopia",
+   "namespace": "Tolian",
+   "name": "Maritopia",
+   "description": "(LLL) adds new moons a game. by tolian",
+   "downloads": 1384438,
+   "last_updated": "2026-08-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Maritopia-1.0.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Repyl/PeterGriffinHouse",
+   "namespace": "Repyl",
+   "name": "PeterGriffinHouse",
+   "description": "Adds in a NEW MOON that takes place in Peter Griffin's house, SUPPORTS V62 OF LETHAL COMPANY NOW. This moon might be hard but there should be enough loot to make up for it.",
+   "downloads": 1280343,
+   "last_updated": "2024-09-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Repyl-PeterGriffinHouse-5.0.1.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Zenit",
+   "namespace": "Tolian",
+   "name": "Zenit",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 1137486,
+   "last_updated": "2026-08-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Zenit-1.1.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Celestria",
+   "namespace": "Tolian",
+   "name": "Celestria",
+   "description": "(LLL) adds new moons a late-game. by tolian!",
+   "downloads": 1018163,
+   "last_updated": "2026-07-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Celestria-1.0.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "ButteryStancakes/Chameleon",
+   "namespace": "ButteryStancakes",
+   "name": "Chameleon",
+   "description": "Aesthetic changes to make moon environments feel more cohesive.",
+   "downloads": 988215,
+   "last_updated": "2026-09-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-Chameleon-2.4.6.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "moons",
+    "interiors",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moon-fixes",
+   "why_here": "Makes moon environments look more cohesive.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "SlushyRH/FreeeeeeMoooooons",
+   "namespace": "SlushyRH",
+   "name": "FreeeeeeMoooooons",
+   "description": "Makes all moons free!",
+   "downloads": 935365,
+   "last_updated": "2026-01-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SlushyRH-FreeeeeeMoooooons-1.2.0.png",
+   "thunderstore_tags": [
+    "moons",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moon-fixes",
+   "why_here": "Moon prices: all free.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Etern",
+   "namespace": "Magic_Wesley",
+   "name": "Etern",
+   "description": "Etern is a unique new desert moon.",
+   "downloads": 911778,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Etern-7.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "sfDesat/Celestial_Tint",
+   "namespace": "sfDesat",
+   "name": "Celestial_Tint",
+   "description": "[v55] Adds new visuals when in orbit",
+   "downloads": 904083,
+   "last_updated": "2026-07-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/sfDesat-Celestial_Tint-1.5.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moon-fixes",
+   "why_here": "New visuals in orbit.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Acidir",
+   "namespace": "Magic_Wesley",
+   "name": "Acidir",
+   "description": "Acidir is a mysterious new moon set in a dark and deadly swamp.",
+   "downloads": 879570,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Acidir-7.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Boniato/Ganimedes",
+   "namespace": "Boniato",
+   "name": "Ganimedes",
+   "description": "(v73) A challenging late game moon with hidden places, parkour shortcuts, 4 fire exits and new themed scrap with unique features!",
+   "downloads": 845085,
+   "last_updated": "2025-12-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Boniato-Ganimedes-2.7.0.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Plastered_Crab/Black_Mesa_Half_Life_Moon_Interior",
+   "namespace": "Plastered_Crab",
+   "name": "Black_Mesa_Half_Life_Moon_Interior",
+   "description": "The BIGGEST Interior mod which adds a Custom Moon + Interior based off of Black Mesa Research Facility with over 130+ tiles for room generation and full of unique mechanics!",
+   "downloads": 816975,
+   "last_updated": "2026-06-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Plastered_Crab-Black_Mesa_Half_Life_Moon_Interior-3.4.4.png",
+   "thunderstore_tags": [
+    "misc",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/13Kast",
+   "namespace": "Tolian",
+   "name": "13Kast",
+   "description": "(LLL) adds new moons a game. by Ceelery/Tolian!",
+   "downloads": 771613,
+   "last_updated": "2026-07-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-13Kast-1.1.7.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "ScienceBird/Universal_Radar",
+   "namespace": "ScienceBird",
+   "name": "Universal_Radar",
+   "description": "Improved, dynamic, and configurable contour maps (and more) for every moon.",
+   "downloads": 745278,
+   "last_updated": "2026-04-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ScienceBird-Universal_Radar-1.2.4.png",
+   "thunderstore_tags": [
+    "moons",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "hud",
+   "why_here": "Better radar maps for every moon.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "quackandcheese/MinecraftTaigaMoon",
+   "namespace": "quackandcheese",
+   "name": "MinecraftTaigaMoon",
+   "description": "Adds the Minecraft Taiga biome as a new moon",
+   "downloads": 686623,
+   "last_updated": "2024-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/quackandcheese-MinecraftTaigaMoon-2.0.1.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Harloth",
+   "namespace": "Tolian",
+   "name": "Harloth",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 655922,
+   "last_updated": "2026-07-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Harloth-0.6.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Gratar",
+   "namespace": "Magic_Wesley",
+   "name": "Gratar",
+   "description": "Gratar is a mountainous new moon.",
+   "downloads": 606282,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Gratar-5.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "luakite/Synthesis_Moon",
+   "namespace": "luakite",
+   "name": "Synthesis_Moon",
+   "description": "[v73] Adds a new moon called 86 Synthesis with an elevator to enter the complex's bunker.",
+   "downloads": 602059,
+   "last_updated": "2026-03-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/luakite-Synthesis_Moon-1.1.5.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "DarthLilo/LevelMusicLib",
+   "namespace": "DarthLilo",
+   "name": "LevelMusicLib",
+   "description": "Allows custom moons to load their own music",
+   "downloads": 594126,
+   "last_updated": "2024-09-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DarthLilo-LevelMusicLib-1.0.2.png",
+   "thunderstore_tags": [
+    "libraries",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Skeleton_Studios/Welcome_To_Ooblterra",
+   "namespace": "Skeleton_Studios",
+   "name": "Welcome_To_Ooblterra",
+   "description": "An expansion pack for Lethal Company that adds a new moon, interior, enemies, scrap, and more!",
+   "downloads": 561335,
+   "last_updated": "2026-09-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Skeleton_Studios-Welcome_To_Ooblterra-2.2.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside",
+    "suits",
+    "items",
+    "monsters",
+    "moons",
+    "interiors",
+    "hazards"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "A moon plus its own interior, monsters and scrap.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Asteroid13",
+   "namespace": "Magic_Wesley",
+   "name": "Asteroid13",
+   "description": "Asteroid-13 is a new dark moon.",
+   "downloads": 561127,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Asteroid13-5.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "RealeStudios/CastleGrounds",
+   "namespace": "RealeStudios",
+   "name": "CastleGrounds",
+   "description": "(LLL) (v81) Remake of Peach's Castle with custom interior & custom scrap. L is real",
+   "downloads": 547303,
+   "last_updated": "2026-09-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RealeStudios-CastleGrounds-5.14.0.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Atlantica",
+   "namespace": "Magic_Wesley",
+   "name": "Atlantica",
+   "description": "Atlantica is a new oceanic moon.",
+   "downloads": 540540,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Atlantica-5.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/59_Affliction",
+   "namespace": "RosiePies",
+   "name": "59_Affliction",
+   "description": "[2.1.6] A moon plagued by bugs and seismic activity...",
+   "downloads": 523969,
+   "last_updated": "2024-12-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-59_Affliction-2.1.6.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/PsychSanctum",
+   "namespace": "Tolian",
+   "name": "PsychSanctum",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 459450,
+   "last_updated": "2026-09-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-PsychSanctum-1.1.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Polarus",
+   "namespace": "Magic_Wesley",
+   "name": "Polarus",
+   "description": "Polarus is an icy new moon.",
+   "downloads": 448194,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Polarus-6.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "MrUnrealTeam/SchoolMoon",
+   "namespace": "MrUnrealTeam",
+   "name": "SchoolMoon",
+   "description": "[1.3.0 Release] Adds a new moon with a soviet abandoned school with 8 unique scrap items (v68 compatibility)",
+   "downloads": 441521,
+   "last_updated": "2024-11-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MrUnrealTeam-SchoolMoon-1.3.0.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/Gordion_Sect0",
+   "namespace": "RosiePies",
+   "name": "Gordion_Sect0",
+   "description": "[2.3.4] Behind the Company building lies Sector-0...",
+   "downloads": 440297,
+   "last_updated": "2025-07-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-Gordion_Sect0-2.3.4.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Oldred",
+   "namespace": "Magic_Wesley",
+   "name": "Oldred",
+   "description": "Oldred is a new oil moon.",
+   "downloads": 438038,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Oldred-5.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Guodan/Crest",
+   "namespace": "Guodan",
+   "name": "Crest",
+   "description": "Adds the snowy mountain moon 38 Crest.",
+   "downloads": 427058,
+   "last_updated": "2024-04-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Guodan-Crest-1.1.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "s1ckboy/Seichi",
+   "namespace": "s1ckboy",
+   "name": "Seichi",
+   "description": "[v73] The Japanese Sacred Land",
+   "downloads": 402205,
+   "last_updated": "2025-10-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/s1ckboy-Seichi-1.0.5.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "serverside",
+    "items",
+    "monsters",
+    "moons",
+    "weather",
+    "hazards",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/127_Eve",
+   "namespace": "RosiePies",
+   "name": "127_Eve",
+   "description": "[2.1.2] A custom forest moon, filled with canyons and life. Why is the population missing?",
+   "downloads": 365779,
+   "last_updated": "2024-07-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-127_Eve-2.1.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Hadal_Laboratories",
+   "namespace": "Tolian",
+   "name": "Hadal_Laboratories",
+   "description": "adds new interior a game. The interior is still in the WIP",
+   "downloads": 365696,
+   "last_updated": "2026-11-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Hadal_Laboratories-0.1.2.png",
+   "thunderstore_tags": [
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "interiors",
+   "why_here": "Adds an interior (work in progress, says its page).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/EchoReach",
+   "namespace": "Tolian",
+   "name": "EchoReach",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 359098,
+   "last_updated": "2026-08-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-EchoReach-1.0.8.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "explodingMods/LethalMoonUnlocks",
+   "namespace": "explodingMods",
+   "name": "LethalMoonUnlocks",
+   "description": "Unlock moons permanently or progressively reduce their costs. Adds a bunch of progression mechanics in Discovery mode. Story progression and LethalConstellations support, moon sales and more.",
+   "downloads": 330688,
+   "last_updated": "2026-05-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/explodingMods-LethalMoonUnlocks-2.4.8.png",
+   "thunderstore_tags": [
+    "moons",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moon-fixes",
+   "why_here": "Moon prices and unlocking, with progression.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Desolation",
+   "namespace": "Magic_Wesley",
+   "name": "Desolation",
+   "description": "Desolation is a desolate new asteroid.",
+   "downloads": 329087,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Desolation-5.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Dafini/Dafis_Mega_Moon_Pack_Emporium",
+   "namespace": "Dafini",
+   "name": "Dafis_Mega_Moon_Pack_Emporium",
+   "description": "Some ungodly Moon creations, using LethalLevelLoader. Updated frequently. Feel free to suggest more Moons!!!",
+   "downloads": 304926,
+   "last_updated": "2024-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Dafini-Dafis_Mega_Moon_Pack_Emporium-2.2.11.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Gloom",
+   "namespace": "Magic_Wesley",
+   "name": "Gloom",
+   "description": "Gloom is a dark deep foresty moon.",
+   "downloads": 300919,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Gloom-5.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "LethalMatt/Outpost_31",
+   "namespace": "LethalMatt",
+   "name": "Outpost_31",
+   "description": "An abandoned antarctic base left deserted. Something happened here...",
+   "downloads": 296996,
+   "last_updated": "2024-06-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LethalMatt-Outpost_31-2.0.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Junic",
+   "namespace": "Magic_Wesley",
+   "name": "Junic",
+   "description": "Junic is a new jungle moon.",
+   "downloads": 295485,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Junic-5.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "luakite/Vacuity_Moon",
+   "namespace": "luakite",
+   "name": "Vacuity_Moon",
+   "description": "[v73] Adds new moon 35 Vacuity with an Elevator, 6 Cutscenes, and changing Seasons",
+   "downloads": 291057,
+   "last_updated": "2025-11-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/luakite-Vacuity_Moon-1.0.6.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "moons",
+    "interiors",
+    "weather"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Nightmare_Moons",
+   "namespace": "DemonMae",
+   "name": "Nightmare_Moons",
+   "description": "A Octilogy of Atmospheric Horror inspired moons.",
+   "downloads": 286072,
+   "last_updated": "2026-11-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Nightmare_Moons-3.0.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "ScienceBird/Wither",
+   "namespace": "ScienceBird",
+   "name": "Wither",
+   "description": "A unique yet familiar lategame moon.",
+   "downloads": 285982,
+   "last_updated": "2026-04-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ScienceBird-Wither-2.0.3.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Cosmocos",
+   "namespace": "Magic_Wesley",
+   "name": "Cosmocos",
+   "description": "Cosmocos the lost moon.",
+   "downloads": 282626,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Cosmocos-6.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Nyx",
+   "namespace": "Tolian",
+   "name": "Nyx",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 274511,
+   "last_updated": "2026-08-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Nyx-0.9.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/oneshotmoons",
+   "namespace": "DemonMae",
+   "name": "oneshotmoons",
+   "description": "A mod that adds 3 of Oneshots major locations as playable moons!",
+   "downloads": 274343,
+   "last_updated": "2026-05-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-oneshotmoons-2.3.0.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "darmuh/LethalConstellations",
+   "namespace": "darmuh",
+   "name": "LethalConstellations",
+   "description": "Dynamically change your moons list depending on which constellation your current moon is located in. (Highly Configurable)",
+   "downloads": 272659,
+   "last_updated": "2026-03-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/darmuh-LethalConstellations-0.3.3.png",
+   "thunderstore_tags": [
+    "moons",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moon-fixes",
+   "why_here": "Groups the moon list into constellations.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Metrollen/FNAF_Moon",
+   "namespace": "Metrollen",
+   "name": "FNAF_Moon",
+   "description": "Adds a FNAF themed moon with Freddy Fazbear's pizza called 1983 Pizzeria to the game. Difficulty is between dine and titan, costing 687 credits. Freddy will come! Reccomended to be played with orton long gaming's fnaf mods!",
+   "downloads": 249433,
+   "last_updated": "2024-07-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Metrollen-FNAF_Moon-1.2.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Spectralis",
+   "namespace": "Tolian",
+   "name": "Spectralis",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 240756,
+   "last_updated": "2026-08-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Spectralis-1.0.4.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "cl1ck/Xen_Moon",
+   "namespace": "cl1ck",
+   "name": "Xen_Moon",
+   "description": "[V64] Mod includes a custom Moon and Interior from the Half-Life universe.",
+   "downloads": 236228,
+   "last_updated": "2024-10-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/cl1ck-Xen_Moon-1.1.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Sanguine",
+   "namespace": "Tolian",
+   "name": "Sanguine",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 225037,
+   "last_updated": "2026-07-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Sanguine-1.0.5.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "dopadream/RebalancedMoonsBeta",
+   "namespace": "dopadream",
+   "name": "RebalancedMoonsBeta",
+   "description": "Rebalances and tweaks the exteriors of moons.",
+   "downloads": 218198,
+   "last_updated": "2025-10-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/dopadream-RebalancedMoonsBeta-1.16.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moon-fixes",
+   "why_here": "Rebalances moon exteriors.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "RealeStudios/BigBoosHaunt",
+   "namespace": "RealeStudios",
+   "name": "BigBoosHaunt",
+   "description": "(LLL) (v81) Port of Big Boo's Haunt as a moon with a custom interior & custom scrap.",
+   "downloads": 216975,
+   "last_updated": "2026-08-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RealeStudios-BigBoosHaunt-3.8.3.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/HyperionStation",
+   "namespace": "Tolian",
+   "name": "HyperionStation",
+   "description": "adds new interior a game. by tolian!",
+   "downloads": 215520,
+   "last_updated": "2026-10-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-HyperionStation-0.3.3.png",
+   "thunderstore_tags": [
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "interiors",
+   "why_here": "Adds an interior (tagged moons too).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "zepsun/Conviction",
+   "namespace": "zepsun",
+   "name": "Conviction",
+   "description": "Adds a new moon that is harder than Titan and costs 1300 credits. Harder than most other mods.",
+   "downloads": 210866,
+   "last_updated": "2024-06-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/zepsun-Conviction-1.0.4.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "NeatWolf/Tranquillity",
+   "namespace": "NeatWolf",
+   "name": "Tranquillity",
+   "description": "v0.5.30 Tranquillity - Eternal sunlight and aggressive fauna. 16 hours before leaving. A+ moon crowded with enemies. Custom enemies and interiors (Manor+Facility). 2 'adapted' monsters. Turrets in, Mines out. Bring a shovel.",
+   "downloads": 209949,
+   "last_updated": "2024-06-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/NeatWolf-Tranquillity-0.5.30.png",
+   "thunderstore_tags": [
+    "monsters",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Magic_Wesley/Fission",
+   "namespace": "Magic_Wesley",
+   "name": "Fission",
+   "description": "Fission-C is a toxic new moon.",
+   "downloads": 203975,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Fission-5.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/CaltPrime",
+   "namespace": "Tolian",
+   "name": "CaltPrime",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 202096,
+   "last_updated": "2026-09-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-CaltPrime-1.1.0.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "ButteryStancakes/ArtificeBlizzard",
+   "namespace": "ButteryStancakes",
+   "name": "ArtificeBlizzard",
+   "description": "Reverts Artifice to a snowy map.",
+   "downloads": 193998,
+   "last_updated": "2026-10-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-ArtificeBlizzard-1.3.3.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moon-fixes",
+   "why_here": "Makes Artifice snowy again.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Argent",
+   "namespace": "Tolian",
+   "name": "Argent",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 187192,
+   "last_updated": "2026-03-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Argent-0.4.8.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Crystallum",
+   "namespace": "Tolian",
+   "name": "Crystallum",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 185833,
+   "last_updated": "2026-09-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Crystallum-0.8.7.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "Crafty/LunarConfig",
+   "namespace": "Crafty",
+   "name": "LunarConfig",
+   "description": "An all-in-one configuration solution for changing almost anything about almost everything!",
+   "downloads": 180132,
+   "last_updated": "2026-07-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Crafty-LunarConfig-0.4.3.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside",
+    "serverside",
+    "equipment",
+    "items",
+    "monsters",
+    "moons",
+    "furniture",
+    "interiors",
+    "weather",
+    "hazards",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "broad",
+   "why_here": "Configures almost everything (moons, monsters, items, weather...).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "SolidStone/LethalMinecraftVillage",
+   "namespace": "SolidStone",
+   "name": "LethalMinecraftVillage",
+   "description": "Adds a MC Themed Village moon",
+   "downloads": 178550,
+   "last_updated": "2024-05-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SolidStone-LethalMinecraftVillage-1.1.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Tolian/Azure",
+   "namespace": "Tolian",
+   "name": "Azure",
+   "description": "(LLL) adds new moons a game. by tolian!",
+   "downloads": 175534,
+   "last_updated": "2026-03-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Azure-0.6.8.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/607_Tunere",
+   "namespace": "RosiePies",
+   "name": "607_Tunere",
+   "description": "[0.0.2] A moon tidally locked in twilight.",
+   "downloads": 173337,
+   "last_updated": "2025-07-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-607_Tunere-0.0.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "fiufki/Siabudabu",
+   "namespace": "fiufki",
+   "name": "Siabudabu",
+   "description": "(1 Year Anniverasy) A classic frozen vanilla exomoon with rocky terrains and a tough atmosphere.",
+   "downloads": 171317,
+   "last_updated": "2025-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/fiufki-Siabudabu-7.0.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Halation_moon",
+   "namespace": "DemonMae",
+   "name": "Halation_moon",
+   "description": "Early Tier Moon on a populated city planet.",
+   "downloads": 170962,
+   "last_updated": "2026-10-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Halation_moon-2.7.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "WaterGun/57_Harbringer",
+   "namespace": "WaterGun",
+   "name": "57_Harbringer",
+   "description": "[V80] Adds 1 new vanilla moon",
+   "downloads": 170834,
+   "last_updated": "2026-04-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WaterGun-57_Harbringer-2.6.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "luakite/Zeranos_Moon",
+   "namespace": "luakite",
+   "name": "Zeranos_Moon",
+   "description": "[v73] Adds new moon 7510 Zeranos with an infinity Elevator similar to the Alpha version of Lethal Company with Winter and Autumn seasons and 2 new weathers!",
+   "downloads": 163994,
+   "last_updated": "2025-11-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/luakite-Zeranos_Moon-0.1.8.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "items",
+    "monsters",
+    "moons",
+    "interiors",
+    "weather"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "windblownleaves/ProblematicPilotry",
+   "namespace": "windblownleaves",
+   "name": "ProblematicPilotry",
+   "description": "The ship (+ item dropship) will land in a different spot every time. Customisable!",
+   "downloads": 157424,
+   "last_updated": "2025-04-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/windblownleaves-ProblematicPilotry-1.3.7.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "equipment",
+    "items",
+    "moons",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moon-fixes",
+   "why_here": "The ship lands somewhere different each time.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "PowerFull/Tauralis",
+   "namespace": "PowerFull",
+   "name": "Tauralis",
+   "description": "V81 A new Snow Moon. Cruiser supported! VR supported!",
+   "downloads": 156611,
+   "last_updated": "2026-07-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/PowerFull-Tauralis-1.1.5.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "TimeMonkey/Cheaper_Fuel_Company",
+   "namespace": "TimeMonkey",
+   "name": "Cheaper_Fuel_Company",
+   "description": "The Company has found even cheaper rocket fuel on a desolate planet, and to fuel the scrap collecting profits, they're providing it at no additional cost! You don't have to pay to go to the further moons, just bring back that scrap!",
+   "downloads": 155230,
+   "last_updated": "2023-12-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TimeMonkey-Cheaper_Fuel_Company-1.0.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moon-fixes",
+   "why_here": "Cheaper routing (2023).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "Nikki/130_Gorgonzola",
+   "namespace": "Nikki",
+   "name": "130_Gorgonzola",
+   "description": "(LLL) A new moon, made entirely of... cheese?! First moon of Nikki's Mysterious Moons.",
+   "downloads": 154374,
+   "last_updated": "2026-09-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Nikki-130_Gorgonzola-0.8.3.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "weather"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "SillySquad/Selenes_Choice",
+   "namespace": "SillySquad",
+   "name": "Selenes_Choice",
+   "description": "Too Many Moons To Choose From? I Got you ;)",
+   "downloads": 152622,
+   "last_updated": "2024-12-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SillySquad-Selenes_Choice-2.4.3.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "moons",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moon-fixes",
+   "why_here": "Picks which moons show up, for big moon lists.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "RosiePies/93_Ichor",
+   "namespace": "RosiePies",
+   "name": "93_Ichor",
+   "description": "[0.0.2] A volcanic and sulfurous moon, dangerous and extremely hot.",
+   "downloads": 150610,
+   "last_updated": "2025-07-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-93_Ichor-0.0.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "DemonMae/Espira_moon",
+   "namespace": "DemonMae",
+   "name": "Espira_moon",
+   "description": "A Haunted moon in an archipelego, teeming with the Supernatural.",
+   "downloads": 150011,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Espira_moon-2.6.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": []
+  },
+  {
+   "id": "MoonriseProject/Springfield",
+   "namespace": "MoonriseProject",
+   "name": "Springfield",
+   "description": "Adds the full version of Springfield from Simpsons Hit & Run as a playable moon! (all 3 levels together)",
+   "downloads": 144377,
+   "last_updated": "2024-01-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MoonriseProject-Springfield-1.0.2.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "ironthumb/BetterFog",
+   "namespace": "ironthumb",
+   "name": "BetterFog",
+   "description": "BetterFog is a Mod Plugin used on the game Lethal Company to provide thousands of custom fog weather presets with modifiable densities and colors, with graphical interface and custom keybind!",
+   "downloads": 144326,
+   "last_updated": "2025-05-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ironthumb-BetterFog-3.4.1.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside",
+    "moons",
+    "weather",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moon-fixes",
+   "why_here": "Fog weather.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": []
+  },
+  {
+   "id": "LustrousLuna/Lunar_Lights",
+   "namespace": "LustrousLuna",
+   "name": "Lunar_Lights",
+   "description": "V81+ Vanilla Themed Moons, Made by LustrousLuna.",
+   "downloads": 139868,
+   "last_updated": "2026-05-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LustrousLuna-Lunar_Lights-1.5.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "moons-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
    "test_flags": []
   }
  ],
- "v81_cutoff": "2026-04-08"
+ "v81_cutoff": "2026-04-08",
+ "skipped_compilations": [
+  {
+   "id": "Magic_Wesley/Wesleys_Moons",
+   "why": "Compilation; the author uploads these moons one by one. Also pulls in his story mode, weathers, enemy variants and interiors."
+  },
+  {
+   "id": "Tolian/Tolian_Moons",
+   "why": "Compilation; the author uploads these moons one by one. "
+  },
+  {
+   "id": "Generic_GMD/Generic_Moons",
+   "why": "Compilation; the author uploads these moons one by one. "
+  },
+  {
+   "id": "DemonMae/Moons_of_Otherworldly_Oddity",
+   "why": "Compilation; the author uploads these moons one by one. "
+  },
+  {
+   "id": "Autumnis/HarvestMoons",
+   "why": "Compilation; the author uploads these moons one by one. "
+  },
+  {
+   "id": "DistinctBlaze/DistinctMoonVariety",
+   "why": "Compilation; the author uploads these moons one by one. "
+  },
+  {
+   "id": "TheWildSkelaah/SkelaahsWildMoons",
+   "why": "Compilation; the author uploads these moons one by one. "
+  },
+  {
+   "id": "RosiePies/Rosies_Moons",
+   "why": "Compilation; the author uploads these moons one by one. "
+  },
+  {
+   "id": "rectorado/Kenjis_Moons",
+   "why": "Compilation; the author uploads these moons one by one. "
+  },
+  {
+   "id": "Beaniebe/Beanies_Moons",
+   "why": "Compilation; the author uploads these moons one by one. "
+  }
+ ]
 }

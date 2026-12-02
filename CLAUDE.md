@@ -18,6 +18,8 @@ A hand-tested honors list of Lethal Company mods for v81, sorted into her sectio
 - `status`: `untested`, `testing`, `in-pack`, `partial` (she likes some of it: candidate for her own stand-alone mod), `rejected`. Only she decides a status past `untested`.
 - `notes` holds her verdicts; `why_here` holds my reason for a non-obvious section (Claude's guess).
 - Skip anything Thunderstore tags as a modpack.
+- **Prefer single moons over an author's compilation** (her rule, 2026-12-01): compilations go in `skipped_compilations` in `data/mods.json`, with why. Themed sets the author doesn't also split up (Nightmare_Moons, oneshotmoons) and packs with no single versions stay.
+- Moon tweaks (prices, routing, weather, looks, landing) go in `moon-fixes`.
 - `pre_v81`: last updated before 2026-04-08 (v80 left beta 2026-04-05; first mod saying [V81] is dated 2026-04-08). A flag, not proof it's broken. Remove a mod only on evidence it fails on v81.
 - Anything about traps (mines, turrets) goes in `interior-fixes`, except pure sound mods, which go in `sounds` (her rules, 2026-12-01).
 - **Broken on v81 (her rule, 2026-12-01):** confirm with a solo run (`tools/smoketest/run-solo.sh`: the mod + its dependencies only). Then: a *gameplay tweak* → look for a newer mod that does the same and suggest it; none → prime candidate for us to update. A *content mod* (cosmetics, monsters, moons…) → just flag it as erroring on v81.
