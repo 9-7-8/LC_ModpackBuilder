@@ -2574,11 +2574,11 @@
    "rank": 76,
    "section": "broad",
    "why_here": "Reworks several monsters plus sounds and other bits.",
-   "status": "broken",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "The original 3.1.0 is broken on v81 (it never sets up). Our full re-upload was rejected by Thunderstore; a small Diversity v81 Patch (ours) is being made instead."
+    "The original 3.1.0 never sets up on v81. With our Diversity v81 Patch (added automatically when you pick it) it works: tested 2026-12-01, one player."
    ],
    "sources": [
     "top100",
@@ -2589,7 +2589,7 @@
     "tweak",
     "immersive",
     "popular",
-    "broken",
+    "errors",
     "pre-v81"
    ],
    "update_candidate": false,
@@ -2600,7 +2600,15 @@
    "vibe": [
     "immersive"
    ],
-   "broken_v81": true
+   "auto_add": [
+    "9_7_8/Diversity_v81_Patch"
+   ],
+   "fork": {
+    "label": "Diversity v81 Patch (ours)",
+    "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/Diversity_v81_Patch/",
+    "github": "https://github.com/9-7-8/LC_ModForks/tree/main/Diversity",
+    "note": "A small patch on top of the original; picking Diversity adds it."
+   }
   },
   {
    "id": "qwbarch/MirageCore",
