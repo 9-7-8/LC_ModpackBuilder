@@ -56,6 +56,10 @@ h2 .fold{cursor:pointer;user-select:none}
 h2 .fold::before{content:"▾";display:inline-block;width:1.1em;color:var(--text-faint);transition:transform .15s ease}
 section.closed h2 .fold::before{transform:rotate(-90deg)}
 section.closed > :not(h2){display:none}
+section.group{border:1px solid var(--line-soft);padding:0 14px 10px;margin-top:34px}
+section.group > h2{border-bottom:0;margin-top:10px}
+section.group section{margin-top:22px}
+section.group section h2{font-size:1rem}
 h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02em}
 .blurb{color:var(--text-faint);font-size:13px;margin:4px 0 8px}
 .mod{display:grid;grid-template-columns:48px 1fr auto;gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--line-soft)}
@@ -179,6 +183,7 @@ const sortName = m => (moonTitle(m) || m.name).replace(/^[\d\s\-_]+/, "").toLowe
 let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, hideUntested = false, hideUntestedOld = false, hiddenTags = new Set(), visible = {};
 const isBroken = m => !!(m.broken_v81 || m.broken_via);
 let closed = new Set(JSON.parse(localStorage.getItem("mb-closed") || "[]"));
+const seenGroups = new Set(JSON.parse(localStorage.getItem("mb-groups-seen") || "[]"));
 let picked = new Set(JSON.parse(localStorage.getItem("mb-picked") || "[]"));
 const save = () => localStorage.setItem("mb-picked", JSON.stringify([...picked]));
 
@@ -212,13 +217,15 @@ function render() {
   const list = document.getElementById("list"), toc = document.getElementById("toc");
   let html = "", tocHtml = "";
   visible = {};
+  const secHtml = {}, secCount = {};
   for (const key of data.sections) {
+    let html = "";
     const [label, blurb] = SECTION_INFO[key] || [key, ""];
     const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(m.tags || []).some(t => hiddenTags.has(t)) && !(hideBroken && isBroken(m)) &&
       (!q || [m.name, m.namespace, m.description, m.notes, ...(m.game_names || [])].join(" ").toLowerCase().includes(q)))
       .sort(key === "moons" ? (a, b) => sortName(a).localeCompare(sortName(b)) : (a, b) => b.downloads - a.downloads);
     visible[key] = mods.map(m => m.id);
-    tocHtml += `<a href="#${key}">${esc(label)}<span class="n">${mods.length}</span></a>`;
+    secCount[key] = mods.length;
     html += `<section id="${key}"${closed.has(key) ? ' class="closed"' : ""}><h2><span class="fold" data-fold="${key}" role="button" tabindex="0" aria-expanded="${!closed.has(key)}">${esc(label)}<span class="n">${mods.length}</span></span>` +
       (mods.length ? `<span class="secbtns"><button data-all="${key}">Check all</button><button data-none="${key}">Uncheck all</button></span>` : "") + `</h2>`;
     if (blurb) html += `<p class="blurb">${esc(blurb)}</p>`;
@@ -258,6 +265,26 @@ function render() {
     }
     }
     html += `</section>`;
+    secHtml[key] = html;
+  }
+  const inGroup = {};
+  for (const [gk, g] of Object.entries(data.section_groups || {})) for (const k of g.sections) inGroup[k] = gk;
+  const done = new Set();
+  for (const key of data.sections) {
+    const gk = inGroup[key];
+    if (!gk) {
+      const [label] = SECTION_INFO[key] || [key];
+      tocHtml += `<a href="#${key}">${esc(label)}<span class="n">${secCount[key]}</span></a>`;
+      html += secHtml[key];
+      continue;
+    }
+    if (done.has(gk)) continue;
+    done.add(gk);
+    const g = data.section_groups[gk], fk = "group:" + gk;
+    const n = g.sections.reduce((a, k) => a + (secCount[k] || 0), 0);
+    tocHtml += `<a href="#${fk}">${esc(g.label)}<span class="n">${n}</span></a>`;
+    html += `<section id="${fk}" class="group${closed.has(fk) ? " closed" : ""}"><h2><span class="fold" data-fold="${fk}" role="button" tabindex="0" aria-expanded="${!closed.has(fk)}">${esc(g.label)}<span class="n">${n}</span></span></h2>` +
+      `<div class="groupbody">${g.blurb ? `<p class="blurb">${esc(g.blurb)}</p>` : ""}${g.sections.map(k => secHtml[k]).join("")}</div></section>`;
   }
   list.innerHTML = html;
   toc.innerHTML = tocHtml;
@@ -296,6 +323,10 @@ Promise.all([
   fetch("data/packages.json").then(r => r.ok ? r.json() : {}).catch(() => ({})),
 ]).then(([d, p]) => {
   data = d; pkgs = p;
+  for (const [gk, g] of Object.entries(d.section_groups || {}))
+    if (g.collapsed && !seenGroups.has(gk)) { closed.add("group:" + gk); seenGroups.add(gk); }
+  localStorage.setItem("mb-groups-seen", JSON.stringify([...seenGroups]));
+  localStorage.setItem("mb-closed", JSON.stringify([...closed]));
   document.getElementById("ver").textContent = d.game_version;
   const f = document.getElementById("filters");
   for (const [k, label] of Object.entries(STATUS)) {

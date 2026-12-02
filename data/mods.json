@@ -18217,5 +18217,19 @@
  "section_rules": {
   "scp": "everything SCP-related, any kind of mod",
   "mascot-horror": "FNAF-style mascot horror, any kind of mod"
+ },
+ "section_groups": {
+  "pop-culture": {
+   "label": "Pop culture",
+   "collapsed": true,
+   "blurb": "Mods built around other games, films and stories, grouped by franchise.",
+   "sections": [
+    "scp",
+    "mascot-horror",
+    "unreal",
+    "oneshot-deltarune",
+    "minecraft"
+   ]
+  }
  }
 }
