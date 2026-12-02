@@ -34,6 +34,7 @@ OVERRIDE = {
     "Magic_Wesley/Carnate": "clown",
     "KayNetsua/E_Gypt_Moon": "desert",
     "Magic_Wesley/Berunah": "desert",
+    "Teaisnt/CharlottesLabyrinth": "pop-culture",
 }
 d = json.load(open("data/mods.json", encoding="utf-8"))
 by = {s: [] for s in SUBS}

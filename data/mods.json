@@ -337,7 +337,8 @@
    "sources": [
     "top100",
     "moons-top100",
-    "monsters-top100"
+    "monsters-top100",
+    "interiors-top100"
    ],
    "tags": [
     "tweak"
@@ -2106,12 +2107,12 @@
    ],
    "tags": [
     "tweak",
-    "meme"
+    "immersive"
    ],
    "kind": [
     "tweak"
    ],
-   "vibe": "meme"
+   "vibe": "immersive"
   },
   {
    "id": "ShaosilGaming/GeneralImprovements",
@@ -2232,7 +2233,8 @@
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "interiors-top100"
    ],
    "tags": [
     "content",
@@ -2633,7 +2635,8 @@
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "interiors-top100"
    ],
    "tags": [
     "tweak",
@@ -2989,7 +2992,8 @@
    "sources": [
     "top100",
     "moons-top100",
-    "monsters-top100"
+    "monsters-top100",
+    "interiors-top100"
    ],
    "tags": [
     "content",
@@ -3242,7 +3246,8 @@
     "interiors"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "library",
    "why_here": "",
@@ -3309,7 +3314,8 @@
     "interiors"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -3344,7 +3350,8 @@
     "interiors"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "interiors",
    "why_here": "Adds an interior (tagged moons too).",
@@ -3516,7 +3523,8 @@
     "tweaks-and-quality-of-life"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "moon-fixes",
    "why_here": "Makes moon environments look more cohesive.",
@@ -3714,7 +3722,8 @@
     "interiors"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -3921,7 +3930,8 @@
     "interiors"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -3993,7 +4003,8 @@
    ],
    "sources": [
     "moons-top100",
-    "monsters-top100"
+    "monsters-top100",
+    "interiors-top100"
    ],
    "section": "moons",
    "why_here": "A moon plus its own interior, monsters and scrap.",
@@ -4064,7 +4075,8 @@
     "interiors"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4466,7 +4478,8 @@
     "interiors"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "interiors",
    "why_here": "Adds an interior (work in progress, says its page).",
@@ -4778,7 +4791,8 @@
     "weather"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4961,7 +4975,8 @@
     "interiors"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -5206,7 +5221,8 @@
     "interiors"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -5241,7 +5257,8 @@
     "interiors"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "interiors",
    "why_here": "Adds an interior (tagged moons too).",
@@ -5309,7 +5326,8 @@
    ],
    "sources": [
     "moons-top100",
-    "monsters-top100"
+    "monsters-top100",
+    "interiors-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -5525,7 +5543,8 @@
     "tweaks-and-quality-of-life"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "broad",
    "why_here": "Configures almost everything (moons, monsters, items, weather...).",
@@ -5768,7 +5787,8 @@
     "weather"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "interiors-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -11598,12 +11618,12 @@
    "test_flags": [],
    "tags": [
     "content",
-    "immersive"
+    "meme"
    ],
    "kind": [
     "content"
    ],
-   "vibe": "immersive"
+   "vibe": "meme"
   },
   {
    "id": "slayer6409/Emergency_Dice_Updated",
@@ -12224,13 +12244,13 @@
    "test_flags": [],
    "tags": [
     "content",
-    "meme",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
    ],
-   "vibe": "meme"
+   "vibe": "immersive"
   },
   {
    "id": "MoonsweptTeam/Moonswept",
@@ -14049,14 +14069,12 @@
    ],
    "section": "fired-team-wipe",
    "kind": [
-    "content",
     "tweak"
    ],
    "why_here": "Earlier crews' bodies, gear and letters turn up on moons.",
    "ours_mod": true,
    "pre_v81": false,
    "tags": [
-    "content",
     "tweak",
     "immersive",
     "mine"
@@ -14126,6 +14144,2552 @@
    "tags": [
     "tweak",
     "mine",
+    "lll"
+   ]
+  },
+  {
+   "id": "Magic_Wesley/Wesleys_Moons",
+   "namespace": "Magic_Wesley",
+   "name": "Wesleys_Moons",
+   "description": "All of my moons & progression story mode.",
+   "downloads": 3244605,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Wesleys_Moons-7.0.18.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "interiors",
+    "hazards"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Generic_GMD/Generic_Interiors",
+   "namespace": "Generic_GMD",
+   "name": "Generic_Interiors",
+   "description": "Currently adds 6 interiors. Includes Storehouse, Bunker, Drains, Substation, Tower, and Liminal Facility. Now with separate assetbundles!",
+   "downloads": 959752,
+   "last_updated": "2026-09-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-Generic_Interiors-5.2.1.png",
+   "thunderstore_tags": [
+    "serverside",
+    "equipment",
+    "items",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "MrUnrealTeam/SchoolDungeon",
+   "namespace": "MrUnrealTeam",
+   "name": "SchoolDungeon",
+   "description": "[1.3.1 Release] Adds a new dungeon: school, and one special item. (v66 compatibility)",
+   "downloads": 876272,
+   "last_updated": "2024-10-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MrUnrealTeam-SchoolDungeon-1.3.1.png",
+   "thunderstore_tags": [
+    "items",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "RosiePies/Sector0_Interior",
+   "namespace": "RosiePies",
+   "name": "Sector0_Interior",
+   "description": "[2.1.5] Sector-0's Interior, an ominous secret awaits",
+   "downloads": 654435,
+   "last_updated": "2025-03-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RosiePies-Sector0_Interior-2.1.5.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "theMenagerie/LiminalPools",
+   "namespace": "theMenagerie",
+   "name": "LiminalPools",
+   "description": "Adds a dungeon to Lethal Company based off of Jared Pike's 'Dream Pools'.",
+   "downloads": 639667,
+   "last_updated": "2026-10-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/theMenagerie-LiminalPools-1.0.17.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "COREsEND/Castellum_Carnis",
+   "namespace": "COREsEND",
+   "name": "Castellum_Carnis",
+   "description": "A living flesh, meat, and bone interior made for vanilla-esque dungeon gameplay",
+   "downloads": 439082,
+   "last_updated": "2025-08-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/COREsEND-Castellum_Carnis-1.1.3.png",
+   "thunderstore_tags": [
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Nikki/Slaughterhouse",
+   "namespace": "Nikki",
+   "name": "Slaughterhouse",
+   "description": "(LLL) A new bloody interior from hit game DEVOUR, with a new Lethal Company spin, special mechanics, and more!",
+   "downloads": 434471,
+   "last_updated": "2026-09-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Nikki-Slaughterhouse-1.2.2.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "cl1ck/Xen_Interior",
+   "namespace": "cl1ck",
+   "name": "Xen_Interior",
+   "description": "[V64] Mod includes a custom Interior from Black Mesa (Half-Life Remake).",
+   "downloads": 346722,
+   "last_updated": "2024-10-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/cl1ck-Xen_Interior-0.4.0.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "HardyBrosFlightSchool/MinecraftInteriors",
+   "namespace": "HardyBrosFlightSchool",
+   "name": "MinecraftInteriors",
+   "description": "Adds Interior Dungeons from Minecraft",
+   "downloads": 299712,
+   "last_updated": "2024-10-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/HardyBrosFlightSchool-MinecraftInteriors-0.10.6.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Gothic_Monastery_Interior",
+   "namespace": "DemonMae",
+   "name": "Gothic_Monastery_Interior",
+   "description": "An Unreal Tournament Interior modeled after DM-Bishop, DM-Gothic, and DM-Peak.",
+   "downloads": 272397,
+   "last_updated": "2026-05-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Gothic_Monastery_Interior-1.8.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Gray_Apartments_Interior",
+   "namespace": "DemonMae",
+   "name": "Gray_Apartments_Interior",
+   "description": "Red Apartments from Oneshot interiors, Converted to fit into Vanilla LC.",
+   "downloads": 259716,
+   "last_updated": "2026-05-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Gray_Apartments_Interior-1.6.3.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "LethalMatt/PlayZone",
+   "namespace": "LethalMatt",
+   "name": "PlayZone",
+   "description": "[v73] A custom interior for company employees to bring their families to. Created by LethalMatt and pacoito.",
+   "downloads": 253301,
+   "last_updated": "2025-10-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LethalMatt-PlayZone-1.1.4.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "items",
+    "cosmetics",
+    "interiors",
+    "hazards"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Zaggy1024/DunGenReferenceFixer",
+   "namespace": "Zaggy1024",
+   "name": "DunGenReferenceFixer",
+   "description": "Fixes dungeon assets' and scripts' references if they haven't been updated to v80.",
+   "downloads": 228927,
+   "last_updated": "2026-11-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zaggy1024-DunGenReferenceFixer-0.0.2.png",
+   "thunderstore_tags": [
+    "interiors",
+    "bug-fixes"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interior-fixes",
+   "why_here": "Fixes interiors made for older game versions (v80+ references).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak"
+   ]
+  },
+  {
+   "id": "IAmBatby/DynamicInteriorVariety",
+   "namespace": "IAmBatby",
+   "name": "DynamicInteriorVariety",
+   "description": "Dynamically raises and lowers the rarity of possible Interiors based on how many times it's already been seen.",
+   "downloads": 214099,
+   "last_updated": "2024-07-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/IAmBatby-DynamicInteriorVariety-1.0.0.png",
+   "thunderstore_tags": [
+    "interiors",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interior-fixes",
+   "why_here": "Changes how often each interior comes up.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Beaniebe/Storage_Complex",
+   "namespace": "Beaniebe",
+   "name": "Storage_Complex",
+   "description": "A Vanilla friendly storage interior, with some unique generation (Revamp Update)",
+   "downloads": 208805,
+   "last_updated": "2026-08-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-Storage_Complex-1.2.5.png",
+   "thunderstore_tags": [
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Beaniebe/Liminal_House",
+   "namespace": "Beaniebe",
+   "name": "Liminal_House",
+   "description": "A Vanilla friendly modern house interior, similar to manor (v81 Support)",
+   "downloads": 177795,
+   "last_updated": "2026-06-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-Liminal_House-1.1.6.png",
+   "thunderstore_tags": [
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "YippieDev/LethalApertureDunGen",
+   "namespace": "YippieDev",
+   "name": "LethalApertureDunGen",
+   "description": "Funny dungen portal haha",
+   "downloads": 164633,
+   "last_updated": "2024-06-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/YippieDev-LethalApertureDunGen-1.1.2.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "meme",
+   "tags": [
+    "content",
+    "meme",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/CIDOM_Metro_Interior",
+   "namespace": "DemonMae",
+   "name": "CIDOM_Metro_Interior",
+   "description": "An Unreal Tournament Interior modeled after City Intro, AS-HiSpeed, and DOM-CIDOM.",
+   "downloads": 159595,
+   "last_updated": "2026-05-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-CIDOM_Metro_Interior-1.4.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Sniper1_1/CabIn",
+   "namespace": "Sniper1_1",
+   "name": "CabIn",
+   "description": "Adds a cabin themed interior to Lethal Company.",
+   "downloads": 159369,
+   "last_updated": "2026-11-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Sniper1_1-CabIn-1.2.0.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/SubSystems_Interior",
+   "namespace": "DemonMae",
+   "name": "SubSystems_Interior",
+   "description": "A Facility-like dungeon with elements of Hydro plants.",
+   "downloads": 149691,
+   "last_updated": "2026-05-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-SubSystems_Interior-1.6.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "TamTeam/The_Dam",
+   "namespace": "TamTeam",
+   "name": "The_Dam",
+   "description": "An interior based on a hydroelectric dam.",
+   "downloads": 137843,
+   "last_updated": "2026-06-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TamTeam-The_Dam-1.2.7.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Darkworld_Interior",
+   "namespace": "DemonMae",
+   "name": "Darkworld_Interior",
+   "description": "The Dark World from Deltarune Chapter 1, as a Lethal Company Interior!",
+   "downloads": 136932,
+   "last_updated": "2026-07-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Darkworld_Interior-1.10.0.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "MelanieMelicious/Melanie_Interiors_MelanieMelicious",
+   "namespace": "MelanieMelicious",
+   "name": "Melanie_Interiors_MelanieMelicious",
+   "description": "WOW, Melanie interior mod. Currently adds 2 interior dungeons; the Museum, and the Mausoleum. You can find me on Lethal Company Modding Discord.",
+   "downloads": 134673,
+   "last_updated": "2026-05-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MelanieMelicious-Melanie_Interiors_MelanieMelicious-1.2.1.png",
+   "thunderstore_tags": [
+    "items",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Chizra_Temple_Interior",
+   "namespace": "DemonMae",
+   "name": "Chizra_Temple_Interior",
+   "description": "An Unreal Interior modeled after the Nali god of Water.",
+   "downloads": 132549,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Chizra_Temple_Interior-1.7.2.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Raven_Manor_Interior",
+   "namespace": "DemonMae",
+   "name": "Raven_Manor_Interior",
+   "description": "A Mansion-like dungeon with elements of Castles.",
+   "downloads": 132252,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Raven_Manor_Interior-1.4.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Beaniebe/Deepcore_Mines",
+   "namespace": "Beaniebe",
+   "name": "Deepcore_Mines",
+   "description": "A massive deep mine interior, with 5 floors and many variants!(v80)",
+   "downloads": 131045,
+   "last_updated": "2026-08-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-Deepcore_Mines-1.0.9.png",
+   "thunderstore_tags": [
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Teaisnt/Tartarus",
+   "namespace": "Teaisnt",
+   "name": "Tartarus",
+   "description": "[v81, VR Supported] Adds Tartarus from Persona 3 configured for Lethal Company as a moon/interior combo.",
+   "downloads": 130755,
+   "last_updated": "2026-10-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Teaisnt-Tartarus-1.5.6.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Dreary_Pipeworks_Interior",
+   "namespace": "DemonMae",
+   "name": "Dreary_Pipeworks_Interior",
+   "description": "An Unreal Tournament Interior modeled after CTF-Dreary, CTF-Hydro, and DM-Fetid.",
+   "downloads": 123709,
+   "last_updated": "2026-11-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Dreary_Pipeworks_Interior-1.8.2.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Tolian/Tolian_Interiors",
+   "namespace": "Tolian",
+   "name": "Tolian_Interiors",
+   "description": "(LLL) Adds 3 new interior to the game",
+   "downloads": 120495,
+   "last_updated": "2026-11-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tolian-Tolian_Interiors-1.1.5.png",
+   "thunderstore_tags": [
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Beaniebe/Vehicle_Hangar",
+   "namespace": "Beaniebe",
+   "name": "Vehicle_Hangar",
+   "description": "A large hangar interior with 3 biome variants, custom hazards and fans!",
+   "downloads": 117932,
+   "last_updated": "2026-06-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-Vehicle_Hangar-1.2.3.png",
+   "thunderstore_tags": [
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Guardia_Fortress_Interior",
+   "namespace": "DemonMae",
+   "name": "Guardia_Fortress_Interior",
+   "description": "An Unreal Tournament Interior modeled after AS-Guardia, CTF-Command, and DM-Cybrosis.",
+   "downloads": 115963,
+   "last_updated": "2026-11-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Guardia_Fortress_Interior-1.6.2.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Studio_Interior",
+   "namespace": "DemonMae",
+   "name": "Studio_Interior",
+   "description": "Vanilla styled Interior revolving around a Movie Recording studio",
+   "downloads": 110828,
+   "last_updated": "2026-08-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Studio_Interior-1.6.2.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Cyberworld_Interior",
+   "namespace": "DemonMae",
+   "name": "Cyberworld_Interior",
+   "description": "The Dark World from Deltarune Chapter 2, as a Lethal Company Interior!",
+   "downloads": 110704,
+   "last_updated": "2026-08-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Cyberworld_Interior-1.7.0.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Niven_Reactor_Interior",
+   "namespace": "DemonMae",
+   "name": "Niven_Reactor_Interior",
+   "description": "An UT99 Interior modeled after CTF-Niven, and CTF-Coret.",
+   "downloads": 102164,
+   "last_updated": "2026-11-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Niven_Reactor_Interior-1.5.2.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Rrajigar_Mine_Interior",
+   "namespace": "DemonMae",
+   "name": "Rrajigar_Mine_Interior",
+   "description": "An Unreal Interior modeled after the depths of the Rrajigar Mines.",
+   "downloads": 98288,
+   "last_updated": "2026-11-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Rrajigar_Mine_Interior-1.7.4.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Skaarj_Outpost_Interior",
+   "namespace": "DemonMae",
+   "name": "Skaarj_Outpost_Interior",
+   "description": "An Unreal Interior modeled after the Skaarj Mothership and Skybase.",
+   "downloads": 96004,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Skaarj_Outpost_Interior-1.7.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "LustrousLuna/Eternal_Void",
+   "namespace": "LustrousLuna",
+   "name": "Eternal_Void",
+   "description": "[v81] Interiors made for LunarLights, Made by LustrousLuna.",
+   "downloads": 89772,
+   "last_updated": "2026-07-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LustrousLuna-Eternal_Void-1.1.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Nali_Haven_Interior",
+   "namespace": "DemonMae",
+   "name": "Nali_Haven_Interior",
+   "description": "An Unreal Interior modeled after the Nali Sunspire.",
+   "downloads": 88389,
+   "last_updated": "2026-11-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Nali_Haven_Interior-1.5.3.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "RedHuskyStudios/USC_Vortex_Interiors",
+   "namespace": "RedHuskyStudios",
+   "name": "USC_Vortex_Interiors",
+   "description": "(LLL) Custom Interiors for the USC Vortex, Interiors Created by xXenocage, Original moon by xXenocage and currently maintained and updated by Nikki over to LLL.",
+   "downloads": 70745,
+   "last_updated": "2024-08-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RedHuskyStudios-USC_Vortex_Interiors-0.2.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "broken_via": [
+    "Yorimor/CustomStoryLogs"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "broken",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Accursed_Crypts_Interior",
+   "namespace": "DemonMae",
+   "name": "Accursed_Crypts_Interior",
+   "description": "An Unreal Tournament Interior modeled after DM-Curse][, DM-Agony, and DM-Codex.",
+   "downloads": 64208,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Accursed_Crypts_Interior-1.6.2.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Entity378/SCPFoundationDungeonPatched",
+   "namespace": "Entity378",
+   "name": "SCPFoundationDungeonPatched",
+   "description": "Adds the SCP foundation as a potential dungeon to explore.",
+   "downloads": 63062,
+   "last_updated": "2025-11-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Entity378-SCPFoundationDungeonPatched-4.4.0.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/ACF_Interior",
+   "namespace": "DemonMae",
+   "name": "ACF_Interior",
+   "description": "The Anomaly Control Facility.",
+   "downloads": 61006,
+   "last_updated": "2026-07-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-ACF_Interior-1.3.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Beaniebe/Midnight_Sanctuary",
+   "namespace": "Beaniebe",
+   "name": "Midnight_Sanctuary",
+   "description": "A unique interior that takes place within a forest.",
+   "downloads": 58821,
+   "last_updated": "2026-06-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-Midnight_Sanctuary-1.1.2.png",
+   "thunderstore_tags": [
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "MusicalSleep/SleepsDungeon",
+   "namespace": "MusicalSleep",
+   "name": "SleepsDungeon",
+   "description": "Feel the nostalgia of school from when you were a kid. lets hope its the same as you remember it!",
+   "downloads": 55400,
+   "last_updated": "2025-09-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MusicalSleep-SleepsDungeon-2.0.5.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "MonesMonesowicz/Haunted_Hotel",
+   "namespace": "MonesMonesowicz",
+   "name": "Haunted_Hotel",
+   "description": "New 1 interior from Doors on Roblox (v80+)",
+   "downloads": 54154,
+   "last_updated": "2026-11-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonesMonesowicz-Haunted_Hotel-0.6.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/The_Baroness",
+   "namespace": "DemonMae",
+   "name": "The_Baroness",
+   "description": "The Baroness Welcomes you with Open Arms.",
+   "downloads": 50827,
+   "last_updated": "2026-10-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-The_Baroness-1.4.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/TV_World_Interior",
+   "namespace": "DemonMae",
+   "name": "TV_World_Interior",
+   "description": "The Dark World from Deltarune Chapter 3, as a Lethal Company Interior!",
+   "downloads": 47920,
+   "last_updated": "2026-08-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-TV_World_Interior-1.3.3.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Red_Apartments_Interior",
+   "namespace": "DemonMae",
+   "name": "Red_Apartments_Interior",
+   "description": "The Red Apartments from Oneshot Interiors, in a standalone release.",
+   "downloads": 46500,
+   "last_updated": "2026-11-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Red_Apartments_Interior-1.4.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "MrKixcat/Junkrooms",
+   "namespace": "MrKixcat",
+   "name": "Junkrooms",
+   "description": "Vanilla like interior",
+   "downloads": 46266,
+   "last_updated": "2026-08-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MrKixcat-Junkrooms-4.1.0.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "eigeen/NoMineshaft",
+   "namespace": "eigeen",
+   "name": "NoMineshaft",
+   "description": "Prevents the generation of Mineshaft interiors in the map.",
+   "downloads": 41258,
+   "last_updated": "2024-09-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/eigeen-NoMineshaft-1.1.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "interiors",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interior-fixes",
+   "why_here": "Stops the Mineshaft interior generating.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MonesMonesowicz/Haunted_Attic",
+   "namespace": "MonesMonesowicz",
+   "name": "Haunted_Attic",
+   "description": "New 1 interior (v80+)",
+   "downloads": 40966,
+   "last_updated": "2026-11-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonesMonesowicz-Haunted_Attic-0.6.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "BLB_Thunderstore_Mods_LOL/Lead_Interiors",
+   "namespace": "BLB_Thunderstore_Mods_LOL",
+   "name": "Lead_Interiors",
+   "description": "[V81] Adds in 7 new interior for you to play in. (Contains the Crimson Keep)",
+   "downloads": 40143,
+   "last_updated": "2026-11-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BLB_Thunderstore_Mods_LOL-Lead_Interiors-0.0.16.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Gearbolt_Foundry_Interior",
+   "namespace": "DemonMae",
+   "name": "Gearbolt_Foundry_Interior",
+   "description": "An Unreal Tournament Interior modeled after DM-Conveyor, DOM-Gearbolt, and DOM-Cinder.",
+   "downloads": 38312,
+   "last_updated": "2026-05-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Gearbolt_Foundry_Interior-1.2.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "MrKixcat/Shatteredrooms",
+   "namespace": "MrKixcat",
+   "name": "Shatteredrooms",
+   "description": "Vanilla like interior",
+   "downloads": 37639,
+   "last_updated": "2026-03-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MrKixcat-Shatteredrooms-2.1.6.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "NotezyTeam/SelectableInteriors",
+   "namespace": "NotezyTeam",
+   "name": "SelectableInteriors",
+   "description": "Allows you to select which Interior will be loaded via the terminal",
+   "downloads": 33734,
+   "last_updated": "2026-04-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/NotezyTeam-SelectableInteriors-1.3.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "interiors",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interior-fixes",
+   "why_here": "Pick the interior from the terminal.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "tweak",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Abandoned_Foundry_Interior",
+   "namespace": "DemonMae",
+   "name": "Abandoned_Foundry_Interior",
+   "description": "A Vanilla Oriented variant of Gearbolt Foundry.",
+   "downloads": 31576,
+   "last_updated": "2026-11-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Abandoned_Foundry_Interior-1.1.3.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "v0xx/SectorBeta_Interior",
+   "namespace": "v0xx",
+   "name": "SectorBeta_Interior",
+   "description": "A restored second iteration of the Sector-0's Interior (v2.0.3) with bugfixes",
+   "downloads": 29375,
+   "last_updated": "2025-03-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/v0xx-SectorBeta_Interior-1.0.2.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "TheWildSkelaah/SkelaahsInteriorsPlus",
+   "namespace": "TheWildSkelaah",
+   "name": "SkelaahsInteriorsPlus",
+   "description": "A pack of extra rooms (tiles), which are dynamically added into vanilla interiors! Currently only Facility tiles",
+   "downloads": 29118,
+   "last_updated": "2026-08-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-SkelaahsInteriorsPlus-0.1.1.png",
+   "thunderstore_tags": [
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "Extra rooms mixed into the vanilla interiors.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "mborsh/Habitat_Interior",
+   "namespace": "mborsh",
+   "name": "Habitat_Interior",
+   "description": "Adds new interior and new apparatus.",
+   "downloads": 28383,
+   "last_updated": "2026-05-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mborsh-Habitat_Interior-1.2.0.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "MonesMonesowicz/Endless_Hall",
+   "namespace": "MonesMonesowicz",
+   "name": "Endless_Hall",
+   "description": "New 1 interior (v80+)",
+   "downloads": 28124,
+   "last_updated": "2026-11-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonesMonesowicz-Endless_Hall-2.0.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Beaniebe/Super_Market",
+   "namespace": "Beaniebe",
+   "name": "Super_Market",
+   "description": "An abandoned supermarket interior, complete with all your favorite products!",
+   "downloads": 28087,
+   "last_updated": "2026-08-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-Super_Market-1.0.3.png",
+   "thunderstore_tags": [
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "MonesMonesowicz/Basement",
+   "namespace": "MonesMonesowicz",
+   "name": "Basement",
+   "description": "New 1 interior (v80+)",
+   "downloads": 27124,
+   "last_updated": "2026-09-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonesMonesowicz-Basement-0.5.8.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Green_Ruins_Interior",
+   "namespace": "DemonMae",
+   "name": "Green_Ruins_Interior",
+   "description": "The Green Ruins from Oneshot Interiors, in a standalone release.",
+   "downloads": 26998,
+   "last_updated": "2026-11-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Green_Ruins_Interior-1.3.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Blue_Mines_Interior",
+   "namespace": "DemonMae",
+   "name": "Blue_Mines_Interior",
+   "description": "The Blue Mines from Oneshot Interiors, in a standalone release.",
+   "downloads": 26563,
+   "last_updated": "2026-11-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Blue_Mines_Interior-2.3.1.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Swif2D/SuperAdminMenu",
+   "namespace": "Swif2D",
+   "name": "SuperAdminMenu",
+   "description": "In-game admin menu (F1 or * key). Money, suits, noclip, speed, god mode, spawn mobs, freeze/tp players, spawn scrap items & more.",
+   "downloads": 25518,
+   "last_updated": "2026-03-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Swif2D-SuperAdminMenu-1.0.4.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "suits",
+    "equipment",
+    "items",
+    "monsters",
+    "cosmetics",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "other",
+   "why_here": "In-game cheat/admin menu.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Juustiiin/DIO_Thumper",
+   "namespace": "Juustiiin",
+   "name": "DIO_Thumper",
+   "description": "Replaces Thumper soundsroars with Dio from JoJo",
+   "downloads": 22458,
+   "last_updated": "2024-07-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Juustiiin-DIO_Thumper-1.1.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "monsters",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "meme",
+   "tags": [
+    "content",
+    "meme",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ZeRowe/BeyondTheQuota",
+   "namespace": "ZeRowe",
+   "name": "BeyondTheQuota",
+   "description": "A mod that adds more moons and interiors, where will you go next?",
+   "downloads": 22411,
+   "last_updated": "2026-11-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ZeRowe-BeyondTheQuota-7.1.0.png",
+   "thunderstore_tags": [
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "moons",
+   "why_here": "Moons plus interiors.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "subsection": "other",
+   "tags": [
+    "content",
+    "immersive"
+   ],
+   "game_names": [
+    "27 Cull",
+    "4 Grand",
+    "75 Coast",
+    "86 Rime"
+   ]
+  },
+  {
+   "id": "Teaisnt/CharlottesLabyrinth",
+   "namespace": "Teaisnt",
+   "name": "CharlottesLabyrinth",
+   "description": "A Moon + Interior combo made from a reworked port of Charlotte's Labyrinth from Puella Magi Madoka Magica Portable. Features visuals from the game, as well as new models, areas, and mechanics; all adjusted to function with Lethal Company!",
+   "downloads": 21458,
+   "last_updated": "2026-07-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Teaisnt-CharlottesLabyrinth-1.1.2.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters",
+    "moons",
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "moons",
+   "why_here": "A moon with its own interior.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "subsection": "pop-culture",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ],
+   "game_names": [
+    "012 Charlotte's Labyrinth"
+   ]
+  },
+  {
+   "id": "Soul_Rayner/Site112",
+   "namespace": "Soul_Rayner",
+   "name": "Site112",
+   "description": "SCP like interior",
+   "downloads": 21303,
+   "last_updated": "2026-07-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Soul_Rayner-Site112-1.3.0.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Spelunkers_Caverns_Interior",
+   "namespace": "DemonMae",
+   "name": "Spelunkers_Caverns_Interior",
+   "description": "A Cavern dungeon with a lot of variance.",
+   "downloads": 21127,
+   "last_updated": "2026-05-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Spelunkers_Caverns_Interior-1.2.3.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Tony_Opic/Tonys_Moons_Remade",
+   "namespace": "Tony_Opic",
+   "name": "Tonys_Moons_Remade",
+   "description": "This Mod Adds 40! new moons and 35 Scrap. More Moons Later and Maybe more Scrap [WORK IN PROGRESS]",
+   "downloads": 19501,
+   "last_updated": "2026-03-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tony_Opic-Tonys_Moons_Remade-8.5.6.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters",
+    "moons",
+    "interiors",
+    "weather"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "moons",
+   "why_here": "40 moons and 35 scrap.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "subsection": "other",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ],
+   "game_names": [
+    "1 Cetus",
+    "12 Holding",
+    "12 Lonely",
+    "12 Stromatolite",
+    "13 Murk",
+    "16-Scorched",
+    "182 Utility",
+    "183 SandSpire Peak",
+    "24 SnowChill",
+    "256 Industrialization",
+    "28 Kynthia",
+    "287 Dione",
+    "32 Furnace",
+    "349 Emberis",
+    "37 Garmar",
+    "394 Callista",
+    "411 Quartz",
+    "420 Lunara",
+    "46 Clay",
+    "51 Hestel",
+    "573 IceStorm Plateau",
+    "573 Rush Hollow",
+    "634 Garnet",
+    "648 Omara",
+    "652 DuneLith",
+    "728 EmberFlux Empire",
+    "772 Cartalyge",
+    "81 Tidal",
+    "82 FrostLume",
+    "82 Sanders",
+    "84 Janus",
+    "874 Old Bird Base",
+    "9 TigersEye",
+    "912 Rhea",
+    "925 ChillLune",
+    "94 Cliff",
+    "973 GreenFall",
+    "Clan_Base",
+    "DeepCore Drilling Inc.",
+    "Heliox Cradle",
+    "Hollowmist",
+    "NorthCoreStation",
+    "SRT 12",
+    "Umbra Storage Unit C",
+    "Verdant Collapse Site"
+   ]
+  },
+  {
+   "id": "Jehlou/GottaGoLethal",
+   "namespace": "Jehlou",
+   "name": "GottaGoLethal",
+   "description": "Adds 5 sonic themed scrap. TODO: 4 enemies, 1 map hazard, 1 moon, , and 1 new dungeon",
+   "downloads": 17486,
+   "last_updated": "2025-01-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Jehlou-GottaGoLethal-1.0.3.png",
+   "thunderstore_tags": [
+    "misc",
+    "items",
+    "monsters",
+    "moons",
+    "interiors",
+    "hazards"
+   ],
+   "sources": [
+    "interiors-top100"
+   ],
+   "section": "scrap",
+   "why_here": "Sonic-themed scrap.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "meme",
+   "tags": [
+    "content",
+    "meme",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MonesMonesowicz/Abandoned_Factory",
+   "namespace": "MonesMonesowicz",
+   "name": "Abandoned_Factory",
+   "description": "New 1 interior (v80+)",
+   "downloads": 16231,
+   "last_updated": "2026-09-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonesMonesowicz-Abandoned_Factory-1.1.2.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "interiors-top100",
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "DemonMae/Dark_Sanctuary_Interior",
+   "namespace": "DemonMae",
+   "name": "Dark_Sanctuary_Interior",
+   "description": "The Dark World from Deltarune Chapter 4, as a Lethal Company Interior!",
+   "downloads": 9253,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Dark_Sanctuary_Interior-1.0.4.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "MonesMonesowicz/UnderWater_Mines",
+   "namespace": "MonesMonesowicz",
+   "name": "UnderWater_Mines",
+   "description": "New 1 interior (v80+)",
+   "downloads": 15102,
+   "last_updated": "2026-11-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonesMonesowicz-UnderWater_Mines-1.1.2.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "MonesMonesowicz/Backdoors",
+   "namespace": "MonesMonesowicz",
+   "name": "Backdoors",
+   "description": "New 1 interior from Doors on Roblox (v80+)",
+   "downloads": 4931,
+   "last_updated": "2026-11-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonesMonesowicz-Backdoors-0.1.3.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "MonesMonesowicz/Stairwell",
+   "namespace": "MonesMonesowicz",
+   "name": "Stairwell",
+   "description": "New 1 interior from Doors on Roblox (v80+)",
+   "downloads": 1805,
+   "last_updated": "2026-11-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonesMonesowicz-Stairwell-0.1.0.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "MonesMonesowicz/Archives",
+   "namespace": "MonesMonesowicz",
+   "name": "Archives",
+   "description": "New 1 interior from Doors on Roblox (v80+)",
+   "downloads": 1451,
+   "last_updated": "2026-11-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonesMonesowicz-Archives-0.1.0.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Beaniebe/The_Waterworks",
+   "namespace": "Beaniebe",
+   "name": "The_Waterworks",
+   "description": "An interior based on the poolrooms and indoor waterparks with 25+ unique tiles!",
+   "downloads": 6146,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-The_Waterworks-1.0.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "interiors"
+   ],
+   "sources": [
+    "single-interiors-of-compilations"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": "immersive",
+   "tags": [
+    "content",
+    "immersive",
     "lll"
    ]
   }
@@ -14199,6 +16763,34 @@
   {
    "id": "Tolian/Tolian_Interiors",
    "why": "Compilation of 3 interiors; the singles are listed."
+  },
+  {
+   "id": "DemonMae/ut99_interiors",
+   "why": "Pack of her Unreal Tournament interiors, each also uploaded alone."
+  },
+  {
+   "id": "DemonMae/unreal_interiors",
+   "why": "Pack of her Unreal interiors, each also uploaded alone."
+  },
+  {
+   "id": "DemonMae/oneshotinteriors",
+   "why": "Pack of her Oneshot interiors, each also uploaded alone."
+  },
+  {
+   "id": "DemonMae/Dungeons_Ultimately_Lacking_Liveliness",
+   "why": "Pack of her vanilla-style interiors, each also uploaded alone."
+  },
+  {
+   "id": "MonesMonesowicz/Mones_Interiors",
+   "why": "All of his interiors in one; each also uploaded alone."
+  },
+  {
+   "id": "Beaniebe/Beanies_Interiors",
+   "why": "Pack of 7 of her interiors, each also uploaded alone."
+  },
+  {
+   "id": "RosiePies/Rosies_Interiors",
+   "why": "Collection of her interiors; Sector-0's is also uploaded alone."
   }
  ],
  "moon_subsections": [

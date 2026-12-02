@@ -532,6 +532,9 @@
  "SolidStone/LethalMinecraftVillage": [
   "MinecraftVillage"
  ],
+ "Teaisnt/CharlottesLabyrinth": [
+  "012 Charlotte's Labyrinth"
+ ],
  "TheWildSkelaah/02PhobosDeimos": [
   "02 Phobos / Deimos"
  ],
@@ -619,8 +622,61 @@
  "Tolian/Zenit": [
   "37 Zenit"
  ],
+ "Tony_Opic/Tonys_Moons_Remade": [
+  "1 Cetus",
+  "12 Holding",
+  "12 Lonely",
+  "12 Stromatolite",
+  "13 Murk",
+  "16-Scorched",
+  "182 Utility",
+  "183 SandSpire Peak",
+  "24 SnowChill",
+  "256 Industrialization",
+  "28 Kynthia",
+  "287 Dione",
+  "32 Furnace",
+  "349 Emberis",
+  "37 Garmar",
+  "394 Callista",
+  "411 Quartz",
+  "420 Lunara",
+  "46 Clay",
+  "51 Hestel",
+  "573 IceStorm Plateau",
+  "573 Rush Hollow",
+  "634 Garnet",
+  "648 Omara",
+  "652 DuneLith",
+  "728 EmberFlux Empire",
+  "772 Cartalyge",
+  "81 Tidal",
+  "82 FrostLume",
+  "82 Sanders",
+  "84 Janus",
+  "874 Old Bird Base",
+  "9 TigersEye",
+  "912 Rhea",
+  "925 ChillLune",
+  "94 Cliff",
+  "973 GreenFall",
+  "Clan_Base",
+  "DeepCore Drilling Inc.",
+  "Heliox Cradle",
+  "Hollowmist",
+  "NorthCoreStation",
+  "SRT 12",
+  "Umbra Storage Unit C",
+  "Verdant Collapse Site"
+ ],
  "WaterGun/57_Harbringer": [
   "57 Harbringer"
+ ],
+ "ZeRowe/BeyondTheQuota": [
+  "27 Cull",
+  "4 Grand",
+  "75 Coast",
+  "86 Rime"
  ],
  "Zingar/Atlas_Abyss": [
   "Atlas Abyss"
