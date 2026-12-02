@@ -1850,6 +1850,7 @@
     "tweak",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81"
    ],
    "kind": [
@@ -1857,6 +1858,9 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "deprecated_via": [
+    "Ozone-Runtime_Netcode_Patcher"
    ]
   },
   {
@@ -3723,6 +3727,7 @@
     "content",
     "immersive",
     "popular",
+    "needs-deprecated",
     "lll"
    ],
    "game_names": [
@@ -3734,6 +3739,9 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "deprecated_via": [
+    "sfDesat-ViewExtension"
    ]
   },
   {
@@ -3944,6 +3952,7 @@
     "content",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81",
     "lll"
    ],
@@ -3956,6 +3965,9 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "deprecated_via": [
+    "pacoito-LethalLevelLoaderUpdated"
    ]
   },
   {
@@ -4731,6 +4743,7 @@
     "content",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81",
     "lll"
    ],
@@ -4743,6 +4756,9 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "deprecated_via": [
+    "pacoito-LethalLevelLoaderUpdated"
    ]
   },
   {
@@ -5431,6 +5447,7 @@
     "immersive",
     "pop-culture",
     "popular",
+    "needs-deprecated",
     "pre-v81",
     "lll"
    ],
@@ -5440,6 +5457,9 @@
    "vibe": [
     "immersive",
     "pop-culture"
+   ],
+   "deprecated_via": [
+    "DiFFoZ-CompanyCruiserFix"
    ]
   },
   {
@@ -5583,6 +5603,7 @@
     "tweak",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81",
     "lll"
    ],
@@ -5591,6 +5612,11 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "deprecated_via": [
+    "Dev1A3-YesFox",
+    "dopadream-LLLHotreloadPatch",
+    "pacoito-LethalLevelLoaderUpdated"
    ]
   },
   {
@@ -6112,6 +6138,7 @@
     "content",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81",
     "lll"
    ],
@@ -6124,6 +6151,9 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "deprecated_via": [
+    "WhiteSpike-Moon_Day_Speed_Multiplier_Patcher"
    ]
   },
   {
@@ -6535,6 +6565,7 @@
     "pop-culture",
     "popular",
     "broken",
+    "needs-deprecated",
     "pre-v81"
    ],
    "subsection": "pop-culture",
@@ -6545,7 +6576,10 @@
     "meme",
     "pop-culture"
    ],
-   "broken_v81": true
+   "broken_v81": true,
+   "deprecated_via": [
+    "HolographicWings-LethalExpansion"
+   ]
   },
   {
    "id": "ironthumb/BetterFog",
@@ -6611,6 +6645,7 @@
     "content",
     "immersive",
     "popular",
+    "needs-deprecated",
     "lll"
    ],
    "game_names": [
@@ -6628,6 +6663,9 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "deprecated_via": [
+    "WhiteSpike-Moon_Day_Speed_Multiplier_Patcher"
    ]
   },
   {
@@ -12334,6 +12372,7 @@
     "tweak",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81"
    ],
    "kind": [
@@ -12341,6 +12380,9 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "deprecated_via": [
+    "NiceHairs-NuclearLibrary"
    ]
   },
   {
@@ -12780,6 +12822,7 @@
     "meme",
     "pop-culture",
     "popular",
+    "needs-deprecated",
     "pre-v81"
    ],
    "kind": [
@@ -12788,6 +12831,9 @@
    "vibe": [
     "meme",
     "pop-culture"
+   ],
+   "deprecated_via": [
+    "no00ob-LCSoundTool"
    ]
   },
   {
@@ -13168,6 +13214,7 @@
     "meme",
     "pop-culture",
     "popular",
+    "needs-deprecated",
     "pre-v81"
    ],
    "kind": [
@@ -13176,6 +13223,9 @@
    "vibe": [
     "meme",
     "pop-culture"
+   ],
+   "deprecated_via": [
+    "no00ob-LCSoundTool"
    ]
   },
   {
@@ -13203,6 +13253,7 @@
     "content",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81"
    ],
    "kind": [
@@ -13210,6 +13261,10 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
    ]
   },
   {
@@ -13376,6 +13431,7 @@
     "tweak",
     "meme",
     "popular",
+    "needs-deprecated",
     "pre-v81"
    ],
    "kind": [
@@ -13383,6 +13439,10 @@
    ],
    "vibe": [
     "meme"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
    ]
   },
   {
@@ -14216,6 +14276,7 @@
     "tweak",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81"
    ],
    "kind": [
@@ -14223,6 +14284,9 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "deprecated_via": [
+    "ButteryStancakes-VentSpawnFix"
    ]
   },
   {
@@ -14742,6 +14806,7 @@
     "tweak",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81"
    ],
    "kind": [
@@ -14749,6 +14814,10 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
    ]
   },
   {
@@ -14778,6 +14847,7 @@
     "meme",
     "pop-culture",
     "popular",
+    "needs-deprecated",
     "pre-v81"
    ],
    "kind": [
@@ -14786,6 +14856,10 @@
    "vibe": [
     "meme",
     "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
    ]
   },
   {
@@ -14919,6 +14993,7 @@
     "content",
     "meme",
     "popular",
+    "needs-deprecated",
     "pre-v81"
    ],
    "kind": [
@@ -14926,6 +15001,10 @@
    ],
    "vibe": [
     "meme"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
    ]
   },
   {
@@ -15744,8 +15823,12 @@
     "content",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81",
     "lll"
+   ],
+   "deprecated_via": [
+    "pacoito-LethalLevelLoaderUpdated"
    ]
   },
   {
@@ -17624,7 +17707,12 @@
     "meme",
     "pop-culture",
     "popular",
+    "needs-deprecated",
     "pre-v81"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
    ]
   },
   {
@@ -19948,7 +20036,11 @@
     "content",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81"
+   ],
+   "deprecated_via": [
+    "jockie-LethalExpansionCore"
    ]
   },
   {
@@ -20331,7 +20423,11 @@
     "content",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81"
+   ],
+   "deprecated_via": [
+    "HolographicWings-LethalExpansion"
    ]
   },
   {
@@ -20676,7 +20772,11 @@
     "tweak",
     "immersive",
     "popular",
+    "needs-deprecated",
     "pre-v81"
+   ],
+   "deprecated_via": [
+    "Ozone-Runtime_Netcode_Patcher"
    ]
   },
   {
@@ -20813,7 +20913,11 @@
     "content",
     "meme",
     "popular",
+    "needs-deprecated",
     "pre-v81"
+   ],
+   "deprecated_via": [
+    "HolographicWings-LethalExpansion"
    ]
   },
   {
@@ -21241,6 +21345,7 @@
    "tags": [
     "tweak",
     "deprecated",
+    "needs-deprecated",
     "pre-v81"
    ],
    "needed_by": [
@@ -21250,6 +21355,9 @@
     "Mugen/FreeJesterPlus",
     "SkrimpGang/AAAAAGHH",
     "Juustiiin/DIO_Thumper"
+   ],
+   "deprecated_via": [
+    "no00ob-LCSoundTool"
    ]
   },
   {

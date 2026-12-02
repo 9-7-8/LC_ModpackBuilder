@@ -172,6 +172,7 @@ const TAGS = {
   "popular": { label: "POPULAR", color: "#ff8f5a", title: "10,000+ downloads." },
   "new":     { label: "NEW",     color: "#9cf06b", title: "First published in the last 12 months." },
   "deprecated": { label: "DEPRECATED", color: "#8a8a8a", title: "Its author marked it deprecated on Thunderstore." },
+  "needs-deprecated": { label: "NEEDS DEPRECATED", color: "#b0b0b0", title: "Depends on a package its author marked deprecated." },
   "mine":    { label: "OUR MOD",  color: "#ffffff", title: "Made by us." },
   "broken":  { label: "broken on v81", color: "#e06c6c", title: "Broken on v81 in our tests, or needs a mod that is." },
   "errors":  { label: "errors on v81", color: "#e06c6c", title: "Showed errors in our v81 test. See the note under it." },
@@ -271,6 +272,7 @@ function render() {
           ${(m.auto_add || []).length ? `<div class="auto">Picking it also adds ${m.auto_add.map(esc).join(", ")}.</div>` : ""}
           ${m.install_instead ? `<div class="auto">Picking it installs ${esc(m.install_instead)} instead of the original.</div>` : ""}
           ${(m.needed_by || []).length ? `<div class="via">Deprecated, but ${m.needed_by.length} mod${m.needed_by.length > 1 ? "s" : ""} here need${m.needed_by.length > 1 ? "" : "s"} it: ${m.needed_by.map(esc).join(", ")}.</div>` : ""}
+          ${(m.deprecated_via || []).length ? `<div class="flag">Needs deprecated: ${m.deprecated_via.map(esc).join(", ")}.</div>` : ""}
           ${m.patcher_note ? `<div class="patch">${esc(m.patcher_note)}</div>` : ""}
           ${m.highlight === "yellow" && m.id.endsWith("Firing_And_Team_Wipe_Patcher") ? `<div class="patch">Picking two or more mods it supports? Add this to make them work together.</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}

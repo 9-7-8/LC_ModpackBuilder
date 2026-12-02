@@ -35,6 +35,9 @@ for m in d["mods"]:
     if m.get("broken_v81") or m.get("broken_via"): tags.append("broken")
     if m.get("test_flags") and not m.get("broken_v81"): tags.append("errors")
     if m.get("update_candidate"): tags.append("ours")
+    dv = sorted(k for k in closure(key) - {key} if pk.get(k, {}).get("deprecated"))
+    if dv: tags.append("needs-deprecated"); m["deprecated_via"] = dv
+    else: m.pop("deprecated_via", None)
     if m.get("pre_v81"): tags.append("pre-v81")
     if key != "IAmBatby-LethalLevelLoader" and "IAmBatby-LethalLevelLoader" in closure(key): tags.append("lll")
     m["tags"] = tags
