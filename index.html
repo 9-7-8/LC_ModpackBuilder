@@ -75,6 +75,7 @@ h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02
 .status.partial{color:var(--text);border-color:var(--text-dim);border-style:dashed}
 .status.works{color:#7fc98f;border-color:#7fc98f}
 .status.broken{color:#e06c6c;border-color:#e06c6c}
+.level{display:inline-block;margin-top:3px;font-size:11px;color:var(--text-dim);cursor:help}
 .status.rejected{color:var(--text-faint);text-decoration:line-through}
 .mod.rejected{opacity:.55}
 .tag{display:inline-block;border:1px solid var(--c);color:var(--c);padding:0 6px;font-size:11px;letter-spacing:.04em;margin-left:6px;vertical-align:1px;white-space:nowrap}
@@ -158,6 +159,16 @@ const SECTION_INFO = {
 };
 const SUB_INFO = { "vanilla-mesh": "Vanilla mesh (recolours of the game's suit)", "new-mesh": "New mesh (new models)", "suit-tools": "Suit tools",
   "gear-content": "New gear", "gear-tweaks": "Gear tweaks", "reserved-slots": "Reserved slots (gear tweaks)", "clown": "Clown", "forest": "Forest", "desert": "Desert", "pop-culture": "Pop culture", "other": "Other" };
+const LEVELS = {
+  "group": ["▮▯▯▯", "Loaded in a group run"],
+  "solo": ["▮▮▯▯", "Tested on its own"],
+  "lan": ["▮▮▮▯", "Host + client test"],
+  "people": ["▮▮▮▮", "Played by people"],
+};
+const levelHtml = m => {
+  const t = m.tested, l = t && LEVELS[t.level];
+  return l ? `<br><span class="level" title="${esc(t.how)}">${l[0]} ${esc(l[1])}</span>` : `<br><span class="level" title="None of our test runs has included this mod yet.">▯▯▯▯ Not run yet</span>`;
+};
 const STATUS = {
   "untested": "Untested",
   "testing": "Testing",
@@ -329,7 +340,7 @@ function render() {
           ${m.highlight === "yellow" && m.id.endsWith("Firing_And_Team_Wipe_Patcher") ? `<div class="patch">Picking two or more mods it supports? Add this to make them work together.</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
         </div>
-        <div class="meta"><span class="status ${esc(m.status)}">${esc(STATUS[m.status] || m.status)}</span><br>
+        <div class="meta"><span class="status ${esc(m.status)}">${esc(STATUS[m.status] || m.status)}</span>${levelHtml(m)}<br>
           ${fmt(m.downloads)} downloads<br>updated ${esc(m.last_updated)}${sz ? `<br>${bytes(sz)}` : ""}</div>
       </div>`;
     }

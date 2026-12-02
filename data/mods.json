@@ -53,7 +53,7 @@
    "rank": 1,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -67,7 +67,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "notnotnotswipez/MoreCompany",
@@ -119,7 +123,7 @@
    "rank": 4,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -133,7 +137,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "FlipMods/ReservedItemSlotCore",
@@ -151,7 +159,7 @@
    "rank": 5,
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -169,7 +177,11 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Rune580/LethalCompany_InputUtils",
@@ -185,7 +197,7 @@
    "rank": 6,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -198,7 +210,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "FlipMods/TooManyEmotes",
@@ -286,7 +302,7 @@
    "rank": 9,
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -305,7 +321,11 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "x753/Mimics",
@@ -321,7 +341,7 @@
    "rank": 10,
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -340,7 +360,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "IAmBatby/LethalLevelLoader",
@@ -365,7 +389,7 @@
    "rank": 11,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -382,7 +406,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "FlipMods/ReservedWalkieSlot",
@@ -399,7 +427,7 @@
    "rank": 12,
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -418,7 +446,11 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "malco/Lategame_Upgrades",
@@ -475,7 +507,7 @@
    "rank": 14,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -489,7 +521,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "BunyaPineTree/ModelReplacementAPI",
@@ -566,7 +602,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client"
+   }
   },
   {
    "id": "sunnobunno/YippeeMod",
@@ -583,7 +623,7 @@
    "rank": 17,
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -603,7 +643,11 @@
    "vibe": [
     "meme",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "AinaVT/LethalConfig",
@@ -621,7 +665,7 @@
    "rank": 18,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -635,7 +679,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Hamunii/DetourContext_Dispose_Fix",
@@ -649,7 +697,7 @@
    "rank": 19,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -662,7 +710,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Hamunii/AutoHookGenPatcher",
@@ -678,7 +730,7 @@
    "rank": 20,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -691,7 +743,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Verity/TooManySuits",
@@ -743,7 +799,7 @@
    "rank": 22,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -757,7 +813,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Evaisa/FixPluginTypesSerialization",
@@ -775,7 +835,7 @@
    "rank": 23,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -789,7 +849,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "EliteMasterEric/Coroner",
@@ -839,7 +903,7 @@
    "rank": 25,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -852,7 +916,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "MonoDetour/MonoDetour_BepInEx_5",
@@ -868,7 +936,7 @@
    "rank": 26,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -881,7 +949,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "xilophor/LethalNetworkAPI",
@@ -899,7 +971,7 @@
    "rank": 27,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -912,7 +984,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "FlipMods/BetterStamina",
@@ -929,7 +1005,7 @@
    "rank": 28,
    "section": "other",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -947,7 +1023,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "NotAtomicBomb/TerminalApi",
@@ -964,7 +1044,7 @@
    "rank": 29,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -978,7 +1058,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "AudioKnight/StarlancerAIFix",
@@ -992,7 +1076,7 @@
    "rank": 30,
    "section": "monster-fixes",
    "why_here": "Fixes how modded enemies pick inside/outside AI.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -1005,7 +1089,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "qwbarch/Mirage",
@@ -1090,7 +1178,7 @@
    "rank": 33,
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1109,7 +1197,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "AllToasters/SpectateEnemies",
@@ -1162,7 +1254,7 @@
    "rank": 35,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1176,7 +1268,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "FlipMods/HotbarPlus",
@@ -1221,7 +1317,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-01: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "TwinDimensionalProductions/CoilHeadStare",
@@ -1238,7 +1338,7 @@
    "rank": 37,
    "section": "monster-fixes",
    "why_here": "Changes an existing monster (a tweak more than a fix).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1257,7 +1357,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "sfDesat/Orion",
@@ -1273,7 +1377,7 @@
    "rank": 38,
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1297,7 +1401,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Hardy/LCMaxSoundsFix",
@@ -1315,7 +1423,7 @@
    "rank": 39,
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1329,7 +1437,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "MegaPiggy/BuyableShotgunShells",
@@ -1346,7 +1458,7 @@
    "rank": 40,
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1366,7 +1478,11 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-tweaks"
+   "subsection": "gear-tweaks",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Renegades/FlashlightToggle",
@@ -1382,7 +1498,7 @@
    "rank": 41,
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1401,7 +1517,11 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-tweaks"
+   "subsection": "gear-tweaks",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Sigurd/CSync",
@@ -1417,7 +1537,7 @@
    "rank": 42,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1431,7 +1551,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "MaxWasUnavailable/LethalModDataLib",
@@ -1450,7 +1574,7 @@
    "rank": 43,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [
@@ -1467,7 +1591,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "JacobG5/JLL",
@@ -1552,7 +1680,7 @@
    "rank": 46,
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1572,7 +1700,11 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-tweaks"
+   "subsection": "gear-tweaks",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "KoderTeh/Boombox_Controller",
@@ -1588,7 +1720,7 @@
    "rank": 47,
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1606,7 +1738,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "ButteryStancakes/EnemySoundFixes",
@@ -1626,7 +1762,7 @@
    "rank": 48,
    "section": "monster-fixes",
    "why_here": "Bug fixes for enemy sounds.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -1644,7 +1780,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "sfDesat/Aquatis",
@@ -1660,7 +1800,7 @@
    "rank": 49,
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1684,7 +1824,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "FlipMods/FasterItemDropship",
@@ -1700,7 +1844,7 @@
    "rank": 50,
    "section": "other",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1718,7 +1862,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "mrgrm7/LethalCasino",
@@ -1769,7 +1917,11 @@
    "patch_explain": [
     "Tests 2026-12-01 at the Company: on its own, its main-menu patch errors on v81 (a method v81 removed), but the casino building still appears. With lethal_coder/Casino_v81_Patch 1.0.0 the error is gone and the building appears. Gambling itself wasn't tried."
    ],
-   "test_flags": []
+   "test_flags": [],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-01: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "PopleZoo/BetterItemScan",
@@ -1785,10 +1937,12 @@
    "rank": 52,
    "section": "scan",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Solo test 2026-12-01: clean apart from 2 errors in the game's own meteor shower code."
+   ],
    "sources": [
     "top100"
    ],
@@ -1796,6 +1950,7 @@
     "tweak",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -1803,7 +1958,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-01: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "LethalResonance/LETHALRESONANCE",
@@ -1820,7 +1979,7 @@
    "rank": 53,
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1838,7 +1997,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "KlutzyBubbles/BetterEmotes",
@@ -1856,7 +2019,7 @@
    "rank": 54,
    "section": "emotes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1878,7 +2041,11 @@
    ],
    "deprecated_via": [
     "Ozone-Runtime_Netcode_Patcher"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Gemumoddo/BadAssCompany",
@@ -1894,7 +2061,7 @@
    "rank": 55,
    "section": "emotes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -1912,7 +2079,11 @@
    ],
    "vibe": [
     "meme"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "WhiteSpike/Interactive_Terminal_API",
@@ -1987,7 +2158,7 @@
    "rank": 58,
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2002,7 +2173,11 @@
    "kind": [
     "tweak"
    ],
-   "subsection": "suit-tools"
+   "subsection": "suit-tools",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Renegades/WalkieUse",
@@ -2018,7 +2193,7 @@
    "rank": 59,
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2037,7 +2212,11 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-tweaks"
+   "subsection": "gear-tweaks",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zaggy1024/OpenBodyCams",
@@ -2155,7 +2334,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-01: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "Zaggy1024/PathfindingLagFix",
@@ -2202,7 +2385,7 @@
    "rank": 64,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2216,7 +2399,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zingar/SecretLabs",
@@ -2232,7 +2419,7 @@
    "rank": 65,
    "section": "scp",
    "why_here": "(SCP; would otherwise be in moons)",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2255,7 +2442,11 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "TheFluff/FairAI",
@@ -2348,7 +2539,7 @@
    "rank": 69,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2362,7 +2553,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zingar/Atlas_Abyss",
@@ -2378,7 +2573,7 @@
    "rank": 70,
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2402,7 +2597,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Magic_Wesley/WesleysInteriors",
@@ -2454,7 +2653,7 @@
    "rank": 72,
    "section": "other",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2472,7 +2671,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "matsuura/HealthMetrics",
@@ -2489,7 +2692,7 @@
    "rank": 73,
    "section": "hud",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2507,7 +2710,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-01: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "Entity378/SellBodiesFixed",
@@ -2561,7 +2768,7 @@
    "rank": 75,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2575,7 +2782,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "IntegrityChaos/Diversity",
@@ -2630,7 +2841,11 @@
    "patch_explain": [
     "Needs our Diversity v81 Patch (added automatically). Version 81.1.0 works alone and in big packs with FixPluginTypesSerialization (tested 2026-12-02 in a 70-mod pack). Older 81.0.x versions only worked without FixPluginTypesSerialization; update to 81.1.0."
    ],
-   "test_flags": []
+   "test_flags": [],
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client (with our Diversity v81 Patch; the client saw one more Floppy Disk than the host)"
+   }
   },
   {
    "id": "qwbarch/MirageCore",
@@ -2646,7 +2861,7 @@
    "rank": 77,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2660,7 +2875,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "mattymatty/AsyncLoggers",
@@ -2708,7 +2927,7 @@
    "rank": 79,
    "section": "model-replacers",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2729,7 +2948,11 @@
    "vibe": [
     "meme",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "quackandcheese/MirrorDecor",
@@ -2747,7 +2970,7 @@
    "rank": 81,
    "section": "cosmetics-3d",
    "why_here": "Ship decoration.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2765,7 +2988,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "ButteryStancakes/MaskFixes",
@@ -2925,7 +3152,7 @@
    "rank": 86,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -2938,7 +3165,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "FutureSavior/Hold_Scan_Button",
@@ -2955,7 +3186,7 @@
    "rank": 87,
    "section": "scan",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -2973,7 +3204,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "TeamXiaolan/DawnLib",
@@ -2992,7 +3227,7 @@
    "rank": 88,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -3005,7 +3240,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "BatTeam/LethalFashion",
@@ -3023,7 +3262,7 @@
    "rank": 89,
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -3042,7 +3281,11 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "suit-tools"
+   "subsection": "suit-tools",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "zealsprince/Locker",
@@ -3060,7 +3303,7 @@
    "rank": 90,
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -3079,7 +3322,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Yorimor/CustomStoryLogs",
@@ -3115,7 +3362,11 @@
    "broken_v81": true,
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-01: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "OrtonLongGaming/FreddyBracken",
@@ -3134,7 +3385,7 @@
    "rank": 92,
    "section": "mascot-horror",
    "why_here": "(mascot horror; would otherwise be in model-replacers)",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -3155,7 +3406,11 @@
    "vibe": [
     "meme",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Bobbie/UniTask",
@@ -3171,7 +3426,7 @@
    "rank": 93,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -3185,7 +3440,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Alice/ScarletDevilMansion",
@@ -3246,7 +3505,7 @@
    "rank": 95,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -3260,7 +3519,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "mrov/TerminalFormatter",
@@ -3311,7 +3574,7 @@
    "rank": 97,
    "section": "hud",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -3329,7 +3592,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "DiFFoZ/BepInEx_Faster_Load_AssetBundles_Patcher",
@@ -3380,7 +3647,7 @@
    "rank": 99,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -3394,7 +3661,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "sunnobunno/LandMineFartReverb",
@@ -3411,7 +3682,7 @@
    "rank": 100,
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -3429,7 +3700,11 @@
    ],
    "vibe": [
     "meme"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "sfDesat/Celest",
@@ -4132,7 +4407,7 @@
    ],
    "section": "minecraft",
    "why_here": "(would otherwise be in moons)",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -4150,7 +4425,11 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Tolian/Harloth",
@@ -4723,7 +5002,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -4743,7 +5022,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "s1ckboy/Seichi",
@@ -5116,7 +5399,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -5138,7 +5421,11 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Magic_Wesley/Junic",
@@ -5749,7 +6036,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -5769,7 +6056,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "NeatWolf/Tranquillity",
@@ -5791,7 +6082,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -5811,7 +6102,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Magic_Wesley/Fission",
@@ -6054,7 +6349,7 @@
    ],
    "section": "minecraft",
    "why_here": "(would otherwise be in moons)",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -6072,7 +6367,11 @@
    "vibe": [
     "meme",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Tolian/Azure",
@@ -6407,7 +6706,7 @@
    ],
    "section": "moon-fixes",
    "why_here": "Cheaper routing (2023).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -6422,7 +6721,11 @@
    ],
    "vibe": [
     "meme"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Nikki/130_Gorgonzola",
@@ -6617,6 +6920,13 @@
    "broken_v81": true,
    "deprecated_via": [
     "HolographicWings-LethalExpansion"
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: tested in a group of 71 mods (see the warning)"
+   },
+   "broken_via": [
+    "HolographicWings/LethalExpansion"
    ]
   },
   {
@@ -12784,7 +13094,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -12799,7 +13109,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Fandovec03/SpiderPositionFix",
@@ -12892,7 +13206,7 @@
    ],
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -12909,7 +13223,11 @@
    "vibe": [
     "meme",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "super_fucking_cool_and_badass_team/Biodiversity",
@@ -13037,7 +13355,7 @@
    ],
    "section": "scp",
    "why_here": "Replaces the Coilhead with SCP-173 (model and sounds).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -13054,7 +13372,11 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "doggosuki/Huntdown",
@@ -13248,7 +13570,7 @@
    ],
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -13269,7 +13591,11 @@
    ],
    "deprecated_via": [
     "no00ob-LCSoundTool"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Crazybloglog/Horrifying_Bracken",
@@ -13288,7 +13614,7 @@
    ],
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -13308,7 +13634,11 @@
    "deprecated_via": [
     "Clementinise-CustomSounds",
     "no00ob-LCSoundTool"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "MeatBallDemon/VileVendingMachine",
@@ -13862,7 +14192,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "Changes an existing monster (a tweak more than a fix).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -13877,7 +14207,11 @@
    ],
    "vibe": [
     "meme"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "AudioKnight/StarlancerEnemyEscape",
@@ -13967,7 +14301,7 @@
    ],
    "section": "model-replacers",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -13984,7 +14318,11 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "J_Mods/CreepyBrackens",
@@ -14003,7 +14341,7 @@
    ],
    "section": "mascot-horror",
    "why_here": "(mascot horror; would otherwise be in sounds)",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14020,7 +14358,11 @@
    "vibe": [
     "meme",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Electric131/IsThisTheWayICame",
@@ -14039,7 +14381,7 @@
    ],
    "section": "interior-fixes",
    "why_here": "Fire exits.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14054,7 +14396,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "TheFluff/GetLootForKills",
@@ -14247,7 +14593,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14262,7 +14608,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "enmaai0737/RollerEnemy",
@@ -14388,7 +14738,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "Changes an existing monster (a tweak more than a fix).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14403,7 +14753,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "CommanderJoJo/ThiccCoilHead",
@@ -14422,7 +14776,7 @@
    ],
    "section": "model-replacers",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14437,7 +14791,11 @@
    ],
    "vibe": [
     "meme"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "nihl/HungryCompany",
@@ -14456,7 +14814,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "Changes an existing monster (a tweak more than a fix).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14471,7 +14829,11 @@
    ],
    "vibe": [
     "meme"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "reindogfan1372/ReindogAndFriends",
@@ -14563,7 +14925,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14578,7 +14940,11 @@
    ],
    "vibe": [
     "meme"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Tim_Shaw/Wendigos_Voice_Cloning",
@@ -14669,7 +15035,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "Changes an existing monster (a tweak more than a fix).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14684,7 +15050,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "MiffyL/Kill_It_With_Shovel",
@@ -14705,7 +15075,7 @@
    ],
    "section": "interior-fixes",
    "why_here": "Turrets can be disabled with a shovel (trap).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14720,7 +15090,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "299792458/ScanForEnemies",
@@ -14739,7 +15113,7 @@
    ],
    "section": "scan",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14754,7 +15128,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-01: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "ProjectSCP/SCP173",
@@ -14847,7 +15225,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "Changes an existing monster (a tweak more than a fix).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14867,7 +15245,11 @@
    "deprecated_via": [
     "Clementinise-CustomSounds",
     "no00ob-LCSoundTool"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "Mugen/FreeJesterPlus",
@@ -14887,7 +15269,7 @@
    ],
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14909,7 +15291,11 @@
    "deprecated_via": [
     "Clementinise-CustomSounds",
     "no00ob-LCSoundTool"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "MadCows/LinkStatue",
@@ -14963,7 +15349,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14978,7 +15364,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "swaptzy/SonicThumper",
@@ -14997,7 +15387,7 @@
    ],
    "section": "model-replacers",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -15014,7 +15404,11 @@
    "vibe": [
     "meme",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "SkrimpGang/AAAAAGHH",
@@ -15034,7 +15428,7 @@
    ],
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -15054,7 +15448,11 @@
    "deprecated_via": [
     "Clementinise-CustomSounds",
     "no00ob-LCSoundTool"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "gewdz/AmberAlert",
@@ -15074,7 +15472,7 @@
    ],
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -15089,7 +15487,11 @@
    ],
    "vibe": [
     "meme"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "slayer6409/NightOfTheLivingMimic",
@@ -15194,7 +15596,11 @@
     "tweak",
     "new",
     "mine"
-   ]
+   ],
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client"
+   }
   },
   {
    "id": "9_7_8/Firing_And_Team_Wipe_Patcher",
@@ -15228,7 +15634,11 @@
     "mine"
    ],
    "pinned": true,
-   "highlight": "yellow"
+   "highlight": "yellow",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client"
+   }
   },
   {
    "id": "9_7_8/ColliderFix",
@@ -15259,7 +15669,11 @@
     "tweak",
     "new",
     "mine"
-   ]
+   ],
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client"
+   }
   },
   {
    "id": "9_7_8/PegasusInAJar",
@@ -15296,7 +15710,11 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-content"
+   "subsection": "gear-content",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client"
+   }
   },
   {
    "id": "9_7_8/CompanyRnD",
@@ -15334,7 +15752,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client"
+   }
   },
   {
    "id": "9_7_8/CrewExpendable",
@@ -15370,7 +15792,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client"
+   }
   },
   {
    "id": "9_7_8/SuitTailor",
@@ -15407,7 +15833,11 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "suit-tools"
+   "subsection": "suit-tools",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client"
+   }
   },
   {
    "id": "9_7_8/LazyMoons",
@@ -15441,7 +15871,11 @@
     "new",
     "mine",
     "lll"
-   ]
+   ],
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client"
+   }
   },
   {
    "id": "Magic_Wesley/Wesleys_Moons",
@@ -16058,7 +16492,11 @@
     "pre-v81",
     "lll"
    ],
-   "broken_v81": true
+   "broken_v81": true,
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: tested in a group of 71 mods (see the warning)"
+   }
   },
   {
    "id": "DemonMae/CIDOM_Metro_Interior",
@@ -20115,11 +20553,15 @@
     "content",
     "immersive",
     "popular",
+    "broken",
     "needs-deprecated",
     "pre-v81"
    ],
    "deprecated_via": [
     "jockie-LethalExpansionCore"
+   ],
+   "broken_via": [
+    "jockie/LethalExpansionCore"
    ]
   },
   {
@@ -20511,11 +20953,15 @@
     "content",
     "immersive",
     "popular",
+    "broken",
     "needs-deprecated",
     "pre-v81"
    ],
    "deprecated_via": [
     "HolographicWings-LethalExpansion"
+   ],
+   "broken_via": [
+    "HolographicWings/LethalExpansion"
    ]
   },
   {
@@ -21009,11 +21455,15 @@
     "content",
     "meme",
     "popular",
+    "broken",
     "needs-deprecated",
     "pre-v81"
    ],
    "deprecated_via": [
     "HolographicWings-LethalExpansion"
+   ],
+   "broken_via": [
+    "HolographicWings/LethalExpansion"
    ]
   },
   {
@@ -21479,6 +21929,10 @@
     "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/CustomSounds_v81_Fork/",
     "github": "https://github.com/9-7-8/LC_ModForks/tree/main/CustomSounds",
     "note": "The original still works on v81 (tested 2026-12-01 with DIO_Thumper, AAAAAGHH and JesterFree: 13 sounds replaced, no errors) but is deprecated. Our maintained fork replaces it when both are installed."
+   },
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-01: tested on its own (with only its dependencies)"
    }
   },
   {
@@ -21648,10 +22102,12 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest-50 test 2026-12-01: fails to load on v81 (TypeLoadException on DunGen types) and floods the log with SoftMask errors. Our LethalExpansion v81 fork passed a two-copy LAN run."
+   ],
    "deprecated": true,
    "kind": [
     "tweak"
@@ -21659,6 +22115,7 @@
    "tags": [
     "tweak",
     "deprecated",
+    "broken",
     "pre-v81"
    ],
    "needed_by": [
@@ -21666,7 +22123,12 @@
     "ViViKo/AllTheScrap",
     "goblinfiend/Druggie",
     "goblinfiend/Trophy"
-   ]
+   ],
+   "broken_v81": true,
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: tested"
+   }
   },
   {
    "id": "IntegrityChaos/GraphicsAPI",
@@ -21682,7 +22144,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -21693,7 +22155,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "JacobG5/DestroyItemInSlotFix",
@@ -22047,7 +22513,11 @@
     "KlutzyBubbles/BetterEmotes",
     "Anubis/ExtraDaysToDeadline",
     "Kesomannen/CompetitiveCompany"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "ProjectSCP/PSCPLibrary",
@@ -22338,7 +22808,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -22349,7 +22819,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "TKronix/TKronix_Scripts",
@@ -22576,7 +23050,11 @@
     "fiufki/Siabudabu",
     "LustrousLuna/Lunar_Lights",
     "atapono02/Xenos"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "XuXiaolan/SoftMaskKiller",
@@ -22787,10 +23265,12 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Solo test 2026-12-02: about 6,800 SoftMask errors and a DunGen type that no longer loads on v81. Our LethalExpansionCore v81 fork passed a two-copy LAN run."
+   ],
    "deprecated": true,
    "kind": [
     "tweak"
@@ -22798,13 +23278,19 @@
    "tags": [
     "tweak",
     "deprecated",
+    "broken",
     "pre-v81"
    ],
    "needed_by": [
     "goblinfiend/PlushiesPlus",
     "czech_lethal/AlltheScrapsMod",
     "rainbow137/MikuScrap"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   },
+   "broken_v81": true
   },
   {
    "id": "loaforc/loaforcsSoundAPI_LethalCompany",
@@ -22820,7 +23306,7 @@
    ],
    "section": "library",
    "why_here": "The original; our v81 fork (also listed) replaces it when both are installed.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -22831,7 +23317,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-01: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "mattymatty/MonkeyInjectionLibrary",
@@ -22847,7 +23337,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -22858,7 +23348,11 @@
     "tweak",
     "popular",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "mrov/AutoScroll",
@@ -22972,6 +23466,10 @@
     "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/LCSoundTool_v81_Fork/",
     "github": "https://github.com/9-7-8/LC_ModForks/tree/main/LCSoundTool",
     "note": "The original still works on v81 (tested 2026-12-01 with DIO_Thumper, AAAAAGHH and JesterFree: 13 sounds replaced, no errors) but is deprecated. Our maintained fork replaces it when both are installed."
+   },
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-01: tested on its own (with only its dependencies)"
    }
   },
   {
@@ -23074,7 +23572,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -23085,7 +23583,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "qwbarch/NAudioLame",
@@ -23128,7 +23630,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -23139,7 +23641,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "rectorado/JKConfig",
@@ -23255,7 +23761,11 @@
    "needed_by": [
     "Tolian/Celestria",
     "WiderStein/SchalttafelMod"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "v0xx/TerraMesh",
@@ -23298,7 +23808,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -23309,7 +23819,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "zepsun/MuteLib",
@@ -23325,7 +23839,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -23336,7 +23850,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "stormytuna/RouteRandom",
@@ -23996,7 +24514,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -24011,7 +24529,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "ohotdog/LootableMusicTapes",
@@ -24467,8 +24989,12 @@
     "content",
     "immersive",
     "popular",
+    "broken",
     "needs-deprecated",
     "pre-v81"
+   ],
+   "broken_via": [
+    "jockie/LethalExpansionCore"
    ]
   },
   {
@@ -24608,8 +25134,12 @@
     "immersive",
     "pop-culture",
     "popular",
+    "broken",
     "needs-deprecated",
     "pre-v81"
+   ],
+   "broken_via": [
+    "jockie/LethalExpansionCore"
    ]
   },
   {
@@ -24893,8 +25423,12 @@
     "content",
     "immersive",
     "popular",
+    "broken",
     "needs-deprecated",
     "pre-v81"
+   ],
+   "broken_via": [
+    "HolographicWings/LethalExpansion"
    ]
   },
   {
@@ -25721,7 +26255,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -25731,7 +26265,11 @@
    "tags": [
     "tweak",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client (the client saw one more Floppy Disk than the host)"
+   }
   },
   {
    "id": "BMX/LobbyCompatibility",
@@ -25762,7 +26300,11 @@
    ],
    "needed_by": [
     "Badham_Mods/SCP_Scrap_Breached"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "LethalCompanyModding/VertexLibrary",
@@ -27243,7 +27785,11 @@
     "deprecated",
     "pre-v81"
    ],
-   "needed_by": []
+   "needed_by": [],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "DBJ/BetterScanVision",
@@ -27379,7 +27925,11 @@
     "deprecated",
     "pre-v81"
    ],
-   "needed_by": []
+   "needed_by": [],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "Boniato/CustomPaintings",
@@ -30359,7 +30909,11 @@
     "deprecated"
    ],
    "needed_by": [],
-   "subsection": "gear-tweaks"
+   "subsection": "gear-tweaks",
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "Lega/TheDoctor",
@@ -31404,7 +31958,11 @@
     "deprecated",
     "pre-v81"
    ],
-   "needed_by": []
+   "needed_by": [],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   }
   },
   {
    "id": "Generic_GMD/Blue",
@@ -38840,7 +39398,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38851,7 +39409,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+   }
   },
   {
    "id": "TheWeavers/LethalBestiary",

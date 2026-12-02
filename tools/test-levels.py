@@ -1,0 +1,85 @@
+"""python -I tools/test-levels.py
+Sets each mod's `tested` = {"level", "how"} from our own runs, so the page can show how far each mod was tested.
+Levels, weakest to strongest: group (loaded in a group run with no errors of its own), solo (the mod + its
+dependencies only), lan (two game copies on one PC, host + client), people (played by people; only she sets that).
+A mod that was untested and comes out clean is set to `works`; one with errors of its own is set to `broken` only
+when listed in BROKEN below. Statuses she owns (in-pack, partial, rejected) are never changed.
+Re-run after every test run: add the run to GROUPS / SOLO / LAN first."""
+import json, os, re
+
+ROOT = os.path.join(os.environ["APPDATA"], "Thunderstore Mod Manager", "DataFolder", "LethalCompany", "profiles")
+RANK = {"group": 1, "solo": 2, "lan": 3, "people": 4}
+
+def profile_mods(p):
+    return [n.replace("-", "/", 1) for n in re.findall(r'^\s*name:\s*"([^"]+)"', open(os.path.join(ROOT, p, "mods.yml"), encoding="utf-8").read(), re.M)]
+
+# group runs: profile, date, mods with errors of their own (not marked works)
+GROUPS = [
+    ("MB-PreV81", "2026-12-01", {"Pooble/LCBetterSaves", "mrgrm7/LethalCasino", "Yorimor/CustomStoryLogs", "FlipMods/HotbarPlus",
+                                 "IntegrityChaos/Diversity", "loaforc/loaforcsSoundAPI_LethalCompany"}),
+    ("MB-Oldest50", "2026-12-01", {"MoonriseProject/Springfield", "HolographicWings/LethalExpansion", "YippieDev/LethalApertureDunGen",
+                                   "Pooble/LCBetterSaves", "MaxWasUnavailable/LethalModDataLib"}),
+]
+# solo runs: mod -> date (the mod + its own dependencies)
+SOLO = {
+    "Pooble/LCBetterSaves": "2026-12-01", "FlipMods/HotbarPlus": "2026-12-01", "Yorimor/CustomStoryLogs": "2026-12-01",
+    "mrgrm7/LethalCasino": "2026-12-01", "loaforc/loaforcsSoundAPI_LethalCompany": "2026-12-01",
+    "PopleZoo/BetterItemScan": "2026-12-01", "matsuura/HealthMetrics": "2026-12-01", "299792458/ScanForEnemies": "2026-12-01",
+    "Fusition/BetterSpectate": "2026-12-02", "Terraformer9x/JesterDoorSlam": "2026-12-02", "Hamunii/JetpackWarning": "2026-12-02",
+    "jockie/LethalExpansionCore": "2026-12-02", "BMX/LobbyCompatibility": "2026-12-02", "WhiteSpike/Moon_Day_Speed_Multiplier_Patcher": "2026-12-02",
+    "fiufki/Orbits": "2026-12-02", "Ozone/Runtime_Netcode_Patcher": "2026-12-02", "sfDesat/ViewExtension": "2026-12-02",
+    "Clementinise/CustomSounds": "2026-12-01", "no00ob/LCSoundTool": "2026-12-01",
+}
+# two-copy LAN runs (tests/runs/2026-12-02-lan-*): same items, enemies and credits on host and client
+LAN = {
+    "9_7_8/CompanyRnD": "", "9_7_8/CrewExpendable": "", "9_7_8/PegasusInAJar": "", "9_7_8/ColliderFix": "",
+    "9_7_8/SuitTailor": "", "9_7_8/LazyMoons": "", "9_7_8/Firing_And_Team_Wipe_Patcher": "",
+    "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork": "", "loaforc/loaforcsSoundAPI": "",
+    "IntegrityChaos/Diversity": " (with our Diversity v81 Patch; the client saw one more Floppy Disk than the host)",
+    "9_7_8/Diversity_v81_Patch": " (the client saw one more Floppy Disk than the host)",
+}
+# tested and broken on v81 (errors of its own), with why
+BROKEN = {
+    "HolographicWings/LethalExpansion": "Oldest-50 test 2026-12-01: fails to load on v81 (TypeLoadException on DunGen types) and floods the log with SoftMask errors. Our LethalExpansion v81 fork passed a two-copy LAN run.",
+    "jockie/LethalExpansionCore": "Solo test 2026-12-02: about 6,800 SoftMask errors and a DunGen type that no longer loads on v81. Our LethalExpansionCore v81 fork passed a two-copy LAN run.",
+}
+FLAGS = {
+    "PopleZoo/BetterItemScan": "Solo test 2026-12-01: clean apart from 2 errors in the game's own meteor shower code.",
+}
+
+d = json.load(open("data/mods.json", encoding="utf-8"))
+by = {m["id"]: m for m in d["mods"]}
+def give(mid, level, how):
+    m = by.get(mid)
+    if not m: return
+    cur = m.get("tested")
+    if cur and RANK[cur["level"]] >= RANK[level]: return
+    m["tested"] = {"level": level, "how": how}
+
+for prof, date, bad in GROUPS:
+    mods = profile_mods(prof)
+    for mid in mods:
+        if mid in bad: continue
+        give(mid, "group", f"{date}: loaded in a group of {len(mods)} mods, with no errors of its own")
+        if by.get(mid, {}).get("status") == "untested": by[mid]["status"] = "works"
+for mid, date in SOLO.items():
+    give(mid, "solo", f"{date}: tested on its own (with only its dependencies)")
+for mid, note in LAN.items():
+    give(mid, "lan", f"2026-12-02: two game copies on one PC, host and client{note}")
+for mid, why in BROKEN.items():
+    m = by[mid]; m["status"] = "broken"; m["broken_v81"] = True
+    if why not in m.setdefault("test_flags", []): m["test_flags"].append(why)
+    give(mid, "solo" if mid in SOLO else "group", why.split(":")[0].replace("Oldest-50 test ", "").replace("Solo test ", "") + ": tested")
+for mid in ("MoonriseProject/Springfield", "YippieDev/LethalApertureDunGen"):
+    give(mid, "group", "2026-12-01: tested in a group of 71 mods (see the warning)")
+for mid, f in FLAGS.items():
+    if f not in by[mid].setdefault("test_flags", []): by[mid]["test_flags"].append(f)
+# solo runs that came out clean
+for mid in list(SOLO) + list(LAN):
+    if by.get(mid, {}).get("status") == "untested": by[mid]["status"] = "works"
+
+json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
+import collections
+print(collections.Counter(m["status"] for m in d["mods"]), collections.Counter(m.get("tested", {}).get("level") for m in d["mods"]))
+untagged = [m["id"] for m in d["mods"] if m["status"] in ("works", "broken") and not m.get("tested")]
+print("works/broken with no level:", untagged)
