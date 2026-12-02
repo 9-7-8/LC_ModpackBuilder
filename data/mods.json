@@ -36961,8 +36961,12 @@
     "immersive",
     "pop-culture",
     "popular",
+    "broken",
     "needs-deprecated",
     "pre-v81"
+   ],
+   "broken_via": [
+    "2018/LC_API"
    ]
   },
   {
@@ -37340,8 +37344,12 @@
     "immersive",
     "pop-culture",
     "popular",
+    "broken",
     "needs-deprecated",
     "pre-v81"
+   ],
+   "broken_via": [
+    "2018/LC_API"
    ]
   },
   {
@@ -39526,10 +39534,12 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Solo test 2026-12-02: broken on v81. One of its patches fails to compile at start-up (Harmony IL compile error on PlayerControllerB), and when the player dies its Player.GetOrAdd throws (the object it copies is null), so the death never finishes. Deprecated library; every mod that needs it is red too."
+   ],
    "deprecated": true,
    "kind": [
     "tweak"
@@ -39537,12 +39547,18 @@
    "tags": [
     "tweak",
     "deprecated",
+    "broken",
     "pre-v81"
    ],
    "needed_by": [
     "Frostty/SCP173Coilhead",
     "S12Researchers/ResearchStaffSuit"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   },
+   "broken_v81": true
   },
   {
    "id": "BGN/PizzaTowerEscapeMusic",

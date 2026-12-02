@@ -4,7 +4,7 @@ per line, for build_profile.py. Skips mods that need a package in HOLD (at any d
 has its own verdict."""
 import json, sys
 
-HOLD = {"2018-LC_API"}   # LC_API threw on player death in the 2026-12-02 batch C try; solo test first
+HOLD = set()   # packages whose dependents wait for their own verdict (LC_API: broken, 2026-12-02; its dependents are red)
 out, count = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 25
 d = json.load(open("data/mods.json", encoding="utf-8"))
 pk = json.load(open("data/packages.json", encoding="utf-8"))
@@ -19,7 +19,7 @@ def closure(k):
 
 picked, held = [], []
 for m in sorted(d["mods"], key=lambda x: x.get("last_updated") or ""):
-    if m["status"] != "untested" or m.get("tested") or m.get("test_flags") or m.get("install_instead"): continue
+    if m.get("broken_via") or m["status"] != "untested" or m.get("tested") or m.get("test_flags") or m.get("install_instead"): continue
     key = m["id"].replace("/", "-", 1)
     if key in HOLD or closure(key) & HOLD: held.append(key); continue
     picked.append(key)

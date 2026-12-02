@@ -30,7 +30,7 @@ SOLO = {
     "PopleZoo/BetterItemScan": "2026-12-01", "matsuura/HealthMetrics": "2026-12-01", "299792458/ScanForEnemies": "2026-12-01",
     "Fusition/BetterSpectate": "2026-12-02", "Terraformer9x/JesterDoorSlam": "2026-12-02", "Hamunii/JetpackWarning": "2026-12-02",
     "jockie/LethalExpansionCore": "2026-12-02", "BMX/LobbyCompatibility": "2026-12-02", "WhiteSpike/Moon_Day_Speed_Multiplier_Patcher": "2026-12-02",
-    "fiufki/Orbits": "2026-12-02", "Ozone/Runtime_Netcode_Patcher": "2026-12-02", "sfDesat/ViewExtension": "2026-12-02",
+    "fiufki/Orbits": "2026-12-02", "2018/LC_API": "2026-12-02", "Ozone/Runtime_Netcode_Patcher": "2026-12-02", "sfDesat/ViewExtension": "2026-12-02",
     "Clementinise/CustomSounds": "2026-12-01", "no00ob/LCSoundTool": "2026-12-01",
 }
 # two-copy LAN runs (tests/runs/2026-12-02-lan-*): same items, enemies and credits on host and client
@@ -48,7 +48,9 @@ LAN = {
 # old verdicts that were only about the original LethalExpansion: cleared once a mod passes with our fork
 LE_ONLY = {"MoonriseProject/Springfield"}
 # tested and broken on v81 (errors of its own), with why
-BROKEN = {}
+BROKEN = {
+    "2018/LC_API": "Solo test 2026-12-02: broken on v81. One of its patches fails to compile at start-up (Harmony IL compile error on PlayerControllerB), and when the player dies its Player.GetOrAdd throws (the object it copies is null), so the death never finishes. Deprecated library; every mod that needs it is red too.",
+}
 # originals that fail on v81 and that the list replaces with our fork (install_instead): the row describes the fork
 FORKED = {
     "HolographicWings/LethalExpansion": ("9_7_8/LethalExpansion_v81_Fork", "LethalExpansion_v81_Fork-v81.0.0",
