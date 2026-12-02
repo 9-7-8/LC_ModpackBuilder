@@ -1288,8 +1288,8 @@
     "tweaks-and-quality-of-life"
    ],
    "rank": 66,
-   "section": "monster-fixes",
-   "why_here": "Changes existing monsters (a tweak more than a fix).",
+   "section": "interior-fixes",
+   "why_here": "Lets traps (mines, turrets and more) kill monsters too.",
    "status": "untested",
    "notes": "",
    "pre_v81": false
@@ -1959,8 +1959,8 @@
     "clientside"
    ],
    "rank": 100,
-   "section": "sounds",
-   "why_here": "",
+   "section": "interior-fixes",
+   "why_here": "Changes the landmine's sound.",
    "status": "untested",
    "notes": "",
    "pre_v81": true
