@@ -13,7 +13,8 @@ if running; then echo "Lethal Company is already running: not starting."; exit 2
 [ -d "$BASE" ] || { echo "No $PROFILE profile"; exit 2; }
 FREE=$(powershell -NoProfile -Command "[int]((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory/1024)" | tr -d '\r')
 echo "Memory available: $FREE MB"
-[ "$FREE" -ge 5500 ] || { echo "Not enough memory: not starting."; exit 3; }
+MIN="${MB_MIN_FREE:-5500}"   # small one-mod profiles can use MB_MIN_FREE=4500
+[ "$FREE" -ge "$MIN" ] || { echo "Not enough memory ($MIN MB needed): not starting."; exit 3; }
 HERE="$(cd "$(dirname "$0")" && pwd)"
 mkdir -p "$BASE/BepInEx/plugins/ModpackBuilderSmokeTest"
 cp "$HERE/bin/Release/netstandard2.1/ModpackBuilderSmokeTest.dll" "$BASE/BepInEx/plugins/ModpackBuilderSmokeTest/" || exit 2

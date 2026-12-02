@@ -436,7 +436,12 @@
    "tags": [
     "errors"
    ],
-   "update_candidate": false
+   "update_candidate": false,
+   "fork": {
+    "label": "loaforcsSoundAPI_LethalCompany v81 Fork (ours)",
+    "url": "https://github.com/9-7-8/LC_ModForks/tree/main/loaforcsSoundAPI_LethalCompany",
+    "note": "For its Lethal Company add-on: rebuilt for v81, so the landing-time TypeLoadException and the no-LethalLevelLoader warning are gone. Tested 2026-12-01 alone and with LETHALRESONANCE."
+   }
   },
   {
    "id": "sunnobunno/YippeeMod",
@@ -1984,7 +1989,12 @@
     "pre-v81"
    ],
    "update_candidate": false,
-   "broken_v81": true
+   "broken_v81": true,
+   "fork": {
+    "label": "Diversity v81 Fork (ours)",
+    "url": "https://github.com/9-7-8/LC_ModForks/tree/main/Diversity",
+    "note": "On v81 the original does nothing at all: a misplaced file stops its setup, and with that fixed, v81's changed game code stops the ship landing. Our fork fixes both (5 kinds of v81 change, 16 places) and keeps all 37 config options. Tested 2026-12-01 alone and in the full pre-v81 pack: Diversity sets up, ship lands, no errors from it."
+   }
   },
   {
    "id": "qwbarch/MirageCore",

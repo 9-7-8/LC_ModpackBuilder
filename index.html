@@ -78,6 +78,8 @@ h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02
 .mod.broken{background:rgba(224,108,108,.13);box-shadow:inset 3px 0 0 #e06c6c}
 .mod.broken.picked{background:rgba(224,108,108,.22)}
 .mod .via{font-size:13px;color:#e06c6c;margin-top:4px}
+.mod .fork{font-size:13px;color:#7fc98f;border-left:2px solid #7fc98f;padding-left:.5rem;margin-top:4px}
+.mod .fork a{color:#7fc98f;border-color:#7fc98f}
 .mod .auto{font-size:13px;color:var(--text-dim);margin-top:4px}
 .secbtns{float:right;display:flex;gap:6px;text-transform:none}
 .secbtns button{font-size:11px;padding:.15rem .5rem}
@@ -216,6 +218,7 @@ function render() {
           ${m.why_here ? `<div class="why">${esc(m.why_here)}</div>` : ""}
           ${(m.test_flags || []).map(t => `<div class="flag">⚠ ${esc(t)}</div>`).join("")}
           ${m.broken_via ? `<div class="via">Needs ${m.broken_via.map(esc).join(", ")}, which ${m.broken_via.length > 1 ? "are" : "is"} broken on v81.</div>` : ""}
+          ${m.fork ? `<div class="fork">Use instead: <a href="${esc(m.fork.url)}" target="_blank" rel="noopener">${esc(m.fork.label)}</a>. ${esc(m.fork.note)}</div>` : ""}
           ${(m.auto_add || []).length ? `<div class="auto">Picking it also adds ${m.auto_add.map(esc).join(", ")}.</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
         </div>
