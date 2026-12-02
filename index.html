@@ -218,7 +218,7 @@ function render() {
           ${m.why_here ? `<div class="why">${esc(m.why_here)}</div>` : ""}
           ${(m.test_flags || []).map(t => `<div class="flag">⚠ ${esc(t)}</div>`).join("")}
           ${m.broken_via ? `<div class="via">Needs ${m.broken_via.map(esc).join(", ")}, which ${m.broken_via.length > 1 ? "are" : "is"} broken on v81.</div>` : ""}
-          ${m.fork ? `<div class="fork">Use instead: <a href="${esc(m.fork.url)}" target="_blank" rel="noopener">${esc(m.fork.label)}</a>. ${esc(m.fork.note)}</div>` : ""}
+          ${m.fork ? `<div class="fork">Use instead: <a href="${esc(m.fork.url)}" target="_blank" rel="noopener">${esc(m.fork.label)}</a>${m.fork.github ? ` (<a href="${esc(m.fork.github)}" target="_blank" rel="noopener">source</a>)` : ""}. ${esc(m.fork.note)}</div>` : ""}
           ${(m.auto_add || []).length ? `<div class="auto">Picking it also adds ${m.auto_add.map(esc).join(", ")}.</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
         </div>
