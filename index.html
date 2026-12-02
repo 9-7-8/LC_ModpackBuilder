@@ -153,6 +153,7 @@ const TAGS = {
   "tweak":   { label: "TWEAK",   color: "#7fe0c0", title: "Changes how the game works." },
   "immersive": { label: "IMMERSIVE", color: "#c9b48a", title: "Fits the game's tone." },
   "meme":    { label: "MEME",     color: "#ffd23f", title: "A joke, parody or silly swap." },
+  "pop-culture": { label: "POP CULTURE", color: "#8ab4ff", title: "A reference to another game, film, show, comic, SCP or meme." },
   "mine":    { label: "OUR MOD",  color: "#ffffff", title: "Made by us." },
   "broken":  { label: "broken on v81", color: "#e06c6c", title: "Broken on v81 in our tests, or needs a mod that is." },
   "errors":  { label: "errors on v81", color: "#e06c6c", title: "Showed errors in our v81 test. See the note under it." },
@@ -169,7 +170,7 @@ const moonTitle = m => (m.game_names && m.game_names.length)
   ? (m.game_names.length > 4 ? m.game_names.slice(0, 4).join(", ") + ` +${m.game_names.length - 4} more` : m.game_names.join(", ")) : null;
 const sortName = m => (moonTitle(m) || m.name).replace(/^[\d\s\-_]+/, "").toLowerCase();
 
-let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, hideUntested = false, hideUntestedOld = false, visible = {};
+let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, hideUntested = false, hideUntestedOld = false, hiddenTags = new Set(), visible = {};
 const isBroken = m => !!(m.broken_v81 || m.broken_via);
 let closed = new Set(JSON.parse(localStorage.getItem("mb-closed") || "[]"));
 let picked = new Set(JSON.parse(localStorage.getItem("mb-picked") || "[]"));
@@ -207,7 +208,7 @@ function render() {
   visible = {};
   for (const key of data.sections) {
     const [label, blurb] = SECTION_INFO[key] || [key, ""];
-    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(hideBroken && isBroken(m)) &&
+    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(m.tags || []).some(t => hiddenTags.has(t)) && !(hideBroken && isBroken(m)) &&
       (!q || [m.name, m.namespace, m.description, m.notes, ...(m.game_names || [])].join(" ").toLowerCase().includes(q)))
       .sort(key === "moons" ? (a, b) => sortName(a).localeCompare(sortName(b)) : (a, b) => b.downloads - a.downloads);
     visible[key] = mods.map(m => m.id);
@@ -309,6 +310,8 @@ Promise.all([
   };
   toggle("Hide untested pre v81", d.mods.filter(m => m.status === "untested" && m.pre_v81).length, () => hideUntestedOld, v => hideUntestedOld = v);
   toggle("Hide untested", d.mods.filter(m => m.status === "untested").length, () => hideUntested, v => hideUntested = v);
+  for (const [t, label] of [["content", "Hide content"], ["tweak", "Hide tweaks"], ["immersive", "Hide immersive"], ["meme", "Hide meme"], ["pop-culture", "Hide pop culture"]])
+    toggle(label, d.mods.filter(m => (m.tags || []).includes(t)).length, () => hiddenTags.has(t), v => v ? hiddenTags.add(t) : hiddenTags.delete(t));
   toggle("Hide pre v81", d.mods.filter(m => m.pre_v81).length, () => hideOld, v => hideOld = v);
   // Broken mods are hidden by default, so "Check all" never picks them unless someone chooses to show them.
   const br = document.createElement("button");

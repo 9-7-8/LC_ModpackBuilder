@@ -11,7 +11,7 @@ MEME = {
     # monsters and models
     "Vulf/GokuBracken", "OrtonLongGaming/FreddyBracken", "CommanderJoJo/ThiccCoilHead", "swaptzy/SonicThumper",
     "AmesBoys/ImmortalSnail", "bcs4313/Moai_Enemy", "XuXiaolan/PjonkGoose", "Sconeys/Gnomes", "Kittenji/Herobrine",
-    "Snowlance/Rats", "MadCows/LinkStatue", "347956/JPOGTrex", "Kittenji/Football",
+    "MadCows/LinkStatue", "347956/JPOGTrex", "Kittenji/Football", "reindogfan1372/ReindogAndFriends",
     "Caseuhdeeyuh/MolesterLootBug", "Panton/Racist_Hoarding_Bugs", "necrowing/StopBeesOpeningDoors", "nihl/HungryCompany",
     # sounds
     "sunnobunno/YippeeMod", "sunnobunno/LandMineFartReverb", "HoffmanTV/angry_british_bug", "atg/FreeJester",
@@ -24,14 +24,35 @@ MEME = {
     "SolidStone/LethalMinecraftVillage", "MoonriseProject/Springfield", "RealeStudios/CastleGrounds", "RealeStudios/BigBoosHaunt",
     "SlushyRH/FreeeeeeMoooooons", "TimeMonkey/Cheaper_Fuel_Company",
 }
+# her third tag (2026-12-01): anything that references another property (games, films, comics, SCP, internet memes),
+# on top of immersive or meme. Moons in the pop-culture sub-section get it automatically.
+POP = {
+    "Vulf/GokuBracken", "OrtonLongGaming/FreddyBracken", "Kittenji/Herobrine", "Ccode_lang/SirenHead", "Kittenji/Football",
+    "reindogfan1372/ReindogAndFriends", "Sparble/FacelessStalker", "Kittenji/Dont_Touch_Me", "MadCows/LinkStatue",
+    "swaptzy/SonicThumper", "raydenoir/WeepingAngels", "347956/JPOGTrex", "raydenoir/SCP173CoilheadSFX",
+    "atg/FreeJester", "AriDev/JesterFree", "Mugen/FreeJesterPlus", "J_Mods/CreepyBrackens", "Juustiiin/DIO_Thumper",
+    "HoffmanTV/angry_british_bug", "sunnobunno/YippeeMod", "Jehlou/GottaGoLethal", "Alice/ScarletDevilMansion",
+    "Teaisnt/Tartarus", "MonesMonesowicz/Haunted_Hotel", "HardyBrosFlightSchool/MinecraftInteriors",
+    "YippieDev/LethalApertureDunGen", "theMenagerie/LiminalPools", "Nikki/Slaughterhouse", "cl1ck/Xen_Interior",
+    "Entity378/SCPFoundationDungeonPatched", "Soul_Rayner/Site112",
+    "DemonMae/Gothic_Monastery_Interior", "DemonMae/CIDOM_Metro_Interior", "DemonMae/Dreary_Pipeworks_Interior",
+    "DemonMae/Guardia_Fortress_Interior", "DemonMae/Niven_Reactor_Interior", "DemonMae/Gearbolt_Foundry_Interior",
+    "DemonMae/Accursed_Crypts_Interior", "DemonMae/Chizra_Temple_Interior", "DemonMae/Rrajigar_Mine_Interior",
+    "DemonMae/Skaarj_Outpost_Interior", "DemonMae/Nali_Haven_Interior", "DemonMae/Abandoned_Foundry_Interior",
+    "DemonMae/Red_Apartments_Interior", "DemonMae/Green_Ruins_Interior", "DemonMae/Blue_Mines_Interior",
+    "DemonMae/Gray_Apartments_Interior", "DemonMae/Darkworld_Interior", "DemonMae/Cyberworld_Interior", "DemonMae/TV_World_Interior",
+}
 d = json.load(open("data/mods.json", encoding="utf-8"))
-counts = {"immersive": 0, "meme": 0, "none": 0}
+counts = {"immersive": 0, "meme": 0, "pop-culture": 0, "none": 0}
 for m in d["mods"]:
     if m["section"] in UNSEEN_SECTIONS or m["id"] in UNSEEN:
         m.pop("vibe", None); counts["none"] += 1; continue
-    m["vibe"] = "meme" if m["id"] in MEME else "immersive"
-    counts[m["vibe"]] += 1
-missing = MEME - {m["id"] for m in d["mods"]}
+    v = ["meme" if m["id"] in MEME else "immersive"]
+    if m["id"] in POP or m["section"] == "scp-monsters" or m.get("subsection") == "pop-culture":
+        v.append("pop-culture")
+    m["vibe"] = v
+    for x in v: counts[x] += 1
+missing = (MEME | POP) - {m["id"] for m in d["mods"]}
 assert not missing, missing
 json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
 print(counts)

@@ -25,7 +25,7 @@ for m in d["mods"]:
     if via: m["broken_via"] = via
     else: m.pop("broken_via", None)
     tags = list(m.get("kind", []))   # CONTENT / TWEAK always first (her rule, 2026-12-01)
-    if m.get("vibe"): tags.append(m["vibe"])   # then IMMERSIVE / MEME, only on mods players see
+    tags += m.get("vibe", [])   # then IMMERSIVE / MEME (+ POP CULTURE), only on mods players see
     if m.get("ours_mod"): tags.append("mine")
     if m.get("broken_v81") or m.get("broken_via"): tags.append("broken")
     if m.get("test_flags") and not m.get("broken_v81"): tags.append("errors")
