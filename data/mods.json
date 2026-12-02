@@ -82,12 +82,14 @@
    ],
    "tags": [
     "content",
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Evaisa/LethalLib",
@@ -200,11 +202,13 @@
     "top100"
    ],
    "tags": [
-    "content"
+    "content",
+    "meme"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "x753/More_Suits",
@@ -230,12 +234,14 @@
    ],
    "tags": [
     "content",
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "FlipMods/ReservedFlashlightSlot",
@@ -261,11 +267,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "x753/Mimics",
@@ -291,11 +299,13 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "IAmBatby/LethalLevelLoader",
@@ -360,11 +370,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "malco/Lategame_Upgrades",
@@ -390,12 +402,14 @@
    ],
    "tags": [
     "content",
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Evaisa/HookGenPatcher",
@@ -527,11 +541,13 @@
    ],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "AinaVT/LethalConfig",
@@ -641,11 +657,13 @@
     "top100"
    ],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Gemumoddo/LethalEmotesAPI",
@@ -731,11 +749,13 @@
     "top100"
    ],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "MonoDetour/MonoDetour",
@@ -847,11 +867,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "NotAtomicBomb/TerminalApi",
@@ -935,11 +957,13 @@
     "monsters-top100"
    ],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "fumiko/CullFactory",
@@ -995,11 +1019,13 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "AllToasters/SpectateEnemies",
@@ -1025,11 +1051,13 @@
     "top100"
    ],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Lordfirespeed/OdinSerializer",
@@ -1091,6 +1119,7 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "broken",
     "ours",
     "pre-v81"
@@ -1099,7 +1128,8 @@
    "broken_v81": true,
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TwinDimensionalProductions/CoilHeadStare",
@@ -1126,11 +1156,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "sfDesat/Orion",
@@ -1156,6 +1188,7 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -1165,7 +1198,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Hardy/LCMaxSoundsFix",
@@ -1222,11 +1256,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Renegades/FlashlightToggle",
@@ -1251,11 +1287,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Sigurd/CSync",
@@ -1372,12 +1410,14 @@
    ],
    "tags": [
     "content",
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "MegaPiggy/BuyableShotgun",
@@ -1403,11 +1443,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "KoderTeh/Boombox_Controller",
@@ -1432,11 +1474,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ButteryStancakes/EnemySoundFixes",
@@ -1465,11 +1509,13 @@
     "monsters-top100"
    ],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "sfDesat/Aquatis",
@@ -1495,6 +1541,7 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -1504,7 +1551,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "FlipMods/FasterItemDropship",
@@ -1529,11 +1577,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "mrgrm7/LethalCasino",
@@ -1565,6 +1615,7 @@
    "tags": [
     "content",
     "tweak",
+    "meme",
     "errors",
     "pre-v81"
    ],
@@ -1575,7 +1626,8 @@
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "PopleZoo/BetterItemScan",
@@ -1600,11 +1652,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "LethalResonance/LETHALRESONANCE",
@@ -1630,11 +1684,13 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "KlutzyBubbles/BetterEmotes",
@@ -1661,11 +1717,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Gemumoddo/BadAssCompany",
@@ -1690,11 +1748,13 @@
    ],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "WhiteSpike/Interactive_Terminal_API",
@@ -1805,11 +1865,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Zaggy1024/OpenBodyCams",
@@ -1835,12 +1897,14 @@
    ],
    "tags": [
     "content",
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "KayNetsua/E_Gypt_Moon",
@@ -1869,6 +1933,7 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -1877,7 +1942,8 @@
    "subsection": "desert",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Pooble/LCBetterSaves",
@@ -1904,6 +1970,7 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "broken",
     "ours",
     "pre-v81"
@@ -1912,7 +1979,8 @@
    "broken_v81": true,
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Zaggy1024/PathfindingLagFix",
@@ -1997,6 +2065,7 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -2006,7 +2075,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheFluff/FairAI",
@@ -2035,11 +2105,13 @@
     "monsters-top100"
    ],
    "tags": [
-    "tweak"
+    "tweak",
+    "meme"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "ShaosilGaming/GeneralImprovements",
@@ -2065,11 +2137,13 @@
     "top100"
    ],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Bobbie/NAudio",
@@ -2125,6 +2199,7 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -2134,7 +2209,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/WesleysInteriors",
@@ -2160,11 +2236,13 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "FlipMods/MoreBlood",
@@ -2189,11 +2267,13 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "matsuura/HealthMetrics",
@@ -2219,11 +2299,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Entity378/SellBodiesFixed",
@@ -2250,11 +2332,13 @@
     "monsters-top100"
    ],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "xilophor/StaticNetcodeLib",
@@ -2317,6 +2401,7 @@
    "tags": [
     "content",
     "tweak",
+    "immersive",
     "errors",
     "pre-v81"
    ],
@@ -2331,7 +2416,8 @@
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "qwbarch/MirageCore",
@@ -2417,11 +2503,13 @@
    ],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Steven/Custom_Boombox_Music",
@@ -2447,11 +2535,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "quackandcheese/MirrorDecor",
@@ -2478,11 +2568,13 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ButteryStancakes/MaskFixes",
@@ -2512,11 +2604,13 @@
     "monsters-top100"
    ],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Alice/DungeonGenerationPlus",
@@ -2572,11 +2666,13 @@
     "monsters-top100"
    ],
    "tags": [
-    "content"
+    "content",
+    "meme"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "mrov/WeatherRegistry",
@@ -2664,11 +2760,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TeamXiaolan/DawnLib",
@@ -2726,11 +2824,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "zealsprince/Locker",
@@ -2758,11 +2858,13 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Yorimor/CustomStoryLogs",
@@ -2826,11 +2928,13 @@
    ],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Bobbie/UniTask",
@@ -2889,11 +2993,13 @@
    ],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "HGG/JigglePhysicsPlugin",
@@ -2950,11 +3056,13 @@
     "top100"
    ],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "EladNLG/EladsHUD",
@@ -2979,11 +3087,13 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DiFFoZ/BepInEx_Faster_Load_AssetBundles_Patcher",
@@ -3072,11 +3182,13 @@
    ],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "sfDesat/Celest",
@@ -3100,6 +3212,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -3109,7 +3222,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "IAmBatby/LethalToolbox",
@@ -3168,6 +3282,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3176,7 +3291,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "LethalMatt/Bozoros",
@@ -3203,6 +3319,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3211,7 +3328,8 @@
    "subsection": "clown",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Tomb",
@@ -3236,11 +3354,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Maritopia",
@@ -3264,6 +3384,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3272,7 +3393,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Repyl/PeterGriffinHouse",
@@ -3297,6 +3419,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81",
     "lll"
    ],
@@ -3306,7 +3429,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Tolian/Zenit",
@@ -3330,6 +3454,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3338,7 +3463,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Celestria",
@@ -3362,6 +3488,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3370,7 +3497,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ButteryStancakes/Chameleon",
@@ -3397,11 +3525,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "SlushyRH/FreeeeeeMoooooons",
@@ -3426,11 +3556,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Magic_Wesley/Etern",
@@ -3455,6 +3587,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3463,7 +3596,8 @@
    "subsection": "desert",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "sfDesat/Celestial_Tint",
@@ -3487,11 +3621,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Acidir",
@@ -3516,6 +3652,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3524,7 +3661,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Boniato/Ganimedes",
@@ -3549,6 +3687,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -3558,7 +3697,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Plastered_Crab/Black_Mesa_Half_Life_Moon_Interior",
@@ -3584,6 +3724,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3592,7 +3733,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/13Kast",
@@ -3616,6 +3758,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3624,7 +3767,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ScienceBird/Universal_Radar",
@@ -3648,11 +3792,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "quackandcheese/MinecraftTaigaMoon",
@@ -3677,6 +3823,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -3686,7 +3833,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Harloth",
@@ -3710,6 +3858,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3718,7 +3867,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Gratar",
@@ -3743,6 +3893,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3751,7 +3902,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "luakite/Synthesis_Moon",
@@ -3779,6 +3931,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -3788,7 +3941,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DarthLilo/LevelMusicLib",
@@ -3849,6 +4003,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3857,7 +4012,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Asteroid13",
@@ -3882,6 +4038,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3890,7 +4047,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RealeStudios/CastleGrounds",
@@ -3916,6 +4074,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "lll"
    ],
    "game_names": [
@@ -3924,7 +4083,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Magic_Wesley/Atlantica",
@@ -3949,6 +4109,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -3957,7 +4118,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/59_Affliction",
@@ -3981,6 +4143,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "broken",
     "pre-v81",
     "lll"
@@ -3994,7 +4157,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/PsychSanctum",
@@ -4018,6 +4182,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4026,7 +4191,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Polarus",
@@ -4051,6 +4217,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4059,7 +4226,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "MrUnrealTeam/SchoolMoon",
@@ -4084,6 +4252,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -4093,7 +4262,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/Gordion_Sect0",
@@ -4117,6 +4287,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -4126,7 +4297,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Oldred",
@@ -4151,6 +4323,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4159,7 +4332,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Guodan/Crest",
@@ -4183,6 +4357,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -4192,7 +4367,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "s1ckboy/Seichi",
@@ -4225,6 +4401,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -4234,7 +4411,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/127_Eve",
@@ -4258,6 +4436,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "broken",
     "pre-v81",
     "lll"
@@ -4271,7 +4450,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Hadal_Laboratories",
@@ -4296,11 +4476,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/EchoReach",
@@ -4324,6 +4506,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4332,7 +4515,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "explodingMods/LethalMoonUnlocks",
@@ -4357,11 +4541,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "lll"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Desolation",
@@ -4386,6 +4572,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4394,7 +4581,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Dafini/Dafis_Mega_Moon_Pack_Emporium",
@@ -4418,6 +4606,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81",
     "lll"
    ],
@@ -4463,7 +4652,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Magic_Wesley/Gloom",
@@ -4488,6 +4678,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4496,7 +4687,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "LethalMatt/Outpost_31",
@@ -4521,6 +4713,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -4530,7 +4723,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Junic",
@@ -4555,6 +4749,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4563,7 +4758,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "luakite/Vacuity_Moon",
@@ -4592,6 +4788,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -4601,7 +4798,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Nightmare_Moons",
@@ -4625,6 +4823,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4642,7 +4841,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ScienceBird/Wither",
@@ -4666,6 +4866,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4674,7 +4875,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Cosmocos",
@@ -4699,6 +4901,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4707,7 +4910,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Nyx",
@@ -4731,6 +4935,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4739,7 +4944,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/oneshotmoons",
@@ -4765,6 +4971,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4776,7 +4983,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "darmuh/LethalConstellations",
@@ -4801,12 +5009,14 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81",
     "lll"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Metrollen/FNAF_Moon",
@@ -4832,6 +5042,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -4841,7 +5052,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Spectralis",
@@ -4865,6 +5077,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4873,7 +5086,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "cl1ck/Xen_Moon",
@@ -4897,6 +5111,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -4906,7 +5121,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Sanguine",
@@ -4930,6 +5146,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -4938,7 +5155,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "dopadream/RebalancedMoonsBeta",
@@ -4965,12 +5183,14 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81",
     "lll"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RealeStudios/BigBoosHaunt",
@@ -4996,6 +5216,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "lll"
    ],
    "game_names": [
@@ -5004,7 +5225,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Tolian/HyperionStation",
@@ -5029,11 +5251,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "zepsun/Conviction",
@@ -5057,6 +5281,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -5066,7 +5291,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "NeatWolf/Tranquillity",
@@ -5093,6 +5319,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -5102,7 +5329,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Fission",
@@ -5127,6 +5355,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5135,7 +5364,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/CaltPrime",
@@ -5159,6 +5389,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5167,7 +5398,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ButteryStancakes/ArtificeBlizzard",
@@ -5192,11 +5424,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Argent",
@@ -5220,6 +5454,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -5229,7 +5464,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Crystallum",
@@ -5253,6 +5489,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5261,7 +5498,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Crafty/LunarConfig",
@@ -5324,6 +5562,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81",
     "lll"
    ],
@@ -5333,7 +5572,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Tolian/Azure",
@@ -5357,6 +5597,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -5366,7 +5607,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/607_Tunere",
@@ -5390,6 +5632,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -5399,7 +5642,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "fiufki/Siabudabu",
@@ -5424,6 +5668,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -5433,7 +5678,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Halation_moon",
@@ -5457,6 +5703,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5465,7 +5712,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "WaterGun/57_Harbringer",
@@ -5489,6 +5737,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5497,7 +5746,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "luakite/Zeranos_Moon",
@@ -5528,6 +5778,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -5537,7 +5788,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "windblownleaves/ProblematicPilotry",
@@ -5566,11 +5818,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "PowerFull/Tauralis",
@@ -5596,6 +5850,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5604,7 +5859,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TimeMonkey/Cheaper_Fuel_Company",
@@ -5628,11 +5884,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Nikki/130_Gorgonzola",
@@ -5658,6 +5916,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5666,7 +5925,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "SillySquad/Selenes_Choice",
@@ -5693,12 +5953,14 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81",
     "lll"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/93_Ichor",
@@ -5722,6 +5984,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -5731,7 +5994,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Espira_moon",
@@ -5755,6 +6019,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5763,7 +6028,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "MoonriseProject/Springfield",
@@ -5787,12 +6053,14 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "ironthumb/BetterFog",
@@ -5821,11 +6089,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "LustrousLuna/Lunar_Lights",
@@ -5851,6 +6121,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5865,7 +6136,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Calist",
@@ -5890,6 +6162,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5898,7 +6171,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Asteroid14",
@@ -5923,6 +6197,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5931,7 +6206,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Alcatras",
@@ -5957,6 +6233,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5965,7 +6242,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Hyx",
@@ -5991,6 +6269,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -5999,7 +6278,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Utril",
@@ -6025,6 +6305,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6033,7 +6314,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Motra",
@@ -6059,6 +6341,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6067,7 +6350,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Trite",
@@ -6093,6 +6377,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6101,7 +6386,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Faith",
@@ -6126,6 +6412,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6134,7 +6421,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Empra",
@@ -6159,6 +6447,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6167,7 +6456,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Filitrios",
@@ -6192,6 +6482,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6200,7 +6491,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Demetrica",
@@ -6225,6 +6517,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6233,7 +6526,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Cubatres",
@@ -6259,6 +6553,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6267,7 +6562,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Lecaro",
@@ -6293,6 +6589,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6301,7 +6598,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Repress",
@@ -6326,6 +6624,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6334,7 +6633,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Thalasso",
@@ -6359,6 +6659,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6367,7 +6668,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Galetry",
@@ -6393,6 +6695,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6401,7 +6704,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Dreck",
@@ -6426,6 +6730,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6434,7 +6739,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Core",
@@ -6459,6 +6765,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6467,7 +6774,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Crowd",
@@ -6491,6 +6799,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6499,7 +6808,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Release",
@@ -6524,6 +6834,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6532,7 +6843,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Narcotic",
@@ -6557,6 +6869,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6565,7 +6878,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Extort",
@@ -6590,6 +6904,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6598,7 +6913,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Berunah",
@@ -6623,6 +6939,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6631,7 +6948,8 @@
    "subsection": "desert",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Roart",
@@ -6656,6 +6974,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6664,7 +6983,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Cosmocos_Last_Known_Position",
@@ -6689,6 +7009,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6697,7 +7018,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Descent",
@@ -6721,6 +7043,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6729,7 +7052,8 @@
    "subsection": "desert",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Facto",
@@ -6754,6 +7078,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "lll"
    ],
    "game_names": [
@@ -6762,7 +7087,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Magic_Wesley/MorvDonalds",
@@ -6787,6 +7113,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "lll"
    ],
    "game_names": [
@@ -6795,7 +7122,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Magic_Wesley/Xenphir",
@@ -6819,6 +7147,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6827,7 +7156,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Vindict",
@@ -6851,6 +7181,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6859,7 +7190,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Carnate",
@@ -6883,6 +7215,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6891,7 +7224,8 @@
    "subsection": "clown",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Heap",
@@ -6915,6 +7249,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6923,7 +7258,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Centrus",
@@ -6947,6 +7283,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6955,7 +7292,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Glace",
@@ -6979,6 +7317,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -6987,7 +7326,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Spine",
@@ -7011,6 +7351,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7019,7 +7360,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Chasm",
@@ -7043,6 +7385,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7051,7 +7394,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Dormant",
@@ -7075,6 +7419,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7083,7 +7428,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Selector",
@@ -7107,6 +7453,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7115,7 +7462,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Dune",
@@ -7139,6 +7487,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7147,7 +7496,8 @@
    "subsection": "desert",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Glimmer",
@@ -7171,6 +7521,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7179,7 +7530,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Budapest",
@@ -7203,6 +7555,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7211,7 +7564,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Redfen",
@@ -7235,6 +7589,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7243,7 +7598,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Tolian/Nimbus",
@@ -7267,6 +7623,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -7276,7 +7633,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Mazon_moon",
@@ -7300,6 +7658,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7308,7 +7667,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Rockwell_moon",
@@ -7332,6 +7692,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7340,7 +7701,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Lithium_moon",
@@ -7364,6 +7726,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7372,7 +7735,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Praetor_moon",
@@ -7396,6 +7760,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7404,7 +7769,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Flicker_moon",
@@ -7428,6 +7794,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7436,7 +7803,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Makron_moon",
@@ -7460,6 +7828,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7468,7 +7837,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Calypso_moon",
@@ -7492,6 +7862,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7500,7 +7871,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Baykal_moon",
@@ -7524,6 +7896,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7532,7 +7905,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Pareidolia_moon",
@@ -7556,6 +7930,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7564,7 +7939,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Ultimatum_moon",
@@ -7588,6 +7964,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7596,7 +7973,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Hometown_Moon",
@@ -7621,6 +7999,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7629,7 +8008,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Lament_moon",
@@ -7653,6 +8033,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7661,7 +8042,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/The_Iris_moon",
@@ -7685,6 +8067,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7693,7 +8076,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Esoterica_Moon",
@@ -7717,6 +8101,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7725,7 +8110,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Trepidation_moon",
@@ -7749,6 +8135,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7757,7 +8144,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Silence_moon",
@@ -7781,6 +8169,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7789,7 +8178,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Vigilance_moon",
@@ -7813,6 +8203,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7821,7 +8212,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Syndication_moon",
@@ -7845,6 +8237,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7853,7 +8246,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Amantia_Moon",
@@ -7877,6 +8271,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7885,7 +8280,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Scald_moon",
@@ -7909,6 +8305,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7917,7 +8314,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Abaddon_moon",
@@ -7941,6 +8339,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7949,7 +8348,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Goetia_Moon",
@@ -7973,6 +8373,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -7981,7 +8382,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Riptide_Moon",
@@ -8005,6 +8407,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8013,7 +8416,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Pandoramus_moon",
@@ -8037,6 +8441,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8045,7 +8450,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Cabal_moon",
@@ -8069,6 +8475,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8077,7 +8484,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Consternation_moon",
@@ -8101,6 +8509,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8109,7 +8518,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Kaleidos_moon",
@@ -8133,6 +8543,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8141,7 +8552,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/DOM_Condemned_Moon",
@@ -8165,6 +8577,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8173,7 +8586,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Shutter_moon",
@@ -8197,6 +8611,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8205,7 +8620,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/CTF_Face_Moon",
@@ -8229,6 +8645,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8237,7 +8654,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Zeta_moon",
@@ -8261,6 +8679,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8269,7 +8688,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/DM_Morpheus_Moon",
@@ -8293,6 +8713,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8301,7 +8722,8 @@
    "subsection": "pop-culture",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Frahg_Moon",
@@ -8325,6 +8747,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8333,7 +8756,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Jotunn_moon",
@@ -8357,6 +8781,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8365,7 +8790,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Occipitas_moon",
@@ -8389,6 +8815,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8397,7 +8824,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DemonMae/Whisper_moon",
@@ -8421,6 +8849,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8429,7 +8858,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/290_Summit",
@@ -8453,6 +8883,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -8462,7 +8893,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/26_Feign",
@@ -8486,6 +8918,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -8495,7 +8928,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/127_Eden",
@@ -8519,6 +8953,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -8528,7 +8963,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/813_Penumbra",
@@ -8552,6 +8988,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -8561,7 +8998,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/87_Haul",
@@ -8585,6 +9023,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -8594,7 +9033,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/576_Soreal",
@@ -8618,6 +9058,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -8627,7 +9068,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "RosiePies/707_Idiosyn",
@@ -8651,6 +9093,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -8660,7 +9103,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/42_Kiri",
@@ -8686,6 +9130,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8694,7 +9139,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/01_Lua",
@@ -8720,6 +9166,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8728,7 +9175,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/84_Ascension",
@@ -8754,6 +9202,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8762,7 +9211,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/65_Nostalgia",
@@ -8788,6 +9238,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8796,7 +9247,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/74_Allure",
@@ -8822,6 +9274,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8830,7 +9283,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/13_Dejection",
@@ -8856,6 +9310,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8864,7 +9319,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/476_Taldor",
@@ -8890,6 +9346,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8898,7 +9355,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/164_Hollowed",
@@ -8924,6 +9382,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8932,7 +9391,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/30_Row",
@@ -8958,6 +9418,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -8966,7 +9427,8 @@
    "subsection": "desert",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/113_Kiln",
@@ -8992,6 +9454,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9000,7 +9463,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/25_Manuland",
@@ -9026,6 +9490,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9034,7 +9499,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/154_Thrive",
@@ -9060,6 +9526,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9068,7 +9535,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/37_Alacrity",
@@ -9094,6 +9562,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9102,7 +9571,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/99_Subsidence",
@@ -9128,6 +9598,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9136,7 +9607,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "rectorado/200_Devotion",
@@ -9162,6 +9634,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9170,7 +9643,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Generic_GMD/GC_Cordillera",
@@ -9194,6 +9668,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9202,7 +9677,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Generic_GMD/Generic_Gordion_Overhaul",
@@ -9227,12 +9703,14 @@
    "tags": [
     "content",
     "tweak",
+    "immersive",
     "lll"
    ],
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Generic_GMD/GM_Collateral",
@@ -9256,6 +9734,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -9265,7 +9744,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Generic_GMD/GM_Hydro",
@@ -9289,6 +9769,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -9298,7 +9779,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Generic_GMD/GM_Vaporization",
@@ -9322,6 +9804,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -9331,7 +9814,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Generic_GMD/GM_Devastation",
@@ -9355,6 +9839,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -9364,7 +9849,8 @@
    "subsection": "desert",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Generic_GMD/GM_Deluge",
@@ -9388,6 +9874,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -9397,7 +9884,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Generic_GMD/Legacy_Collateral",
@@ -9421,6 +9909,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -9430,7 +9919,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Generic_GMD/GM_Incineration",
@@ -9454,6 +9944,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -9463,7 +9954,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Generic_GMD/GM_Landslide",
@@ -9487,6 +9979,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -9496,7 +9989,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Generic_GMD/GM_Burrow",
@@ -9520,6 +10014,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -9530,7 +10025,8 @@
    "subsection": "desert",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/69_Kanie",
@@ -9554,6 +10050,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9562,7 +10059,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/47Chronos",
@@ -9586,6 +10084,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9594,7 +10093,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/615Noctis",
@@ -9618,6 +10118,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9626,7 +10127,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/3Bilge",
@@ -9650,6 +10152,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9658,7 +10161,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/81Deadlock",
@@ -9682,6 +10186,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9690,7 +10195,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/28Terra",
@@ -9714,6 +10220,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9722,7 +10229,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/303Acheron",
@@ -9746,6 +10254,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9754,7 +10263,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/02PhobosDeimos",
@@ -9778,6 +10288,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9786,7 +10297,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/874Obscura",
@@ -9810,6 +10322,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9818,7 +10331,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/412Fracture",
@@ -9842,6 +10356,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9850,7 +10365,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/103Shift",
@@ -9874,6 +10390,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9882,7 +10399,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheWildSkelaah/396Tesla",
@@ -9906,6 +10424,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9914,7 +10433,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/32_Viscera",
@@ -9939,6 +10459,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -9948,7 +10469,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/23_Symbiosis",
@@ -9973,6 +10495,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -9981,7 +10504,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/74_Veld",
@@ -10006,6 +10530,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10014,7 +10539,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/85_Reign",
@@ -10039,6 +10565,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10047,7 +10574,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/93_Thallasic",
@@ -10072,6 +10600,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10080,7 +10609,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/61_Ingression",
@@ -10105,6 +10635,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10113,7 +10644,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/52_Desperation",
@@ -10138,6 +10670,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -10147,7 +10680,8 @@
    "subsection": "desert",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/5_Halcyon",
@@ -10172,6 +10706,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10180,7 +10715,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/42_Nephrite",
@@ -10205,6 +10741,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -10214,7 +10751,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/109_Intervention",
@@ -10238,6 +10776,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10246,7 +10785,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/82_Solitude",
@@ -10271,6 +10811,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10279,7 +10820,8 @@
    "subsection": "desert",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/81_Atrophy",
@@ -10303,6 +10845,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10311,7 +10854,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/45_Brine",
@@ -10333,6 +10877,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10341,7 +10886,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Beaniebe/301_Hearth",
@@ -10363,6 +10909,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10371,7 +10918,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Autumnis/Asteroid16",
@@ -10395,6 +10943,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -10404,7 +10953,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Autumnis/355_Victory",
@@ -10428,6 +10978,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81",
     "lll"
    ],
@@ -10437,7 +10988,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Autumnis/StandaloneProminence",
@@ -10461,6 +11013,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10469,7 +11022,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Autumnis/StandaloneFray",
@@ -10493,6 +11047,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10501,7 +11056,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Autumnis/StandaloneTemper",
@@ -10525,6 +11081,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10533,7 +11090,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Autumnis/StandaloneCambrian",
@@ -10557,6 +11115,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10565,7 +11124,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Autumnis/StandaloneSierra",
@@ -10590,6 +11150,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10598,7 +11159,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DistinctBlaze/24_Detritus",
@@ -10622,6 +11184,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10630,7 +11193,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DistinctBlaze/16_Attenuation",
@@ -10654,6 +11218,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10662,7 +11227,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DistinctBlaze/77_Volition",
@@ -10686,6 +11252,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10694,7 +11261,8 @@
    "subsection": "forest",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DistinctBlaze/98_Retinue",
@@ -10718,6 +11286,7 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "game_names": [
@@ -10726,7 +11295,8 @@
    "subsection": "other",
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Sparble/FacelessStalker",
@@ -10754,11 +11324,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Kittenji/Dont_Touch_Me",
@@ -10782,11 +11354,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "NiceHairs/Symbiosis",
@@ -10814,11 +11388,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Ccode_lang/SirenHead",
@@ -10841,11 +11417,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "x753/Peepers",
@@ -10869,11 +11447,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "AmesBoys/ImmortalSnail",
@@ -10897,11 +11477,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "meme"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Bob123/Haunted_Harpist",
@@ -10926,11 +11508,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "YaBoiDucki/men_stalker",
@@ -10953,11 +11537,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ButteryStancakes/BarberFixes",
@@ -10981,11 +11567,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Kittenji/Football",
@@ -11009,11 +11597,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "slayer6409/Emergency_Dice_Updated",
@@ -11043,12 +11633,14 @@
    "test_flags": [],
    "tags": [
     "content",
-    "tweak"
+    "tweak",
+    "meme"
    ],
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "DrinkableWater/Brutal_Company_Minus",
@@ -11073,12 +11665,14 @@
    "test_flags": [],
    "tags": [
     "content",
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Magic_Wesley/Wesleys_Ememy_Variants",
@@ -11102,11 +11696,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "SillySquad/Arachnophilia",
@@ -11130,11 +11726,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Fandovec03/SpiderPositionFix",
@@ -11191,11 +11789,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "atg/FreeJester",
@@ -11221,11 +11821,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "super_fucking_cool_and_badass_team/Biodiversity",
@@ -11250,11 +11852,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "SurfacedTeam/Surfaced",
@@ -11282,11 +11886,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Wexop/CountryRoadCreature",
@@ -11309,11 +11915,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "raydenoir/SCP173CoilheadSFX",
@@ -11340,11 +11948,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "doggosuki/Huntdown",
@@ -11370,12 +11980,14 @@
    "tags": [
     "content",
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Wexop/TheThing",
@@ -11398,11 +12010,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "QuokkaCrew/MoreMonsters",
@@ -11426,11 +12040,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "bcs4313/Moai_Enemy",
@@ -11453,11 +12069,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "meme"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "ProjectSCP/SCP1507",
@@ -11482,11 +12100,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ProjectSCP/SCP966",
@@ -11511,11 +12131,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "AriDev/JesterFree",
@@ -11540,11 +12162,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Crazybloglog/Horrifying_Bracken",
@@ -11569,11 +12193,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "MeatBallDemon/VileVendingMachine",
@@ -11598,11 +12224,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "MoonsweptTeam/Moonswept",
@@ -11625,11 +12253,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DistinctBlaze/ExtraEnemyVariety",
@@ -11655,11 +12285,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Zehs/ToilHead",
@@ -11684,12 +12316,14 @@
    "test_flags": [],
    "tags": [
     "content",
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Panton/Racist_Hoarding_Bugs",
@@ -11715,11 +12349,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "PureFPSZac/NestFix",
@@ -11745,11 +12381,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Sconeys/Gnomes",
@@ -11778,11 +12416,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "ProjectSCP/SCP999",
@@ -11807,11 +12447,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ProjectSCP/SCP3199",
@@ -11836,11 +12478,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Wexop/BigMouth",
@@ -11863,11 +12507,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "VirusTLNR/LethalIntelligenceExperimental",
@@ -11892,11 +12538,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Wexop/BigEyes",
@@ -11920,11 +12568,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ProjectSCP/HeavyItemSCPs",
@@ -11948,11 +12598,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Cabinet_crew/TheCabinet",
@@ -11977,11 +12629,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "DistinctBlaze/ColorfulEnemyVariety",
@@ -12007,11 +12661,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Caseuhdeeyuh/MolesterLootBug",
@@ -12037,11 +12693,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "AudioKnight/StarlancerEnemyEscape",
@@ -12064,11 +12722,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "XuXiaolan/PjonkGoose",
@@ -12096,11 +12756,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "raydenoir/WeepingAngels",
@@ -12126,11 +12788,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "J_Mods/CreepyBrackens",
@@ -12155,11 +12819,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Electric131/IsThisTheWayICame",
@@ -12184,11 +12850,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "TheFluff/GetLootForKills",
@@ -12215,11 +12883,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Fandovec03/Natural_selection",
@@ -12244,11 +12914,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "BaronDrakula/MoreCounterplay",
@@ -12274,11 +12946,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Fandovec03/NaturalSelectionLib",
@@ -12333,11 +13007,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "meme"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Mikusch/SkullEnemy",
@@ -12363,11 +13039,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "enmaai0737/RollerEnemy",
@@ -12391,11 +13069,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "dopadream/ClaySurgeonOverhaul",
@@ -12421,11 +13101,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "woah25/LethalEscapeUpdated",
@@ -12450,11 +13132,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "mattplays/HoarderBugUseItems",
@@ -12479,11 +13163,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "CommanderJoJo/ThiccCoilHead",
@@ -12508,11 +13194,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "nihl/HungryCompany",
@@ -12537,11 +13225,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "reindogfan1372/ReindogAndFriends",
@@ -12569,11 +13259,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "lll"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "bcs4313/Soul_Devourer_Enemy",
@@ -12597,11 +13289,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "necrowing/StopBeesOpeningDoors",
@@ -12625,11 +13319,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Tim_Shaw/Wendigos_Voice_Cloning",
@@ -12657,11 +13353,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Snowlance/Rats",
@@ -12687,11 +13385,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "meme"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Goobius/Scary_Coil_Head",
@@ -12716,11 +13416,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "MiffyL/Kill_It_With_Shovel",
@@ -12747,11 +13449,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "299792458/ScanForEnemies",
@@ -12776,11 +13480,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ProjectSCP/SCP173",
@@ -12805,11 +13511,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "VELD/Enhanced_Monsters",
@@ -12837,11 +13545,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Astanpaeus/CreepyGirl",
@@ -12866,11 +13576,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "MamboDancer/MobDrops",
@@ -12896,11 +13608,13 @@
    "test_flags": [],
    "tags": [
     "tweak",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "Mugen/FreeJesterPlus",
@@ -12926,11 +13640,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "MadCows/LinkStatue",
@@ -12954,11 +13670,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "Cantan/VoodooEnemy",
@@ -12983,11 +13701,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "immersive",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "swaptzy/SonicThumper",
@@ -13012,11 +13732,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "SkrimpGang/AAAAAGHH",
@@ -13042,11 +13764,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "gewdz/AmberAlert",
@@ -13072,11 +13796,13 @@
    "test_flags": [],
    "tags": [
     "content",
+    "meme",
     "pre-v81"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "meme"
   },
   {
    "id": "slayer6409/NightOfTheLivingMimic",
@@ -13102,12 +13828,14 @@
    "test_flags": [],
    "tags": [
     "content",
-    "tweak"
+    "tweak",
+    "immersive"
    ],
    "kind": [
     "content",
     "tweak"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "ProjectSCP/PSCP106",
@@ -13130,11 +13858,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
-    "content"
+    "content",
+    "immersive"
    ],
    "kind": [
     "content"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork",
@@ -13258,8 +13988,10 @@
    "pre_v81": false,
    "tags": [
     "content",
+    "immersive",
     "mine"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "9_7_8/CompanyRnD",
@@ -13291,8 +14023,10 @@
    "tags": [
     "content",
     "tweak",
+    "immersive",
     "mine"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "9_7_8/CrewExpendable",
@@ -13324,8 +14058,10 @@
    "tags": [
     "content",
     "tweak",
+    "immersive",
     "mine"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "9_7_8/SuitTailor",
@@ -13355,8 +14091,10 @@
    "pre_v81": false,
    "tags": [
     "content",
+    "immersive",
     "mine"
-   ]
+   ],
+   "vibe": "immersive"
   },
   {
    "id": "9_7_8/LazyMoons",
