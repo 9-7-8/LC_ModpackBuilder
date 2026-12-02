@@ -20,6 +20,7 @@
   "enemy-reskins",
   "cosmetics-3d",
   "cosmetics-suits",
+  "game-modes",
   "fired-team-wipe",
   "after-death",
   "coroner",
@@ -21975,7 +21976,8 @@
    ],
    "needed_by": [
     "KlutzyBubbles/BetterEmotes",
-    "Anubis/ExtraDaysToDeadline"
+    "Anubis/ExtraDaysToDeadline",
+    "Kesomannen/CompetitiveCompany"
    ]
   },
   {
@@ -24574,10 +24576,11 @@
     "monsters"
    ],
    "sources": [
-    "scrap-top100"
+    "scrap-top100",
+    "game-modes"
    ],
-   "section": "broad",
-   "why_here": "A social-deduction game mode: infected crewmates.",
+   "section": "game-modes",
+   "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -32755,6 +32758,242 @@
     "new",
     "lll"
    ]
+  },
+  {
+   "id": "Gogozooom/Hide_And_Seek",
+   "namespace": "Gogozooom",
+   "name": "Hide_And_Seek",
+   "description": "v81! Adding spice to the classic hide and seek game!",
+   "downloads": 22996,
+   "last_updated": "2026-06-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Gogozooom-Hide_And_Seek-1.5.0.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "game-modes"
+   ],
+   "section": "game-modes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Tormad/EvilPlayer_Imposter",
+   "namespace": "Tormad",
+   "name": "EvilPlayer_Imposter",
+   "description": "Adds an evil player role, to be the evil player pickup the clipboard after everyone joins",
+   "downloads": 15452,
+   "last_updated": "2024-01-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tormad-EvilPlayer_Imposter-1.1.0.png",
+   "thunderstore_tags": [
+    "monsters",
+    "misc"
+   ],
+   "sources": [
+    "game-modes"
+   ],
+   "section": "game-modes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Azx/LethalTraitor",
+   "namespace": "Azx",
+   "name": "LethalTraitor",
+   "description": "Adds a traitor mechanic to the game. One of your fellow crewmates may be plotting your demise. This mod preserves the normal gameplay loop.",
+   "downloads": 4876,
+   "last_updated": "2025-12-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Azx-LethalTraitor-1.0.2.png",
+   "thunderstore_tags": [
+    "client-side",
+    "misc",
+    "hazards",
+    "server-side",
+    "tweaks-&-quality-of-life"
+   ],
+   "sources": [
+    "game-modes"
+   ],
+   "section": "game-modes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "zeeblo/LethalMystery",
+   "namespace": "zeeblo",
+   "name": "LethalMystery",
+   "description": "A murder mystery mod inspired by AmongUs.",
+   "downloads": 2276,
+   "last_updated": "2026-08-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/zeeblo-LethalMystery-0.5.0.png",
+   "thunderstore_tags": [
+    "server-side"
+   ],
+   "sources": [
+    "game-modes"
+   ],
+   "section": "game-modes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Jackexe/Lethal_Prop_Hunt",
+   "namespace": "Jackexe",
+   "name": "Lethal_Prop_Hunt",
+   "description": "Classic prop hunt gamemode that props against a set of hunters",
+   "downloads": 5096,
+   "last_updated": "2024-07-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Jackexe-Lethal_Prop_Hunt-1.0.2.png",
+   "thunderstore_tags": [
+    "libraries",
+    "client-side",
+    "misc",
+    "audio",
+    "server-side"
+   ],
+   "sources": [
+    "game-modes"
+   ],
+   "section": "game-modes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Kesomannen/CompetitiveCompany",
+   "namespace": "Kesomannen",
+   "name": "CompetitiveCompany",
+   "description": "Adds a new team-based PvP scrap-collecting gamemode",
+   "downloads": 1630,
+   "last_updated": "2024-09-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Kesomannen-CompetitiveCompany-0.2.0.png",
+   "thunderstore_tags": [
+    "server-side",
+    "client-side"
+   ],
+   "sources": [
+    "game-modes"
+   ],
+   "section": "game-modes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "Ozone-Runtime_Netcode_Patcher"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MillieTheSilly/SuperEclipse",
+   "namespace": "MillieTheSilly",
+   "name": "SuperEclipse",
+   "description": "A challenging game mode for those who want that",
+   "downloads": 8631,
+   "last_updated": "2024-08-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MillieTheSilly-SuperEclipse-0.1.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "game-modes"
+   ],
+   "section": "game-modes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -32927,6 +33166,30 @@
   {
    "id": "debit_card_debit/RuntimeIcons_BetterRotations",
    "why": "Its page says it moved and should be uninstalled."
+  },
+  {
+   "id": "Tibnan/Lethal_Company_Hide_n_Seek",
+   "why": "Superseded by Gogozooom/Hide_And_Seek: newer, more downloads, same game mode."
+  },
+  {
+   "id": "OpJosMods/HideNSeek",
+   "why": "Superseded by Gogozooom/Hide_And_Seek: newer, more downloads, same game mode."
+  },
+  {
+   "id": "JaredIsCoding/FishInABarrel",
+   "why": "Superseded by Gogozooom/Hide_And_Seek: newer, more downloads, same game mode."
+  },
+  {
+   "id": "Vincenzo/ImpostorCompany",
+   "why": "Superseded by Azx/LethalTraitor: newer, more downloads, same game mode."
+  },
+  {
+   "id": "Sporekid/ImpostorMod",
+   "why": "Superseded by Azx/LethalTraitor: newer, more downloads, same game mode."
+  },
+  {
+   "id": "TinyTaurenTeam/TinyTaurenMurder",
+   "why": "Superseded by Azx/LethalTraitor: newer, more downloads, same game mode."
   }
  ],
  "section_rules": {
@@ -33003,6 +33266,11 @@
   "fiufki/Orbits",
   "Generic_GMD/Blue",
   "SimonTendo/LCLocalFixes",
-  "XuXiaolan/CodeRebirth"
+  "XuXiaolan/CodeRebirth",
+  "Azx/LethalTraitor",
+  "zeeblo/LethalMystery",
+  "Jackexe/Lethal_Prop_Hunt",
+  "Kesomannen/CompetitiveCompany",
+  "MillieTheSilly/SuperEclipse"
  ]
 }

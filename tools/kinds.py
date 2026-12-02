@@ -9,7 +9,7 @@ DEFAULT = {
     "model-replacers": ["content"], "enemy-reskins": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "scrap": ["content"],
     "gear": ["content"], "sounds": ["content"], "emotes": ["content"],
     "moon-fixes": ["tweak"], "random-route": ["tweak"], "interior-fixes": ["tweak"], "monster-fixes": ["tweak"], "masked": ["tweak"],
-    "kill-monsters": ["tweak"], "fired-team-wipe": ["tweak"], "after-death": ["tweak"], "coroner": ["tweak"], "quota": ["tweak"],
+    "kill-monsters": ["tweak"], "fired-team-wipe": ["tweak"], "game-modes": ["tweak"], "after-death": ["tweak"], "coroner": ["tweak"], "quota": ["tweak"],
     "hud": ["tweak"], "performance": ["tweak"], "library": ["tweak"], "other": ["tweak"],
     "late-game": ["content", "tweak"], "broad": ["content", "tweak"],
 }
