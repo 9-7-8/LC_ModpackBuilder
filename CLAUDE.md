@@ -15,7 +15,8 @@ A hand-tested honors list of Lethal Company mods for v81, sorted into her sectio
 
 ## How the list works
 - Sections, in her order, are in `data/mods.json` → `sections`. She may add more.
-- `status`: `untested`, `testing`, `in-pack`, `partial` (she likes some of it: candidate for her own stand-alone mod), `rejected`. Only she decides a status past `untested`.
+- `status`: `untested`, `testing`, `works` / `broken` (set from our own test runs, 2026-12-01), `in-pack`, `partial` (she likes some of it: candidate for her own stand-alone mod), `rejected`. `in-pack`, `partial` and `rejected` are hers to decide.
+- `broken_v81` turns the row red; `derive.py` also reds every listed mod that needs it (`broken_via`). Broken rows are hidden by default so "Check all" skips them. `auto_add` lists patches that come along when a mod is picked.
 - `notes` holds her verdicts; `why_here` holds my reason for a non-obvious section (Claude's guess).
 - Skip anything Thunderstore tags as a modpack.
 - **Prefer single moons over an author's compilation** (her rule, 2026-12-01): compilations go in `skipped_compilations` in `data/mods.json`, with why. Themed sets the author doesn't also split up (Nightmare_Moons, oneshotmoons) and packs with no single versions stay.

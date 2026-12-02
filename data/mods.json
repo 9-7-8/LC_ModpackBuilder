@@ -424,7 +424,7 @@
    "rank": 16,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [
@@ -927,7 +927,7 @@
    "rank": 36,
    "section": "hud",
    "why_here": "",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
    "test_flags": [
@@ -1331,7 +1331,7 @@
    "rank": 51,
    "section": "quota",
    "why_here": "Gambling scrap for money, so it changes how quota gets met.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [
@@ -1619,7 +1619,7 @@
    "rank": 62,
    "section": "other",
    "why_here": "",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
    "test_flags": [
@@ -1970,7 +1970,7 @@
    "rank": 76,
    "section": "broad",
    "why_here": "Reworks several monsters plus sounds and other bits.",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
    "test_flags": [
@@ -2365,7 +2365,7 @@
    "rank": 91,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
    "test_flags": [

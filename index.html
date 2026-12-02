@@ -50,6 +50,10 @@ nav.toc a:hover{color:var(--neon)}
 nav.toc .n{color:var(--text-faint);margin-left:4px}
 section{margin-top:34px}
 h2{font-weight:300;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;color:var(--neon);margin:0 0 4px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h2 .fold{cursor:pointer;user-select:none}
+h2 .fold::before{content:"▾";display:inline-block;width:1.1em;color:var(--text-faint);transition:transform .15s ease}
+section.closed h2 .fold::before{transform:rotate(-90deg)}
+section.closed > :not(h2){display:none}
 h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02em}
 .blurb{color:var(--text-faint);font-size:13px;margin:4px 0 8px}
 .mod{display:grid;grid-template-columns:48px 1fr auto;gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--line-soft)}
@@ -63,6 +67,8 @@ h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02
 .status{display:inline-block;border:1px solid var(--line);padding:0 7px;font-size:12px;letter-spacing:.04em;color:var(--text-dim)}
 .status.in-pack{color:var(--neon);border-color:var(--neon);text-shadow:var(--text-glow)}
 .status.partial{color:var(--text);border-color:var(--text-dim);border-style:dashed}
+.status.works{color:#7fc98f;border-color:#7fc98f}
+.status.broken{color:#e06c6c;border-color:#e06c6c}
 .status.rejected{color:var(--text-faint);text-decoration:line-through}
 .mod.rejected{opacity:.55}
 .tag{display:inline-block;border:1px solid var(--c);color:var(--c);padding:0 6px;font-size:11px;letter-spacing:.04em;margin-left:6px;vertical-align:1px;white-space:nowrap}
@@ -126,6 +132,8 @@ const SECTION_INFO = {
 const STATUS = {
   "untested": "Untested",
   "testing": "Testing",
+  "works": "Works in our test",
+  "broken": "Broken on v81",
   "in-pack": "In the pack",
   "partial": "Partly: make my own",
   "rejected": "Rejected",
@@ -149,6 +157,7 @@ const sortName = m => (moonTitle(m) || m.name).replace(/^[\d\s\-_]+/, "").toLowe
 
 let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, visible = {};
 const isBroken = m => !!(m.broken_v81 || m.broken_via);
+let closed = new Set(JSON.parse(localStorage.getItem("mb-closed") || "[]"));
 let picked = new Set(JSON.parse(localStorage.getItem("mb-picked") || "[]"));
 const save = () => localStorage.setItem("mb-picked", JSON.stringify([...picked]));
 
@@ -187,7 +196,7 @@ function render() {
       .sort(key === "moons" ? (a, b) => sortName(a).localeCompare(sortName(b)) : (a, b) => b.downloads - a.downloads);
     visible[key] = mods.map(m => m.id);
     tocHtml += `<a href="#${key}">${esc(label)}<span class="n">${mods.length}</span></a>`;
-    html += `<section id="${key}"><h2>${esc(label)}<span class="n">${mods.length}</span>` +
+    html += `<section id="${key}"${closed.has(key) ? ' class="closed"' : ""}><h2><span class="fold" data-fold="${key}" role="button" tabindex="0" aria-expanded="${!closed.has(key)}">${esc(label)}<span class="n">${mods.length}</span></span>` +
       (mods.length ? `<span class="secbtns"><button data-all="${key}">Check all</button><button data-none="${key}">Uncheck all</button></span>` : "") + `</h2>`;
     if (blurb) html += `<p class="blurb">${esc(blurb)}</p>`;
     if (!mods.length) html += `<p class="empty">Nothing here yet.</p>`;
@@ -229,10 +238,23 @@ document.addEventListener("change", e => {
   save(); tray();
 });
 document.addEventListener("click", e => {
+  const fold = e.target.closest && e.target.closest("[data-fold]");
+  if (fold) {
+    const k = fold.dataset.fold;
+    closed.has(k) ? closed.delete(k) : closed.add(k);
+    localStorage.setItem("mb-closed", JSON.stringify([...closed]));
+    fold.closest("section").classList.toggle("closed", closed.has(k));
+    fold.setAttribute("aria-expanded", !closed.has(k));
+    return;
+  }
   const all = e.target.dataset && e.target.dataset.all, none = e.target.dataset && e.target.dataset.none;
   if (!all && !none) return;
   for (const id of visible[all || none] || []) all ? picked.add(id) : picked.delete(id);
   save(); render();
+});
+
+document.addEventListener("keydown", e => {
+  if ((e.key === "Enter" || e.key === " ") && e.target.dataset && e.target.dataset.fold) { e.preventDefault(); e.target.click(); }
 });
 
 Promise.all([
