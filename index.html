@@ -147,7 +147,8 @@ const moonTitle = m => (m.game_names && m.game_names.length)
   ? (m.game_names.length > 4 ? m.game_names.slice(0, 4).join(", ") + ` +${m.game_names.length - 4} more` : m.game_names.join(", ")) : null;
 const sortName = m => (moonTitle(m) || m.name).replace(/^[\d\s\-_]+/, "").toLowerCase();
 
-let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, visible = {};
+let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, visible = {};
+const isBroken = m => !!(m.broken_v81 || m.broken_via);
 let picked = new Set(JSON.parse(localStorage.getItem("mb-picked") || "[]"));
 const save = () => localStorage.setItem("mb-picked", JSON.stringify([...picked]));
 
@@ -181,7 +182,7 @@ function render() {
   visible = {};
   for (const key of data.sections) {
     const [label, blurb] = SECTION_INFO[key] || [key, ""];
-    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) &&
+    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideBroken && isBroken(m)) &&
       (!q || [m.name, m.namespace, m.description, m.notes, ...(m.game_names || [])].join(" ").toLowerCase().includes(q)))
       .sort(key === "moons" ? (a, b) => sortName(a).localeCompare(sortName(b)) : (a, b) => b.downloads - a.downloads);
     visible[key] = mods.map(m => m.id);
@@ -254,6 +255,13 @@ Promise.all([
   o.setAttribute("aria-pressed", "false");
   o.onclick = () => { hideOld = !hideOld; o.setAttribute("aria-pressed", hideOld); render(); };
   f.appendChild(o);
+  // Broken mods are hidden by default, so "Check all" never picks them unless someone chooses to show them.
+  const br = document.createElement("button");
+  const brLabel = () => `${hideBroken ? "Show" : "Hide"} broken on v81 (${d.mods.filter(isBroken).length})`;
+  br.textContent = brLabel();
+  br.setAttribute("aria-pressed", "false");
+  br.onclick = () => { hideBroken = !hideBroken; br.textContent = brLabel(); br.setAttribute("aria-pressed", !hideBroken); render(); };
+  f.appendChild(br);
   document.getElementById("foot").textContent =
     `${d.mods.length} mods listed. Download counts and dates from Thunderstore on ${d.updated}. Dates are when the mod was last updated, not proof it works on ${d.game_version}.`;
   document.getElementById("q").addEventListener("input", render);

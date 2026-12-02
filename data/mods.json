@@ -2865,6 +2865,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "9 Celestria"
    ]
   },
   {
@@ -2941,6 +2944,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "154 Etern"
    ]
   },
   {
@@ -2989,6 +2995,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "76 Acidir"
    ]
   },
   {
@@ -3015,6 +3024,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "2 Ganimedes"
    ]
   },
   {
@@ -3041,6 +3053,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Black Mesa"
    ]
   },
   {
@@ -3065,6 +3080,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "13 Kast"
    ]
   },
   {
@@ -3114,6 +3132,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "160 Taiga"
    ]
   },
   {
@@ -3138,6 +3159,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "93 Harloth"
    ]
   },
   {
@@ -3311,6 +3335,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "64 Castle Grounds"
    ]
   },
   {
@@ -3336,6 +3363,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "44 Atlantica"
    ]
   },
   {
@@ -3365,6 +3395,9 @@
    ],
    "broken_via": [
     "Yorimor/CustomStoryLogs"
+   ],
+   "game_names": [
+    "59 Affliction"
    ]
   },
   {
@@ -3389,6 +3422,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "111 PsychSanctum"
    ]
   },
   {
@@ -3595,6 +3631,9 @@
    ],
    "broken_via": [
     "Yorimor/CustomStoryLogs"
+   ],
+   "game_names": [
+    "127 Eve-M"
    ]
   },
   {
@@ -3644,6 +3683,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "33 EchoReach"
    ]
   },
   {
@@ -3694,6 +3736,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "48 Desolation"
    ]
   },
   {
@@ -3783,6 +3828,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "36 Gloom"
    ]
   },
   {
@@ -3809,6 +3857,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "Outpost 31"
    ]
   },
   {
@@ -3834,6 +3885,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "84 Junic"
    ]
   },
   {
@@ -3864,6 +3918,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "35 Vacuity"
    ]
   },
   {
@@ -8099,6 +8156,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "47 Chronos"
    ]
   },
   {
@@ -8123,6 +8183,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "615 Noctis"
    ]
   },
   {
@@ -8147,6 +8210,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "3 Bilge"
    ]
   },
   {
@@ -8171,6 +8237,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "81 Deadlock"
    ]
   },
   {
@@ -8195,6 +8264,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "28 Terra"
    ]
   },
   {
@@ -8219,6 +8291,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "303 Acheron"
    ]
   },
   {
@@ -8243,6 +8318,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "02 Phobos / Deimos"
    ]
   },
   {
@@ -8267,6 +8345,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "874 Obscura"
    ]
   },
   {
@@ -8291,6 +8372,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "412 Fracture"
    ]
   },
   {
@@ -8315,6 +8399,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "103 Shift"
    ]
   },
   {
@@ -8339,6 +8426,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "396 Tesla"
    ]
   },
   {
@@ -8365,6 +8455,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "32 Viscera"
    ]
   },
   {
@@ -8390,6 +8483,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "23 Symbiosis"
    ]
   },
   {
@@ -8415,6 +8511,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "74 Veld"
    ]
   },
   {
@@ -8440,6 +8539,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "85 Reign"
    ]
   },
   {
@@ -8465,6 +8567,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "93 Thallasic"
    ]
   },
   {
@@ -8490,6 +8595,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "61 Ingression"
    ]
   },
   {
@@ -8516,6 +8624,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "52 Desperation"
    ]
   },
   {
@@ -8541,6 +8652,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "5 Halcyon"
    ]
   },
   {
@@ -8567,6 +8681,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "42 Nephrite"
    ]
   },
   {
@@ -8591,6 +8708,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "109 Intervention"
    ]
   },
   {
@@ -8616,6 +8736,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "82 Solitude"
    ]
   },
   {
@@ -8640,6 +8763,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "81 Atrophy"
    ]
   },
   {
@@ -8662,6 +8788,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "45 Brine"
    ]
   },
   {
@@ -8684,6 +8813,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "301 Hearth"
    ]
   },
   {
@@ -8709,6 +8841,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "60 Haze"
    ]
   },
   {
@@ -8734,6 +8869,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "355 Victory"
    ]
   },
   {
@@ -8758,6 +8896,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "293 Prominence"
    ]
   },
   {
@@ -8782,6 +8923,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "132 Fray"
    ]
   },
   {
@@ -8806,6 +8950,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "133 Temper"
    ]
   },
   {
@@ -8830,6 +8977,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "96 Cambrian"
    ]
   },
   {
@@ -8855,6 +9005,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "131 Sierra"
    ]
   },
   {
@@ -8879,6 +9032,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "24 Detritus"
    ]
   },
   {
@@ -8903,6 +9059,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "16 Attenuation"
    ]
   },
   {
@@ -8927,6 +9086,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "77 Volition"
    ]
   },
   {
@@ -8951,6 +9113,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "98 Retinue"
    ]
   }
  ],
