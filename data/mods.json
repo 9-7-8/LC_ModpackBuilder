@@ -354,7 +354,8 @@
     "top100",
     "moons-top100",
     "monsters-top100",
-    "interiors-top100"
+    "interiors-top100",
+    "items-top100"
    ],
    "tags": [
     "tweak"
@@ -417,7 +418,8 @@
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "items-top100"
    ],
    "tags": [
     "content",
@@ -1050,7 +1052,8 @@
    "pre_v81": true,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "items-top100"
    ],
    "tags": [
     "content",
@@ -1154,7 +1157,8 @@
     "Solo test 2026-12-01: on its own it still throws while the game saves on quit (SaveManager.OnSaveGameValues). Gameplay tweak; no newer mod does the same (v80's own tool slot covers a little of it)."
    ],
    "sources": [
-    "top100"
+    "top100",
+    "items-top100"
    ],
    "tags": [
     "tweak",
@@ -1297,7 +1301,8 @@
    "pre_v81": true,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "items-top100"
    ],
    "tags": [
     "tweak",
@@ -1458,7 +1463,8 @@
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "items-top100"
    ],
    "tags": [
     "content",
@@ -1493,7 +1499,8 @@
    "pre_v81": true,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "items-top100"
    ],
    "tags": [
     "tweak",
@@ -1674,7 +1681,8 @@
     "Tests 2026-12-01 at the Company: on its own, its main-menu patch errors on v81 (a method v81 removed), but the casino building still appears. With lethal_coder/Casino_v81_Patch 1.0.0 the error is gone and the building appears. Gambling itself wasn't tried."
    ],
    "sources": [
-    "top100"
+    "top100",
+    "items-top100"
    ],
    "tags": [
     "content",
@@ -2218,7 +2226,8 @@
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "items-top100"
    ],
    "tags": [
     "tweak",
@@ -3082,7 +3091,8 @@
     "top100",
     "moons-top100",
     "monsters-top100",
-    "interiors-top100"
+    "interiors-top100",
+    "items-top100"
    ],
    "tags": [
     "content",
@@ -3378,7 +3388,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -3706,7 +3717,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -3775,7 +3787,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -3812,7 +3825,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4031,7 +4045,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4147,7 +4162,8 @@
    "sources": [
     "moons-top100",
     "monsters-top100",
-    "interiors-top100"
+    "interiors-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "A moon plus its own interior, monsters and scrap.",
@@ -4184,7 +4200,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4223,7 +4240,8 @@
    ],
    "sources": [
     "moons-top100",
-    "interiors-top100"
+    "interiors-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4262,7 +4280,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4376,7 +4395,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4413,7 +4433,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4488,7 +4509,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4570,7 +4592,8 @@
    ],
    "sources": [
     "moons-top100",
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4752,7 +4775,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4864,7 +4888,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4941,7 +4966,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -5102,7 +5128,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "items-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -5177,7 +5204,8 @@
    ],
    "sources": [
     "moons-top100",
-    "interiors-top100"
+    "interiors-top100",
+    "items-top100"
    ],
    "section": "oneshot-deltarune",
    "why_here": "(would otherwise be in moons)",
@@ -11894,7 +11922,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -11966,7 +11995,8 @@
     "tweaks-and-quality-of-life"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "interior-fixes",
    "why_here": "Like FairAI: items, monsters and players can hurt each other.",
@@ -12096,7 +12126,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -12192,7 +12223,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -12231,7 +12263,8 @@
     "tweaks-and-quality-of-life"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "broad",
    "why_here": "A dice scrap item that sets off random events.",
@@ -12467,7 +12500,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -12503,7 +12537,8 @@
     "hazards"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -12838,7 +12873,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -12936,7 +12972,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "new-monsters",
    "why_here": "Monster variants (some with turrets on their heads).",
@@ -13042,7 +13079,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -13076,7 +13114,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "scp",
    "why_here": "",
@@ -13209,7 +13248,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -13241,7 +13281,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "scp",
    "why_here": "SCP items that come with a monster.",
@@ -13410,7 +13451,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -13549,7 +13591,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "kill-monsters",
    "why_here": "Loot drops when monsters die.",
@@ -13847,7 +13890,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "monster-fixes",
    "why_here": "Changes an existing monster (a tweak more than a fix).",
@@ -13949,7 +13993,8 @@
     "tweaks-and-quality-of-life"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "items-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -14870,7 +14915,8 @@
     "hazards"
    ],
    "sources": [
-    "interiors-top100"
+    "interiors-top100",
+    "items-top100"
    ],
    "section": "interiors",
    "why_here": "",
@@ -14905,7 +14951,8 @@
     "interiors"
    ],
    "sources": [
-    "interiors-top100"
+    "interiors-top100",
+    "items-top100"
    ],
    "section": "interiors",
    "why_here": "",
@@ -14938,7 +14985,8 @@
     "interiors"
    ],
    "sources": [
-    "interiors-top100"
+    "interiors-top100",
+    "items-top100"
    ],
    "section": "interiors",
    "why_here": "",
@@ -15254,7 +15302,8 @@
     "hazards"
    ],
    "sources": [
-    "interiors-top100"
+    "interiors-top100",
+    "items-top100"
    ],
    "section": "interiors",
    "why_here": "",
@@ -18473,7 +18522,8 @@
     "items"
    ],
    "sources": [
-    "firing-patcher"
+    "firing-patcher",
+    "items-top100"
    ],
    "section": "fired-team-wipe",
    "why_here": "",
@@ -18598,6 +18648,1621 @@
    "tags": [
     "tweak",
     "immersive"
+   ]
+  },
+  {
+   "id": "Electric131/OuijaBoard",
+   "namespace": "Electric131",
+   "name": "OuijaBoard",
+   "description": "Give the dead the ability to communicate through a Ouija Board.",
+   "downloads": 2022907,
+   "last_updated": "2025-12-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Electric131-OuijaBoard-1.5.5.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "after-death",
+   "why_here": "Lets the dead talk through a Ouija board.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "XuXiaolan/ImmersiveScrap",
+   "namespace": "XuXiaolan",
+   "name": "ImmersiveScrap",
+   "description": "Adds a lot of new lore-friendly scraps for your game. Assets have been cleaned and optimized for zero performance issue.",
+   "downloads": 1709095,
+   "last_updated": "2025-02-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/XuXiaolan-ImmersiveScrap-1.4.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Scintesto/Monster_Plushies",
+   "namespace": "Scintesto",
+   "name": "Monster_Plushies",
+   "description": "Adds monsters from the game as Plushies! Check the README to see what plushies are in at the moment",
+   "downloads": 1391580,
+   "last_updated": "2024-04-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Scintesto-Monster_Plushies-1.2.9.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "etherealemil/UsualScrap",
+   "namespace": "etherealemil",
+   "name": "UsualScrap",
+   "description": "Adds many new unique items that expand on the available scrap items and interactions!",
+   "downloads": 1164367,
+   "last_updated": "2026-11-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/etherealemil-UsualScrap-2.1.1.png",
+   "thunderstore_tags": [
+    "tools",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "AinaVT/YippeeScrap",
+   "namespace": "AinaVT",
+   "name": "YippeeScrap",
+   "description": "Adds a yippee (tbh creature) as scrap. Made for a friend so they can have a comfort toy while they get their neck snapped by a bracken.",
+   "downloads": 1158097,
+   "last_updated": "2024-02-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AinaVT-YippeeScrap-1.0.7.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ButteryStancakes/MeleeFixes",
+   "namespace": "ButteryStancakes",
+   "name": "MeleeFixes",
+   "description": "Fixes several gamebreaking bugs with shovels and knives.",
+   "downloads": 1144508,
+   "last_updated": "2026-05-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-MeleeFixes-1.5.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "equipment",
+    "items",
+    "bug-fixes"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "Fixes shovel and knife bugs.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "SimonTendo/LCGoldScrapMod",
+   "namespace": "SimonTendo",
+   "name": "LCGoldScrapMod",
+   "description": "Add 50 gold versions of scrap and 20 store unlockables!",
+   "downloads": 881998,
+   "last_updated": "2026-04-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SimonTendo-LCGoldScrapMod-2.2.7.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Kittenji/Groan_Tube_Scrap",
+   "namespace": "Kittenji",
+   "name": "Groan_Tube_Scrap",
+   "description": "Adds the Groan Tube as a scrap, the one that goes 'AAAAEEEEEEEUUUU' when you flip it. (aka Giggle stick)",
+   "downloads": 872178,
+   "last_updated": "2026-04-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Kittenji-Groan_Tube_Scrap-1.0.5.png",
+   "thunderstore_tags": [
+    "audio",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme"
+   ]
+  },
+  {
+   "id": "Zigzag/PremiumScraps",
+   "namespace": "Zigzag",
+   "name": "PremiumScraps",
+   "description": "Adds several scrap items to the game, some with custom effect!",
+   "downloads": 843085,
+   "last_updated": "2026-08-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zigzag-PremiumScraps-2.5.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Scoops/LethalPhones",
+   "namespace": "Scoops",
+   "name": "LethalPhones",
+   "description": "Company Owned Personal Phones. A more interactive alternative to walkie talkies.",
+   "downloads": 827491,
+   "last_updated": "2026-04-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Scoops-LethalPhones-1.3.23.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Kittenji/Maxwell_ScrapItem",
+   "namespace": "Kittenji",
+   "name": "Maxwell_ScrapItem",
+   "description": "Adds Maxwell the Cat as a scrap item that you can collect.",
+   "downloads": 798465,
+   "last_updated": "2026-04-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Kittenji-Maxwell_ScrapItem-1.0.2.png",
+   "thunderstore_tags": [
+    "audio",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme"
+   ]
+  },
+  {
+   "id": "WhiteSpike/Custom_Item_Behaviour_Library",
+   "namespace": "WhiteSpike",
+   "name": "Custom_Item_Behaviour_Library",
+   "description": "Library focused on providing custom GrabbableObject scripts which can be used on item implementations for other modders",
+   "downloads": 778221,
+   "last_updated": "2026-06-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WhiteSpike-Custom_Item_Behaviour_Library-1.2.11.png",
+   "thunderstore_tags": [
+    "libraries",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak"
+   ]
+  },
+  {
+   "id": "CTMods/KarmaForBeingAnnoying",
+   "namespace": "CTMods",
+   "name": "KarmaForBeingAnnoying",
+   "description": "Adds a 10% chance of exploding if you use annoying Items like the Airhorn, Clownhorn or Remote. Now customizable!",
+   "downloads": 713091,
+   "last_updated": "2026-03-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/CTMods-KarmaForBeingAnnoying-1.1.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "items",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "Annoying items (airhorn, clown horn...) can explode.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "tweak",
+    "meme",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Entity378/BuyableShotgunPlus",
+   "namespace": "Entity378",
+   "name": "BuyableShotgunPlus",
+   "description": "Allows you to buy the shotgun and ammo from the terminal",
+   "downloads": 705077,
+   "last_updated": "2025-02-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Entity378-BuyableShotgunPlus-1.3.2.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "Shotgun tweaks.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "4902/Cruiser_Additions",
+   "namespace": "4902",
+   "name": "Cruiser_Additions",
+   "description": "fixed magnet rotation, move scrap to the ship automatically, storage light, mute engine/radio audio in orbit, cruiser scrap items, speedometer,",
+   "downloads": 609672,
+   "last_updated": "2026-04-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/4902-Cruiser_Additions-1.4.10.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "Cruiser tweaks.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Zigzag/ChillaxScraps",
+   "namespace": "Zigzag",
+   "name": "ChillaxScraps",
+   "description": "Adds several scrap items to mess with your friends and enhance gameplay experience!",
+   "downloads": 594611,
+   "last_updated": "2026-08-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zigzag-ChillaxScraps-1.6.7.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Toybox/LittleCompany",
+   "namespace": "Toybox",
+   "name": "LittleCompany",
+   "description": "A Lethal Company mod for anything size-related! Includes a shrink ray, potions, enemy behaviours, events and more.",
+   "downloads": 553315,
+   "last_updated": "2026-04-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Toybox-LittleCompany-1.3.21.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Flof/MemeSoundboard",
+   "namespace": "Flof",
+   "name": "MemeSoundboard",
+   "description": "A simple mod that adds a soundboard item",
+   "downloads": 527827,
+   "last_updated": "2023-12-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Flof-MemeSoundboard-1.1.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "FlipMods/TooManyEmotesScrap",
+   "namespace": "FlipMods",
+   "name": "TooManyEmotesScrap",
+   "description": "Adds grabbable emote props as scrap to moons! All players must have this mod enabled.",
+   "downloads": 511491,
+   "last_updated": "2026-04-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-TooManyEmotesScrap-1.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "items",
+    "emotes"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Kittenji/LaserPointerDetonator",
+   "namespace": "Kittenji",
+   "name": "LaserPointerDetonator",
+   "description": "Detonate landmines remotely using a Laser Pointer.",
+   "downloads": 496838,
+   "last_updated": "2024-07-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Kittenji-LaserPointerDetonator-1.0.1.png",
+   "thunderstore_tags": [
+    "tools",
+    "clientside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "interior-fixes",
+   "why_here": "Set off landmines with the laser pointer (trap).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Yoshify/DiscJockey",
+   "namespace": "Yoshify",
+   "name": "DiscJockey",
+   "description": "An all-in-one custom Boombox solution - featuring song downloading, custom song loading, realtime audio streams and a fully networked media player UI",
+   "downloads": 483508,
+   "last_updated": "2024-01-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Yoshify-DiscJockey-1.2.1.png",
+   "thunderstore_tags": [
+    "audio",
+    "serverside",
+    "items",
+    "boombox"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "sounds",
+   "why_here": "Boombox music.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "goblinfiend/PlushiesPlus",
+   "namespace": "goblinfiend",
+   "name": "PlushiesPlus",
+   "description": "Adds 21 dynamic scrap into the game",
+   "downloads": 477511,
+   "last_updated": "2024-03-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/goblinfiend-PlushiesPlus-3.6.0.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "RogueCodes/ReservedKeySlot",
+   "namespace": "RogueCodes",
+   "name": "ReservedKeySlot",
+   "description": "Gives a free, dedicated Key slot on the left side of your screen.",
+   "downloads": 458540,
+   "last_updated": "2024-04-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RogueCodes-ReservedKeySlot-2.0.0.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Badham_Mods/CirnoFumoScrap",
+   "namespace": "Badham_Mods",
+   "name": "CirnoFumoScrap",
+   "description": "Adds the funny little ice fairy as scrap to find.",
+   "downloads": 435591,
+   "last_updated": "2024-01-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Badham_Mods-CirnoFumoScrap-2.0.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "WhiteSpike/Shopping_Cart",
+   "namespace": "WhiteSpike",
+   "name": "Shopping_Cart",
+   "description": "Mod focused on providing a scrap item in which you can carry items on it to spare your inventory slots",
+   "downloads": 412650,
+   "last_updated": "2024-10-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WhiteSpike-Shopping_Cart-1.0.2.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Jordo/BombCollar",
+   "namespace": "Jordo",
+   "name": "BombCollar",
+   "description": "[v80] Do you hear your crew being negative about the company? Purchase this new tool to instigate some discipline with explosive persuasion!",
+   "downloads": 409688,
+   "last_updated": "2026-04-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Jordo-BombCollar-1.1.6.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ENZ/Lock_Doors_Mod",
+   "namespace": "ENZ",
+   "name": "Lock_Doors_Mod",
+   "description": "You can lock doors!",
+   "downloads": 399516,
+   "last_updated": "2023-12-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ENZ-Lock_Doors_Mod-1.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "interior-fixes",
+   "why_here": "Lock doors.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "silhygames/FumoCompany",
+   "namespace": "silhygames",
+   "name": "FumoCompany",
+   "description": "Adds 115 new scrap items, mostly in the form of fumos, now with lots of optimization.",
+   "downloads": 395727,
+   "last_updated": "2025-03-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/silhygames-FumoCompany-1.4.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "eXish/Batteries",
+   "namespace": "eXish",
+   "name": "Batteries",
+   "description": "Adds consumable battery items to the game.",
+   "downloads": 393866,
+   "last_updated": "2025-06-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/eXish-Batteries-1.1.2.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "kerotein/YPlayBoombox",
+   "namespace": "kerotein",
+   "name": "YPlayBoombox",
+   "description": "Listen to YouTube audio on your boombox and cruiser with your friends! All players must have this installed!",
+   "downloads": 380016,
+   "last_updated": "2026-04-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/kerotein-YPlayBoombox-2.7.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "serverside",
+    "equipment",
+    "items",
+    "boombox"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "sounds",
+   "why_here": "Boombox music.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Hypick/BetterShotgun",
+   "namespace": "Hypick",
+   "name": "BetterShotgun",
+   "description": "[v49] Improves the vanilla shotgun and its ammo, adding features such as infinite ammo, viewing the number of loaded ammo, selling in the store, spawning on moons and in gifts (Fully configurable)",
+   "downloads": 375394,
+   "last_updated": "2024-03-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Hypick-BetterShotgun-1.4.7.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "Shotgun tweaks.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DistinctBlaze/DistinctMoonVariety",
+   "namespace": "DistinctBlaze",
+   "name": "DistinctMoonVariety",
+   "description": "[v81] Adds 4 new moons to Lethal Company.",
+   "downloads": 373979,
+   "last_updated": "2026-05-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DistinctBlaze-DistinctMoonVariety-3.0.5.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "ViViKo/AllTheScrap",
+   "namespace": "ViViKo",
+   "name": "AllTheScrap",
+   "description": "Adds a bunch of scrap items. More soon",
+   "downloads": 357915,
+   "last_updated": "2023-12-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ViViKo-AllTheScrap-1.0.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TheWildSkelaah/SkelaahsWildMoons",
+   "namespace": "TheWildSkelaah",
+   "name": "SkelaahsWildMoons",
+   "description": "Adds 12 Vanilla+ moons, each having their own unique sizes, biomes, mechanics and gimmicks, as well as custom achievements!",
+   "downloads": 336308,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWildSkelaah-SkelaahsWildMoons-3.3.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "Scintesto/Scavenger_Plushie",
+   "namespace": "Scintesto",
+   "name": "Scavenger_Plushie",
+   "description": "Adds a scrap thats a plushie version of a scavenger, depends on bepinex, lethal lib and hookgenpatcher",
+   "downloads": 335603,
+   "last_updated": "2024-02-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Scintesto-Scavenger_Plushie-1.0.9.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Lega/CursedScraps",
+   "namespace": "Lega",
+   "name": "CursedScraps",
+   "description": "Some scraps may appear cursed, offering a more attractive price, but you will have to face this curse.",
+   "downloads": 335109,
+   "last_updated": "2026-04-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Lega-CursedScraps-3.0.5.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "Some scrap is cursed: worth more, with a catch.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "WhiteSpike/Wheelbarrow",
+   "namespace": "WhiteSpike",
+   "name": "Wheelbarrow",
+   "description": "Mod focused on providing a store item in which you can carry items on it to spare your inventory slots",
+   "downloads": 325647,
+   "last_updated": "2024-10-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WhiteSpike-Wheelbarrow-1.0.3.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Terraformer9x/TerrasScrap",
+   "namespace": "Terraformer9x",
+   "name": "TerrasScrap",
+   "description": "A collection of Zeekerss's styled scrap!",
+   "downloads": 322150,
+   "last_updated": "2026-07-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Terraformer9x-TerrasScrap-81.4.2.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Snowlance/WearableItemsAPI",
+   "namespace": "Snowlance",
+   "name": "WearableItemsAPI",
+   "description": "A customizable API for wearing items and accessories with functionality",
+   "downloads": 321015,
+   "last_updated": "2026-11-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Snowlance-WearableItemsAPI-0.3.2.png",
+   "thunderstore_tags": [
+    "libraries",
+    "equipment",
+    "items",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak"
+   ]
+  },
+  {
+   "id": "Alice/YourOwnPersonalBoombox",
+   "namespace": "Alice",
+   "name": "YourOwnPersonalBoombox",
+   "description": "Order in your very own boombox with your own songs separate from the in-game boombox",
+   "downloads": 317286,
+   "last_updated": "2026-11-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Alice-YourOwnPersonalBoombox-1.5.0.png",
+   "thunderstore_tags": [
+    "libraries",
+    "audio",
+    "items",
+    "boombox"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "sounds",
+   "why_here": "Boombox music.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Entity378/HexiBetterShotgunFixed",
+   "namespace": "Entity378",
+   "name": "HexiBetterShotgunFixed",
+   "description": "Shotguns now fire pellets",
+   "downloads": 311371,
+   "last_updated": "2025-01-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Entity378-HexiBetterShotgunFixed-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "Shotgun tweaks.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Nases/Quick_Drop",
+   "namespace": "Nases",
+   "name": "Quick_Drop",
+   "description": "This handy mod enhances item dropping for those high-pressure moments. Simply spam the drop item button (default: 'G') to swiftly discard all items, allowing you to react fast in panic situations and to delay ending up as a titan meal.",
+   "downloads": 304227,
+   "last_updated": "2023-12-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Nases-Quick_Drop-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "hud",
+   "why_here": "Drop items faster.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Anubis/ExtraDaysToDeadline",
+   "namespace": "Anubis",
+   "name": "ExtraDaysToDeadline",
+   "description": "Allows the player to purchase an extra day via the terminal. This mod's uniqueness is that It tries to add functionality that will give you the option to extend the deadline but with some price on it.",
+   "downloads": 292407,
+   "last_updated": "2024-02-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Anubis-ExtraDaysToDeadline-2.2.2.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside",
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "quota",
+   "why_here": "Buy an extra day before the deadline.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "SZAKI/RemoteRemastered",
+   "namespace": "SZAKI",
+   "name": "RemoteRemastered",
+   "description": "With this mod, you could disable the turrets and landmines with a single click.",
+   "downloads": 271243,
+   "last_updated": "2023-12-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SZAKI-RemoteRemastered-1.0.2.png",
+   "thunderstore_tags": [
+    "tools",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "interior-fixes",
+   "why_here": "Turn off turrets and landmines remotely (trap).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DuskWise/WiseWeapons",
+   "namespace": "DuskWise",
+   "name": "WiseWeapons",
+   "description": "Expands the weapons of Lethal Company with more variety, now with grenades! [v81+]",
+   "downloads": 262991,
+   "last_updated": "2026-07-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DuskWise-WiseWeapons-2.1.1.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "SalakStudios/BetterShotgunShells",
+   "namespace": "SalakStudios",
+   "name": "BetterShotgunShells",
+   "description": "Run out of ammo? Now you can find shells around T3 Moons and they are also purchasable for 80 credits (Configurable)",
+   "downloads": 259361,
+   "last_updated": "2024-01-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SalakStudios-BetterShotgunShells-1.0.2.png",
+   "thunderstore_tags": [
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "goblinfiend/Druggie",
+   "namespace": "goblinfiend",
+   "name": "Druggie",
+   "description": "Adds 9 drug-related scraps into the game",
+   "downloads": 259337,
+   "last_updated": "2023-12-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/goblinfiend-Druggie-1.2.0.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "necrowing/DramaMask",
+   "namespace": "necrowing",
+   "name": "DramaMask",
+   "description": "Enables masks to be worn to hide from enemies by blending in with the Masked and adds a safe mask, Drama!",
+   "downloads": 251115,
+   "last_updated": "2024-12-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/necrowing-DramaMask-2.1.4.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items",
+    "cosmetics"
+   ],
+   "sources": [
+    "items-top100"
+   ],
+   "section": "masked",
+   "why_here": "Wear masks to blend in with the Masked.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "pre-v81"
    ]
   }
  ],

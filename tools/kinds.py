@@ -27,6 +27,11 @@ EXCEPT = {
     "BatTeam/LethalFashion": TWEAK, "x753/More_Suits": BOTH, "Verity/TooManySuits": TWEAK,
     "Crafty/LunarConfig": TWEAK, "ShaosilGaming/GeneralImprovements": TWEAK,
     # content in tweak sections
+    "ButteryStancakes/MeleeFixes": TWEAK, "CTMods/KarmaForBeingAnnoying": TWEAK, "Entity378/BuyableShotgunPlus": TWEAK,
+    "Hypick/BetterShotgun": TWEAK, "Entity378/HexiBetterShotgunFixed": TWEAK, "4902/Cruiser_Additions": TWEAK,
+    "RedCrowbar/BuffedPresents": TWEAK, "Lega/CursedScraps": BOTH, "Toybox/LittleCompany": BOTH, "Electric131/OuijaBoard": BOTH,
+    "Yoshify/DiscJockey": TWEAK, "kerotein/YPlayBoombox": TWEAK, "Alice/YourOwnPersonalBoombox": BOTH,
+    "necrowing/DramaMask": BOTH, "SalakStudios/BetterShotgunShells": BOTH,
     "FlipMods/MoreBlood": CONTENT, "Snowlance/LethalWashing": TWEAK, "KawaiiBone/Remnants": BOTH, "Zaggy1024/OpenBodyCams": BOTH, "quackandcheese/MirrorDecor": CONTENT,
     "ButteryStancakes/ArtificeBlizzard": TWEAK, "Absolute_Lambda/Lambda_ExtraCoronerMessages": CONTENT, "Generic_GMD/Generic_Gordion_Overhaul": BOTH,
 }

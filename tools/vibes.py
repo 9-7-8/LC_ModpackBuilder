@@ -18,6 +18,8 @@ MEME = {
     "AriDev/JesterFree", "Mugen/FreeJesterPlus", "SkrimpGang/AAAAAGHH", "J_Mods/CreepyBrackens", "gewdz/AmberAlert",
     # emotes and odds
     "Gemumoddo/BadAssCompany", "FlipMods/TooManyEmotes", "mrgrm7/LethalCasino", "slayer6409/Emergency_Dice_Updated",
+    "AinaVT/YippeeScrap", "Kittenji/Groan_Tube_Scrap", "Kittenji/Maxwell_ScrapItem", "Flof/MemeSoundboard",
+    "Badham_Mods/CirnoFumoScrap", "silhygames/FumoCompany", "goblinfiend/Druggie", "CTMods/KarmaForBeingAnnoying", "Jordo/BombCollar",
     "Juustiiin/DIO_Thumper", "YippieDev/LethalApertureDunGen", "Jehlou/GottaGoLethal",
     # moons
     "Repyl/PeterGriffinHouse", "Magic_Wesley/MorvDonalds", "Magic_Wesley/Facto", "Dafini/Dafis_Mega_Moon_Pack_Emporium",
