@@ -24,7 +24,7 @@ def get(key):
     print("FAILED", key, err)
     return key, None
 
-todo = {m["id"].replace("/", "-", 1) for m in d["mods"]} | {"BepInEx-BepInExPack"}
+todo = {x.replace("/", "-", 1) for m in d["mods"] for x in [m["id"], *m.get("auto_add", [])]} | {"BepInEx-BepInExPack"}
 with cf.ThreadPoolExecutor(6) as pool:
     while todo:
         for key, info in pool.map(get, sorted(todo)):

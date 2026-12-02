@@ -931,7 +931,7 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Solo test 2026-12-01: on its own it still throws while the game saves on quit (SaveManager.OnSaveGameValues), and the game's settings loader errors at the menu. Gameplay tweak; no newer mod does the same (v80's own tool slot covers a little of it)."
+    "Solo test 2026-12-01: on its own it still throws while the game saves on quit (SaveManager.OnSaveGameValues). Gameplay tweak; no newer mod does the same (v80's own tool slot covers a little of it)."
    ],
    "sources": [
     "top100"
@@ -1335,17 +1335,19 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Solo test 2026-12-01: errors on v81 on its own (its main-menu patch calls a method v81 removed). Content mod. Someone made lethal_coder/Casino_v81_Patch (2026-04-12) for it; not tested."
+    "Tests 2026-12-01 at the Company: on its own, its main-menu patch errors on v81 (a method v81 removed), but the casino building still appears. With lethal_coder/Casino_v81_Patch 1.0.0 the error is gone and the building appears. Gambling itself wasn't tried."
    ],
    "sources": [
     "top100"
    ],
    "tags": [
-    "broken",
+    "errors",
     "pre-v81"
    ],
    "update_candidate": false,
-   "broken_v81": true
+   "auto_add": [
+    "lethal_coder/Casino_v81_Patch"
+   ]
   },
   {
    "id": "PopleZoo/BetterItemScan",
