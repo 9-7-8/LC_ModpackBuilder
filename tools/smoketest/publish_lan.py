@@ -35,9 +35,9 @@ for kind in ("plugins", "patchers"):
         if os.path.basename(d) == "ModpackBuilderSmokeTest": continue
         if os.path.exists(m):
             j = json.load(open(m, encoding="utf-8-sig"))
-            ns = os.path.basename(d).split("-", 1)[0] if "-" in os.path.basename(d) else "?"
-            line = f"- {ns}-{j['name']} {j['version_number']}" + (" (patcher)" if kind == "patchers" else "")
-            if line not in mods and f"- {ns}-{j['name']} {j['version_number']} (patcher)" not in mods: mods.append(line)
+            ns = os.path.basename(d).split("-", 1)[0] + "-" if "-" in os.path.basename(d) else ""   # hand-copied folders have no namespace
+            line = f"- {ns}{j['name']} {j['version_number']}" + (" (patcher)" if kind == "patchers" else "")
+            if line not in mods and f"- {ns}{j['name']} {j['version_number']} (patcher)" not in mods: mods.append(line)
 bep = re.search(r"BepInEx (5\.\d+\.\d+(?:\.\d+)?)", read("host-LogOutput.log"))
 game = re.search(r"FACT game_version = (\d+)", host)
 
