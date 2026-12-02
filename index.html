@@ -65,6 +65,7 @@ h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02
 .status.partial{color:var(--text);border-color:var(--text-dim);border-style:dashed}
 .status.rejected{color:var(--text-faint);text-decoration:line-through}
 .mod.rejected{opacity:.55}
+.old{display:inline-block;border:1px dashed var(--text-faint);color:var(--text-faint);padding:0 6px;font-size:11px;letter-spacing:.04em;margin-left:6px;vertical-align:1px}
 .empty{color:var(--text-faint);font-size:13px;padding:10px 0}
 footer{margin-top:50px;color:var(--text-faint);font-size:12px}
 @media (max-width:560px){.mod{grid-template-columns:40px 1fr}.mod img{width:40px;height:40px}.mod .meta{grid-column:2;text-align:left}}
@@ -87,7 +88,9 @@ footer{margin-top:50px;color:var(--text-faint);font-size:12px}
 const SECTION_INFO = {
   "moons": ["Moons", ""],
   "interiors": ["Interiors", ""],
-  "monsters": ["Monsters", ""],
+  "new-monsters": ["New monsters", ""],
+  "monster-fixes": ["Monster fixes", "Fixes and changes to monsters already in the game."],
+  "model-replacers": ["Model replacers", "Swap a monster's, item's or player's model for another."],
   "cosmetics-3d": ["Cosmetics: 3D models", "Model replacements and decorations."],
   "cosmetics-suits": ["Cosmetics: suits", ""],
   "fired-team-wipe": ["Fired / team wipe tweaks", "What happens when you're fired or everyone dies."],
@@ -97,6 +100,7 @@ const SECTION_INFO = {
   "gear": ["Gear", ""],
   "hud": ["HUD", ""],
   "late-game": ["Late game", ""],
+  "broad": ["Broad", "Touches many parts of the game. Prime candidates to split into our own mods."],
   "library": ["Library", "Only supports other mods."],
   "other": ["Other", ""],
 };
@@ -110,7 +114,7 @@ const STATUS = {
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1) + "M" : n >= 1e3 ? Math.round(n/1e3) + "k" : String(n);
 
-let data, shown = new Set(Object.keys(STATUS));
+let data, shown = new Set(Object.keys(STATUS)), hideOld = false;
 
 function render() {
   const q = document.getElementById("q").value.trim().toLowerCase();
@@ -118,7 +122,7 @@ function render() {
   let html = "", tocHtml = "";
   for (const key of data.sections) {
     const [label, blurb] = SECTION_INFO[key] || [key, ""];
-    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) &&
+    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) &&
       (!q || (m.name + " " + m.namespace + " " + m.description + " " + m.notes).toLowerCase().includes(q)))
       .sort((a, b) => b.downloads - a.downloads);
     tocHtml += `<a href="#${key}">${esc(label)}<span class="n">${mods.length}</span></a>`;
@@ -130,7 +134,7 @@ function render() {
       html += `<div class="mod ${esc(m.status)}">
         <img src="${esc(m.icon)}" alt="" loading="lazy" width="48" height="48">
         <div>
-          <a class="title" href="${url}" target="_blank" rel="noopener">${esc(m.name.replace(/_/g, " "))}</a><span class="by">by ${esc(m.namespace)}</span>
+          <a class="title" href="${url}" target="_blank" rel="noopener">${esc(m.name.replace(/_/g, " "))}</a><span class="by">by ${esc(m.namespace)}</span>${m.pre_v81 ? `<span class="old" title="Last updated before v81 (${esc(data.v81_cutoff)}). It may still work.">pre v81</span>` : ""}
           <div class="desc">${esc(m.description)}</div>
           ${m.why_here ? `<div class="why">${esc(m.why_here)}</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
@@ -157,6 +161,11 @@ fetch("data/mods.json").then(r => r.json()).then(d => {
     b.onclick = () => { shown.has(k) ? shown.delete(k) : shown.add(k); b.setAttribute("aria-pressed", shown.has(k)); render(); };
     f.appendChild(b);
   }
+  const o = document.createElement("button");
+  o.textContent = `Hide pre v81 (${d.mods.filter(m => m.pre_v81).length})`;
+  o.setAttribute("aria-pressed", "false");
+  o.onclick = () => { hideOld = !hideOld; o.setAttribute("aria-pressed", hideOld); render(); };
+  f.appendChild(o);
   document.getElementById("foot").textContent =
     `${d.mods.length} mods listed. Download counts and dates from Thunderstore on ${d.updated}. Dates are when the mod was last updated, not proof it works on ${d.game_version}.`;
   document.getElementById("q").addEventListener("input", render);

@@ -4,7 +4,9 @@
  "sections": [
   "moons",
   "interiors",
-  "monsters",
+  "new-monsters",
+  "monster-fixes",
+  "model-replacers",
   "cosmetics-3d",
   "cosmetics-suits",
   "fired-team-wipe",
@@ -14,6 +16,7 @@
   "gear",
   "hud",
   "late-game",
+  "broad",
   "library",
   "other"
  ],
@@ -34,7 +37,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "ebkr/r2modman",
@@ -51,7 +55,8 @@
    "section": "other",
    "why_here": "The mod manager app itself, not something that goes in the pack.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "notnotnotswipez/MoreCompany",
@@ -65,10 +70,11 @@
     "tweaks-and-quality-of-life"
    ],
    "rank": 3,
-   "section": "other",
-   "why_here": "Bigger lobbies; also has its own cosmetics.",
+   "section": "broad",
+   "why_here": "Bigger lobbies plus its own cosmetics.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Evaisa/LethalLib",
@@ -86,7 +92,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "FlipMods/ReservedItemSlotCore",
@@ -105,7 +112,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Rune580/LethalCompany_InputUtils",
@@ -122,7 +130,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "FlipMods/TooManyEmotes",
@@ -140,7 +149,8 @@
    "section": "other",
    "why_here": "Emotes (no emotes section yet).",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "x753/More_Suits",
@@ -158,7 +168,8 @@
    "section": "cosmetics-suits",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "FlipMods/ReservedFlashlightSlot",
@@ -176,7 +187,8 @@
    "section": "hud",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "x753/Mimics",
@@ -190,10 +202,11 @@
     "monsters"
    ],
    "rank": 10,
-   "section": "monsters",
+   "section": "new-monsters",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "IAmBatby/LethalLevelLoader",
@@ -219,7 +232,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "FlipMods/ReservedWalkieSlot",
@@ -237,7 +251,8 @@
    "section": "hud",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "malco/Lategame_Upgrades",
@@ -255,7 +270,8 @@
    "section": "late-game",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Evaisa/HookGenPatcher",
@@ -274,7 +290,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "BunyaPineTree/ModelReplacementAPI",
@@ -294,7 +311,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "loaforc/loaforcsSoundAPI",
@@ -314,7 +332,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "sunnobunno/YippeeMod",
@@ -332,7 +351,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "AinaVT/LethalConfig",
@@ -351,7 +371,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Hamunii/DetourContext_Dispose_Fix",
@@ -366,7 +387,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Hamunii/AutoHookGenPatcher",
@@ -383,7 +405,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Verity/TooManySuits",
@@ -401,7 +424,8 @@
    "section": "cosmetics-suits",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Gemumoddo/LethalEmotesAPI",
@@ -419,7 +443,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Evaisa/FixPluginTypesSerialization",
@@ -438,7 +463,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "EliteMasterEric/Coroner",
@@ -456,7 +482,8 @@
    "section": "after-death",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "MonoDetour/MonoDetour",
@@ -473,7 +500,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "MonoDetour/MonoDetour_BepInEx_5",
@@ -490,7 +518,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "xilophor/LethalNetworkAPI",
@@ -509,7 +538,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "FlipMods/BetterStamina",
@@ -527,7 +557,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "NotAtomicBomb/TerminalApi",
@@ -545,7 +576,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "AudioKnight/StarlancerAIFix",
@@ -557,10 +589,11 @@
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/AudioKnight-StarlancerAIFix-3.13.2.png",
    "thunderstore_tags": [],
    "rank": 30,
-   "section": "monsters",
+   "section": "monster-fixes",
    "why_here": "Fixes how modded enemies pick inside/outside AI.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "qwbarch/Mirage",
@@ -577,10 +610,11 @@
     "monsters"
    ],
    "rank": 31,
-   "section": "monsters",
-   "why_here": "",
+   "section": "monster-fixes",
+   "why_here": "Changes the Masked (voice mimicking), no new monster.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "fumiko/CullFactory",
@@ -598,7 +632,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Jordo/NeedyCats",
@@ -617,7 +652,8 @@
    "section": "scrap",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "AllToasters/SpectateEnemies",
@@ -636,7 +672,8 @@
    "section": "after-death",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Lordfirespeed/OdinSerializer",
@@ -655,7 +692,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "FlipMods/HotbarPlus",
@@ -676,7 +714,8 @@
    "section": "hud",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "TwinDimensionalProductions/CoilHeadStare",
@@ -691,10 +730,11 @@
     "monsters"
    ],
    "rank": 37,
-   "section": "monsters",
-   "why_here": "",
+   "section": "monster-fixes",
+   "why_here": "Changes an existing monster (a tweak more than a fix).",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "sfDesat/Orion",
@@ -711,7 +751,8 @@
    "section": "moons",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Hardy/LCMaxSoundsFix",
@@ -730,7 +771,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "MegaPiggy/BuyableShotgunShells",
@@ -748,7 +790,8 @@
    "section": "gear",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Renegades/FlashlightToggle",
@@ -765,7 +808,8 @@
    "section": "gear",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Sigurd/CSync",
@@ -782,7 +826,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "MaxWasUnavailable/LethalModDataLib",
@@ -802,7 +847,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "JacobG5/JLL",
@@ -819,7 +865,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "loaforc/FacilityMeltdown",
@@ -839,7 +886,8 @@
    "section": "other",
    "why_here": "Apparatus event: pulling it starts a meltdown.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "MegaPiggy/BuyableShotgun",
@@ -857,7 +905,8 @@
    "section": "gear",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "KoderTeh/Boombox_Controller",
@@ -874,7 +923,8 @@
    "section": "gear",
    "why_here": "Boombox music from a link.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "ButteryStancakes/EnemySoundFixes",
@@ -892,10 +942,11 @@
     "bug-fixes"
    ],
    "rank": 48,
-   "section": "monsters",
+   "section": "monster-fixes",
    "why_here": "Bug fixes for enemy sounds.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "sfDesat/Aquatis",
@@ -912,7 +963,8 @@
    "section": "moons",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "FlipMods/FasterItemDropship",
@@ -929,7 +981,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "mrgrm7/LethalCasino",
@@ -950,7 +1003,8 @@
    "section": "quota",
    "why_here": "Gambling scrap for money, so it changes how quota gets met.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "PopleZoo/BetterItemScan",
@@ -967,7 +1021,8 @@
    "section": "hud",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "LethalResonance/LETHALRESONANCE",
@@ -985,7 +1040,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "KlutzyBubbles/BetterEmotes",
@@ -1004,7 +1060,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Gemumoddo/BadAssCompany",
@@ -1021,7 +1078,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "WhiteSpike/Interactive_Terminal_API",
@@ -1038,7 +1096,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "mrov/MrovLib",
@@ -1056,7 +1115,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Hexnet111/SuitSaver",
@@ -1073,7 +1133,8 @@
    "section": "cosmetics-suits",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Renegades/WalkieUse",
@@ -1090,7 +1151,8 @@
    "section": "gear",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Zaggy1024/OpenBodyCams",
@@ -1108,7 +1170,8 @@
    "section": "other",
    "why_here": "Ship monitor body cam.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "KayNetsua/E_Gypt_Moon",
@@ -1128,7 +1191,8 @@
    "section": "moons",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Pooble/LCBetterSaves",
@@ -1145,7 +1209,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Zaggy1024/PathfindingLagFix",
@@ -1162,7 +1227,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "willis81808/LethalSettings",
@@ -1181,7 +1247,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Zingar/SecretLabs",
@@ -1198,7 +1265,8 @@
    "section": "moons",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "TheFluff/FairAI",
@@ -1216,10 +1284,11 @@
     "tweaks-and-quality-of-life"
    ],
    "rank": 66,
-   "section": "monsters",
-   "why_here": "",
+   "section": "monster-fixes",
+   "why_here": "Changes existing monsters (a tweak more than a fix).",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "ShaosilGaming/GeneralImprovements",
@@ -1235,10 +1304,11 @@
     "items"
    ],
    "rank": 67,
-   "section": "other",
-   "why_here": "Many fixes and QoL bits, some of them HUD.",
+   "section": "broad",
+   "why_here": "Many fixes and QoL bits across the game, some of them HUD.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Magic_Wesley/Wesleys_Moons",
@@ -1258,7 +1328,8 @@
    "section": "moons",
    "why_here": "Moons plus a progression story mode.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Bobbie/NAudio",
@@ -1276,7 +1347,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Zingar/Atlas_Abyss",
@@ -1293,7 +1365,8 @@
    "section": "moons",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Magic_Wesley/WesleysInteriors",
@@ -1311,7 +1384,8 @@
    "section": "interiors",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "FlipMods/MoreBlood",
@@ -1328,7 +1402,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "matsuura/HealthMetrics",
@@ -1346,7 +1421,8 @@
    "section": "hud",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Entity378/SellBodiesFixed",
@@ -1365,7 +1441,8 @@
    "section": "scrap",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "xilophor/StaticNetcodeLib",
@@ -1384,7 +1461,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "IntegrityChaos/Diversity",
@@ -1401,10 +1479,11 @@
     "monsters"
    ],
    "rank": 76,
-   "section": "monsters",
-   "why_here": "",
+   "section": "broad",
+   "why_here": "Reworks several monsters plus sounds and other bits.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "qwbarch/MirageCore",
@@ -1421,7 +1500,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "mattymatty/AsyncLoggers",
@@ -1438,7 +1518,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Vulf/GokuBracken",
@@ -1455,10 +1536,11 @@
     "asset-replacements"
    ],
    "rank": 79,
-   "section": "cosmetics-3d",
-   "why_here": "Replaces a monster's model.",
+   "section": "model-replacers",
+   "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Steven/Custom_Boombox_Music",
@@ -1476,7 +1558,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "quackandcheese/MirrorDecor",
@@ -1495,7 +1578,8 @@
    "section": "cosmetics-3d",
    "why_here": "Ship decoration.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "ButteryStancakes/MaskFixes",
@@ -1514,10 +1598,11 @@
     "tweaks-and-quality-of-life"
    ],
    "rank": 82,
-   "section": "monsters",
+   "section": "monster-fixes",
    "why_here": "Bug fixes for masks and Masked.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Alice/DungeonGenerationPlus",
@@ -1536,7 +1621,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Kittenji/Herobrine",
@@ -1550,10 +1636,11 @@
     "monsters"
    ],
    "rank": 84,
-   "section": "monsters",
+   "section": "new-monsters",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "mrov/WeatherRegistry",
@@ -1574,7 +1661,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "Zaggy1024/PathfindingLib",
@@ -1593,7 +1681,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "FutureSavior/Hold_Scan_Button",
@@ -1611,7 +1700,8 @@
    "section": "hud",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "TeamXiaolan/DawnLib",
@@ -1631,7 +1721,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "BatTeam/LethalFashion",
@@ -1650,7 +1741,8 @@
    "section": "cosmetics-suits",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "zealsprince/Locker",
@@ -1666,10 +1758,11 @@
     "monsters"
    ],
    "rank": 90,
-   "section": "monsters",
+   "section": "new-monsters",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Yorimor/CustomStoryLogs",
@@ -1686,7 +1779,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "OrtonLongGaming/FreddyBracken",
@@ -1703,10 +1797,11 @@
     "asset-replacements"
    ],
    "rank": 92,
-   "section": "cosmetics-3d",
-   "why_here": "Replaces a monster's model.",
+   "section": "model-replacers",
+   "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Bobbie/UniTask",
@@ -1723,7 +1818,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "Alice/ScarletDevilMansion",
@@ -1743,7 +1839,8 @@
    "section": "interiors",
    "why_here": "Interior; its page also lists items, monsters and moons tags.",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "HGG/JigglePhysicsPlugin",
@@ -1762,7 +1859,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "mrov/TerminalFormatter",
@@ -1781,7 +1879,8 @@
    "section": "hud",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "EladNLG/EladsHUD",
@@ -1798,7 +1897,8 @@
    "section": "hud",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "DiFFoZ/BepInEx_Faster_Load_AssetBundles_Patcher",
@@ -1818,7 +1918,8 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": false
   },
   {
    "id": "IntegrityChaos/LCCutscene",
@@ -1838,7 +1939,8 @@
    "section": "library",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   },
   {
    "id": "sunnobunno/LandMineFartReverb",
@@ -1856,7 +1958,9 @@
    "section": "other",
    "why_here": "",
    "status": "untested",
-   "notes": ""
+   "notes": "",
+   "pre_v81": true
   }
- ]
+ ],
+ "v81_cutoff": "2026-04-08"
 }
