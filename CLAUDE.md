@@ -13,6 +13,13 @@ A hand-tested honors list of Lethal Company mods for v81, sorted into her sectio
 | `tools/fetch-top.py` | Downloads Thunderstore's most-downloaded listing (cyberstorm API) to a JSON file |
 | `tools/categories-first-pass.py` | The 2026-12-01 first pass: top 100 → `data/mods.json`. **Re-running it wipes statuses and notes** |
 
+## Tools (run in this order after any intake)
+1. Intake: `tools/intake.py <fetched.json> <label> <default section> <count> [overrides]` (from `fetch-category.py`), `tools/intake-pack.py <ns/Name> [version] <label>` (a modpack's required mods, placed by category + franchise rules), `tools/add-our-mods.py`, `tools/add-patcher-mods.py`.
+2. `tools/kinds.py` (CONTENT/TWEAK), `tools/vibes.py` (IMMERSIVE/MEME/POP CULTURE), `tools/moon-themes.py` (moon sub-sections), `tools/moon-names.py <workdir>` for new moons.
+3. `tools/fetch-sizes.py` (sizes, deps, created dates; re-run after 429s), `tools/add-deps.py` (every dependency on the list), then kinds/vibes/fetch-sizes again.
+4. `tools/derive.py` last: tags (popular, new, deprecated, needs-deprecated, needs-patch, broken...), `broken_via`, `needed_by`, `neither_popular_nor_new`.
+Tests: `tools/smoketest/run.sh MB-<profile> [--mb-moon=Scene --mb-find=name]`, `run-solo.sh`, `bisect.sh <list> <log pattern>`, `errors.py <LogOutput.log>`.
+
 ## How the list works
 - Sections, in her order, are in `data/mods.json` → `sections`. She may add more.
 - `status`: `untested`, `testing`, `works` / `broken` (set from our own test runs, 2026-12-01), `in-pack`, `partial` (she likes some of it: candidate for her own stand-alone mod), `rejected`. `in-pack`, `partial` and `rejected` are hers to decide.
