@@ -38,11 +38,71 @@
   "Windfall Island",
   "XEN"
  ],
+ "DemonMae/Abaddon_moon": [
+  "161 Abaddon"
+ ],
+ "DemonMae/Amantia_Moon": [
+  "432 Amantia"
+ ],
+ "DemonMae/Baykal_moon": [
+  "196 Baykal"
+ ],
+ "DemonMae/CTF_Face_Moon": [
+  "Facing Worlds"
+ ],
+ "DemonMae/Cabal_moon": [
+  "198 Cabal"
+ ],
+ "DemonMae/Calypso_moon": [
+  "96 Calypso"
+ ],
+ "DemonMae/Consternation_moon": [
+  "987 Consternation"
+ ],
+ "DemonMae/DM_Morpheus_Moon": [
+  "Morpheus"
+ ],
+ "DemonMae/DOM_Condemned_Moon": [
+  "Condemned"
+ ],
+ "DemonMae/Esoterica_Moon": [
+  "404 Esoterica"
+ ],
  "DemonMae/Espira_moon": [
   "61 Espira"
  ],
+ "DemonMae/Flicker_moon": [
+  "556 Flicker"
+ ],
+ "DemonMae/Frahg_Moon": [
+  "99 Frahg"
+ ],
+ "DemonMae/Goetia_Moon": [
+  "808 Goetia"
+ ],
  "DemonMae/Halation_moon": [
   "64 Halation"
+ ],
+ "DemonMae/Hometown_Moon": [
+  "Hometown"
+ ],
+ "DemonMae/Jotunn_moon": [
+  "814 Jotunn"
+ ],
+ "DemonMae/Kaleidos_moon": [
+  "Kaleidos"
+ ],
+ "DemonMae/Lament_moon": [
+  "551 Lament"
+ ],
+ "DemonMae/Lithium_moon": [
+  "62 Lithium"
+ ],
+ "DemonMae/Makron_moon": [
+  "276 Makron"
+ ],
+ "DemonMae/Mazon_moon": [
+  "6 Mazon"
  ],
  "DemonMae/Nightmare_Moons": [
   "137 Whisper",
@@ -56,11 +116,90 @@
   "611 Occipitas",
   "The Iris"
  ],
+ "DemonMae/Occipitas_moon": [
+  "611 Occipitas"
+ ],
+ "DemonMae/Pandoramus_moon": [
+  "Pandoramus"
+ ],
+ "DemonMae/Pareidolia_moon": [
+  "559 Pareidolia"
+ ],
+ "DemonMae/Praetor_moon": [
+  "186 Praetor"
+ ],
+ "DemonMae/Riptide_Moon": [
+  "808 Riptide"
+ ],
+ "DemonMae/Rockwell_moon": [
+  "161 Rockwell"
+ ],
+ "DemonMae/Scald_moon": [
+  "989 Scald"
+ ],
+ "DemonMae/Shutter_moon": [
+  "556 Shutter"
+ ],
+ "DemonMae/Silence_moon": [
+  "600 Silence"
+ ],
+ "DemonMae/Syndication_moon": [
+  "113 Syndication"
+ ],
+ "DemonMae/The_Iris_moon": [
+  "The Iris"
+ ],
+ "DemonMae/Trepidation_moon": [
+  "922 Trepidation"
+ ],
+ "DemonMae/Ultimatum_moon": [
+  "646 Ultimatum"
+ ],
+ "DemonMae/Vigilance_moon": [
+  "607 Vigilance"
+ ],
+ "DemonMae/Whisper_moon": [
+  "137 Whisper"
+ ],
+ "DemonMae/Zeta_moon": [
+  "739 Zeta"
+ ],
  "DemonMae/oneshotmoons": [
   "Barrens",
   "Glen",
   "Lighthouse",
   "Refuge"
+ ],
+ "Generic_GMD/GC_Cordillera": [
+  "159 Cordillera"
+ ],
+ "Generic_GMD/GM_Burrow": [
+  "177 Burrow",
+  "602 Vertigo"
+ ],
+ "Generic_GMD/GM_Collateral": [
+  "696 Collateral"
+ ],
+ "Generic_GMD/GM_Deluge": [
+  "287 Deluge"
+ ],
+ "Generic_GMD/GM_Devastation": [
+  "49 Devastation"
+ ],
+ "Generic_GMD/GM_Hydro": [
+  "19 Hydro"
+ ],
+ "Generic_GMD/GM_Incineration": [
+  "91 Incineration"
+ ],
+ "Generic_GMD/GM_Landslide": [
+  "82 Landslide"
+ ],
+ "Generic_GMD/GM_Vaporization": [
+  "122 Vaporization"
+ ],
+ "Generic_GMD/Legacy_Collateral": [
+  "72 Legacy"
  ],
  "Guodan/Crest": [
   "38 Crest"
@@ -98,6 +237,12 @@
  "Magic_Wesley/Carnate": [
   "934 Carnate"
  ],
+ "Magic_Wesley/Centrus": [
+  "141-2 Centrus"
+ ],
+ "Magic_Wesley/Chasm": [
+  "397 Chasm"
+ ],
  "Magic_Wesley/Core": [
   "842 Core"
  ],
@@ -119,8 +264,14 @@
  "Magic_Wesley/Descent": [
   "724 Descent"
  ],
+ "Magic_Wesley/Dormant": [
+  "363 Dormant"
+ ],
  "Magic_Wesley/Dreck": [
   "164 Dreck"
+ ],
+ "Magic_Wesley/Dune": [
+  "426 Dune"
  ],
  "Magic_Wesley/Empra": [
   "555 Empra"
@@ -143,8 +294,17 @@
  "Magic_Wesley/Galetry": [
   "98 Galetry"
  ],
+ "Magic_Wesley/Glace": [
+  "94-2 Glace"
+ ],
+ "Magic_Wesley/Glimmer": [
+  "42-2 Glimmer"
+ ],
  "Magic_Wesley/Gratar": [
   "147 Gratar"
+ ],
+ "Magic_Wesley/Heap": [
+  "455 Heap"
  ],
  "Magic_Wesley/Hyx": [
   "-42 Hyx"
@@ -178,6 +338,12 @@
  ],
  "Magic_Wesley/Roart": [
   "84-2 Roart"
+ ],
+ "Magic_Wesley/Selector": [
+  "452 Selector"
+ ],
+ "Magic_Wesley/Spine": [
+  "733 Spine"
  ],
  "Magic_Wesley/Thalasso": [
   "4 Thalasso"
@@ -216,8 +382,29 @@
  "Repyl/PeterGriffinHouse": [
   "Peter"
  ],
+ "RosiePies/127_Eden": [
+  "127 Eden"
+ ],
+ "RosiePies/26_Feign": [
+  "26 Feign"
+ ],
+ "RosiePies/290_Summit": [
+  "290 Summit"
+ ],
+ "RosiePies/576_Soreal": [
+  "576 Soreal"
+ ],
  "RosiePies/607_Tunere": [
   "607 Tunere"
+ ],
+ "RosiePies/707_Idiosyn": [
+  "707 Idiosyn"
+ ],
+ "RosiePies/813_Penumbra": [
+  "813 Penumbra"
+ ],
+ "RosiePies/87_Haul": [
+  "87 Haul"
  ],
  "RosiePies/93_Ichor": [
   "93 Ichor"
@@ -234,11 +421,44 @@
  "SolidStone/LethalMinecraftVillage": [
   "MinecraftVillage"
  ],
+ "TheWildSkelaah/02PhobosDeimos": [
+  "02 Phobos / Deimos"
+ ],
+ "TheWildSkelaah/28Terra": [
+  "28 Terra"
+ ],
+ "TheWildSkelaah/303Acheron": [
+  "303 Acheron"
+ ],
+ "TheWildSkelaah/3Bilge": [
+  "3 Bilge"
+ ],
+ "TheWildSkelaah/412Fracture": [
+  "412 Fracture"
+ ],
+ "TheWildSkelaah/47Chronos": [
+  "47 Chronos"
+ ],
+ "TheWildSkelaah/615Noctis": [
+  "615 Noctis"
+ ],
+ "TheWildSkelaah/69_Kanie": [
+  "69 Kanie"
+ ],
+ "TheWildSkelaah/81Deadlock": [
+  "81 Deadlock"
+ ],
+ "TheWildSkelaah/874Obscura": [
+  "874 Obscura"
+ ],
  "Tolian/Argent": [
   "32 Argent"
  ],
  "Tolian/Azure": [
   "39 Azure"
+ ],
+ "Tolian/Budapest": [
+  "618 Budapest"
  ],
  "Tolian/CaltPrime": [
   "CaltPrime"
@@ -249,8 +469,14 @@
  "Tolian/Maritopia": [
   "153 Maritopia"
  ],
+ "Tolian/Nimbus": [
+  "Nimbus"
+ ],
  "Tolian/Nyx": [
   "34 Nyx"
+ ],
+ "Tolian/Redfen": [
+  "30 Redfen"
  ],
  "Tolian/Sanguine": [
   "Sanguine"
@@ -281,6 +507,51 @@
  ],
  "luakite/Zeranos_Moon": [
   "7510 Zeranos"
+ ],
+ "rectorado/01_Lua": [
+  "01 Lua"
+ ],
+ "rectorado/113_Kiln": [
+  "113 Kiln"
+ ],
+ "rectorado/13_Dejection": [
+  "13 Dejection"
+ ],
+ "rectorado/154_Thrive": [
+  "154 Thrive"
+ ],
+ "rectorado/164_Hollowed": [
+  "164 Hollowed"
+ ],
+ "rectorado/200_Devotion": [
+  "200 Devotion"
+ ],
+ "rectorado/25_Manuland": [
+  "25 Manuland"
+ ],
+ "rectorado/30_Row": [
+  "30 Row"
+ ],
+ "rectorado/37_Alacrity": [
+  "37 Alacrity"
+ ],
+ "rectorado/42_Kiri": [
+  "42 Kiri"
+ ],
+ "rectorado/476_Taldor": [
+  "476 Taldor"
+ ],
+ "rectorado/65_Nostalgia": [
+  "65 Nostalgia"
+ ],
+ "rectorado/74_Allure": [
+  "74 Allure"
+ ],
+ "rectorado/84_Ascension": [
+  "84 Ascension"
+ ],
+ "rectorado/99_Subsidence": [
+  "99 Subsidence"
  ],
  "s1ckboy/Seichi": [
   "692 Seichi"

@@ -937,11 +937,12 @@
     "top100"
    ],
    "tags": [
-    "errors",
+    "broken",
     "ours",
     "pre-v81"
    ],
-   "update_candidate": true
+   "update_candidate": true,
+   "broken_v81": true
   },
   {
    "id": "TwinDimensionalProductions/CoilHeadStare",
@@ -1340,10 +1341,11 @@
     "top100"
    ],
    "tags": [
-    "errors",
+    "broken",
     "pre-v81"
    ],
-   "update_candidate": false
+   "update_candidate": false,
+   "broken_v81": true
   },
   {
    "id": "PopleZoo/BetterItemScan",
@@ -1625,11 +1627,12 @@
     "top100"
    ],
    "tags": [
-    "errors",
+    "broken",
     "ours",
     "pre-v81"
    ],
-   "update_candidate": true
+   "update_candidate": true,
+   "broken_v81": true
   },
   {
    "id": "Zaggy1024/PathfindingLagFix",
@@ -1975,10 +1978,11 @@
     "top100"
    ],
    "tags": [
-    "errors",
+    "broken",
     "pre-v81"
    ],
-   "update_candidate": false
+   "update_candidate": false,
+   "broken_v81": true
   },
   {
    "id": "qwbarch/MirageCore",
@@ -2369,11 +2373,12 @@
     "top100"
    ],
    "tags": [
-    "errors",
+    "broken",
     "pre-v81"
    ],
    "update_candidate": false,
-   "replacement": "Magic_Wesley/CustomStoryLogsFixed"
+   "replacement": "Magic_Wesley/CustomStoryLogsFixed",
+   "broken_v81": true
   },
   {
    "id": "OrtonLongGaming/FreddyBracken",
@@ -3354,8 +3359,12 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "broken",
     "pre-v81",
     "lll"
+   ],
+   "broken_via": [
+    "Yorimor/CustomStoryLogs"
    ]
   },
   {
@@ -3580,8 +3589,12 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "broken",
     "pre-v81",
     "lll"
+   ],
+   "broken_via": [
+    "Yorimor/CustomStoryLogs"
    ]
   },
   {
@@ -5772,6 +5785,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "67-2 Vindict"
    ]
   },
   {
@@ -5796,6 +5812,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "934 Carnate"
    ]
   },
   {
@@ -5820,6 +5839,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "455 Heap"
    ]
   },
   {
@@ -5844,6 +5866,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "141-2 Centrus"
    ]
   },
   {
@@ -5868,6 +5893,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "94-2 Glace"
    ]
   },
   {
@@ -5892,6 +5920,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "733 Spine"
    ]
   },
   {
@@ -5916,6 +5947,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "397 Chasm"
    ]
   },
   {
@@ -5940,6 +5974,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "363 Dormant"
    ]
   },
   {
@@ -5964,6 +6001,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "452 Selector"
    ]
   },
   {
@@ -5988,6 +6028,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "426 Dune"
    ]
   },
   {
@@ -6012,6 +6055,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "42-2 Glimmer"
    ]
   },
   {
@@ -6036,6 +6082,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "618 Budapest"
    ]
   },
   {
@@ -6060,6 +6109,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "30 Redfen"
    ]
   },
   {
@@ -6085,6 +6137,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "Nimbus"
    ]
   },
   {
@@ -6109,6 +6164,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "6 Mazon"
    ]
   },
   {
@@ -6133,6 +6191,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "161 Rockwell"
    ]
   },
   {
@@ -6157,6 +6218,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "62 Lithium"
    ]
   },
   {
@@ -6181,6 +6245,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "186 Praetor"
    ]
   },
   {
@@ -6205,6 +6272,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "556 Flicker"
    ]
   },
   {
@@ -6229,6 +6299,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "276 Makron"
    ]
   },
   {
@@ -6253,6 +6326,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "96 Calypso"
    ]
   },
   {
@@ -6277,6 +6353,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "196 Baykal"
    ]
   },
   {
@@ -6301,6 +6380,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "559 Pareidolia"
    ]
   },
   {
@@ -6325,6 +6407,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "646 Ultimatum"
    ]
   },
   {
@@ -6350,6 +6435,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Hometown"
    ]
   },
   {
@@ -6374,6 +6462,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "551 Lament"
    ]
   },
   {
@@ -6398,6 +6489,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "The Iris"
    ]
   },
   {
@@ -6422,6 +6516,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "404 Esoterica"
    ]
   },
   {
@@ -6446,6 +6543,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "922 Trepidation"
    ]
   },
   {
@@ -6470,6 +6570,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "600 Silence"
    ]
   },
   {
@@ -6494,6 +6597,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "607 Vigilance"
    ]
   },
   {
@@ -6518,6 +6624,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "113 Syndication"
    ]
   },
   {
@@ -6542,6 +6651,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "432 Amantia"
    ]
   },
   {
@@ -6566,6 +6678,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "989 Scald"
    ]
   },
   {
@@ -6590,6 +6705,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "161 Abaddon"
    ]
   },
   {
@@ -6614,6 +6732,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "808 Goetia"
    ]
   },
   {
@@ -6638,6 +6759,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "808 Riptide"
    ]
   },
   {
@@ -6662,6 +6786,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Pandoramus"
    ]
   },
   {
@@ -6686,6 +6813,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "198 Cabal"
    ]
   },
   {
@@ -6710,6 +6840,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "987 Consternation"
    ]
   },
   {
@@ -6734,6 +6867,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Kaleidos"
    ]
   },
   {
@@ -6758,6 +6894,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Condemned"
    ]
   },
   {
@@ -6782,6 +6921,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "556 Shutter"
    ]
   },
   {
@@ -6806,6 +6948,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Facing Worlds"
    ]
   },
   {
@@ -6830,6 +6975,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "739 Zeta"
    ]
   },
   {
@@ -6854,6 +7002,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Morpheus"
    ]
   },
   {
@@ -6878,6 +7029,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "99 Frahg"
    ]
   },
   {
@@ -6902,6 +7056,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "814 Jotunn"
    ]
   },
   {
@@ -6926,6 +7083,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "611 Occipitas"
    ]
   },
   {
@@ -6950,6 +7110,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "137 Whisper"
    ]
   },
   {
@@ -6975,6 +7138,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "290 Summit"
    ]
   },
   {
@@ -7000,6 +7166,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "26 Feign"
    ]
   },
   {
@@ -7025,6 +7194,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "127 Eden"
    ]
   },
   {
@@ -7050,6 +7222,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "813 Penumbra"
    ]
   },
   {
@@ -7075,6 +7250,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "87 Haul"
    ]
   },
   {
@@ -7100,6 +7278,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "576 Soreal"
    ]
   },
   {
@@ -7125,6 +7306,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "707 Idiosyn"
    ]
   },
   {
@@ -7151,6 +7335,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "42 Kiri"
    ]
   },
   {
@@ -7177,6 +7364,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "01 Lua"
    ]
   },
   {
@@ -7203,6 +7393,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "84 Ascension"
    ]
   },
   {
@@ -7229,6 +7422,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "65 Nostalgia"
    ]
   },
   {
@@ -7255,6 +7451,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "74 Allure"
    ]
   },
   {
@@ -7281,6 +7480,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "13 Dejection"
    ]
   },
   {
@@ -7307,6 +7509,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "476 Taldor"
    ]
   },
   {
@@ -7333,6 +7538,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "164 Hollowed"
    ]
   },
   {
@@ -7359,6 +7567,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "30 Row"
    ]
   },
   {
@@ -7385,6 +7596,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "113 Kiln"
    ]
   },
   {
@@ -7411,6 +7625,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "25 Manuland"
    ]
   },
   {
@@ -7437,6 +7654,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "154 Thrive"
    ]
   },
   {
@@ -7463,6 +7683,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "37 Alacrity"
    ]
   },
   {
@@ -7489,6 +7712,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "99 Subsidence"
    ]
   },
   {
@@ -7515,6 +7741,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "200 Devotion"
    ]
   },
   {
@@ -7539,6 +7768,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "159 Cordillera"
    ]
   },
   {
@@ -7588,6 +7820,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "696 Collateral"
    ]
   },
   {
@@ -7613,6 +7848,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "19 Hydro"
    ]
   },
   {
@@ -7638,6 +7876,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "122 Vaporization"
    ]
   },
   {
@@ -7663,6 +7904,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "49 Devastation"
    ]
   },
   {
@@ -7688,6 +7932,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "287 Deluge"
    ]
   },
   {
@@ -7713,6 +7960,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "72 Legacy"
    ]
   },
   {
@@ -7738,6 +7988,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "91 Incineration"
    ]
   },
   {
@@ -7763,6 +8016,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "82 Landslide"
    ]
   },
   {
@@ -7788,6 +8044,10 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "177 Burrow",
+    "602 Vertigo"
    ]
   },
   {
@@ -7812,6 +8072,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "69 Kanie"
    ]
   },
   {

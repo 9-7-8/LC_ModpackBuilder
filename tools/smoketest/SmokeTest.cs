@@ -47,6 +47,8 @@ namespace ModpackBuilderSmokeTest
                 }
             }
 
+            static string Arg(string prefix) => Environment.GetCommandLineArgs().FirstOrDefault(a => a.StartsWith(prefix))?.Substring(prefix.Length);
+
             void Step(bool ok, string what) => steps.AppendLine($"{Time.realtimeSinceStartup,7:0.0} s  {(ok ? "OK  " : "FAIL")} {what}");
 
             void Start() => StartCoroutine(Run());
@@ -97,15 +99,37 @@ namespace ModpackBuilderSmokeTest
                 if (sor == null || sor.localPlayerController == null) { Finish("INCOMPLETE"); yield break; }
                 yield return new WaitForSecondsRealtime(15f);
 
+                string moon = Arg("--mb-moon="), find = Arg("--mb-find=");
+                if (moon != null)
+                {
+                    phase = "routing";
+                    int id = Array.FindIndex(sor.levels, l => l != null && l.sceneName == moon);
+                    Step(id >= 0, $"found moon scene {moon}");
+                    if (id >= 0)
+                    {
+                        var term = FindObjectOfType<Terminal>();
+                        sor.ChangeLevelServerRpc(id, term != null ? term.groupCredits : 0);
+                        yield return new WaitForSecondsRealtime(2f);
+                        for (float t = 0; t < 30 && sor.travellingToNewLevel; t += 0.5f) yield return new WaitForSecondsRealtime(0.5f);
+                        yield return new WaitForSecondsRealtime(3f);
+                    }
+                }
+
                 phase = "landing";
+                bool company = sor.currentLevel != null && sor.currentLevel.sceneName == "CompanyBuilding";
                 sor.StartGameServerRpc();
-                for (float t = 0; t < 240 && !(sor.shipHasLanded && RoundManager.Instance.dungeonCompletedGenerating); t += 1f) yield return new WaitForSecondsRealtime(1f);
-                bool landed = sor.shipHasLanded && RoundManager.Instance.dungeonCompletedGenerating;
+                for (float t = 0; t < 240 && !(sor.shipHasLanded && (company || RoundManager.Instance.dungeonCompletedGenerating)); t += 1f) yield return new WaitForSecondsRealtime(1f);
+                bool landed = sor.shipHasLanded && (company || RoundManager.Instance.dungeonCompletedGenerating);
                 Step(landed, $"landed on {sor.currentLevel?.PlanetName} (interior built: {RoundManager.Instance.dungeonCompletedGenerating})");
                 if (!sor.shipHasLanded) { Finish("INCOMPLETE"); yield break; }
 
                 phase = "on the moon";
                 yield return new WaitForSecondsRealtime(20f);
+                if (find != null)
+                {
+                    var hits = Resources.FindObjectsOfTypeAll<GameObject>().Where(g => g.scene.IsValid() && g.name.IndexOf(find, StringComparison.OrdinalIgnoreCase) >= 0).ToList();
+                    Step(hits.Count > 0, $"objects named *{find}* in the world: {hits.Count} ({string.Join(", ", hits.Select(h => h.name).Distinct().Take(8))})");
+                }
                 phase = "dying";
                 sor.allowLocalPlayerDeath = true;
                 sor.localPlayerController.KillPlayer(Vector3.zero);

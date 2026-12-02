@@ -2,6 +2,7 @@
 Recomputes the fields in data/mods.json that come from other data. Run it after any fetch or test.
 - tags: "pre-v81" (pre_v81), "lll" (LethalLevelLoader anywhere in its dependencies, from data/packages.json),
   "errors" (has test_flags). New tags also need an entry in TAGS in index.html.
+- broken_via: listed mods it depends on (at any depth) that are broken_v81; the page turns those rows red too.
 - game_names: in-game moon names from data/moon-names.json (moons only)."""
 import json, os
 
@@ -17,10 +18,15 @@ def closure(key):
         seen.add(k); stack += pk.get(k, {}).get("deps", [])
     return seen
 
+broken = {m["id"].replace("/", "-", 1): m["id"] for m in d["mods"] if m.get("broken_v81")}
 for m in d["mods"]:
     key = m["id"].replace("/", "-", 1)
+    via = sorted(broken[k] for k in closure(key) - {key} if k in broken)
+    if via: m["broken_via"] = via
+    else: m.pop("broken_via", None)
     tags = []
-    if m.get("test_flags"): tags.append("errors")
+    if m.get("broken_v81") or m.get("broken_via"): tags.append("broken")
+    if m.get("test_flags") and not m.get("broken_v81"): tags.append("errors")
     if m.get("update_candidate"): tags.append("ours")
     if m.get("pre_v81"): tags.append("pre-v81")
     if key != "IAmBatby-LethalLevelLoader" and "IAmBatby-LethalLevelLoader" in closure(key): tags.append("lll")

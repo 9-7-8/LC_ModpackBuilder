@@ -69,6 +69,10 @@ h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02
 .pick{grid-row:span 2;align-self:start;margin-top:14px;width:18px;height:18px;cursor:pointer}
 .mod{grid-template-columns:22px 48px 1fr auto}
 .mod.picked{background:hsl(var(--tint)/.05)}
+.mod.broken{background:rgba(224,108,108,.13);box-shadow:inset 3px 0 0 #e06c6c}
+.mod.broken.picked{background:rgba(224,108,108,.22)}
+.mod .via{font-size:13px;color:#e06c6c;margin-top:4px}
+.mod .auto{font-size:13px;color:var(--text-dim);margin-top:4px}
 .secbtns{float:right;display:flex;gap:6px;text-transform:none}
 .secbtns button{font-size:11px;padding:.15rem .5rem}
 #tray{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0;margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
@@ -128,6 +132,7 @@ const STATUS = {
 };
 // Tags: add new ones here. Each gets its own colour.
 const TAGS = {
+  "broken":  { label: "broken on v81", color: "#e06c6c", title: "Broken on v81 in our tests, or needs a mod that is." },
   "errors":  { label: "errors on v81", color: "#e06c6c", title: "Showed errors in our v81 test. See the note under it." },
   "ours":    { label: "ours to update", color: "#b48ee0", title: "Gameplay tweak that's broken on v81 with no newer mod doing the same: a candidate for us to update." },
   "pre-v81": { label: "pre v81",       color: "#d9a441", title: "Last updated before v81 came out. It may still work." },
@@ -148,7 +153,8 @@ const save = () => localStorage.setItem("mb-picked", JSON.stringify([...picked])
 
 function tray() {
   const t = document.getElementById("tray");
-  const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...picked].map(id => id.replace("/", "-"))];
+  const auto = data.mods.filter(m => picked.has(m.id)).flatMap(m => m.auto_add || []);
+  const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...picked, ...auto].map(id => id.replace("/", "-"))];
   while (stack.length) {
     const k = stack.pop();
     if (need.has(k)) continue;
@@ -158,9 +164,10 @@ function tray() {
   let size = 0, unknown = 0;
   for (const k of need) { const s = pkgs[k]?.size; if (s) size += s; else unknown++; }
   const deps = need.size - picked.size;
+  const bad = data.mods.filter(m => picked.has(m.id) && (m.broken_v81 || m.broken_via)).length;
   t.innerHTML = picked.size
     ? `<span><b>${picked.size}</b> picked + ${deps} they need</span><span>about <b>${bytes(size)}</b></span>
-       <button id="clearall">Uncheck everything</button>
+       <button id="clearall">Uncheck everything</button>${bad ? `<span style="color:#e06c6c">${bad} picked ${bad === 1 ? "is" : "are"} broken on v81</span>` : ""}
        <span class="muted">Added up from each mod's download size, which is close to what it takes in the profile folder.${unknown ? ` ${unknown} have no size yet.` : ""}</span>`
     : `<span class="muted">Tick mods to see how big your modpack folder would be.</span>`;
   const c = document.getElementById("clearall");
@@ -190,7 +197,7 @@ function render() {
       const tags = (m.tags || []).filter(t => TAGS[t]).map(t =>
         `<span class="tag" style="--c:${TAGS[t].color}" title="${esc(TAGS[t].title)}">${esc(TAGS[t].label)}</span>`).join("");
       const sz = pkgs[pkgKey(m)]?.size;
-      html += `<div class="mod ${esc(m.status)}${picked.has(m.id) ? " picked" : ""}">
+      html += `<div class="mod ${esc(m.status)}${picked.has(m.id) ? " picked" : ""}${m.broken_v81 || m.broken_via ? " broken" : ""}">
         <input type="checkbox" class="pick" data-id="${esc(m.id)}" ${picked.has(m.id) ? "checked" : ""} aria-label="Pick ${esc(pretty)}">
         <img src="${esc(m.icon)}" alt="" loading="lazy" width="48" height="48">
         <div>
@@ -198,6 +205,8 @@ function render() {
           <div class="desc">${esc(m.description)}</div>
           ${m.why_here ? `<div class="why">${esc(m.why_here)}</div>` : ""}
           ${(m.test_flags || []).map(t => `<div class="flag">⚠ ${esc(t)}</div>`).join("")}
+          ${m.broken_via ? `<div class="via">Needs ${m.broken_via.map(esc).join(", ")}, which ${m.broken_via.length > 1 ? "are" : "is"} broken on v81.</div>` : ""}
+          ${(m.auto_add || []).length ? `<div class="auto">Picking it also adds ${m.auto_add.map(esc).join(", ")}.</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
         </div>
         <div class="meta"><span class="status ${esc(m.status)}">${esc(STATUS[m.status] || m.status)}</span><br>

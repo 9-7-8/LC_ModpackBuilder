@@ -2,7 +2,7 @@
 # Usage: sh tools/smoketest/run.sh <profile>   (only profiles called MB-something, so it can never touch a real pack)
 # One run: main menu, new save, land, die, ship leaves, quit. Results: <profile>/BepInEx/mb-smoke.txt and LogOutput.log.
 # Never runs while the game is open, or with less than 5.5 GB of memory free.
-PROFILE="$1"
+PROFILE="$1"; shift; EXTRA="$*"   # extra args go to the game, e.g. --mb-moon=CompanyBuilding --mb-find=Casino
 case "$PROFILE" in MB-*) ;; *) echo "Only profiles called MB-something"; exit 2;; esac
 BASE="$APPDATA/Thunderstore Mod Manager/DataFolder/LethalCompany/profiles/$PROFILE"
 OUT="$BASE/BepInEx/mb-smoke.txt"
@@ -20,7 +20,7 @@ cp "$HERE/bin/Release/netstandard2.1/ModpackBuilderSmokeTest.dll" "$BASE/BepInEx
 rm -f "$OUT"
 PRELOADER="$(cygpath -w "$BASE/BepInEx/core/BepInEx.Preloader.dll")"
 echo "Starting Lethal Company ($PROFILE)..."
-"$STEAM" -applaunch 1966720 --doorstop-enabled true --doorstop-target-assembly "$PRELOADER" --mb-smoke >/dev/null 2>&1 </dev/null &
+"$STEAM" -applaunch 1966720 --doorstop-enabled true --doorstop-target-assembly "$PRELOADER" --mb-smoke $EXTRA >/dev/null 2>&1 </dev/null &
 
 for i in $(seq 1 90); do running && break; sleep 2; done
 running || { echo "The game didn't start."; exit 1; }
