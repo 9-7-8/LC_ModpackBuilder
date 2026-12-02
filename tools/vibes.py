@@ -5,7 +5,7 @@ Default for visible mods is immersive; MEME lists the jokes. Claude's first sort
 import json
 
 UNSEEN_SECTIONS = {"library", "performance"}
-UNSEEN = {"Zaggy1024/DunGenReferenceFixer", "9_7_8/ColliderFix", "9_7_8/Firing_And_Team_Wipe_Patcher", "AudioKnight/StarlancerAIFix",
+UNSEEN = {"V0id/CoronerFix", "Zaggy1024/DunGenReferenceFixer", "9_7_8/ColliderFix", "9_7_8/Firing_And_Team_Wipe_Patcher", "AudioKnight/StarlancerAIFix",
           "Hardy/LCMaxSoundsFix", "Fandovec03/SpiderPositionFix", "Crafty/LunarConfig", "Hexnet111/SuitSaver"}
 MEME = {
     # monsters and models

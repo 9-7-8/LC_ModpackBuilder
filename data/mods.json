@@ -17,6 +17,7 @@
   "cosmetics-suits",
   "fired-team-wipe",
   "after-death",
+  "coroner",
   "quota",
   "scrap",
   "gear",
@@ -761,7 +762,7 @@
     "tweaks-and-quality-of-life"
    ],
    "rank": 24,
-   "section": "after-death",
+   "section": "coroner",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -17742,6 +17743,390 @@
     "content",
     "immersive",
     "lll"
+   ]
+  },
+  {
+   "id": "EliteMasterEric/CoronerMimics",
+   "namespace": "EliteMasterEric",
+   "name": "CoronerMimics",
+   "description": "Provides integration between Coroner and Mimics.",
+   "downloads": 225070,
+   "last_updated": "2026-04-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/EliteMasterEric-CoronerMimics-1.0.2.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "Coroner + Mimics.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Turkeysteaks/CoronerIntegrations",
+   "namespace": "Turkeysteaks",
+   "name": "CoronerIntegrations",
+   "description": "Provides integration between Coroner and many mods. See the README for the full list!",
+   "downloads": 199036,
+   "last_updated": "2026-08-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Turkeysteaks-CoronerIntegrations-0.7.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "Coroner + many monster mods (list in its README).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Turkeysteaks/CoronerScopophobia",
+   "namespace": "Turkeysteaks",
+   "name": "CoronerScopophobia",
+   "description": "Provides integration between Coroner and Scopophobia (Shy Guy). Currently only in English, but I welcome translations.",
+   "downloads": 33516,
+   "last_updated": "2026-08-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Turkeysteaks-CoronerScopophobia-1.0.3.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "Coroner + Scopophobia (Shy Guy).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Turkeysteaks/CoronerTheCabinet",
+   "namespace": "Turkeysteaks",
+   "name": "CoronerTheCabinet",
+   "description": "Provides integration between Coroner and The Cabinet. Currently only in English, but I welcome translations.",
+   "downloads": 16558,
+   "last_updated": "2025-09-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Turkeysteaks-CoronerTheCabinet-1.0.0.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "Coroner + The Cabinet.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Turkeysteaks/CoronerSirenHead",
+   "namespace": "Turkeysteaks",
+   "name": "CoronerSirenHead",
+   "description": "Provides integration between Coroner and Siren Head.",
+   "downloads": 10903,
+   "last_updated": "2025-09-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Turkeysteaks-CoronerSirenHead-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "monsters",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "Coroner + Siren Head.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Turkeysteaks/CoronerBiodiversity",
+   "namespace": "Turkeysteaks",
+   "name": "CoronerBiodiversity",
+   "description": "Provides integration between Coroner and Biodiversity.",
+   "downloads": 5678,
+   "last_updated": "2025-09-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Turkeysteaks-CoronerBiodiversity-0.0.0.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "Coroner + Biodiversity.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ZTM/KilledByAFake",
+   "namespace": "ZTM",
+   "name": "KilledByAFake",
+   "description": "The performance report reveals who the Masked was imitating: 'Was killed by a fake Bob.' Coroner + Mirage integration.",
+   "downloads": 7964,
+   "last_updated": "2026-07-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ZTM-KilledByAFake-1.0.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "The report names who the Masked was copying.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "V0id/CoronerFix",
+   "namespace": "V0id",
+   "name": "CoronerFix",
+   "description": "Preloader patch for Coroner fixing massive console log spam (Could not access dying player: Collider was not a player / Index not assigned).",
+   "downloads": 2149,
+   "last_updated": "2026-09-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/V0id-CoronerFix-1.0.1.png",
+   "thunderstore_tags": [
+    "bug-fixes",
+    "ai-generated"
+   ],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "Stops Coroner's log spam.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak"
+   ]
+  },
+  {
+   "id": "Absolute_Lambda/Lambda_ExtraCoronerMessages",
+   "namespace": "Absolute_Lambda",
+   "name": "Lambda_ExtraCoronerMessages",
+   "description": "Adds More Messages to the original Coroner mod! By Absolute Lambda",
+   "downloads": 3191,
+   "last_updated": "2026-09-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Absolute_Lambda-Lambda_ExtraCoronerMessages-0.0.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "translations",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "More death messages.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "WompProductions/CoronerCustomMessages",
+   "namespace": "WompProductions",
+   "name": "CoronerCustomMessages",
+   "description": "Coroner custom death messages with editable BepInEx config entries for Thunderstore/r2modman.",
+   "downloads": 1821,
+   "last_updated": "2026-04-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WompProductions-CoronerCustomMessages-1.2.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "Edit the death messages in the config.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "HT/honeysedit",
+   "namespace": "HT",
+   "name": "honeysedit",
+   "description": "edit of the coroner mod; Add Cause of Death to the performance report, rebuilt and better than ever.",
+   "downloads": 11791,
+   "last_updated": "2024-08-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/HT-honeysedit-2.0.1.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "An edited, rebuilt Coroner (an alternative to the original).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "iyeq/IyeQs_Coroner_Edit",
+   "namespace": "iyeq",
+   "name": "IyeQs_Coroner_Edit",
+   "description": "Edit of the Coroner mod, to feature more text and death messages for custom monsters.",
+   "downloads": 4683,
+   "last_updated": "2024-12-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/iyeq-IyeQs_Coroner_Edit-1.0.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "coroner-search"
+   ],
+   "section": "coroner",
+   "why_here": "An edited Coroner with messages for modded monsters (an alternative to the original).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
    ]
   }
  ],

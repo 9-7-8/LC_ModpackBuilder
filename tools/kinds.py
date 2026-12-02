@@ -9,7 +9,7 @@ DEFAULT = {
     "model-replacers": ["content"], "enemy-reskins": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "scrap": ["content"],
     "gear": ["content"], "sounds": ["content"], "emotes": ["content"],
     "moon-fixes": ["tweak"], "interior-fixes": ["tweak"], "monster-fixes": ["tweak"], "masked": ["tweak"],
-    "kill-monsters": ["tweak"], "fired-team-wipe": ["tweak"], "after-death": ["tweak"], "quota": ["tweak"],
+    "kill-monsters": ["tweak"], "fired-team-wipe": ["tweak"], "after-death": ["tweak"], "coroner": ["tweak"], "quota": ["tweak"],
     "hud": ["tweak"], "performance": ["tweak"], "library": ["tweak"], "other": ["tweak"],
     "late-game": ["content", "tweak"], "broad": ["content", "tweak"],
 }
@@ -28,7 +28,7 @@ EXCEPT = {
     "Crafty/LunarConfig": TWEAK, "ShaosilGaming/GeneralImprovements": TWEAK,
     # content in tweak sections
     "FlipMods/MoreBlood": CONTENT, "Zaggy1024/OpenBodyCams": BOTH, "quackandcheese/MirrorDecor": CONTENT,
-    "ButteryStancakes/ArtificeBlizzard": TWEAK, "Generic_GMD/Generic_Gordion_Overhaul": BOTH,
+    "ButteryStancakes/ArtificeBlizzard": TWEAK, "Absolute_Lambda/Lambda_ExtraCoronerMessages": CONTENT, "Generic_GMD/Generic_Gordion_Overhaul": BOTH,
 }
 d = json.load(open("data/mods.json", encoding="utf-8"))
 missing = []
