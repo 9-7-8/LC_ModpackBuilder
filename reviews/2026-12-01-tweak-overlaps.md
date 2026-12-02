@@ -20,3 +20,5 @@ by: claude, reviewed: no. Claude's reading from the mods' descriptions and READM
 | Keybind helpers | FlashlightToggle (2023-12), WalkieUse (2024-01) | Old; check against v80's tool slot and GeneralImprovements. |
 
 Not overlaps, but very old tweaks worth a test before keeping: HoarderBugUseItems (2023-12), MolesterLootBug (2023-12), CreepyGirl (2024-01), HungryCompany (2024-01), IsThisTheWayICame (2024-01), Kill_It_With_Shovel (2024-01), StopBeesOpeningDoors (2024-04).
+
+**Removed 2026-12-01 (her call):** NoMineshaft, MoreMonsters, MobDrops, Custom_Boombox_Music.
