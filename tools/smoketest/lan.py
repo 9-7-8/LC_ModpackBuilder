@@ -98,7 +98,7 @@ def compare(out):
     h, c = facts(os.path.join(out, "host-mb-smoke.txt")), facts(os.path.join(out, "client-mb-smoke.txt"))
     lines = []
     # what both sides must agree on; enemies and credits can legitimately lag on a client, so they're listed, not judged
-    must = [k for k in h if k in c and re.search(r"\.(moon|seed|players|scrap_on_moon|scrap_on_moon_value|scrap_in_ship|items_total)$|\.objects\[", k)]
+    must = [k for k in h if k in c and re.search(r"\.(moon|seed|players|scrap_on_moon|scrap_on_moon_value|scrap_in_ship|items_total|item_names)$|\.objects\[", k)]
     for k in sorted(h.keys() | c.keys()):
         hv, cv = h.get(k, "-"), c.get(k, "-")
         verdict = ("SAME" if hv == cv else "DIFFERENT") if k in must else "info"
@@ -163,4 +163,13 @@ if __name__ == "__main__":
     if cmd == "build": build(sys.argv[2], sys.argv[3:])
     elif cmd == "run": run(sys.argv[2], sys.argv[3], sys.argv[4:])
     elif cmd == "compare": compare(sys.argv[2])
+    elif cmd == "add":   # lan.py add MP-<Mod> <zip or Ns-Name> ...: one more local zip, or a Thunderstore mod (latest; its dependencies must be there)
+        check_name(sys.argv[2])
+        for a in sys.argv[3:]:
+            if a.lower().endswith(".zip"): install_zip(os.path.join(ROOT, sys.argv[2]), a)
+            else:
+                ns, nm = a.split("-", 1)
+                r = subprocess.run([sys.executable, "-I", os.path.join(REPO, "..", "lethal-company", "tools", "add_mod.py"), ns, nm,
+                                    os.path.join(os.environ.get("TEMP", "."), "mb-dl")], env=dict(os.environ, RND_PROFILE=sys.argv[2]), capture_output=True, text=True)
+                print(r.stdout.strip() or r.stderr.strip()[-300:])
     else: sys.exit(__doc__)

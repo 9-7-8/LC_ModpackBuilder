@@ -47,6 +47,7 @@ namespace ModpackBuilderSmokeTest
                 }
                 Step(menu != null, "reached the main menu (LAN mode)");
                 Step(GameNetworkManager.Instance != null && GameNetworkManager.Instance.disableSteam, "Steam is off (LAN mode)");
+                if (GameNetworkManager.Instance != null) Fact("game_version", GameNetworkManager.Instance.gameVersionNum);
             }
 
             /// <summary>What both sides record at the same moments.</summary>
@@ -62,6 +63,7 @@ namespace ModpackBuilderSmokeTest
                 Fact($"{when}.scrap_on_moon_value", outside.Sum(g => g.scrapValue));
                 Fact($"{when}.scrap_in_ship", scrap.Count(g => g.isInShipRoom));
                 Fact($"{when}.items_total", items.Count);
+                Fact($"{when}.item_names", string.Join(", ", items.GroupBy(g => g.itemProperties.itemName).OrderBy(x => x.Key).Select(x => $"{x.Key} x{x.Count()}")));
                 Fact($"{when}.enemies", FindObjectsOfType<EnemyAI>().Count(e => !e.isEnemyDead));
                 Fact($"{when}.credits", FindObjectOfType<Terminal>()?.groupCredits);
                 string find = Arg("--mb-find=");
@@ -265,7 +267,6 @@ namespace ModpackBuilderSmokeTest
                 yield return new WaitForSecondsRealtime(20f);
                 RecordWorld("landed", sor);
                 yield return new WaitForSecondsRealtime(35f);
-                var host = sor.allPlayerScripts.FirstOrDefault(p => p.playerClientId == 0);
                 // by now the host has carried an item back to the ship (or failed to)
                 RecordHostItem(sor);
 
