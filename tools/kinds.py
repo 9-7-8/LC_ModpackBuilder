@@ -1,0 +1,42 @@
+"""python -I tools/kinds.py
+Sets `kind` on every mod: ["content"], ["tweak"] or both (her rule, 2026-12-01). Content = adds things (moons,
+monsters, items, suits, sounds); tweak = changes how the game works. Section defaults, then per-mod exceptions.
+derive.py turns `kind` into the first tags. Libraries count as tweaks: they add nothing you see, and every mod needs a tag."""
+import json
+
+DEFAULT = {
+    "moons": ["content"], "interiors": ["content"], "new-monsters": ["content"], "scp-monsters": ["content"],
+    "model-replacers": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "scrap": ["content"],
+    "gear": ["content"], "sounds": ["content"], "emotes": ["content"],
+    "moon-fixes": ["tweak"], "interior-fixes": ["tweak"], "monster-fixes": ["tweak"], "masked": ["tweak"],
+    "kill-monsters": ["tweak"], "fired-team-wipe": ["tweak"], "after-death": ["tweak"], "quota": ["tweak"],
+    "hud": ["tweak"], "performance": ["tweak"], "library": ["tweak"], "other": ["tweak"],
+    "late-game": ["content", "tweak"], "broad": ["content", "tweak"],
+}
+BOTH, TWEAK, CONTENT = ["content", "tweak"], ["tweak"], ["content"]
+EXCEPT = {
+    # both: they add things and change how the game plays
+    "malco/Lategame_Upgrades": BOTH, "mrgrm7/LethalCasino": BOTH, "loaforc/FacilityMeltdown": BOTH,
+    "doggosuki/Huntdown": BOTH, "Zehs/ToilHead": BOTH, "IntegrityChaos/Diversity": BOTH,
+    "notnotnotswipez/MoreCompany": BOTH, "slayer6409/Emergency_Dice_Updated": BOTH, "DrinkableWater/Brutal_Company_Minus": BOTH,
+    "Skeleton_Studios/Welcome_To_Ooblterra": CONTENT, "NiceHairs/Symbiosis": TWEAK, "slayer6409/NightOfTheLivingMimic": BOTH,
+    # tweak-only in content sections
+    "MegaPiggy/BuyableShotgun": TWEAK, "MegaPiggy/BuyableShotgunShells": TWEAK, "Renegades/FlashlightToggle": TWEAK,
+    "Renegades/WalkieUse": TWEAK, "Hardy/LCMaxSoundsFix": TWEAK, "Steven/Custom_Boombox_Music": TWEAK,
+    "KoderTeh/Boombox_Controller": TWEAK, "KlutzyBubbles/BetterEmotes": TWEAK, "Hexnet111/SuitSaver": TWEAK,
+    "BatTeam/LethalFashion": TWEAK, "x753/More_Suits": BOTH, "Verity/TooManySuits": TWEAK,
+    "Crafty/LunarConfig": TWEAK, "ShaosilGaming/GeneralImprovements": TWEAK,
+    # content in tweak sections
+    "FlipMods/MoreBlood": CONTENT, "Zaggy1024/OpenBodyCams": BOTH, "quackandcheese/MirrorDecor": CONTENT,
+    "ButteryStancakes/ArtificeBlizzard": TWEAK, "Generic_GMD/Generic_Gordion_Overhaul": BOTH,
+}
+d = json.load(open("data/mods.json", encoding="utf-8"))
+missing = []
+for m in d["mods"]:
+    k = EXCEPT.get(m["id"]) or DEFAULT.get(m["section"])
+    if not k: missing.append(m["id"]); continue
+    m["kind"] = k
+assert not missing, missing
+json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
+import collections
+print(collections.Counter("+".join(m["kind"]) for m in d["mods"]))

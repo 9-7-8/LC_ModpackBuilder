@@ -52,31 +52,12 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
-  },
-  {
-   "id": "ebkr/r2modman",
-   "namespace": "ebkr",
-   "name": "r2modman",
-   "description": "A simple and easy to use mod manager for many games using Thunderstore",
-   "downloads": 10919616,
-   "last_updated": "2026-10-29",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png",
-   "thunderstore_tags": [
-    "tools"
-   ],
-   "rank": 2,
-   "section": "other",
-   "why_here": "The mod manager app itself, not something that goes in the pack.",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": false,
-   "test_flags": [],
-   "sources": [
-    "top100"
-   ],
-   "tags": []
   },
   {
    "id": "notnotnotswipez/MoreCompany",
@@ -99,7 +80,14 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "content",
+    "tweak"
+   ],
+   "kind": [
+    "content",
+    "tweak"
+   ]
   },
   {
    "id": "Evaisa/LethalLib",
@@ -124,7 +112,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -150,7 +142,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Rune580/LethalCompany_InputUtils",
@@ -173,7 +170,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "FlipMods/TooManyEmotes",
@@ -197,7 +199,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "x753/More_Suits",
@@ -221,7 +228,14 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "content",
+    "tweak"
+   ],
+   "kind": [
+    "content",
+    "tweak"
+   ]
   },
   {
    "id": "FlipMods/ReservedFlashlightSlot",
@@ -246,7 +260,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -272,7 +290,11 @@
     "monsters-top100"
    ],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -307,7 +329,12 @@
     "moons-top100",
     "monsters-top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "FlipMods/ReservedWalkieSlot",
@@ -332,7 +359,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -357,7 +388,14 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "content",
+    "tweak"
+   ],
+   "kind": [
+    "content",
+    "tweak"
+   ]
   },
   {
    "id": "Evaisa/HookGenPatcher",
@@ -383,7 +421,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -410,7 +452,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "loaforc/loaforcsSoundAPI",
@@ -439,6 +486,7 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "errors"
    ],
    "update_candidate": false,
@@ -447,7 +495,13 @@
     "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork/",
     "note": "For its Lethal Company add-on: rebuilt for v81, so the landing-time TypeLoadException and the no-LethalLevelLoader warning are gone. Tested 2026-12-01 alone and with LETHALRESONANCE.",
     "github": "https://github.com/9-7-8/LC_ModForks/tree/main/loaforcsSoundAPI_LethalCompany"
-   }
+   },
+   "auto_add": [
+    "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "sunnobunno/YippeeMod",
@@ -472,7 +526,11 @@
     "top100"
    ],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -499,7 +557,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -521,7 +583,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Hamunii/AutoHookGenPatcher",
@@ -544,7 +611,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Verity/TooManySuits",
@@ -568,7 +640,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Gemumoddo/LethalEmotesAPI",
@@ -593,7 +670,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -620,7 +701,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -645,7 +730,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "MonoDetour/MonoDetour",
@@ -668,7 +758,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "MonoDetour/MonoDetour_BepInEx_5",
@@ -691,7 +786,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "xilophor/LethalNetworkAPI",
@@ -716,7 +816,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "FlipMods/BetterStamina",
@@ -741,7 +846,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -767,7 +876,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -789,7 +902,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "qwbarch/Mirage",
@@ -816,7 +934,12 @@
     "top100",
     "monsters-top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "fumiko/CullFactory",
@@ -840,7 +963,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Jordo/NeedyCats",
@@ -866,7 +994,11 @@
     "top100"
    ],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -892,7 +1024,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Lordfirespeed/OdinSerializer",
@@ -918,7 +1055,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -949,12 +1090,16 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "broken",
     "ours",
     "pre-v81"
    ],
    "update_candidate": true,
-   "broken_v81": true
+   "broken_v81": true,
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "TwinDimensionalProductions/CoilHeadStare",
@@ -980,7 +1125,11 @@
     "monsters-top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1006,13 +1155,17 @@
     "moons-top100"
    ],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "43 Orion"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Hardy/LCMaxSoundsFix",
@@ -1038,7 +1191,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1064,7 +1221,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1089,7 +1250,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1114,7 +1279,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1142,7 +1311,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1166,7 +1339,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "loaforc/FacilityMeltdown",
@@ -1192,7 +1370,14 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "content",
+    "tweak"
+   ],
+   "kind": [
+    "content",
+    "tweak"
+   ]
   },
   {
    "id": "MegaPiggy/BuyableShotgun",
@@ -1217,7 +1402,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1242,7 +1431,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1271,7 +1464,12 @@
     "top100",
     "monsters-top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "sfDesat/Aquatis",
@@ -1296,13 +1494,17 @@
     "moons-top100"
    ],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "112 Aquatis"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "FlipMods/FasterItemDropship",
@@ -1326,7 +1528,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1357,12 +1563,18 @@
     "top100"
    ],
    "tags": [
+    "content",
+    "tweak",
     "errors",
     "pre-v81"
    ],
    "update_candidate": false,
    "auto_add": [
     "lethal_coder/Casino_v81_Patch"
+   ],
+   "kind": [
+    "content",
+    "tweak"
    ]
   },
   {
@@ -1387,7 +1599,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1413,7 +1629,11 @@
     "top100"
    ],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -1440,7 +1660,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1465,7 +1689,11 @@
     "top100"
    ],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -1489,7 +1717,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "mrov/MrovLib",
@@ -1513,7 +1746,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Hexnet111/SuitSaver",
@@ -1537,7 +1775,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1562,7 +1804,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1587,7 +1833,14 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "content",
+    "tweak"
+   ],
+   "kind": [
+    "content",
+    "tweak"
+   ]
   },
   {
    "id": "KayNetsua/E_Gypt_Moon",
@@ -1615,12 +1868,16 @@
     "moons-top100"
    ],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "10 EGypt"
    ],
-   "subsection": "desert"
+   "subsection": "desert",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Pooble/LCBetterSaves",
@@ -1646,12 +1903,16 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "broken",
     "ours",
     "pre-v81"
    ],
    "update_candidate": true,
-   "broken_v81": true
+   "broken_v81": true,
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Zaggy1024/PathfindingLagFix",
@@ -1674,7 +1935,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "willis81808/LethalSettings",
@@ -1700,7 +1966,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1726,13 +1996,17 @@
     "moons-top100"
    ],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "Secret Labs"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheFluff/FairAI",
@@ -1760,7 +2034,12 @@
     "top100",
     "monsters-top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "ShaosilGaming/GeneralImprovements",
@@ -1785,7 +2064,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Bobbie/NAudio",
@@ -1810,7 +2094,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1836,13 +2124,17 @@
     "moons-top100"
    ],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "Atlas Abyss"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/WesleysInteriors",
@@ -1867,7 +2159,11 @@
     "top100"
    ],
    "tags": [
+    "content",
     "lll"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -1892,7 +2188,11 @@
     "top100"
    ],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -1918,7 +2218,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1945,7 +2249,12 @@
     "top100",
     "monsters-top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "xilophor/StaticNetcodeLib",
@@ -1971,7 +2280,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -1991,28 +2304,34 @@
    "rank": 76,
    "section": "broad",
    "why_here": "Reworks several monsters plus sounds and other bits.",
-   "status": "broken",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Solo test 2026-12-01: errors on its own: DiversityDungeonGen.dll never loads (the mod looks for it in the wrong folder, a packaging bug rather than v81). The rest loaded."
+    "The original 3.1.0 is broken on v81 (it never sets up). Picking it here installs only our fork, Diversity v81 Fork, which works on v81 (tested 2026-12-01, one player)."
    ],
    "sources": [
     "top100",
     "monsters-top100"
    ],
    "tags": [
-    "broken",
+    "content",
+    "tweak",
+    "errors",
     "pre-v81"
    ],
    "update_candidate": false,
-   "broken_v81": true,
    "fork": {
     "label": "Diversity v81 Fork (ours)",
     "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/Diversity_v81_Fork/",
     "note": "On v81 the original does nothing at all: a misplaced file stops its setup, and with that fixed, v81's changed game code stops the ship landing. Our fork fixes both (5 kinds of v81 change, 16 places) and keeps all 37 config options. Tested 2026-12-01 alone and in the full pre-v81 pack: Diversity sets up, ship lands, no errors from it.",
     "github": "https://github.com/9-7-8/LC_ModForks/tree/main/Diversity"
-   }
+   },
+   "install_instead": "9_7_8/Diversity_v81_Fork",
+   "kind": [
+    "content",
+    "tweak"
+   ]
   },
   {
    "id": "qwbarch/MirageCore",
@@ -2036,7 +2355,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -2060,7 +2383,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Vulf/GokuBracken",
@@ -2088,7 +2416,11 @@
     "monsters-top100"
    ],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -2114,7 +2446,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -2141,7 +2477,11 @@
     "top100"
    ],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -2171,7 +2511,12 @@
     "top100",
     "monsters-top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Alice/DungeonGenerationPlus",
@@ -2197,7 +2542,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "lll"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -2222,7 +2571,12 @@
     "top100",
     "monsters-top100"
    ],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "mrov/WeatherRegistry",
@@ -2249,7 +2603,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Zaggy1024/PathfindingLib",
@@ -2274,7 +2633,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "FutureSavior/Hold_Scan_Button",
@@ -2299,7 +2663,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -2326,7 +2694,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "BatTeam/LethalFashion",
@@ -2352,7 +2725,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -2380,7 +2757,11 @@
     "monsters-top100"
    ],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -2407,12 +2788,16 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "broken",
     "pre-v81"
    ],
    "update_candidate": false,
    "replacement": "Magic_Wesley/CustomStoryLogsFixed",
-   "broken_v81": true
+   "broken_v81": true,
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "OrtonLongGaming/FreddyBracken",
@@ -2440,7 +2825,11 @@
     "monsters-top100"
    ],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -2465,7 +2854,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -2495,7 +2888,11 @@
     "monsters-top100"
    ],
    "tags": [
+    "content",
     "lll"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -2522,7 +2919,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -2548,7 +2949,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "EladNLG/EladsHUD",
@@ -2572,7 +2978,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -2599,7 +3009,12 @@
    "sources": [
     "top100"
    ],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "IntegrityChaos/LCCutscene",
@@ -2626,7 +3041,11 @@
     "top100"
    ],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -2652,7 +3071,11 @@
     "top100"
    ],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -2676,13 +3099,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "28 Celest"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "IAmBatby/LethalToolbox",
@@ -2710,8 +3137,12 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81",
     "lll"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -2736,12 +3167,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "46 Infernis"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "LethalMatt/Bozoros",
@@ -2767,12 +3202,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "823 Bozoros"
    ],
-   "subsection": "clown"
+   "subsection": "clown",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Tomb",
@@ -2796,7 +3235,11 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -2820,12 +3263,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "153 Maritopia"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Repyl/PeterGriffinHouse",
@@ -2849,13 +3296,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "Peter"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Zenit",
@@ -2878,12 +3329,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "37 Zenit"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Celestria",
@@ -2906,12 +3361,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "9 Celestria"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "ButteryStancakes/Chameleon",
@@ -2937,7 +3396,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "SlushyRH/FreeeeeeMoooooons",
@@ -2961,7 +3425,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -2986,12 +3454,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "154 Etern"
    ],
-   "subsection": "desert"
+   "subsection": "desert",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "sfDesat/Celestial_Tint",
@@ -3014,7 +3486,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Magic_Wesley/Acidir",
@@ -3038,12 +3515,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "76 Acidir"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Boniato/Ganimedes",
@@ -3067,13 +3548,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "2 Ganimedes"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Plastered_Crab/Black_Mesa_Half_Life_Moon_Interior",
@@ -3098,12 +3583,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Black Mesa"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/13Kast",
@@ -3126,12 +3615,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "13 Kast"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "ScienceBird/Universal_Radar",
@@ -3154,7 +3647,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "quackandcheese/MinecraftTaigaMoon",
@@ -3178,13 +3676,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "160 Taiga"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Harloth",
@@ -3207,12 +3709,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "93 Harloth"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Gratar",
@@ -3236,12 +3742,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "147 Gratar"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "luakite/Synthesis_Moon",
@@ -3268,13 +3778,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "86 Synthesis"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DarthLilo/LevelMusicLib",
@@ -3298,7 +3812,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -3330,12 +3848,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Ooblterra"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Asteroid13",
@@ -3359,12 +3881,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "57 Asteroid-13"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RealeStudios/CastleGrounds",
@@ -3389,12 +3915,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "64 Castle Grounds"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Atlantica",
@@ -3418,12 +3948,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "44 Atlantica"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RosiePies/59_Affliction",
@@ -3446,6 +3980,7 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "broken",
     "pre-v81",
     "lll"
@@ -3456,7 +3991,10 @@
    "game_names": [
     "59 Affliction"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/PsychSanctum",
@@ -3479,12 +4017,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "111 PsychSanctum"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Polarus",
@@ -3508,12 +4050,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "94 Polarus"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "MrUnrealTeam/SchoolMoon",
@@ -3537,13 +4083,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "15-MAOY School"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RosiePies/Gordion_Sect0",
@@ -3566,13 +4116,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "71 Sector-0"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Oldred",
@@ -3596,12 +4150,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "134 Oldred"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Guodan/Crest",
@@ -3624,13 +4182,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "38 Crest"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "s1ckboy/Seichi",
@@ -3662,13 +4224,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "692 Seichi"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RosiePies/127_Eve",
@@ -3691,6 +4257,7 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "broken",
     "pre-v81",
     "lll"
@@ -3701,7 +4268,10 @@
    "game_names": [
     "127 Eve-M"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Hadal_Laboratories",
@@ -3725,7 +4295,11 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -3749,12 +4323,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "33 EchoReach"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "explodingMods/LethalMoonUnlocks",
@@ -3778,7 +4356,11 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "tweak",
     "lll"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -3803,12 +4385,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "48 Desolation"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Dafini/Dafis_Mega_Moon_Pack_Emporium",
@@ -3831,6 +4417,7 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
@@ -3873,7 +4460,10 @@
     "Windfall Island",
     "XEN"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Gloom",
@@ -3897,12 +4487,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "36 Gloom"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "LethalMatt/Outpost_31",
@@ -3926,13 +4520,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "Outpost 31"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Junic",
@@ -3956,12 +4554,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "84 Junic"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "luakite/Vacuity_Moon",
@@ -3989,13 +4591,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "35 Vacuity"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Nightmare_Moons",
@@ -4018,6 +4624,7 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
@@ -4032,7 +4639,10 @@
     "611 Occipitas",
     "The Iris"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "ScienceBird/Wither",
@@ -4055,12 +4665,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "115 Wither"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Cosmocos",
@@ -4084,12 +4698,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "42 Cosmocos"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Nyx",
@@ -4112,12 +4730,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "34 Nyx"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/oneshotmoons",
@@ -4142,6 +4764,7 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
@@ -4150,7 +4773,10 @@
     "Lighthouse",
     "Refuge"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "darmuh/LethalConstellations",
@@ -4174,8 +4800,12 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81",
     "lll"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -4201,13 +4831,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "1983 Pizzeria"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Spectralis",
@@ -4230,12 +4864,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Spectralis"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "cl1ck/Xen_Moon",
@@ -4258,13 +4896,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "Xen"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Sanguine",
@@ -4287,12 +4929,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Sanguine"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "dopadream/RebalancedMoonsBeta",
@@ -4318,8 +4964,12 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81",
     "lll"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -4345,12 +4995,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "5 Big Boos Haunt"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/HyperionStation",
@@ -4374,7 +5028,11 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -4398,13 +5056,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "571 Conviction"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "NeatWolf/Tranquillity",
@@ -4430,13 +5092,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "42 Tranquillity"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Fission",
@@ -4460,12 +5126,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "25 Fission-C"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/CaltPrime",
@@ -4488,12 +5158,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "CaltPrime"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "ButteryStancakes/ArtificeBlizzard",
@@ -4517,7 +5191,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Tolian/Argent",
@@ -4540,13 +5219,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "32 Argent"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Crystallum",
@@ -4569,12 +5252,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Crystallum"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Crafty/LunarConfig",
@@ -4608,7 +5295,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "SolidStone/LethalMinecraftVillage",
@@ -4631,13 +5323,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "MinecraftVillage"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Azure",
@@ -4660,13 +5356,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "39 Azure"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RosiePies/607_Tunere",
@@ -4689,13 +5389,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "607 Tunere"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "fiufki/Siabudabu",
@@ -4719,13 +5423,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "597 Siabudabu"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Halation_moon",
@@ -4748,12 +5456,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "64 Halation"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "WaterGun/57_Harbringer",
@@ -4776,12 +5488,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "57 Harbringer"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "luakite/Zeranos_Moon",
@@ -4811,13 +5527,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "7510 Zeranos"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "windblownleaves/ProblematicPilotry",
@@ -4845,7 +5565,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -4871,12 +5595,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "281 Tauralis"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TimeMonkey/Cheaper_Fuel_Company",
@@ -4899,7 +5627,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -4925,12 +5657,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "130 Gorgonzola"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "SillySquad/Selenes_Choice",
@@ -4956,8 +5692,12 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81",
     "lll"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -4981,13 +5721,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "93 Ichor"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Espira_moon",
@@ -5010,12 +5754,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "61 Espira"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "MoonriseProject/Springfield",
@@ -5038,9 +5786,13 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "ironthumb/BetterFog",
@@ -5068,7 +5820,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -5094,6 +5850,7 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
@@ -5105,7 +5862,10 @@
     "32 Rampart",
     "51 Verdance"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Calist",
@@ -5129,12 +5889,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "235 Calist"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Asteroid14",
@@ -5158,12 +5922,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "58 Hyve"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Alcatras",
@@ -5188,12 +5956,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "240 Alcatras"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Hyx",
@@ -5218,12 +5990,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "-42 Hyx"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Utril",
@@ -5248,12 +6024,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "67 Utril"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Motra",
@@ -5278,12 +6058,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "234 Motra"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Trite",
@@ -5308,12 +6092,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "132 Trite"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Faith",
@@ -5337,12 +6125,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "29 Faith"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Empra",
@@ -5366,12 +6158,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "555 Empra"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Filitrios",
@@ -5395,12 +6191,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "141 Filitrios"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Demetrica",
@@ -5424,12 +6224,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "354 Demetrica"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Cubatres",
@@ -5454,12 +6258,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "537 Cubatres"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Lecaro",
@@ -5484,12 +6292,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "35 Lecaro"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Repress",
@@ -5513,12 +6325,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "648 Repress"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Thalasso",
@@ -5542,12 +6358,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "4 Thalasso"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Galetry",
@@ -5572,12 +6392,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "98 Galetry"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Dreck",
@@ -5601,12 +6425,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "164 Dreck"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Core",
@@ -5630,12 +6458,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "842 Core"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Crowd",
@@ -5658,12 +6490,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "328 Crowd"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Release",
@@ -5687,12 +6523,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "214 Release"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Narcotic",
@@ -5716,12 +6556,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "495 Narcotic"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Extort",
@@ -5745,12 +6589,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "475 Extort"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Berunah",
@@ -5774,12 +6622,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "288 Berunah"
    ],
-   "subsection": "desert"
+   "subsection": "desert",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Roart",
@@ -5803,12 +6655,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "84-2 Roart"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Cosmocos_Last_Known_Position",
@@ -5832,12 +6688,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Last Known Position of Cosmocos"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Descent",
@@ -5860,12 +6720,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "724 Descent"
    ],
-   "subsection": "desert"
+   "subsection": "desert",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Facto",
@@ -5889,12 +6753,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "446 Facto"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/MorvDonalds",
@@ -5918,12 +6786,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "348 MorvDonalds"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Xenphir",
@@ -5946,12 +6818,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "994 Xenphir"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Vindict",
@@ -5974,12 +6850,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "67-2 Vindict"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Carnate",
@@ -6002,12 +6882,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "934 Carnate"
    ],
-   "subsection": "clown"
+   "subsection": "clown",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Heap",
@@ -6030,12 +6914,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "455 Heap"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Centrus",
@@ -6058,12 +6946,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "141-2 Centrus"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Glace",
@@ -6086,12 +6978,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "94-2 Glace"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Spine",
@@ -6114,12 +7010,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "733 Spine"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Chasm",
@@ -6142,12 +7042,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "397 Chasm"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Dormant",
@@ -6170,12 +7074,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "363 Dormant"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Selector",
@@ -6198,12 +7106,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "452 Selector"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Dune",
@@ -6226,12 +7138,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "426 Dune"
    ],
-   "subsection": "desert"
+   "subsection": "desert",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Magic_Wesley/Glimmer",
@@ -6254,12 +7170,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "42-2 Glimmer"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Budapest",
@@ -6282,12 +7202,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "618 Budapest"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Redfen",
@@ -6310,12 +7234,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "30 Redfen"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Tolian/Nimbus",
@@ -6338,13 +7266,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "Nimbus"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Mazon_moon",
@@ -6367,12 +7299,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "6 Mazon"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Rockwell_moon",
@@ -6395,12 +7331,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "161 Rockwell"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Lithium_moon",
@@ -6423,12 +7363,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "62 Lithium"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Praetor_moon",
@@ -6451,12 +7395,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "186 Praetor"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Flicker_moon",
@@ -6479,12 +7427,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "556 Flicker"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Makron_moon",
@@ -6507,12 +7459,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "276 Makron"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Calypso_moon",
@@ -6535,12 +7491,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "96 Calypso"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Baykal_moon",
@@ -6563,12 +7523,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "196 Baykal"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Pareidolia_moon",
@@ -6591,12 +7555,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "559 Pareidolia"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Ultimatum_moon",
@@ -6619,12 +7587,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "646 Ultimatum"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Hometown_Moon",
@@ -6648,12 +7620,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Hometown"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Lament_moon",
@@ -6676,12 +7652,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "551 Lament"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/The_Iris_moon",
@@ -6704,12 +7684,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "The Iris"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Esoterica_Moon",
@@ -6732,12 +7716,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "404 Esoterica"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Trepidation_moon",
@@ -6760,12 +7748,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "922 Trepidation"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Silence_moon",
@@ -6788,12 +7780,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "600 Silence"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Vigilance_moon",
@@ -6816,12 +7812,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "607 Vigilance"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Syndication_moon",
@@ -6844,12 +7844,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "113 Syndication"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Amantia_Moon",
@@ -6872,12 +7876,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "432 Amantia"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Scald_moon",
@@ -6900,12 +7908,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "989 Scald"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Abaddon_moon",
@@ -6928,12 +7940,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "161 Abaddon"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Goetia_Moon",
@@ -6956,12 +7972,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "808 Goetia"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Riptide_Moon",
@@ -6984,12 +8004,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "808 Riptide"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Pandoramus_moon",
@@ -7012,12 +8036,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Pandoramus"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Cabal_moon",
@@ -7040,12 +8068,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "198 Cabal"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Consternation_moon",
@@ -7068,12 +8100,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "987 Consternation"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Kaleidos_moon",
@@ -7096,12 +8132,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Kaleidos"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/DOM_Condemned_Moon",
@@ -7124,12 +8164,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Condemned"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Shutter_moon",
@@ -7152,12 +8196,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "556 Shutter"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/CTF_Face_Moon",
@@ -7180,12 +8228,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Facing Worlds"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Zeta_moon",
@@ -7208,12 +8260,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "739 Zeta"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/DM_Morpheus_Moon",
@@ -7236,12 +8292,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "Morpheus"
    ],
-   "subsection": "pop-culture"
+   "subsection": "pop-culture",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Frahg_Moon",
@@ -7264,12 +8324,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "99 Frahg"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Jotunn_moon",
@@ -7292,12 +8356,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "814 Jotunn"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Occipitas_moon",
@@ -7320,12 +8388,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "611 Occipitas"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DemonMae/Whisper_moon",
@@ -7348,12 +8420,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "137 Whisper"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RosiePies/290_Summit",
@@ -7376,13 +8452,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "290 Summit"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RosiePies/26_Feign",
@@ -7405,13 +8485,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "26 Feign"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RosiePies/127_Eden",
@@ -7434,13 +8518,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "127 Eden"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RosiePies/813_Penumbra",
@@ -7463,13 +8551,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "813 Penumbra"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RosiePies/87_Haul",
@@ -7492,13 +8584,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "87 Haul"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RosiePies/576_Soreal",
@@ -7521,13 +8617,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "576 Soreal"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "RosiePies/707_Idiosyn",
@@ -7550,13 +8650,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "707 Idiosyn"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/42_Kiri",
@@ -7581,12 +8685,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "42 Kiri"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/01_Lua",
@@ -7611,12 +8719,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "01 Lua"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/84_Ascension",
@@ -7641,12 +8753,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "84 Ascension"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/65_Nostalgia",
@@ -7671,12 +8787,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "65 Nostalgia"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/74_Allure",
@@ -7701,12 +8821,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "74 Allure"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/13_Dejection",
@@ -7731,12 +8855,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "13 Dejection"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/476_Taldor",
@@ -7761,12 +8889,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "476 Taldor"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/164_Hollowed",
@@ -7791,12 +8923,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "164 Hollowed"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/30_Row",
@@ -7821,12 +8957,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "30 Row"
    ],
-   "subsection": "desert"
+   "subsection": "desert",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/113_Kiln",
@@ -7851,12 +8991,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "113 Kiln"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/25_Manuland",
@@ -7881,12 +9025,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "25 Manuland"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/154_Thrive",
@@ -7911,12 +9059,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "154 Thrive"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/37_Alacrity",
@@ -7941,12 +9093,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "37 Alacrity"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/99_Subsidence",
@@ -7971,12 +9127,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "99 Subsidence"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "rectorado/200_Devotion",
@@ -8001,12 +9161,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "200 Devotion"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Generic_GMD/GC_Cordillera",
@@ -8029,12 +9193,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "159 Cordillera"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Generic_GMD/Generic_Gordion_Overhaul",
@@ -8057,7 +9225,13 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
+    "tweak",
     "lll"
+   ],
+   "kind": [
+    "content",
+    "tweak"
    ]
   },
   {
@@ -8081,13 +9255,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "696 Collateral"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Generic_GMD/GM_Hydro",
@@ -8110,13 +9288,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "19 Hydro"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Generic_GMD/GM_Vaporization",
@@ -8139,13 +9321,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "122 Vaporization"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Generic_GMD/GM_Devastation",
@@ -8168,13 +9354,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "49 Devastation"
    ],
-   "subsection": "desert"
+   "subsection": "desert",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Generic_GMD/GM_Deluge",
@@ -8197,13 +9387,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "287 Deluge"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Generic_GMD/Legacy_Collateral",
@@ -8226,13 +9420,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "72 Legacy"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Generic_GMD/GM_Incineration",
@@ -8255,13 +9453,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "91 Incineration"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Generic_GMD/GM_Landslide",
@@ -8284,13 +9486,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "82 Landslide"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Generic_GMD/GM_Burrow",
@@ -8313,6 +9519,7 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
@@ -8320,7 +9527,10 @@
     "177 Burrow",
     "602 Vertigo"
    ],
-   "subsection": "desert"
+   "subsection": "desert",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/69_Kanie",
@@ -8343,12 +9553,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "69 Kanie"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/47Chronos",
@@ -8371,12 +9585,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "47 Chronos"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/615Noctis",
@@ -8399,12 +9617,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "615 Noctis"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/3Bilge",
@@ -8427,12 +9649,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "3 Bilge"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/81Deadlock",
@@ -8455,12 +9681,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "81 Deadlock"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/28Terra",
@@ -8483,12 +9713,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "28 Terra"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/303Acheron",
@@ -8511,12 +9745,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "303 Acheron"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/02PhobosDeimos",
@@ -8539,12 +9777,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "02 Phobos / Deimos"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/874Obscura",
@@ -8567,12 +9809,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "874 Obscura"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/412Fracture",
@@ -8595,12 +9841,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "412 Fracture"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/103Shift",
@@ -8623,12 +9873,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "103 Shift"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "TheWildSkelaah/396Tesla",
@@ -8651,12 +9905,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "396 Tesla"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/32_Viscera",
@@ -8680,13 +9938,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "32 Viscera"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/23_Symbiosis",
@@ -8710,12 +9972,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "23 Symbiosis"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/74_Veld",
@@ -8739,12 +10005,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "74 Veld"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/85_Reign",
@@ -8768,12 +10038,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "85 Reign"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/93_Thallasic",
@@ -8797,12 +10071,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "93 Thallasic"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/61_Ingression",
@@ -8826,12 +10104,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "61 Ingression"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/52_Desperation",
@@ -8855,13 +10137,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "52 Desperation"
    ],
-   "subsection": "desert"
+   "subsection": "desert",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/5_Halcyon",
@@ -8885,12 +10171,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "5 Halcyon"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/42_Nephrite",
@@ -8914,13 +10204,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "42 Nephrite"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/109_Intervention",
@@ -8943,12 +10237,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "109 Intervention"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/82_Solitude",
@@ -8972,12 +10270,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "82 Solitude"
    ],
-   "subsection": "desert"
+   "subsection": "desert",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/81_Atrophy",
@@ -9000,12 +10302,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "81 Atrophy"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/45_Brine",
@@ -9026,12 +10332,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "45 Brine"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Beaniebe/301_Hearth",
@@ -9052,12 +10362,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "301 Hearth"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Autumnis/Asteroid16",
@@ -9080,13 +10394,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "60 Haze"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Autumnis/355_Victory",
@@ -9109,13 +10427,17 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81",
     "lll"
    ],
    "game_names": [
     "355 Victory"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Autumnis/StandaloneProminence",
@@ -9138,12 +10460,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "293 Prominence"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Autumnis/StandaloneFray",
@@ -9166,12 +10492,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "132 Fray"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Autumnis/StandaloneTemper",
@@ -9194,12 +10524,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "133 Temper"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Autumnis/StandaloneCambrian",
@@ -9222,12 +10556,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "96 Cambrian"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Autumnis/StandaloneSierra",
@@ -9251,12 +10589,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "131 Sierra"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DistinctBlaze/24_Detritus",
@@ -9279,12 +10621,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "24 Detritus"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DistinctBlaze/16_Attenuation",
@@ -9307,12 +10653,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "16 Attenuation"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DistinctBlaze/77_Volition",
@@ -9335,12 +10685,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "77 Volition"
    ],
-   "subsection": "forest"
+   "subsection": "forest",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DistinctBlaze/98_Retinue",
@@ -9363,12 +10717,16 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
    ],
    "game_names": [
     "98 Retinue"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Sparble/FacelessStalker",
@@ -9395,7 +10753,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -9419,7 +10781,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "NiceHairs/Symbiosis",
@@ -9446,7 +10813,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -9469,7 +10840,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "x753/Peepers",
@@ -9492,7 +10868,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -9516,7 +10896,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Bob123/Haunted_Harpist",
@@ -9540,7 +10925,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -9563,7 +10952,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "ButteryStancakes/BarberFixes",
@@ -9586,7 +10980,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Kittenji/Football",
@@ -9609,7 +11008,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "slayer6409/Emergency_Dice_Updated",
@@ -9637,7 +11041,14 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content",
+    "tweak"
+   ],
+   "kind": [
+    "content",
+    "tweak"
+   ]
   },
   {
    "id": "DrinkableWater/Brutal_Company_Minus",
@@ -9660,7 +11071,14 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content",
+    "tweak"
+   ],
+   "kind": [
+    "content",
+    "tweak"
+   ]
   },
   {
    "id": "Magic_Wesley/Wesleys_Ememy_Variants",
@@ -9683,7 +11101,11 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -9707,7 +11129,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -9732,7 +11158,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "HoffmanTV/angry_british_bug",
@@ -9759,7 +11190,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -9785,7 +11220,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -9810,7 +11249,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "SurfacedTeam/Surfaced",
@@ -9837,7 +11281,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Wexop/CountryRoadCreature",
@@ -9859,7 +11308,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "raydenoir/SCP173CoilheadSFX",
@@ -9885,7 +11339,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -9910,7 +11368,13 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "content",
+    "tweak"
    ]
   },
   {
@@ -9933,7 +11397,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "QuokkaCrew/MoreMonsters",
@@ -9956,7 +11425,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -9979,7 +11452,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "ProjectSCP/SCP1507",
@@ -10003,7 +11481,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "ProjectSCP/SCP966",
@@ -10027,7 +11510,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "AriDev/JesterFree",
@@ -10051,7 +11539,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10076,7 +11568,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10101,7 +11597,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10124,7 +11624,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DistinctBlaze/ExtraEnemyVariety",
@@ -10149,7 +11654,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10173,7 +11682,14 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content",
+    "tweak"
+   ],
+   "kind": [
+    "content",
+    "tweak"
+   ]
   },
   {
    "id": "Panton/Racist_Hoarding_Bugs",
@@ -10198,7 +11714,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -10224,7 +11744,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Sconeys/Gnomes",
@@ -10252,7 +11777,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10277,7 +11806,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "ProjectSCP/SCP3199",
@@ -10301,7 +11835,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Wexop/BigMouth",
@@ -10323,7 +11862,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "VirusTLNR/LethalIntelligenceExperimental",
@@ -10347,7 +11891,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Wexop/BigEyes",
@@ -10370,7 +11919,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "ProjectSCP/HeavyItemSCPs",
@@ -10393,7 +11947,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Cabinet_crew/TheCabinet",
@@ -10417,7 +11976,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "DistinctBlaze/ColorfulEnemyVariety",
@@ -10442,7 +12006,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10468,7 +12036,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -10491,7 +12063,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "XuXiaolan/PjonkGoose",
@@ -10518,7 +12095,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10544,7 +12125,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10569,7 +12154,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10594,7 +12183,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -10621,7 +12214,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -10646,7 +12243,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "BaronDrakula/MoreCounterplay",
@@ -10671,7 +12273,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Fandovec03/NaturalSelectionLib",
@@ -10695,7 +12302,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -10721,7 +12332,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Mikusch/SkullEnemy",
@@ -10746,7 +12362,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10770,7 +12390,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10796,7 +12420,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -10821,7 +12449,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "mattplays/HoarderBugUseItems",
@@ -10845,7 +12478,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -10870,7 +12507,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10895,7 +12536,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -10923,7 +12568,11 @@
    "pre_v81": false,
    "test_flags": [],
    "tags": [
+    "content",
     "lll"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10947,7 +12596,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -10971,7 +12624,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -10999,7 +12656,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -11025,7 +12686,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "Goobius/Scary_Coil_Head",
@@ -11049,7 +12715,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -11076,7 +12746,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -11101,7 +12775,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -11126,7 +12804,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   },
   {
    "id": "VELD/Enhanced_Monsters",
@@ -11153,7 +12836,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "tweak"
+   ],
+   "kind": [
+    "tweak"
+   ]
   },
   {
    "id": "Astanpaeus/CreepyGirl",
@@ -11177,7 +12865,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -11203,7 +12895,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "tweak",
     "pre-v81"
+   ],
+   "kind": [
+    "tweak"
    ]
   },
   {
@@ -11229,7 +12925,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -11253,7 +12953,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -11278,7 +12982,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -11303,7 +13011,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -11329,7 +13041,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -11355,7 +13071,11 @@
    "pre_v81": true,
    "test_flags": [],
    "tags": [
+    "content",
     "pre-v81"
+   ],
+   "kind": [
+    "content"
    ]
   },
   {
@@ -11380,7 +13100,14 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content",
+    "tweak"
+   ],
+   "kind": [
+    "content",
+    "tweak"
+   ]
   },
   {
    "id": "ProjectSCP/PSCP106",
@@ -11402,7 +13129,12 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "tags": []
+   "tags": [
+    "content"
+   ],
+   "kind": [
+    "content"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -11482,5 +13214,11 @@
   "desert",
   "pop-culture",
   "other"
+ ],
+ "removed": [
+  {
+   "id": "ebkr/r2modman",
+   "why": "The mod manager app itself, not a mod (2026-12-01)."
+  }
  ]
 }

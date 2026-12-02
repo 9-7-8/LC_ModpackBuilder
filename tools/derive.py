@@ -24,7 +24,7 @@ for m in d["mods"]:
     via = sorted(broken[k] for k in closure(key) - {key} if k in broken)
     if via: m["broken_via"] = via
     else: m.pop("broken_via", None)
-    tags = []
+    tags = list(m.get("kind", []))   # CONTENT / TWEAK always first (her rule, 2026-12-01)
     if m.get("broken_v81") or m.get("broken_via"): tags.append("broken")
     if m.get("test_flags") and not m.get("broken_v81"): tags.append("errors")
     if m.get("update_candidate"): tags.append("ours")

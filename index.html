@@ -148,6 +148,8 @@ const STATUS = {
 };
 // Tags: add new ones here. Each gets its own colour.
 const TAGS = {
+  "content": { label: "CONTENT", color: "#ff9ad5", title: "Adds things: moons, monsters, items, suits, sounds..." },
+  "tweak":   { label: "TWEAK",   color: "#7fe0c0", title: "Changes how the game works." },
   "broken":  { label: "broken on v81", color: "#e06c6c", title: "Broken on v81 in our tests, or needs a mod that is." },
   "errors":  { label: "errors on v81", color: "#e06c6c", title: "Showed errors in our v81 test. See the note under it." },
   "ours":    { label: "ours to update", color: "#b48ee0", title: "Gameplay tweak that's broken on v81 with no newer mod doing the same: a candidate for us to update." },
@@ -171,8 +173,10 @@ const save = () => localStorage.setItem("mb-picked", JSON.stringify([...picked])
 
 function tray() {
   const t = document.getElementById("tray");
-  const auto = data.mods.filter(m => picked.has(m.id)).flatMap(m => m.auto_add || []);
-  const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...picked, ...auto].map(id => id.replace("/", "-"))];
+  const byId = Object.fromEntries(data.mods.map(m => [m.id, m]));
+  const roots = [...picked].map(id => byId[id]?.install_instead || id);
+  const auto = [...picked].flatMap(id => byId[id]?.auto_add || []);
+  const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...roots, ...auto].map(id => id.replace("/", "-"))];
   while (stack.length) {
     const k = stack.pop();
     if (need.has(k)) continue;
@@ -234,6 +238,7 @@ function render() {
           ${m.broken_via ? `<div class="via">Needs ${m.broken_via.map(esc).join(", ")}, which ${m.broken_via.length > 1 ? "are" : "is"} broken on v81.</div>` : ""}
           ${m.fork ? `<div class="fork">Use instead: <a href="${esc(m.fork.url)}" target="_blank" rel="noopener">${esc(m.fork.label)}</a>${m.fork.github ? ` (<a href="${esc(m.fork.github)}" target="_blank" rel="noopener">source</a>)` : ""}. ${esc(m.fork.note)}</div>` : ""}
           ${(m.auto_add || []).length ? `<div class="auto">Picking it also adds ${m.auto_add.map(esc).join(", ")}.</div>` : ""}
+          ${m.install_instead ? `<div class="auto">Picking it installs ${esc(m.install_instead)} instead of the original.</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
         </div>
         <div class="meta"><span class="status ${esc(m.status)}">${esc(STATUS[m.status] || m.status)}</span><br>
