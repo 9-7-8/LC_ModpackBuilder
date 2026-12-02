@@ -6,7 +6,7 @@ import json
 
 DEFAULT = {
     "moons": ["content"], "interiors": ["content"], "new-monsters": ["content"], "scp-monsters": ["content"],
-    "model-replacers": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "scrap": ["content"],
+    "model-replacers": ["content"], "enemy-reskins": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "scrap": ["content"],
     "gear": ["content"], "sounds": ["content"], "emotes": ["content"],
     "moon-fixes": ["tweak"], "interior-fixes": ["tweak"], "monster-fixes": ["tweak"], "masked": ["tweak"],
     "kill-monsters": ["tweak"], "fired-team-wipe": ["tweak"], "after-death": ["tweak"], "quota": ["tweak"],

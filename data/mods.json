@@ -12,6 +12,7 @@
   "monster-fixes",
   "kill-monsters",
   "model-replacers",
+  "enemy-reskins",
   "cosmetics-3d",
   "cosmetics-suits",
   "fired-team-wipe",
@@ -12997,8 +12998,8 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "model-replacers",
-   "why_here": "Reskins of vanilla monsters.",
+   "section": "enemy-reskins",
+   "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -13403,8 +13404,8 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "model-replacers",
-   "why_here": "Reskins of vanilla monsters.",
+   "section": "enemy-reskins",
+   "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
