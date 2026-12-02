@@ -19398,7 +19398,7 @@
    ],
    "section": "fired-team-wipe",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -19415,7 +19415,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "ButteryStancakes/KeepUnlocks",
@@ -20533,7 +20537,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest batch E 2026-12-02: one error of its own when leaving a game (its disconnect patch failed to destroy the NetworkManager). Everything else in the run was clean."
+   ],
    "kind": [
     "tweak"
    ],
@@ -20544,6 +20550,7 @@
     "tweak",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ]
   },
@@ -21445,7 +21452,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -21463,7 +21470,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-content"
+   "subsection": "gear-content",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "goblinfiend/Druggie",
@@ -24219,7 +24230,7 @@
    ],
    "section": "hud",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -24234,7 +24245,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zehs/SellMyScrap",
@@ -25452,7 +25467,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -25467,7 +25482,11 @@
     "meme",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "goblinfiend/Trophy",
@@ -26303,7 +26322,7 @@
    ],
    "section": "scrap",
    "why_here": "More scrap spawns once the quota is passed.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -26318,7 +26337,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "9_7_8/Diversity_v81_Patch",
@@ -26835,7 +26858,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -26853,7 +26876,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh"
+   "subsection": "new-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "Pee_John_Labs/Lethal_Ugandan",
@@ -26871,7 +26898,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -26889,7 +26916,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh"
+   "subsection": "new-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "Pee_John_Labs/Lethal_Master_Chief",
@@ -26907,7 +26938,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -26925,7 +26956,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh"
+   "subsection": "new-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "Pee_John_Labs/Fortnite_Fishstick",
@@ -26943,7 +26978,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -26961,7 +26996,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh"
+   "subsection": "new-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "My_Little_Team/Arctic_Survival_Suit",
@@ -26979,7 +27018,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -26997,7 +27036,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh"
+   "subsection": "new-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "doppelwrangler/V1_and_V2_Suits",
@@ -27015,7 +27058,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27033,7 +27076,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh"
+   "subsection": "new-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "doppelwrangler/Gabriel_Suit",
@@ -27051,7 +27098,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27069,7 +27116,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh"
+   "subsection": "new-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "PizzaTissa/Gen2Replacement",
@@ -34551,7 +34602,7 @@
    ],
    "section": "mascot-horror",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34573,7 +34624,11 @@
     "popular",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "Sehelitar/HazardControl",
@@ -35037,7 +35092,7 @@
    ],
    "section": "cosmetics-3d",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -35052,7 +35107,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "PlainBen/BensCosmetics",
@@ -35249,7 +35308,7 @@
    ],
    "section": "cosmetics-3d",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -35264,7 +35323,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "fizzysaur/Happy_Hats",
@@ -36686,7 +36749,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -36703,7 +36766,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "Orion/DontBlink",
@@ -36917,7 +36984,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -36934,7 +37001,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "ProjectSCP/DevilDeal",
@@ -37560,7 +37631,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "Simple suits; the SCP suit was taken out.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -37576,7 +37647,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "ProjectSCP/ProjectSCP_Hats",
@@ -37707,7 +37782,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -37729,7 +37804,11 @@
     "popular",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "MemeSCP/53_Alketras",
@@ -37973,7 +38052,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -37990,7 +38069,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "spookyrobbie/SCP_DClassSuit",
@@ -38187,7 +38270,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38204,7 +38287,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "AboveFire/SCP3199Config",
@@ -38616,7 +38703,7 @@
    ],
    "section": "sounds",
    "why_here": "Matched only by the author's name; boombox music.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38630,7 +38717,11 @@
     "content",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "Ezio_Bugmaker/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
@@ -38650,7 +38741,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38671,7 +38762,11 @@
     "pop-culture",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "Lucah08/SCPSecretLaboratoryEscapeMusic",
@@ -39002,7 +39097,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39018,7 +39113,11 @@
     "immersive",
     "pop-culture",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "Tailsfan90k/Markiplier_Horror_Game_Pack_2012_",
@@ -39517,7 +39616,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39528,7 +39627,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "FutureSavior/Boombox_Sync_Fix",
@@ -39544,7 +39647,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39555,7 +39658,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "Rattenbonkers/TVLoader",
@@ -39571,7 +39678,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39581,7 +39688,11 @@
    "tags": [
     "tweak",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
+   }
   },
   {
    "id": "Steven/Custom_Boombox_Music",

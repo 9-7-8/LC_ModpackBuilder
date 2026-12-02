@@ -21,6 +21,7 @@ GROUPS = [
                                    "Pooble/LCBetterSaves", "MaxWasUnavailable/LethalModDataLib"}),
     ("MB-Oldest-C", "2026-12-02", set()),
     ("MB-Oldest-D", "2026-12-02", set()),
+    ("MB-Oldest-E", "2026-12-02", {"Yoshify/DiscJockey"}),
 ]
 # solo runs: mod -> date (the mod + its own dependencies)
 SOLO = {
@@ -56,6 +57,7 @@ FORKED = {
         "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only."),
 }
 FLAGS = {
+    "Yoshify/DiscJockey": "Oldest batch E 2026-12-02: one error of its own when leaving a game (its disconnect patch failed to destroy the NetworkManager). Everything else in the run was clean.",
     "PopleZoo/BetterItemScan": "Solo test 2026-12-01: clean apart from 2 errors in the game's own meteor shower code.",
 }
 
