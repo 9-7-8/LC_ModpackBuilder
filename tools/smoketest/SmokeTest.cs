@@ -51,7 +51,7 @@ namespace ModpackBuilderSmokeTest
 
             void Step(bool ok, string what) => steps.AppendLine($"{Time.realtimeSinceStartup,7:0.0} s  {(ok ? "OK  " : "FAIL")} {what}");
 
-            void Start() => StartCoroutine(Run());
+            void Start() => StartCoroutine(LanWanted ? LanRun() : Run());
 
             void Update()
             {
@@ -154,7 +154,7 @@ namespace ModpackBuilderSmokeTest
                 quitting = true;
                 phase = "quitting";
                 string body;
-                lock (errors) body = $"{how}\n{exceptionCount} exceptions, {errorCount} errors\n\n{steps}{(kills.Length > 0 ? "\n--- kill tests ---\n" + kills : "")}\n--- errors and exceptions ---\n{errors}";
+                lock (errors) body = $"{how}\n{exceptionCount} exceptions, {errorCount} errors\n\n{steps}{(facts.Length > 0 ? "\n--- facts ---\n" + facts : "")}{(kills.Length > 0 ? "\n--- kill tests ---\n" + kills : "")}\n--- errors and exceptions ---\n{errors}";
                 File.WriteAllText(Out, body);
                 Application.quitting += DeleteSave;
                 DeleteSave();

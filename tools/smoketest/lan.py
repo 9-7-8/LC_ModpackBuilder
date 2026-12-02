@@ -1,0 +1,166 @@
+"""Two-client LAN smoke test on one PC (added 2026-12-02). Test profiles only: every profile used here is called MP-something.
+
+  python -I tools/smoketest/lan.py build MP-<Mod> <release.zip> [more.zip ...] [--also Ns-Name ...]
+      Builds a fresh profile: the BepInExPack base and the zips' Thunderstore dependencies (latest, via
+      lethal-company/tools/build_profile.py), then the local release zips themselves, and any --also mods from Thunderstore.
+  python -I tools/smoketest/lan.py run MP-<Mod> <output dir> [game args, e.g. --mb-moon=Vow --mb-find=Jar]
+      Copies MP-<Mod> to MP-<Mod>-Client (so logs and configs don't collide), starts two copies of
+      "Lethal Company.exe" directly (not through Steam, which allows only one) with doorstop arguments, one with
+      --mb-lan-host and one with --mb-lan-join, waits for both to finish, closes only the processes it started (by PID),
+      copies host-/client- LogOutput.log and mb-smoke.txt to the output dir, and compares the two sides' FACT lines.
+
+How two clients work: LAN mode needs no Steam, so the exe can be started twice. Each copy loads BepInEx from its own
+profile (--doorstop-target-assembly), so each writes its own LogOutput.log, config and mb-smoke.txt. The host listens on
+127.0.0.1:7777 and the client joins it. Saves (LocalLow) are shared, but the client never writes one."""
+import json, os, re, shutil, subprocess, sys, time, zipfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(os.path.dirname(HERE))
+ROOT = os.path.join(os.environ["APPDATA"], "Thunderstore Mod Manager", "DataFolder", "LethalCompany", "profiles")
+GAME = r"C:\Program Files (x86)\Steam\steamapps\common\Lethal Company\Lethal Company.exe"
+DLL = os.path.join(HERE, "bin", "Release", "netstandard2.1", "ModpackBuilderSmokeTest.dll")
+MIN_FREE_MB = int(os.environ.get("MB_MIN_FREE", "6000"))
+
+
+def check_name(p):
+    if not p.startswith("MP-"): sys.exit("Only profiles called MP-something")
+
+
+def lc_pids():
+    out = subprocess.run(["tasklist", "/FI", "IMAGENAME eq Lethal Company.exe", "/FO", "CSV", "/NH"], capture_output=True, text=True).stdout
+    return [int(m.group(1)) for m in re.finditer(r'^"Lethal Company\.exe","(\d+)"', out, re.M)]
+
+
+def free_mb():
+    out = subprocess.run(["powershell", "-NoProfile", "-Command", "[int]((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory/1024)"], capture_output=True, text=True).stdout
+    return int(out.strip())
+
+
+def install_zip(profile, zpath):
+    """Lays a local release zip out the way the mod manager does (same as add_mod.py)."""
+    with zipfile.ZipFile(zpath) as z:
+        man = json.loads(z.read("manifest.json").decode("utf-8-sig"))
+        key = "9_7_8-" + man["name"]
+        tmp = os.path.join(os.environ.get("TEMP", "."), "mp-unzip", key)
+        shutil.rmtree(tmp, ignore_errors=True)
+        for m in z.namelist():
+            if os.path.isabs(m) or ".." in m.replace("\\", "/").split("/"): sys.exit(f"bad path in zip: {m}")
+        z.extractall(tmp)
+    top = os.listdir(tmp); low = {t.lower(): t for t in top}
+    base = os.path.join(tmp, low["bepinex"]) if "bepinex" in low else tmp
+    sub = {t.lower(): t for t in os.listdir(base)}
+    for kind in ("plugins", "patchers", "core"):
+        if kind in sub: shutil.copytree(os.path.join(base, sub[kind]), os.path.join(profile, "BepInEx", kind, key), dirs_exist_ok=True)
+    if "config" in sub: shutil.copytree(os.path.join(base, sub["config"]), os.path.join(profile, "BepInEx", "config"), dirs_exist_ok=True)
+    dst = os.path.join(profile, "BepInEx", "plugins", key); os.makedirs(dst, exist_ok=True)
+    for t in top:
+        s = os.path.join(tmp, t)
+        if os.path.isfile(s): shutil.copy2(s, dst)
+        elif t.lower() not in ("bepinex", "plugins", "patchers", "config", "core"): shutil.copytree(s, os.path.join(dst, t), dirs_exist_ok=True)
+    print("installed", key, man["version_number"], "(local release zip)")
+    return man
+
+
+def build(profile, args):
+    check_name(profile)
+    zips = [a for a in args if a.lower().endswith(".zip")]
+    also = args[args.index("--also") + 1:] if "--also" in args else []
+    mans = [json.load(zipfile.ZipFile(z).open("manifest.json")) for z in zips]
+    ours = {m["name"] for m in mans}
+    deps = []
+    for m in mans:
+        for d in m["dependencies"]:
+            ident = d.rsplit("-", 1)[0]
+            if ident == "BepInEx-BepInExPack" or ident.split("-", 1)[1] in ours: continue
+            if ident not in deps: deps.append(ident)
+    deps += [a for a in also if a not in deps]
+    lst = os.path.join(os.environ.get("TEMP", "."), f"{profile}-mods.txt")
+    open(lst, "w", encoding="utf-8").write("\n".join(deps) + "\n")
+    r = subprocess.run([sys.executable, "-I", os.path.join(REPO, "..", "lethal-company", "tools", "build_profile.py"), profile, lst,
+                        os.path.join(os.environ.get("TEMP", "."), "mb-dl")], capture_output=True, text=True)
+    print(r.stdout.strip()); print(r.stderr.strip()[-500:])
+    if r.returncode != 0: sys.exit("build_profile failed")
+    for z in zips: install_zip(os.path.join(ROOT, profile), z)
+
+
+def facts(path):
+    d = {}
+    try:
+        for line in open(path, encoding="utf-8", errors="replace"):
+            m = re.match(r"FACT (\S+) = (.*)", line.rstrip("\n"))
+            if m: d[m.group(1)] = m.group(2)
+    except FileNotFoundError:
+        pass
+    return d
+
+
+def compare(out):
+    h, c = facts(os.path.join(out, "host-mb-smoke.txt")), facts(os.path.join(out, "client-mb-smoke.txt"))
+    lines = []
+    # what both sides must agree on; enemies and credits can legitimately lag on a client, so they're listed, not judged
+    must = [k for k in h if k in c and re.search(r"\.(moon|seed|players|scrap_on_moon|scrap_on_moon_value|scrap_in_ship|items_total)$|\.objects\[", k)]
+    for k in sorted(h.keys() | c.keys()):
+        hv, cv = h.get(k, "-"), c.get(k, "-")
+        verdict = ("SAME" if hv == cv else "DIFFERENT") if k in must else "info"
+        lines.append(f"{verdict:9} {k}: host {hv} | client {cv}")
+    bad = [l for l in lines if l.startswith("DIFFERENT")]
+    open(os.path.join(out, "compare.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    print("\n".join(lines))
+    print(f"COMPARE: {len(bad)} differences")
+    return len(bad)
+
+
+def run(profile, out, extra):
+    check_name(profile)
+    host_dir, client = os.path.join(ROOT, profile), profile + "-Client"
+    client_dir = os.path.join(ROOT, client)
+    if not os.path.isdir(host_dir): sys.exit(f"No {profile} profile")
+    if lc_pids(): sys.exit("Lethal Company is already running: not starting.")
+    free = free_mb(); print("Memory available:", free, "MB")
+    if free < MIN_FREE_MB: sys.exit(f"Not enough memory ({MIN_FREE_MB} MB needed): not starting.")
+    shutil.rmtree(client_dir, ignore_errors=True)
+    shutil.copytree(host_dir, client_dir, ignore=shutil.ignore_patterns("LogOutput.log*", "mb-smoke.txt"))
+    procs, results = [], {}
+    for side, d in (("host", host_dir), ("client", client_dir)):
+        pdir = os.path.join(d, "BepInEx", "plugins", "ModpackBuilderSmokeTest"); os.makedirs(pdir, exist_ok=True)
+        shutil.copy2(DLL, pdir)
+        res = os.path.join(d, "BepInEx", "mb-smoke.txt")
+        if os.path.exists(res): os.remove(res)
+        results[side] = res
+    os.makedirs(out, exist_ok=True)
+    for side, d in (("host", host_dir), ("client", client_dir)):
+        args = [GAME, "--doorstop-enabled", "true", "--doorstop-target-assembly", os.path.join(d, "BepInEx", "core", "BepInEx.Preloader.dll"),
+                "--mb-smoke", "--mb-lan-" + ("host" if side == "host" else "join"),
+                "-screen-fullscreen", "0", "-screen-width", "960", "-screen-height", "540"] + extra
+        p = subprocess.Popen(args, cwd=os.path.dirname(GAME), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        procs.append((side, p)); print(f"started {side} (PID {p.pid})")
+        if side == "host": time.sleep(25)
+
+    def done(side):
+        try: return not open(results[side], encoding="utf-8", errors="replace").read().startswith("RUNNING")
+        except FileNotFoundError: return False
+    t0 = time.time()
+    while time.time() - t0 < 1500:
+        if all(done(s) or p.poll() is not None for s, p in procs): break
+        time.sleep(5)
+    time.sleep(20)
+    for side, p in procs:
+        if p.poll() is None:
+            print(f"{side} still open: closing PID {p.pid}")
+            subprocess.run(["taskkill", "/PID", str(p.pid), "/T", "/F"], capture_output=True)
+    time.sleep(3)
+    for side, d in (("host", host_dir), ("client", client_dir)):
+        for f, name in (("LogOutput.log", "LogOutput.log"), ("mb-smoke.txt", "mb-smoke.txt")):
+            src = os.path.join(d, "BepInEx", f)
+            if os.path.exists(src): shutil.copy2(src, os.path.join(out, f"{side}-{name}"))
+        try: print(f"--- {side}:", "".join(open(results[side], encoding="utf-8", errors="replace").readlines()[:2]).strip().replace("\n", " / "))
+        except FileNotFoundError: print(f"--- {side}: no result")
+    compare(out)
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1]
+    if cmd == "build": build(sys.argv[2], sys.argv[3:])
+    elif cmd == "run": run(sys.argv[2], sys.argv[3], sys.argv[4:])
+    elif cmd == "compare": compare(sys.argv[2])
+    else: sys.exit(__doc__)
