@@ -19,7 +19,7 @@ A hand-tested honors list of Lethal Company mods for v81, sorted into her sectio
 - `notes` holds her verdicts; `why_here` holds my reason for a non-obvious section (Claude's guess).
 - Skip anything Thunderstore tags as a modpack.
 - `pre_v81`: last updated before 2026-04-08 (v80 left beta 2026-04-05; first mod saying [V81] is dated 2026-04-08). A flag, not proof it's broken. Remove a mod only on evidence it fails on v81.
-- Anything about traps (mines, turrets) goes in `interior-fixes` (her rule, 2026-12-01).
+- Anything about traps (mines, turrets) goes in `interior-fixes`, except pure sound mods, which go in `sounds` (her rules, 2026-12-01).
 - `broad` = touches many parts of the game; her prime candidates to split into her own mods.
 
 ## End goal: an import code (her ask, 2026-12-01)

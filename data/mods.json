@@ -1959,8 +1959,8 @@
     "clientside"
    ],
    "rank": 100,
-   "section": "interior-fixes",
-   "why_here": "Changes the landmine's sound.",
+   "section": "sounds",
+   "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": true
