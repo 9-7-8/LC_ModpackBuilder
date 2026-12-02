@@ -19,9 +19,14 @@ def get(u):
         except Exception as e:
             err = e; time.sleep(3 + a * 5)
     raise err
-ns, nm = pack.split("/")
-p = get(f"https://thunderstore.io/api/experimental/package/{ns}/{nm}/" + (f"{ver}/" if ver else ""))
-deps = (p if ver else p["latest"])["dependencies"]
+if pack.endswith(".r2z"):   # a mod manager profile export (2026-12-02): its enabled mods
+    import zipfile
+    y = zipfile.ZipFile(pack).read("export.r2x").decode("utf-8")
+    deps = [m[0] + "-0.0.0" for m in re.findall(r"^\s*- name: (\S+)\n(?:.*\n){4}?\s*enabled: (true)", y, re.M)]
+else:
+    ns, nm = pack.split("/")
+    p = get(f"https://thunderstore.io/api/experimental/package/{ns}/{nm}/" + (f"{ver}/" if ver else ""))
+    deps = (p if ver else p["latest"])["dependencies"]
 d = json.load(open("data/mods.json", encoding="utf-8"))
 have = {m["id"] for m in d["mods"]}
 gone = {x["id"] for x in d.get("removed", [])} | {x["id"] for x in d.get("skipped_compilations", [])}

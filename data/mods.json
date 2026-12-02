@@ -21442,7 +21442,8 @@
     "Astanpaeus/CreepyGirl",
     "Mugen/FreeJesterPlus",
     "SkrimpGang/AAAAAGHH",
-    "Juustiiin/DIO_Thumper"
+    "Juustiiin/DIO_Thumper",
+    "PersonalizedDevelopmentHell/FreddyBrackenSounds"
    ],
    "deprecated_via": [
     "no00ob-LCSoundTool"
@@ -21983,7 +21984,8 @@
     "broken",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "subsection": "other"
   },
   {
    "id": "Ozone/Runtime_Netcode_Patcher",
@@ -22542,7 +22544,8 @@
    ],
    "needed_by": [
     "fiufki/Siabudabu",
-    "LustrousLuna/Lunar_Lights"
+    "LustrousLuna/Lunar_Lights",
+    "atapono02/Xenos"
    ]
   },
   {
@@ -22917,7 +22920,8 @@
     "Mugen/FreeJesterPlus",
     "SkrimpGang/AAAAAGHH",
     "Juustiiin/DIO_Thumper",
-    "Clementinise/CustomSounds"
+    "Clementinise/CustomSounds",
+    "PersonalizedDevelopmentHell/FreddyBrackenSounds"
    ],
    "fork": {
     "label": "LCSoundTool v81 Fork (ours)",
@@ -24598,7 +24602,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "other"
   },
   {
    "id": "InfectedCompany/InfectedCompany",
@@ -25017,7 +25022,8 @@
     "popular",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "subsection": "desert"
   },
   {
    "id": "DaanSmoki/ShipLootTotal",
@@ -25577,7 +25583,8 @@
     "needs-deprecated",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "subsection": "other"
   },
   {
    "id": "GuysNight/Balanced_Items",
@@ -32897,13 +32904,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "FlipMods/ReservedSprayPaintSlot",
@@ -32932,13 +32939,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "FlipMods/ReservedUtilitySlot",
@@ -32966,13 +32973,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Squid/ReservedBeltBagSlot",
@@ -33002,13 +33009,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Luck/LuckReservedBoombox",
@@ -33038,13 +33045,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Luck/LuckReservedPersonalBoombox",
@@ -33074,13 +33081,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "DeathWrench/ReservedBoomboxSlot",
@@ -33106,13 +33113,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "DeathWrench/ReservedTZPSlot",
@@ -33138,13 +33145,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "BaronDrakula/ReservedAnimalSlot",
@@ -33173,13 +33180,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Enchanted_Games/ReservedSoundboardSlot",
@@ -33208,12 +33215,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Zel/ReservedFlashPlus",
@@ -33241,13 +33248,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Shlygly/ReservedVitaminDetectorSlot",
@@ -33276,12 +33283,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Niro/LethalMonReservedSlot",
@@ -33310,13 +33317,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "IceLCMods/MoreReservedItemSlots",
@@ -33344,13 +33351,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "SnackSBR/ReservedRadarBoosterSlot",
@@ -33378,13 +33385,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "SnackSBR/ReservedPeeperSlot",
@@ -33412,12 +33419,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Azx/ReservedItemSlotCore_PlusNonScrapSlots",
@@ -33450,12 +33457,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Vanilly/ReservedCustomScrapPosition",
@@ -33483,12 +33490,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tags": [
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Feiryn/LethalMon",
@@ -33641,6 +33648,2223 @@
     "tweak",
     "immersive",
     "pre-v81"
+   ]
+  },
+  {
+   "id": "LTGVE/VeryLateCompany",
+   "namespace": "LTGVE",
+   "name": "VeryLateCompany",
+   "description": "Allows joining mid-session(v81 Compatible)",
+   "downloads": 407077,
+   "last_updated": "2026-05-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LTGVE-VeryLateCompany-0.1.9.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "blink9803/AutoFlyToCompany",
+   "namespace": "blink9803",
+   "name": "AutoFlyToCompany",
+   "description": "automatically fly to the company when there are no days left to meet quota",
+   "downloads": 243552,
+   "last_updated": "2023-12-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/blink9803-AutoFlyToCompany-1.0.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "quota",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "LethalOrg/ProgressiveDeadline",
+   "namespace": "LethalOrg",
+   "name": "ProgressiveDeadline",
+   "description": "Deadline scales with quotas",
+   "downloads": 218646,
+   "last_updated": "2023-12-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LethalOrg-ProgressiveDeadline-2.0.0.png",
+   "thunderstore_tags": [
+    "serverside"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "quota",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Libeclubeurs/SomeSuits",
+   "namespace": "Libeclubeurs",
+   "name": "SomeSuits",
+   "description": "Adds several suits for me & my friends. Based on More Suits by x753.",
+   "downloads": 3331,
+   "last_updated": "2024-07-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Libeclubeurs-SomeSuits-0.1.2.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "PersonalizedDevelopmentHell/FreddyBrackenSounds",
+   "namespace": "PersonalizedDevelopmentHell",
+   "name": "FreddyBrackenSounds",
+   "description": "Replaces the Angry Bracken and Stunned bracken sounds with FNaF sfx This mod was Designed to be used with the Freddy Bracken mod by OrtonLongGaming",
+   "downloads": 331691,
+   "last_updated": "2024-01-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/PersonalizedDevelopmentHell-FreddyBrackenSounds-1.0.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "mascot-horror",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Sehelitar/HazardControl",
+   "namespace": "Sehelitar",
+   "name": "HazardControl",
+   "description": "Turrets and mines won't be pure pain anymore!",
+   "downloads": 6608,
+   "last_updated": "2024-06-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Sehelitar-HazardControl-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "equipment",
+    "items",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "interior-fixes",
+   "why_here": "About traps (mines, turrets): trap mods go in interior fixes.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "UBJ/Role_Suits",
+   "namespace": "UBJ",
+   "name": "Role_Suits",
+   "description": "Few suits for me and my friends",
+   "downloads": 10089,
+   "last_updated": "2026-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/UBJ-Role_Suits-1.1.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "jombi/SuitsAndCosmetics",
+   "namespace": "jombi",
+   "name": "SuitsAndCosmetics",
+   "description": "A cosmetic pack with a few new additions (requires: more suits and more company).",
+   "downloads": 78910,
+   "last_updated": "2026-04-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/jombi-SuitsAndCosmetics-1.1.0.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "POTATOH/MoreCompanyCosmeticSorter",
+   "namespace": "POTATOH",
+   "name": "MoreCompanyCosmeticSorter",
+   "description": "Sorts MoreCompany cosmetics by body slot, adds category headers, body-part filters, and a Clear All button.",
+   "downloads": 13786,
+   "last_updated": "2026-04-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/POTATOH-MoreCompanyCosmeticSorter-1.3.1.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "deB/WILDCARD_Cosmetics",
+   "namespace": "deB",
+   "name": "WILDCARD_Cosmetics",
+   "description": "Adds content based on YouTube org WILDCARD!",
+   "downloads": 9367,
+   "last_updated": "2026-06-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/deB-WILDCARD_Cosmetics-2.0.0.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Disguy/FunnyCosmetics",
+   "namespace": "Disguy",
+   "name": "FunnyCosmetics",
+   "description": "Adds a couple cosmetics (mainly spiders now) for me and my friends",
+   "downloads": 17571,
+   "last_updated": "2026-10-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Disguy-FunnyCosmetics-2.1.11.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "ItsJustAlex/PartyHats",
+   "namespace": "ItsJustAlex",
+   "name": "PartyHats",
+   "description": "Party Hats cosmetics for MoreCompany",
+   "downloads": 4969,
+   "last_updated": "2026-01-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ItsJustAlex-PartyHats-1.0.1.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "new",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "NiaNation/AbsasCosmetics",
+   "namespace": "NiaNation",
+   "name": "AbsasCosmetics",
+   "description": "Adds several cosmetics for the MoreCompany mod.",
+   "downloads": 1086185,
+   "last_updated": "2024-01-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/NiaNation-AbsasCosmetics-1.2.3.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "SHLUHA/minimapa_diman3012",
+   "namespace": "SHLUHA",
+   "name": "minimapa_diman3012",
+   "description": "Minimalist Lethal Company mod that adds an always-on minimap to the HUD. Shows players and objects, rotates with view direction, and is lightweight and unobtrusive.",
+   "downloads": 67426,
+   "last_updated": "2026-08-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SHLUHA-minimapa_diman3012-1.1.8.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "iyeq/Buyable_Kitchen_Knives",
+   "namespace": "iyeq",
+   "name": "Buyable_Kitchen_Knives",
+   "description": "Lets you buy Butler's Knife from the store for 5 credits. Functions as a replacement for a previous broken mod.",
+   "downloads": 57835,
+   "last_updated": "2024-11-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/iyeq-Buyable_Kitchen_Knives-1.0.0.png",
+   "thunderstore_tags": [
+    "tools",
+    "clientside",
+    "serverside",
+    "equipment",
+    "items",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "gear-tweaks",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Hexa/Hexas_Cosmetics",
+   "namespace": "Hexa",
+   "name": "Hexas_Cosmetics",
+   "description": "A colletion of cosmetics that i made for MoreCompany by notnotnotswipez",
+   "downloads": 451422,
+   "last_updated": "2023-12-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Hexa-Hexas_Cosmetics-0.0.2.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "LLuck/LLuckCosmetics",
+   "namespace": "LLuck",
+   "name": "LLuckCosmetics",
+   "description": "Its just the Suits and Cosmetics that i want to use in my modpack",
+   "downloads": 41768,
+   "last_updated": "2026-04-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LLuck-LLuckCosmetics-1.1.7.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "bandaidroo/BandaidsMegaCosmetics",
+   "namespace": "bandaidroo",
+   "name": "BandaidsMegaCosmetics",
+   "description": "A large cosmetic pack by Bandaid Roo for the MoreCompany Lethal Company Mod by notnotnotswipez",
+   "downloads": 412963,
+   "last_updated": "2024-01-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/bandaidroo-BandaidsMegaCosmetics-1.1.0.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Insomniax/InsomniaxCosmetics",
+   "namespace": "Insomniax",
+   "name": "InsomniaxCosmetics",
+   "description": "Cosmetics I added in for the homies!",
+   "downloads": 388231,
+   "last_updated": "2024-01-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Insomniax-InsomniaxCosmetics-1.2.0.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "PlainBen/BensCosmetics",
+   "namespace": "PlainBen",
+   "name": "BensCosmetics",
+   "description": "A few cosmetics for my friends - but you're welcome to use them too :)",
+   "downloads": 383830,
+   "last_updated": "2024-02-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/PlainBen-BensCosmetics-1.2.0.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "LRC/LRCCosmetics",
+   "namespace": "LRC",
+   "name": "LRCCosmetics",
+   "description": "A collection of miscellaneous cosmetics.",
+   "downloads": 306245,
+   "last_updated": "2023-12-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LRC-LRCCosmetics-1.3.0.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "broiiler/inacraft_cosmetics_megapack",
+   "namespace": "broiiler",
+   "name": "inacraft_cosmetics_megapack",
+   "description": "cosmetics made by Inacraft up to 37 cosmetics i did not make anything, i simply got permission to upload it",
+   "downloads": 243378,
+   "last_updated": "2023-12-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/broiiler-inacraft_cosmetics_megapack-1.0.1.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "UnLuckyNikolay/RandomCosmetics",
+   "namespace": "UnLuckyNikolay",
+   "name": "RandomCosmetics",
+   "description": "A pack of cosmetics for me and my friends. Some are cute, some are scary, some are just for the memes. And glizzies, lots of glizzies (for legal reasons I wasn't forced to make them).",
+   "downloads": 228551,
+   "last_updated": "2024-07-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/UnLuckyNikolay-RandomCosmetics-1.15.0.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Sluka/CosmeticMegapack",
+   "namespace": "Sluka",
+   "name": "CosmeticMegapack",
+   "description": "a lot of FNaF and silly cosmetics for lethal company",
+   "downloads": 141929,
+   "last_updated": "2024-01-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Sluka-CosmeticMegapack-1.2.0.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "mascot-horror",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "PupVR/Pups_Cute_Cosmetics",
+   "namespace": "PupVR",
+   "name": "Pups_Cute_Cosmetics",
+   "description": "Cosmetics made by pup! Currently has 73 cosmetics.",
+   "downloads": 127599,
+   "last_updated": "2024-01-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/PupVR-Pups_Cute_Cosmetics-1.1.5.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "fizzysaur/Happy_Hats",
+   "namespace": "fizzysaur",
+   "name": "Happy_Hats",
+   "description": "NEW YEAR'S HATS UPDATE! Adds new cosmetics to MoreCompany",
+   "downloads": 119341,
+   "last_updated": "2023-12-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/fizzysaur-Happy_Hats-2.0.0.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "GrumpyKitten333/RGB_Suit",
+   "namespace": "GrumpyKitten333",
+   "name": "RGB_Suit",
+   "description": "Glowing color shifting suit and materials",
+   "downloads": 29895,
+   "last_updated": "2024-02-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/GrumpyKitten333-RGB_Suit-1.0.3.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "actibytes/SkellyGlowSuits",
+   "namespace": "actibytes",
+   "name": "SkellyGlowSuits",
+   "description": "Glow in the dark skeleton suits",
+   "downloads": 92084,
+   "last_updated": "2024-04-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/actibytes-SkellyGlowSuits-1.0.6.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "SpookyDookies/Spooky_Dookies_Glowsuits",
+   "namespace": "SpookyDookies",
+   "name": "Spooky_Dookies_Glowsuits",
+   "description": "Different color glowsuits for Spooky Dookies - WORK IN PROGRESS - ADDING MORE COLORS",
+   "downloads": 345213,
+   "last_updated": "2023-12-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SpookyDookies-Spooky_Dookies_Glowsuits-1.1.8.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics",
+    "asset-replacements"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Crab_imitation/Space_Pajamas_Suit",
+   "namespace": "Crab_imitation",
+   "name": "Space_Pajamas_Suit",
+   "description": "Adds 3 different glow in the dark space pajamas suit.",
+   "downloads": 306814,
+   "last_updated": "2023-12-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Crab_imitation-Space_Pajamas_Suit-1.0.6.png",
+   "thunderstore_tags": [
+    "clientside",
+    "suits",
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Ozone/BepInUtils",
+   "namespace": "Ozone",
+   "name": "BepInUtils",
+   "description": "A library some of my mods depend on.",
+   "downloads": 1838907,
+   "last_updated": "2023-12-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Ozone-BepInUtils-1.2.1.png",
+   "thunderstore_tags": [
+    "libraries"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Ozone/Glow_Steps",
+   "namespace": "Ozone",
+   "name": "Glow_Steps",
+   "description": "Now see other people's footsteps w/ no networking required(Client-side still)! Adds glowing footsteps where you run! Makes getting out easier.",
+   "downloads": 0,
+   "last_updated": "2023-12-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Ozone-Glow_Steps-1.1.2.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "Crafty_Glitches/HSRBodypillows",
+   "namespace": "Crafty_Glitches",
+   "name": "HSRBodypillows",
+   "description": "Adds 8 Honkai Star Rail body pillows as scrap.",
+   "downloads": 3808,
+   "last_updated": "2026-04-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Crafty_Glitches-HSRBodypillows-1.0.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "ProjectSCP/SCP682",
+   "namespace": "ProjectSCP",
+   "name": "SCP682",
+   "description": "Adds SCP-682, the hard-to-destroy reptile, as a monster to Lethal Company!",
+   "downloads": 131030,
+   "last_updated": "2026-04-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP682-1.0.6.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular"
+   ]
+  },
+  {
+   "id": "ProjectSCP/SCP939",
+   "namespace": "ProjectSCP",
+   "name": "SCP939",
+   "description": "Add SCP939 as an enemy into the facility, be quiet..",
+   "downloads": 124964,
+   "last_updated": "2026-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP939-1.0.4.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular"
+   ]
+  },
+  {
+   "id": "ProjectSCP/SCP053",
+   "namespace": "ProjectSCP",
+   "name": "SCP053",
+   "description": "Add SCP053 young girl as a monster. Don't let her look at you...",
+   "downloads": 41727,
+   "last_updated": "2026-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP053-1.0.5.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular"
+   ]
+  },
+  {
+   "id": "Zaolchi/SCP500B",
+   "namespace": "Zaolchi",
+   "name": "SCP500B",
+   "description": "[v81] Adds SCP-500 to the game and allows other modders to add compatibilities with it. Forked to work with modded HP values.",
+   "downloads": 19119,
+   "last_updated": "2026-04-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zaolchi-SCP500B-1.0.4.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "Teaisnt/UmamusumePlayerModels",
+   "namespace": "Teaisnt",
+   "name": "UmamusumePlayerModels",
+   "description": "A mod containing all of my Umamusume suits. For more info, refer to the attached Thunderstore page.",
+   "downloads": 143616,
+   "last_updated": "2026-05-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Teaisnt-UmamusumePlayerModels-1.1.7.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "new-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "funtime_freddy488/FuntimeFoxy",
+   "namespace": "funtime_freddy488",
+   "name": "FuntimeFoxy",
+   "description": "Play as Funtime Foxy from FNAF. Also adds Lolbit",
+   "downloads": 21736,
+   "last_updated": "2026-01-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/funtime_freddy488-FuntimeFoxy-3.1.1.png",
+   "thunderstore_tags": [
+    "suits",
+    "asset-replacements"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "mascot-horror",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "inki/HSRSuits",
+   "namespace": "inki",
+   "name": "HSRSuits",
+   "description": "Play as your favourite Honkai Star Rail characters, this mod adds them as 3D suit models!",
+   "downloads": 35644,
+   "last_updated": "2025-05-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/inki-HSRSuits-3.1.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "new-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Yakka_Productions/LeadMeOut",
+   "namespace": "Yakka_Productions",
+   "name": "LeadMeOut",
+   "description": "Displays customizable navigation lines on the floor or compass HUD to help you locate facility exits.",
+   "downloads": 6198,
+   "last_updated": "2026-07-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Yakka_Productions-LeadMeOut-2.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside",
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "PowerFull/Sludgeld",
+   "namespace": "PowerFull",
+   "name": "Sludgeld",
+   "description": "V81 A new Swamp Moon. VR supported!",
+   "downloads": 21402,
+   "last_updated": "2026-07-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/PowerFull-Sludgeld-1.0.4.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "subsection": "other",
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new",
+    "lll"
+   ]
+  },
+  {
+   "id": "itsChroma/ChromaCosmetics",
+   "namespace": "itsChroma",
+   "name": "ChromaCosmetics",
+   "description": "Friends Cosmetics Pack",
+   "downloads": 1327,
+   "last_updated": "2026-04-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/itsChroma-ChromaCosmetics-1.0.1.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "mrov/LightsOut",
+   "namespace": "mrov",
+   "name": "LightsOut",
+   "description": "Disables items' lights in the ship to improve FPS",
+   "downloads": 773169,
+   "last_updated": "2026-04-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mrov-LightsOut-0.2.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "performance",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
+  },
+  {
+   "id": "SlapItNow/LethalHands",
+   "namespace": "SlapItNow",
+   "name": "LethalHands",
+   "description": "[v81] Allows the usage of your hands to fight back in dire situations.",
+   "downloads": 831725,
+   "last_updated": "2026-04-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SlapItNow-LethalHands-23.0.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "gear-tweaks",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "ZetaArcade/SpectateEnemiesFork",
+   "namespace": "ZetaArcade",
+   "name": "SpectateEnemiesFork",
+   "description": "Fork for v81. Allows you to spectate enemies when dead.",
+   "downloads": 39834,
+   "last_updated": "2026-04-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ZetaArcade-SpectateEnemiesFork-2.9.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "after-death",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "Wexop/RandomEnemiesSize",
+   "namespace": "Wexop",
+   "name": "RandomEnemiesSize",
+   "description": "Monsters now spawn with a random size. Configurable with LethalConfig: Outside, Indoor, Custom enemies and map hazards !",
+   "downloads": 201776,
+   "last_updated": "2026-04-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Wexop-RandomEnemiesSize-1.1.20.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters",
+    "hazards"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Crafty_Glitches/HSRScrapLIB",
+   "namespace": "Crafty_Glitches",
+   "name": "HSRScrapLIB",
+   "description": "Adds 39 items from Honkai Star Rail as scrap.",
+   "downloads": 22254,
+   "last_updated": "2026-05-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Crafty_Glitches-HSRScrapLIB-1.3.4.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Crafty_Glitches/HSRChimerasLIB",
+   "namespace": "Crafty_Glitches",
+   "name": "HSRChimerasLIB",
+   "description": "Adds 18 custom Honkai Star Rail Chimeras as scrap.",
+   "downloads": 14079,
+   "last_updated": "2026-05-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Crafty_Glitches-HSRChimerasLIB-1.2.5.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Crafty_Glitches/HSRBaseChimerasLIB",
+   "namespace": "Crafty_Glitches",
+   "name": "HSRBaseChimerasLIB",
+   "description": "Adds 23 Chimeras from Honkai Star Rail as scrap.",
+   "downloads": 7110,
+   "last_updated": "2026-11-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Crafty_Glitches-HSRBaseChimerasLIB-1.0.4.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Crafty_Glitches/HonkaiCatCakesLIB",
+   "namespace": "Crafty_Glitches",
+   "name": "HonkaiCatCakesLIB",
+   "description": "Adds basegame cat cakes from Honkai Rail as scrap. Including new cats",
+   "downloads": 14505,
+   "last_updated": "2026-05-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Crafty_Glitches-HonkaiCatCakesLIB-1.3.4.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "MonesMonesowicz/Abandoned_Cinema",
+   "namespace": "MonesMonesowicz",
+   "name": "Abandoned_Cinema",
+   "description": "New 1 interior (v80+)",
+   "downloads": 0,
+   "last_updated": "2026-05-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonesMonesowicz-Abandoned_Cinema-0.1.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "new",
+    "deprecated",
+    "lll"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "CptDristyler/InsanityModV81",
+   "namespace": "CptDristyler",
+   "name": "InsanityModV81",
+   "description": "Unofficial rebuild. Sanity drains in the facility, spikes at deaths, peaks with tunnel vision, camera shake, voice haunt + Paranoia weather. Multiplayer-fixed for v81 by Cpt.Dristyler. Original by Meeee.",
+   "downloads": 2268,
+   "last_updated": "2026-05-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/CptDristyler-InsanityModV81-1.0.8.png",
+   "thunderstore_tags": [
+    "bug-fixes",
+    "ai-generated"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Crafty_Glitches/HSRCardboardcutouts",
+   "namespace": "Crafty_Glitches",
+   "name": "HSRCardboardcutouts",
+   "description": "Adds 36 cardboard cutouts of Honkai Star Rail characters",
+   "downloads": 4293,
+   "last_updated": "2026-05-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Crafty_Glitches-HSRCardboardcutouts-1.2.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Crafty_Glitches/HSRFigurinesMod",
+   "namespace": "Crafty_Glitches",
+   "name": "HSRFigurinesMod",
+   "description": "Adds Honkai Star Rail characters as figurines",
+   "downloads": 6076,
+   "last_updated": "2026-06-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Crafty_Glitches-HSRFigurinesMod-1.5.2.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "TheDoofuses/The_Crew_Suits",
+   "namespace": "TheDoofuses",
+   "name": "The_Crew_Suits",
+   "description": "Uses more suits to load some silly suits made for goofing with friends.",
+   "downloads": 19001,
+   "last_updated": "2026-04-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheDoofuses-The_Crew_Suits-1.2.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "WolfGang/GoobasteraModel",
+   "namespace": "WolfGang",
+   "name": "GoobasteraModel",
+   "description": "Want a scavenger that is just a little silly? With eyes that have no thoughts behind them? Why not be a Goobastera?!",
+   "downloads": 2166,
+   "last_updated": "2026-05-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WolfGang-GoobasteraModel-0.1.3.png",
+   "thunderstore_tags": [
+    "suits",
+    "asset-replacements"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "new-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "RandowSilver/Random_Suits",
+   "namespace": "RandowSilver",
+   "name": "Random_Suits",
+   "description": "silly skins for fun",
+   "downloads": 3265,
+   "last_updated": "2026-04-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RandowSilver-Random_Suits-1.0.1.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Wataame/EternalFlashLights",
+   "namespace": "Wataame",
+   "name": "EternalFlashLights",
+   "description": "Flashlights don't use battery",
+   "downloads": 2159,
+   "last_updated": "2026-05-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Wataame-EternalFlashLights-1.0.0.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "gear-tweaks",
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Bananegame/PlayerModelsBG",
+   "namespace": "Bananegame",
+   "name": "PlayerModelsBG",
+   "description": "More PlayerModels instead of Suits",
+   "downloads": 1608,
+   "last_updated": "2026-05-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Bananegame-PlayerModelsBG-0.1.6.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "new-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "nicolengo1/LegoYoda3DModel",
+   "namespace": "nicolengo1",
+   "name": "LegoYoda3DModel",
+   "description": "Adds 4 suits that are variants of a model of Lego Yoda",
+   "downloads": 2201,
+   "last_updated": "2026-04-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/nicolengo1-LegoYoda3DModel-1.0.0.png",
+   "thunderstore_tags": [
+    "asset-replacements"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "new-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "COREsEND/A_Rather_Silly_Player_Model",
+   "namespace": "COREsEND",
+   "name": "A_Rather_Silly_Player_Model",
+   "description": "Three player suits that turn you into a very silly critter",
+   "downloads": 2299,
+   "last_updated": "2025-10-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/COREsEND-A_Rather_Silly_Player_Model-1.1.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "new-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ItsMazingerZ/Xenomorph_Suit",
+   "namespace": "ItsMazingerZ",
+   "name": "Xenomorph_Suit",
+   "description": "Original model from Dead by Daylight and downloaded from https://open3dlab.com/project/d4a6399a-c287-47fa-9fea-7c8dd30902b3/",
+   "downloads": 6182,
+   "last_updated": "2025-09-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ItsMazingerZ-Xenomorph_Suit-0.1.0.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "new-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "CubeMathsTeam/Masked_Model_Replacement",
+   "namespace": "CubeMathsTeam",
+   "name": "Masked_Model_Replacement",
+   "description": "When a masked enemy spawns from a vent, a random suit gets applied. This mod has ModelReplacementAPI support.",
+   "downloads": 21000,
+   "last_updated": "2026-06-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/CubeMathsTeam-Masked_Model_Replacement-1.3.2.png",
+   "thunderstore_tags": [
+    "suits",
+    "monsters"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "masked",
+   "why_here": "Changes how masked enemies look.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "atapono02/Xenos",
+   "namespace": "atapono02",
+   "name": "Xenos",
+   "description": "A moon filled with lush fauna and cherry forests.",
+   "downloads": 5072,
+   "last_updated": "2026-04-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/atapono02-Xenos-1.2.1.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "sources": [
+    "friends-pack-2025-05"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "subsection": "other",
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "WhiteSpike-Moon_Day_Speed_Multiplier_Patcher"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "new",
+    "needs-deprecated",
+    "lll"
+   ]
+  },
+  {
+   "id": "MelanieMelicious/Extended_Cosmetics_Addon_MelanieMelicious",
+   "namespace": "MelanieMelicious",
+   "name": "Extended_Cosmetics_Addon_MelanieMelicious",
+   "description": "Extension to More Company's cosmetics feature, to allow more diverse cosmetic options. I'll uh, write a tutorial I guess, but check description for now. Find me in Lethal Company Discord.",
+   "downloads": 8711,
+   "last_updated": "2026-07-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MelanieMelicious-Extended_Cosmetics_Addon_MelanieMelicious-1.1.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new"
    ]
   }
  ],
@@ -33983,7 +36207,14 @@
   "Shlygly/ReservedVitaminDetectorSlot",
   "SnackSBR/ReservedPeeperSlot",
   "Azx/ReservedItemSlotCore_PlusNonScrapSlots",
-  "Six_The_Dollar/GrabToSell_Without_NoSellLimit_Dependency"
+  "Six_The_Dollar/GrabToSell_Without_NoSellLimit_Dependency",
+  "Libeclubeurs/SomeSuits",
+  "Sehelitar/HazardControl",
+  "deB/WILDCARD_Cosmetics",
+  "Ozone/Glow_Steps",
+  "CptDristyler/InsanityModV81",
+  "COREsEND/A_Rather_Silly_Player_Model",
+  "ItsMazingerZ/Xenomorph_Suit"
  ],
  "subsections": {
   "cosmetics-suits": [
