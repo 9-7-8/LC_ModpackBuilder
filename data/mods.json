@@ -2577,7 +2577,7 @@
    "rank": 76,
    "section": "broad",
    "why_here": "Reworks several monsters plus sounds and other bits.",
-   "status": "testing",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "sources": [
@@ -2611,7 +2611,7 @@
    },
    "needs_patch": true,
    "patch_explain": [
-    "Our Diversity v81 Patch 81.0.x makes Diversity work on its own, but in packs that also have FixPluginTypesSerialization (a common library) two copies of Diversity load and the ship can't land (found 2026-12-02). A reworked 81.1.0 that fixes it is being tested; until then, avoid Diversity in big packs."
+    "Needs our Diversity v81 Patch (added automatically). Version 81.1.0 works alone and in big packs with FixPluginTypesSerialization (tested 2026-12-02 in a 70-mod pack). The 81.0.x now on Thunderstore only works without FixPluginTypesSerialization; 81.1.0 goes up next."
    ],
    "test_flags": []
   },
