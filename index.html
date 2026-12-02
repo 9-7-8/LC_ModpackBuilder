@@ -188,7 +188,7 @@ const moonTitle = m => (m.game_names && m.game_names.length)
   ? (m.game_names.length > 4 ? m.game_names.slice(0, 4).join(", ") + ` +${m.game_names.length - 4} more` : m.game_names.join(", ")) : null;
 const sortName = m => (moonTitle(m) || m.name).replace(/^[\d\s\-_]+/, "").toLowerCase();
 
-let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, hideUntested = false, hideUntestedOld = false, hiddenTags = new Set(), visible = {};
+let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, hideDeprecated = true, hideUntested = false, hideUntestedOld = false, hiddenTags = new Set(), visible = {};
 const isBroken = m => !!(m.broken_v81 || m.broken_via);
 let closed = new Set(JSON.parse(localStorage.getItem("mb-closed") || "[]"));
 const seenGroups = new Set(JSON.parse(localStorage.getItem("mb-groups-seen") || "[]"));
@@ -233,7 +233,7 @@ function render() {
   for (const key of data.sections) {
     let html = "";
     const [label, blurb] = SECTION_INFO[key] || [key, ""];
-    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(m.tags || []).some(t => hiddenTags.has(t)) && !(hideBroken && isBroken(m)) &&
+    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(m.tags || []).some(t => hiddenTags.has(t)) && !(hideBroken && isBroken(m)) && !(hideDeprecated && (m.tags || []).includes("deprecated")) &&
       (!q || [m.name, m.namespace, m.description, m.notes, ...(m.game_names || [])].join(" ").toLowerCase().includes(q)))
       .sort(key === "moons" ? (a, b) => sortName(a).localeCompare(sortName(b)) : (a, b) => b.downloads - a.downloads)
       .sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0));
@@ -270,6 +270,7 @@ function render() {
           ${m.fork ? `<div class="fork">Use instead: <a href="${esc(m.fork.url)}" target="_blank" rel="noopener">${esc(m.fork.label)}</a>${m.fork.github ? ` (<a href="${esc(m.fork.github)}" target="_blank" rel="noopener">source</a>)` : ""}. ${esc(m.fork.note)}</div>` : ""}
           ${(m.auto_add || []).length ? `<div class="auto">Picking it also adds ${m.auto_add.map(esc).join(", ")}.</div>` : ""}
           ${m.install_instead ? `<div class="auto">Picking it installs ${esc(m.install_instead)} instead of the original.</div>` : ""}
+          ${(m.needed_by || []).length ? `<div class="via">Deprecated, but ${m.needed_by.length} mod${m.needed_by.length > 1 ? "s" : ""} here need${m.needed_by.length > 1 ? "" : "s"} it: ${m.needed_by.map(esc).join(", ")}.</div>` : ""}
           ${m.patcher_note ? `<div class="patch">${esc(m.patcher_note)}</div>` : ""}
           ${m.highlight === "yellow" && m.id.endsWith("Firing_And_Team_Wipe_Patcher") ? `<div class="patch">Picking two or more mods it supports? Add this to make them work together.</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
@@ -284,7 +285,7 @@ function render() {
   }
   const inGroup = {};
   for (const [gk, g] of Object.entries(data.section_groups || {})) for (const k of g.sections) inGroup[k] = gk;
-  const filtering = hiddenTags.size || hideOld || hideUntested || hideUntestedOld || q || shown.size < Object.keys(STATUS).length;
+  const filtering = hideDeprecated || hiddenTags.size || hideOld || hideUntested || hideUntestedOld || q || shown.size < Object.keys(STATUS).length;
   const keep = k => secCount[k] > 0 || !filtering;
   const entries = [];
   for (const key of data.sections) if (!inGroup[key]) entries.push([(SECTION_INFO[key] || [key])[0], key, null]);
@@ -402,6 +403,12 @@ Promise.all([
   br.setAttribute("aria-pressed", "false");
   br.onclick = () => { hideBroken = !hideBroken; br.textContent = brLabel(); br.setAttribute("aria-pressed", !hideBroken); render(); };
   f.appendChild(br);
+  // deprecated packages are hidden by default too (her rule); ticking a mod that needs one still adds it
+  const dp = document.createElement("button");
+  const dpLabel = () => `${hideDeprecated ? "Show" : "Hide"} deprecated (${d.mods.filter(m => (m.tags || []).includes("deprecated")).length})`;
+  dp.textContent = dpLabel();
+  dp.onclick = () => { hideDeprecated = !hideDeprecated; dp.textContent = dpLabel(); render(); };
+  f.appendChild(dp);
   document.getElementById("foot").textContent =
     `${d.mods.length} mods listed. Download counts and dates from Thunderstore on ${d.updated}. Dates are when the mod was last updated, not proof it works on ${d.game_version}.`;
   document.getElementById("q").addEventListener("input", render);

@@ -41,6 +41,12 @@ for m in d["mods"]:
     if m["section"] == "moons" and names.get(m["id"]): m["game_names"] = names[m["id"]]
     else: m.pop("game_names", None)
 json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
+for m in d["mods"]:   # deprecated packages: which listed mods still need them
+    if "deprecated" in m["tags"]:
+        k = m["id"].replace("/", "-", 1)
+        m["needed_by"] = [x["id"] for x in d["mods"] if k in pk.get(x["id"].replace("/", "-", 1), {}).get("deps", [])]
+    else:
+        m.pop("needed_by", None)
 moons = [m for m in d["mods"] if m["section"] == "moons"]
 neither = [m["id"] for m in d["mods"] if "popular" not in m["tags"] and "new" not in m["tags"]]
 d["neither_popular_nor_new"] = neither

@@ -6527,7 +6527,7 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Oldest-50 test 2026-12-01: needs LethalExpansion, which fails to load on v81 (TypeLoadException: DunGen.RuntimeDungeon moved in v80). Content mod: flagged."
+    "Oldest-50 test 2026-12-01: needs LethalExpansion, which fails to load on v81 (TypeLoadException: DunGen.RuntimeDungeon moved in v80). Content mod: flagged. It also floods the log with SoftMask errors every frame (6,700+ in one run; found by halving the oldest 50 until only it was left)."
    ],
    "tags": [
     "content",
@@ -21181,6 +21181,9 @@
     "immersive",
     "deprecated",
     "pre-v81"
+   ],
+   "needed_by": [
+    "dopadream/ClaySurgeonOverhaul"
    ]
   },
   {
@@ -21239,6 +21242,14 @@
     "tweak",
     "deprecated",
     "pre-v81"
+   ],
+   "needed_by": [
+    "Crazybloglog/Horrifying_Bracken",
+    "Panton/Racist_Hoarding_Bugs",
+    "Astanpaeus/CreepyGirl",
+    "Mugen/FreeJesterPlus",
+    "SkrimpGang/AAAAAGHH",
+    "Juustiiin/DIO_Thumper"
    ]
   },
   {
@@ -21271,6 +21282,9 @@
     "immersive",
     "deprecated",
     "pre-v81"
+   ],
+   "needed_by": [
+    "dopadream/RebalancedMoonsBeta"
    ]
   },
   {
@@ -21304,6 +21318,9 @@
     "deprecated",
     "pre-v81",
     "lll"
+   ],
+   "needed_by": [
+    "Metrollen/FNAF_Moon"
    ]
   },
   {
@@ -21413,6 +21430,11 @@
     "tweak",
     "deprecated",
     "pre-v81"
+   ],
+   "needed_by": [
+    "MoonriseProject/Springfield",
+    "ViViKo/AllTheScrap",
+    "goblinfiend/Druggie"
    ]
   },
   {
@@ -21718,6 +21740,9 @@
     "tweak",
     "deprecated",
     "pre-v81"
+   ],
+   "needed_by": [
+    "NiceHairs/Symbiosis"
    ]
   },
   {
@@ -21782,6 +21807,10 @@
     "tweak",
     "deprecated",
     "pre-v81"
+   ],
+   "needed_by": [
+    "KlutzyBubbles/BetterEmotes",
+    "Anubis/ExtraDaysToDeadline"
    ]
   },
   {
@@ -22305,6 +22334,10 @@
     "immersive",
     "deprecated",
     "pre-v81"
+   ],
+   "needed_by": [
+    "fiufki/Siabudabu",
+    "LustrousLuna/Lunar_Lights"
    ]
   },
   {
@@ -22470,6 +22503,9 @@
     "deprecated",
     "pre-v81",
     "lll"
+   ],
+   "needed_by": [
+    "dopadream/RebalancedMoonsBeta"
    ]
   },
   {
@@ -22525,6 +22561,9 @@
     "tweak",
     "deprecated",
     "pre-v81"
+   ],
+   "needed_by": [
+    "goblinfiend/PlushiesPlus"
    ]
   },
   {
@@ -22661,6 +22700,17 @@
     "tweak",
     "deprecated",
     "pre-v81"
+   ],
+   "needed_by": [
+    "HoffmanTV/angry_british_bug",
+    "AriDev/JesterFree",
+    "Crazybloglog/Horrifying_Bracken",
+    "Panton/Racist_Hoarding_Bugs",
+    "Astanpaeus/CreepyGirl",
+    "Mugen/FreeJesterPlus",
+    "SkrimpGang/AAAAAGHH",
+    "Juustiiin/DIO_Thumper",
+    "Clementinise/CustomSounds"
    ]
   },
   {
@@ -22690,6 +22740,12 @@
     "deprecated",
     "pre-v81",
     "lll"
+   ],
+   "needed_by": [
+    "Boniato/Ganimedes",
+    "s1ckboy/Seichi",
+    "dopadream/RebalancedMoonsBeta",
+    "LethalMatt/PlayZone"
    ]
   },
   {
@@ -22934,6 +22990,9 @@
     "tweak",
     "deprecated",
     "pre-v81"
+   ],
+   "needed_by": [
+    "Tolian/Celestria"
    ]
   },
   {
