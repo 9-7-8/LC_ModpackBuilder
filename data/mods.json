@@ -13135,6 +13135,261 @@
    "kind": [
     "content"
    ]
+  },
+  {
+   "id": "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork",
+   "namespace": "9_7_8",
+   "name": "loaforcsSoundAPI_LethalCompany_v81_Fork",
+   "status": "works",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "description": "loaforc's Lethal Company bindings for SoundAPI, rebuilt for v81. Removed at once if the creator asks.",
+   "downloads": 2,
+   "last_updated": "2026-12-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-loaforcsSoundAPI_LethalCompany_v81_Fork-81.0.0.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "audio",
+    "clientside",
+    "ai-generated"
+   ],
+   "section": "library",
+   "kind": [
+    "tweak"
+   ],
+   "why_here": "Our v81 fork of loaforc's SoundAPI add-on.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "tags": [
+    "tweak",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "namespace": "9_7_8",
+   "name": "Firing_And_Team_Wipe_Patcher",
+   "status": "works",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "description": "For modpacks: gets firing and team wipe mods working together, and lets you choose what's kept or lost at the terminal. Does nothing on its own. Only tested with one player.",
+   "downloads": 6,
+   "last_updated": "2026-12-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-Firing_And_Team_Wipe_Patcher-0.1.0.png",
+   "thunderstore_tags": [
+    "bug-fixes",
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "section": "fired-team-wipe",
+   "kind": [
+    "tweak"
+   ],
+   "why_here": "Makes firing and team-wipe mods work together.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "tags": [
+    "tweak",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/ColliderFix",
+   "namespace": "9_7_8",
+   "name": "ColliderFix",
+   "status": "works",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "description": "EXPERIMENTAL. Tries to fix the cause of some \"BoxCollider does not support negative scale or size\" warnings, and never hides them. One early test result is unexplained. Read the page first.",
+   "downloads": 18,
+   "last_updated": "2026-11-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-ColliderFix-0.1.0.png",
+   "thunderstore_tags": [
+    "bug-fixes",
+    "ai-generated"
+   ],
+   "section": "other",
+   "kind": [
+    "tweak"
+   ],
+   "why_here": "Fixes the cause of BoxCollider warnings.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "tags": [
+    "tweak",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/PegasusInAJar",
+   "namespace": "9_7_8",
+   "name": "PegasusInAJar",
+   "status": "works",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "description": "Tame a wild pegasus, keep it in a jar, and fly your scrap back to the ship. Saddlebags, hunger, a different coat for every pegasus, and a chance of being thrown off. Works with Company R&D.",
+   "downloads": 45,
+   "last_updated": "2026-11-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-PegasusInAJar-0.1.0.png",
+   "thunderstore_tags": [
+    "items",
+    "vehicles",
+    "ai-generated"
+   ],
+   "section": "gear",
+   "kind": [
+    "content"
+   ],
+   "why_here": "A rideable pegasus kept in a jar.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "tags": [
+    "content",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/CompanyRnD",
+   "namespace": "9_7_8",
+   "name": "CompanyRnD",
+   "status": "works",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "description": "Late-game progression: upgrade every item in the game by hunting the right scrap. Research robots at the Company turn it into upgrades, new gear and weapons. Works with modded scrap and moons.",
+   "downloads": 461,
+   "last_updated": "2026-11-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-CompanyRnD-0.5.3.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items",
+    "ai-generated"
+   ],
+   "section": "late-game",
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "why_here": "Upgrade every item by researching scrap.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "tags": [
+    "content",
+    "tweak",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/CrewExpendable",
+   "namespace": "9_7_8",
+   "name": "CrewExpendable",
+   "status": "works",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "description": "Find the dead bodies of earlier crews, with their gear, letters and lore. Sell them and their families write to you, unless a mimic raises them first. Supports modded moons, suits, MoreCompany cosmetics, Mirage and Remnants. Very configurable.",
+   "downloads": 286,
+   "last_updated": "2026-11-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-CrewExpendable-0.1.1.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters",
+    "ai-generated"
+   ],
+   "section": "fired-team-wipe",
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "why_here": "Earlier crews' bodies, gear and letters turn up on moons.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "tags": [
+    "content",
+    "tweak",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/SuitTailor",
+   "namespace": "9_7_8",
+   "name": "SuitTailor",
+   "status": "works",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 preset suits, saved designs and share codes. A Suits tab in MoreCompany cosmetics; works in multiplayer.",
+   "downloads": 222,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics",
+    "ai-generated"
+   ],
+   "section": "cosmetics-suits",
+   "kind": [
+    "content"
+   ],
+   "why_here": "",
+   "ours_mod": true,
+   "pre_v81": false,
+   "tags": [
+    "content",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/LazyMoons",
+   "namespace": "9_7_8",
+   "name": "LazyMoons",
+   "status": "works",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
+   "downloads": 245,
+   "last_updated": "2026-11-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "moons",
+    "performance",
+    "ai-generated"
+   ],
+   "section": "performance",
+   "kind": [
+    "tweak"
+   ],
+   "why_here": "Less RAM on the first launch after adding moons.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "tags": [
+    "tweak",
+    "mine",
+    "lll"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
