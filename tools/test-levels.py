@@ -11,7 +11,20 @@ ROOT = os.path.join(os.environ["APPDATA"], "Thunderstore Mod Manager", "DataFold
 RANK = {"group": 1, "solo": 2, "lan": 3, "people": 4}
 
 def profile_mods(p):
-    return [n.replace("-", "/", 1) for n in re.findall(r'^\s*name:\s*"([^"]+)"', open(os.path.join(ROOT, p, "mods.yml"), encoding="utf-8").read(), re.M)]
+    """The mods a group run had: its profile's mods.yml, else the copy saved with its logs, else (batch profiles deleted
+    to save disk) the batch list plus every dependency, from data/packages.json."""
+    import glob
+    ymls = [os.path.join(ROOT, p, "mods.yml")] + sorted(glob.glob(os.path.join("tests", "runs", "*-" + p.replace("MB-Oldest-", "oldest"), "mods.yml")))
+    for y in ymls:
+        if os.path.exists(y):
+            return [n.replace("-", "/", 1) for n in re.findall(r'^\s*name:\s*"([^"]+)"', open(y, encoding="utf-8").read(), re.M)]
+    pk = json.load(open("data/packages.json", encoding="utf-8"))
+    seen, st = set(), open(os.path.join("tools", "smoketest", p.replace("MB-Oldest-", "oldest") + ".txt")).read().split()
+    while st:
+        k = st.pop()
+        if k in seen: continue
+        seen.add(k); st += pk.get(k, {}).get("deps", [])
+    return [k.replace("-", "/", 1) for k in sorted(seen)]
 
 # group runs: profile, date, mods with errors of their own (not marked works)
 GROUPS = [
