@@ -1,0 +1,31 @@
+"""python -I tools/derive.py
+Recomputes the fields in data/mods.json that come from other data. Run it after any fetch or test.
+- tags: "pre-v81" (pre_v81), "lll" (LethalLevelLoader anywhere in its dependencies, from data/packages.json),
+  "errors" (has test_flags). New tags also need an entry in TAGS in index.html.
+- game_names: in-game moon names from data/moon-names.json (moons only)."""
+import json, os
+
+d = json.load(open("data/mods.json", encoding="utf-8"))
+pk = json.load(open("data/packages.json", encoding="utf-8")) if os.path.exists("data/packages.json") else {}
+names = json.load(open("data/moon-names.json", encoding="utf-8")) if os.path.exists("data/moon-names.json") else {}
+
+def closure(key):
+    seen, stack = set(), [key]
+    while stack:
+        k = stack.pop()
+        if k in seen: continue
+        seen.add(k); stack += pk.get(k, {}).get("deps", [])
+    return seen
+
+for m in d["mods"]:
+    key = m["id"].replace("/", "-", 1)
+    tags = []
+    if m.get("test_flags"): tags.append("errors")
+    if m.get("pre_v81"): tags.append("pre-v81")
+    if key != "IAmBatby-LethalLevelLoader" and "IAmBatby-LethalLevelLoader" in closure(key): tags.append("lll")
+    m["tags"] = tags
+    if m["section"] == "moons" and names.get(m["id"]): m["game_names"] = names[m["id"]]
+    else: m.pop("game_names", None)
+json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
+moons = [m for m in d["mods"] if m["section"] == "moons"]
+print("lll:", sum("lll" in m["tags"] for m in d["mods"]), "| moons with names:", sum(bool(m.get("game_names")) for m in moons), "of", len(moons))

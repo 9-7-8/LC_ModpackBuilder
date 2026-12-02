@@ -65,11 +65,19 @@ h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02
 .status.partial{color:var(--text);border-color:var(--text-dim);border-style:dashed}
 .status.rejected{color:var(--text-faint);text-decoration:line-through}
 .mod.rejected{opacity:.55}
-.old{display:inline-block;border:1px dashed var(--text-faint);color:var(--text-faint);padding:0 6px;font-size:11px;letter-spacing:.04em;margin-left:6px;vertical-align:1px}
+.tag{display:inline-block;border:1px solid var(--c);color:var(--c);padding:0 6px;font-size:11px;letter-spacing:.04em;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.pick{grid-row:span 2;align-self:start;margin-top:14px;width:18px;height:18px;cursor:pointer}
+.mod{grid-template-columns:22px 48px 1fr auto}
+.mod.picked{background:hsl(var(--tint)/.05)}
+.secbtns{float:right;display:flex;gap:6px;text-transform:none}
+.secbtns button{font-size:11px;padding:.15rem .5rem}
+#tray{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0;margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
+#tray b{font-weight:500;color:var(--neon);text-shadow:var(--text-glow)}
+#tray .muted{color:var(--text-faint);font-size:12px}
 .flag{font-size:13px;color:var(--text);border-left:2px dashed var(--text-dim);padding-left:.5rem;margin-top:4px}
 .empty{color:var(--text-faint);font-size:13px;padding:10px 0}
 footer{margin-top:50px;color:var(--text-faint);font-size:12px}
-@media (max-width:560px){.mod{grid-template-columns:40px 1fr}.mod img{width:40px;height:40px}.mod .meta{grid-column:2;text-align:left}}
+@media (max-width:560px){.mod{grid-template-columns:22px 40px 1fr}.mod img{width:40px;height:40px}.mod .meta{grid-column:3;text-align:left}}
 </style>
 </head>
 <body>
@@ -83,6 +91,7 @@ footer{margin-top:50px;color:var(--text-faint);font-size:12px}
   <div class="bar" id="filters" role="group" aria-label="Show status"></div>
   <nav class="toc" id="toc"></nav>
   <div id="list"><p class="empty">Loading…</p></div>
+  <div id="tray"></div>
   <footer id="foot"></footer>
 </main>
 <script>
@@ -117,47 +126,109 @@ const STATUS = {
   "partial": "Partly: make my own",
   "rejected": "Rejected",
 };
+// Tags: add new ones here. Each gets its own colour.
+const TAGS = {
+  "errors":  { label: "errors on v81", color: "#e06c6c", title: "Showed errors in our v81 test. See the note under it." },
+  "pre-v81": { label: "pre v81",       color: "#d9a441", title: "Last updated before v81 came out. It may still work." },
+  "lll":     { label: "LLL",           color: "#5fb3d9", title: "Needs LethalLevelLoader." },
+};
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1) + "M" : n >= 1e3 ? Math.round(n/1e3) + "k" : String(n);
+const bytes = n => n >= 1e9 ? (n/1e9).toFixed(2) + " GB" : Math.max(1, Math.round(n/1e6)) + " MB";
+const pkgKey = m => m.namespace + "-" + m.name;
+// Moons show their in-game names and sort by name, ignoring the number in front ("43 Orion" sorts as Orion).
+const moonTitle = m => (m.game_names && m.game_names.length)
+  ? (m.game_names.length > 4 ? m.game_names.slice(0, 4).join(", ") + ` +${m.game_names.length - 4} more` : m.game_names.join(", ")) : null;
+const sortName = m => (moonTitle(m) || m.name).replace(/^[\d\s\-_]+/, "").toLowerCase();
 
-let data, shown = new Set(Object.keys(STATUS)), hideOld = false;
+let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, visible = {};
+let picked = new Set(JSON.parse(localStorage.getItem("mb-picked") || "[]"));
+const save = () => localStorage.setItem("mb-picked", JSON.stringify([...picked]));
+
+function tray() {
+  const t = document.getElementById("tray");
+  const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...picked].map(id => id.replace("/", "-"))];
+  while (stack.length) {
+    const k = stack.pop();
+    if (need.has(k)) continue;
+    need.add(k);
+    for (const d of (pkgs[k]?.deps || [])) if (!need.has(d)) stack.push(d);
+  }
+  let size = 0, unknown = 0;
+  for (const k of need) { const s = pkgs[k]?.size; if (s) size += s; else unknown++; }
+  const deps = need.size - picked.size;
+  t.innerHTML = picked.size
+    ? `<span><b>${picked.size}</b> picked + ${deps} they need</span><span>about <b>${bytes(size)}</b></span>
+       <button id="clearall">Uncheck everything</button>
+       <span class="muted">Added up from each mod's download size, which is close to what it takes in the profile folder.${unknown ? ` ${unknown} have no size yet.` : ""}</span>`
+    : `<span class="muted">Tick mods to see how big your modpack folder would be.</span>`;
+  const c = document.getElementById("clearall");
+  if (c) c.onclick = () => { picked.clear(); save(); render(); };
+}
 
 function render() {
   const q = document.getElementById("q").value.trim().toLowerCase();
   const list = document.getElementById("list"), toc = document.getElementById("toc");
   let html = "", tocHtml = "";
+  visible = {};
   for (const key of data.sections) {
     const [label, blurb] = SECTION_INFO[key] || [key, ""];
     const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) &&
-      (!q || (m.name + " " + m.namespace + " " + m.description + " " + m.notes).toLowerCase().includes(q)))
-      .sort((a, b) => b.downloads - a.downloads);
+      (!q || [m.name, m.namespace, m.description, m.notes, ...(m.game_names || [])].join(" ").toLowerCase().includes(q)))
+      .sort(key === "moons" ? (a, b) => sortName(a).localeCompare(sortName(b)) : (a, b) => b.downloads - a.downloads);
+    visible[key] = mods.map(m => m.id);
     tocHtml += `<a href="#${key}">${esc(label)}<span class="n">${mods.length}</span></a>`;
-    html += `<section id="${key}"><h2>${esc(label)}<span class="n">${mods.length}</span></h2>`;
+    html += `<section id="${key}"><h2>${esc(label)}<span class="n">${mods.length}</span>` +
+      (mods.length ? `<span class="secbtns"><button data-all="${key}">Check all</button><button data-none="${key}">Uncheck all</button></span>` : "") + `</h2>`;
     if (blurb) html += `<p class="blurb">${esc(blurb)}</p>`;
     if (!mods.length) html += `<p class="empty">Nothing here yet.</p>`;
     for (const m of mods) {
       const url = `https://thunderstore.io/c/lethal-company/p/${encodeURIComponent(m.namespace)}/${encodeURIComponent(m.name)}/`;
-      html += `<div class="mod ${esc(m.status)}">
+      const mt = key === "moons" ? moonTitle(m) : null;
+      const pretty = m.name.replace(/_/g, " ");
+      const tags = (m.tags || []).filter(t => TAGS[t]).map(t =>
+        `<span class="tag" style="--c:${TAGS[t].color}" title="${esc(TAGS[t].title)}">${esc(TAGS[t].label)}</span>`).join("");
+      const sz = pkgs[pkgKey(m)]?.size;
+      html += `<div class="mod ${esc(m.status)}${picked.has(m.id) ? " picked" : ""}">
+        <input type="checkbox" class="pick" data-id="${esc(m.id)}" ${picked.has(m.id) ? "checked" : ""} aria-label="Pick ${esc(pretty)}">
         <img src="${esc(m.icon)}" alt="" loading="lazy" width="48" height="48">
         <div>
-          <a class="title" href="${url}" target="_blank" rel="noopener">${esc(m.name.replace(/_/g, " "))}</a><span class="by">by ${esc(m.namespace)}</span>${m.pre_v81 ? `<span class="old" title="Last updated before v81 (${esc(data.v81_cutoff)}). It may still work.">pre v81</span>` : ""}
+          <a class="title" href="${url}" target="_blank" rel="noopener">${esc(mt || pretty)}</a><span class="by">${mt ? esc(pretty) + " " : ""}by ${esc(m.namespace)}</span>${tags}
           <div class="desc">${esc(m.description)}</div>
           ${m.why_here ? `<div class="why">${esc(m.why_here)}</div>` : ""}
           ${(m.test_flags || []).map(t => `<div class="flag">⚠ ${esc(t)}</div>`).join("")}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
         </div>
         <div class="meta"><span class="status ${esc(m.status)}">${esc(STATUS[m.status] || m.status)}</span><br>
-          ${fmt(m.downloads)} downloads<br>updated ${esc(m.last_updated)}</div>
+          ${fmt(m.downloads)} downloads<br>updated ${esc(m.last_updated)}${sz ? `<br>${bytes(sz)}` : ""}</div>
       </div>`;
     }
     html += `</section>`;
   }
   list.innerHTML = html;
   toc.innerHTML = tocHtml;
+  tray();
 }
 
-fetch("data/mods.json").then(r => r.json()).then(d => {
-  data = d;
+document.addEventListener("change", e => {
+  if (!e.target.classList.contains("pick")) return;
+  const id = e.target.dataset.id;
+  e.target.checked ? picked.add(id) : picked.delete(id);
+  e.target.closest(".mod").classList.toggle("picked", e.target.checked);
+  save(); tray();
+});
+document.addEventListener("click", e => {
+  const all = e.target.dataset && e.target.dataset.all, none = e.target.dataset && e.target.dataset.none;
+  if (!all && !none) return;
+  for (const id of visible[all || none] || []) all ? picked.add(id) : picked.delete(id);
+  save(); render();
+});
+
+Promise.all([
+  fetch("data/mods.json").then(r => r.json()),
+  fetch("data/packages.json").then(r => r.ok ? r.json() : {}).catch(() => ({})),
+]).then(([d, p]) => {
+  data = d; pkgs = p;
   document.getElementById("ver").textContent = d.game_version;
   const f = document.getElementById("filters");
   for (const [k, label] of Object.entries(STATUS)) {
