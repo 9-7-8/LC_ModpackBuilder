@@ -1,0 +1,1862 @@
+{
+ "updated": "2026-12-01",
+ "game_version": "v81",
+ "sections": [
+  "moons",
+  "interiors",
+  "monsters",
+  "cosmetics-3d",
+  "cosmetics-suits",
+  "fired-team-wipe",
+  "after-death",
+  "quota",
+  "scrap",
+  "gear",
+  "hud",
+  "late-game",
+  "library",
+  "other"
+ ],
+ "skipped_modpacks": [
+  "AudioKnight/StarlancerMoons"
+ ],
+ "mods": [
+  {
+   "id": "BepInEx/BepInExPack",
+   "namespace": "BepInEx",
+   "name": "BepInExPack",
+   "description": "BepInEx pack for Mono Unity games. Preconfigured and ready to use.",
+   "downloads": 34605571,
+   "last_updated": "2026-03-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BepInEx-BepInExPack-5.4.2305.png",
+   "thunderstore_tags": [],
+   "rank": 1,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "ebkr/r2modman",
+   "namespace": "ebkr",
+   "name": "r2modman",
+   "description": "A simple and easy to use mod manager for many games using Thunderstore",
+   "downloads": 10919616,
+   "last_updated": "2026-10-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png",
+   "thunderstore_tags": [
+    "tools"
+   ],
+   "rank": 2,
+   "section": "other",
+   "why_here": "The mod manager app itself, not something that goes in the pack.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "notnotnotswipez/MoreCompany",
+   "namespace": "notnotnotswipez",
+   "name": "MoreCompany",
+   "description": "A stable lobby player count expansion mod. With cosmetics!",
+   "downloads": 27212800,
+   "last_updated": "2026-04-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/notnotnotswipez-MoreCompany-1.14.0.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "rank": 3,
+   "section": "other",
+   "why_here": "Bigger lobbies; also has its own cosmetics.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Evaisa/LethalLib",
+   "namespace": "Evaisa",
+   "name": "LethalLib",
+   "description": "Personal modding tools for Lethal Company",
+   "downloads": 24209020,
+   "last_updated": "2026-04-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Evaisa-LethalLib-1.2.0.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries"
+   ],
+   "rank": 4,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "FlipMods/ReservedItemSlotCore",
+   "namespace": "FlipMods",
+   "name": "ReservedItemSlotCore",
+   "description": "The core mod for all ReservedItemSlot mods. Adds functionality for all ReservedItemSlot mods and adds API functions! LCVR Compatible",
+   "downloads": 22896441,
+   "last_updated": "2026-04-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-ReservedItemSlotCore-2.0.55.png",
+   "thunderstore_tags": [
+    "libraries",
+    "clientside",
+    "serverside"
+   ],
+   "rank": 5,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Rune580/LethalCompany_InputUtils",
+   "namespace": "Rune580",
+   "name": "LethalCompany_InputUtils",
+   "description": "API/Library for creating Unity InputActions with in-game re-binding support. Provides an alternative UI that allows for supporting mods to have in-game re-bindable keybinds.",
+   "downloads": 19919778,
+   "last_updated": "2026-10-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Rune580-LethalCompany_InputUtils-0.7.14.png",
+   "thunderstore_tags": [
+    "libraries"
+   ],
+   "rank": 6,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "FlipMods/TooManyEmotes",
+   "namespace": "FlipMods",
+   "name": "TooManyEmotes",
+   "description": "Adds over 300 new emotes! Includes emote wheel, allows Masked Enemies to emote, adds emote music (can be muted), implements a system for purchasing emotes on the store (optional), and much more!",
+   "downloads": 18056462,
+   "last_updated": "2026-05-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-TooManyEmotes-2.3.17.png",
+   "thunderstore_tags": [
+    "clientside",
+    "emotes"
+   ],
+   "rank": 7,
+   "section": "other",
+   "why_here": "Emotes (no emotes section yet).",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "x753/More_Suits",
+   "namespace": "x753",
+   "name": "More_Suits",
+   "description": "Adds more suits to choose from, and can be used as a library to load your own suits!",
+   "downloads": 17623950,
+   "last_updated": "2026-07-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/x753-More_Suits-1.5.4.png",
+   "thunderstore_tags": [
+    "libraries",
+    "suits"
+   ],
+   "rank": 8,
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "FlipMods/ReservedFlashlightSlot",
+   "namespace": "FlipMods",
+   "name": "ReservedFlashlightSlot",
+   "description": "Gives a dedicated Flashlight slot on the right side of your screen that can optionally be purchased! Can be toggled with [F] to activate the Flashlight at anytime.",
+   "downloads": 16342643,
+   "last_updated": "2025-02-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-ReservedFlashlightSlot-2.0.10.png",
+   "thunderstore_tags": [
+    "clientside",
+    "equipment"
+   ],
+   "rank": 9,
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "x753/Mimics",
+   "namespace": "x753",
+   "name": "Mimics",
+   "description": "Adds a dangerous new monster to the game. Can you figure out what's real or will you be devoured?",
+   "downloads": 14402856,
+   "last_updated": "2026-04-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/x753-Mimics-2.7.4.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "rank": 10,
+   "section": "monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "IAmBatby/LethalLevelLoader",
+   "namespace": "IAmBatby",
+   "name": "LethalLevelLoader",
+   "description": "A Custom API to support the manual and dynamic integration of all forms of custom content in Lethal Company. (v81 Compatible)",
+   "downloads": 13399162,
+   "last_updated": "2026-09-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/IAmBatby-LethalLevelLoader-1.7.13.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "misc",
+    "serverside",
+    "equipment",
+    "items",
+    "monsters",
+    "moons",
+    "poster",
+    "interiors"
+   ],
+   "rank": 11,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "FlipMods/ReservedWalkieSlot",
+   "namespace": "FlipMods",
+   "name": "ReservedWalkieSlot",
+   "description": "Gives a dedicated Walkie slot on the right side of your screen that can optionally be purchased! You can press [X] to activate and speak into the Walkie at anytime.",
+   "downloads": 12453028,
+   "last_updated": "2025-02-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-ReservedWalkieSlot-2.0.7.png",
+   "thunderstore_tags": [
+    "clientside",
+    "equipment"
+   ],
+   "rank": 12,
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "malco/Lategame_Upgrades",
+   "namespace": "malco",
+   "name": "Lategame_Upgrades",
+   "description": "Mod focused on providing many upgrades which are purchaseable from the terminal through an interactive application. Most if not all of the available upgrades are configurable to allow customized experiences to everyone's liking.",
+   "downloads": 10788450,
+   "last_updated": "2026-11-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/malco-Lategame_Upgrades-3.14.3.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items"
+   ],
+   "rank": 13,
+   "section": "late-game",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Evaisa/HookGenPatcher",
+   "namespace": "Evaisa",
+   "name": "HookGenPatcher",
+   "description": "Generates MonoMod.RuntimeDetour.HookGen's MMHOOK file during the BepInEx preloader phase.",
+   "downloads": 10096335,
+   "last_updated": "2023-11-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Evaisa-HookGenPatcher-0.0.5.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "misc"
+   ],
+   "rank": 14,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "BunyaPineTree/ModelReplacementAPI",
+   "namespace": "BunyaPineTree",
+   "name": "ModelReplacementAPI",
+   "description": "API to simplify model replacement",
+   "downloads": 9491744,
+   "last_updated": "2026-05-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BunyaPineTree-ModelReplacementAPI-2.4.20.png",
+   "thunderstore_tags": [
+    "libraries",
+    "clientside",
+    "cosmetics",
+    "asset-replacements"
+   ],
+   "rank": 15,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "loaforc/loaforcsSoundAPI",
+   "namespace": "loaforc",
+   "name": "loaforcsSoundAPI",
+   "description": "A general use library to replace sounds in Unity games.",
+   "downloads": 9439439,
+   "last_updated": "2026-08-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/loaforc-loaforcsSoundAPI-2.0.13.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "audio",
+    "clientside"
+   ],
+   "rank": 16,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "sunnobunno/YippeeMod",
+   "namespace": "sunnobunno",
+   "name": "YippeeMod",
+   "description": "Changes the chitter SFX of the Hoarding Bug to the yippee-tbh sound",
+   "downloads": 9131285,
+   "last_updated": "2024-02-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/sunnobunno-YippeeMod-1.2.4.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "rank": 17,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "AinaVT/LethalConfig",
+   "namespace": "AinaVT",
+   "name": "LethalConfig",
+   "description": "Provides an in-game config menu for players to edit their configs, and an API for other mods to use and customize their entries.",
+   "downloads": 8659346,
+   "last_updated": "2025-02-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AinaVT-LethalConfig-1.4.6.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "clientside"
+   ],
+   "rank": 18,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Hamunii/DetourContext_Dispose_Fix",
+   "namespace": "Hamunii",
+   "name": "DetourContext_Dispose_Fix",
+   "description": "A BepInEx patcher to fix MonoMod.RuntimeDetour's DetourContext.Dispose not working.",
+   "downloads": 7693752,
+   "last_updated": "2026-05-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Hamunii-DetourContext_Dispose_Fix-1.0.9.png",
+   "thunderstore_tags": [],
+   "rank": 19,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Hamunii/AutoHookGenPatcher",
+   "namespace": "Hamunii",
+   "name": "AutoHookGenPatcher",
+   "description": "Automatically generates MonoMod.RuntimeDetour.HookGen's MMHOOK files during the BepInEx preloader phase.",
+   "downloads": 7690753,
+   "last_updated": "2026-05-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Hamunii-AutoHookGenPatcher-1.1.1.png",
+   "thunderstore_tags": [
+    "tools"
+   ],
+   "rank": 20,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Verity/TooManySuits",
+   "namespace": "Verity",
+   "name": "TooManySuits",
+   "description": "More Suits Addon that adds pages to the suit rack.",
+   "downloads": 7682831,
+   "last_updated": "2026-06-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Verity-TooManySuits-2.0.4.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics"
+   ],
+   "rank": 21,
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Gemumoddo/LethalEmotesAPI",
+   "namespace": "Gemumoddo",
+   "name": "LethalEmotesAPI",
+   "description": "API for adding emotes to Lethal Company",
+   "downloads": 7675526,
+   "last_updated": "2026-04-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Gemumoddo-LethalEmotesAPI-1.18.0.png",
+   "thunderstore_tags": [
+    "libraries",
+    "emotes"
+   ],
+   "rank": 22,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Evaisa/FixPluginTypesSerialization",
+   "namespace": "Evaisa",
+   "name": "FixPluginTypesSerialization",
+   "description": "Fix custom Serializable structs and such not properly getting deserialized by Unity.",
+   "downloads": 7332828,
+   "last_updated": "2025-10-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Evaisa-FixPluginTypesSerialization-1.1.4.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "misc"
+   ],
+   "rank": 23,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "EliteMasterEric/Coroner",
+   "namespace": "EliteMasterEric",
+   "name": "Coroner",
+   "description": "Add Cause of Death to the performance report, now with a Mod API!",
+   "downloads": 7312475,
+   "last_updated": "2026-09-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/EliteMasterEric-Coroner-2.4.2.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "rank": 24,
+   "section": "after-death",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "MonoDetour/MonoDetour",
+   "namespace": "MonoDetour",
+   "name": "MonoDetour",
+   "description": "Easy and convenient .NET detouring library, powered by MonoMod.RuntimeDetour.",
+   "downloads": 6900746,
+   "last_updated": "2026-11-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonoDetour-MonoDetour-0.7.1900.png",
+   "thunderstore_tags": [
+    "libraries"
+   ],
+   "rank": 25,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "MonoDetour/MonoDetour_BepInEx_5",
+   "namespace": "MonoDetour",
+   "name": "MonoDetour_BepInEx_5",
+   "description": "HarmonyX interop & BepInEx 5 logger integration for MonoDetour. Initializes MonoDetour early as a side effect.",
+   "downloads": 6888982,
+   "last_updated": "2026-11-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MonoDetour-MonoDetour_BepInEx_5-0.7.1900.png",
+   "thunderstore_tags": [
+    "libraries"
+   ],
+   "rank": 26,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "xilophor/LethalNetworkAPI",
+   "namespace": "xilophor",
+   "name": "LethalNetworkAPI",
+   "description": "A library/API to allow developers to easily add networking to their mods.",
+   "downloads": 6759849,
+   "last_updated": "2026-05-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/xilophor-LethalNetworkAPI-3.4.2.png",
+   "thunderstore_tags": [
+    "libraries",
+    "clientside",
+    "serverside"
+   ],
+   "rank": 27,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "FlipMods/BetterStamina",
+   "namespace": "FlipMods",
+   "name": "BetterStamina",
+   "description": "Tweaks stamina regen/consumption, as well as lessens the penalty of speed/stamina based on weight. Config values are fully customizable for stamina, movement speed, ladder climbing speed, jumping, etc, and will sync with the host.",
+   "downloads": 6717799,
+   "last_updated": "2025-10-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-BetterStamina-1.5.7.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside"
+   ],
+   "rank": 28,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "NotAtomicBomb/TerminalApi",
+   "namespace": "NotAtomicBomb",
+   "name": "TerminalApi",
+   "description": "A Terminal Api",
+   "downloads": 6683967,
+   "last_updated": "2026-03-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/NotAtomicBomb-TerminalApi-1.5.6.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries"
+   ],
+   "rank": 29,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "AudioKnight/StarlancerAIFix",
+   "namespace": "AudioKnight",
+   "name": "StarlancerAIFix",
+   "description": "Automatically assigns interior/exterior AI for enemies based on their spawn location and adjusts certain behaviors so that they act appropriately. Part of my Starlancer Series!",
+   "downloads": 6537348,
+   "last_updated": "2026-05-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AudioKnight-StarlancerAIFix-3.13.2.png",
+   "thunderstore_tags": [],
+   "rank": 30,
+   "section": "monsters",
+   "why_here": "Fixes how modded enemies pick inside/outside AI.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "qwbarch/Mirage",
+   "namespace": "qwbarch",
+   "name": "Mirage",
+   "description": "Voice mimicking where all players hear the same voice, with a focus on masked enemies. Alternative to Skinwalkers + MaskedEnemyOverhaul.",
+   "downloads": 6516944,
+   "last_updated": "2026-05-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/qwbarch-Mirage-1.29.1.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "rank": 31,
+   "section": "monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "fumiko/CullFactory",
+   "namespace": "fumiko",
+   "name": "CullFactory",
+   "description": "Stops rendering interior rooms that aren't visible - Helps with performance without affecting visuals.",
+   "downloads": 5973102,
+   "last_updated": "2026-11-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/fumiko-CullFactory-2.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "performance"
+   ],
+   "rank": 32,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Jordo/NeedyCats",
+   "namespace": "Jordo",
+   "name": "NeedyCats",
+   "description": "[v80] You like cats? The company likes cats too! Find them roaming the various abandoned facilities and bring them home!",
+   "downloads": 5908965,
+   "last_updated": "2026-04-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Jordo-NeedyCats-1.2.5.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "items"
+   ],
+   "rank": 33,
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "AllToasters/SpectateEnemies",
+   "namespace": "AllToasters",
+   "name": "SpectateEnemies",
+   "description": "Allows you to spectate enemies when dead.",
+   "downloads": 5849636,
+   "last_updated": "2026-04-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AllToasters-SpectateEnemies-2.9.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "rank": 34,
+   "section": "after-death",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Lordfirespeed/OdinSerializer",
+   "namespace": "Lordfirespeed",
+   "name": "OdinSerializer",
+   "description": "Fast, robust, powerful and extendible .NET serializer built for Unity",
+   "downloads": 5756501,
+   "last_updated": "2025-05-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Lordfirespeed-OdinSerializer-2024.2.2700.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "misc"
+   ],
+   "rank": 35,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "FlipMods/HotbarPlus",
+   "namespace": "FlipMods",
+   "name": "HotbarPlus",
+   "description": "Many quality of life and configurable hotbar settings and tweaks, including setting custom hotbar sizes that will sync with the host. Energy bars included. Lightning warning icons included. Additional slots can now be purchased!",
+   "downloads": 5735531,
+   "last_updated": "2025-10-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-HotbarPlus-1.8.6.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "equipment",
+    "items",
+    "tweaks-and-quality-of-life"
+   ],
+   "rank": 36,
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "TwinDimensionalProductions/CoilHeadStare",
+   "namespace": "TwinDimensionalProductions",
+   "name": "CoilHeadStare",
+   "description": "Makes the Coil Head slowly turn and face you even while you are looking directly at it. Reminding you that it only needs you to falter for a single moment. Extra feature: Coil Head spring bounces when hit with a shovel.",
+   "downloads": 5631269,
+   "last_updated": "2025-05-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TwinDimensionalProductions-CoilHeadStare-1.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "monsters"
+   ],
+   "rank": 37,
+   "section": "monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "sfDesat/Orion",
+   "namespace": "sfDesat",
+   "name": "Orion",
+   "description": "A new moon. [The Vanilla Update]",
+   "downloads": 5217865,
+   "last_updated": "2025-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/sfDesat-Orion-2.1.7.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "rank": 38,
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Hardy/LCMaxSoundsFix",
+   "namespace": "Hardy",
+   "name": "LCMaxSoundsFix",
+   "description": "Simple mod that increase max number of simultaneous playing sounds, hopefully fixing missing footsteps and other missing sound problems.",
+   "downloads": 5211001,
+   "last_updated": "2024-05-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Hardy-LCMaxSoundsFix-1.2.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside"
+   ],
+   "rank": 39,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "MegaPiggy/BuyableShotgunShells",
+   "namespace": "MegaPiggy",
+   "name": "BuyableShotgunShells",
+   "description": "Adds shotgun shells to the store for 20 credits (Configurable)",
+   "downloads": 5174849,
+   "last_updated": "2024-07-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MegaPiggy-BuyableShotgunShells-1.3.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "items"
+   ],
+   "rank": 40,
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Renegades/FlashlightToggle",
+   "namespace": "Renegades",
+   "name": "FlashlightToggle",
+   "description": "Press F to toggle a flashlight in your inventory. CLIENT SIDE. REBINDABLE IN-GAME",
+   "downloads": 4978814,
+   "last_updated": "2023-12-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Renegades-FlashlightToggle-1.5.0.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "rank": 41,
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Sigurd/CSync",
+   "namespace": "Sigurd",
+   "name": "CSync",
+   "description": "Configuration file syncing library for BepInEx.",
+   "downloads": 4908239,
+   "last_updated": "2024-05-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Sigurd-CSync-5.0.1.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "rank": 42,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "MaxWasUnavailable/LethalModDataLib",
+   "namespace": "MaxWasUnavailable",
+   "name": "LethalModDataLib",
+   "description": "A library for Lethal Company, providing a standardised way to save and load modded data.",
+   "downloads": 4799716,
+   "last_updated": "2024-04-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MaxWasUnavailable-LethalModDataLib-1.2.2.png",
+   "thunderstore_tags": [
+    "libraries",
+    "misc",
+    "clientside",
+    "serverside"
+   ],
+   "rank": 43,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "JacobG5/JLL",
+   "namespace": "JacobG5",
+   "name": "JLL",
+   "description": "Jacob's Lethal Libraries - For Jacob's Mods",
+   "downloads": 4749734,
+   "last_updated": "2026-05-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/JacobG5-JLL-1.10.1.png",
+   "thunderstore_tags": [
+    "libraries"
+   ],
+   "rank": 44,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "loaforc/FacilityMeltdown",
+   "namespace": "loaforc",
+   "name": "FacilityMeltdown",
+   "description": "Maybe taking the apparatus out isn't such a great idea...",
+   "downloads": 4693541,
+   "last_updated": "2026-05-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/loaforc-FacilityMeltdown-2.7.5.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "rank": 45,
+   "section": "other",
+   "why_here": "Apparatus event: pulling it starts a meltdown.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "MegaPiggy/BuyableShotgun",
+   "namespace": "MegaPiggy",
+   "name": "BuyableShotgun",
+   "description": "Adds shotguns to the store for 700 credits (Configurable)",
+   "downloads": 4646376,
+   "last_updated": "2024-07-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MegaPiggy-BuyableShotgun-1.3.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "items"
+   ],
+   "rank": 46,
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "KoderTeh/Boombox_Controller",
+   "namespace": "KoderTeh",
+   "name": "Boombox_Controller",
+   "description": "Allows you to easily upload a track to the boombox by specifying a link",
+   "downloads": 4479290,
+   "last_updated": "2025-02-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/KoderTeh-Boombox_Controller-1.2.7.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "rank": 47,
+   "section": "gear",
+   "why_here": "Boombox music from a link.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "ButteryStancakes/EnemySoundFixes",
+   "namespace": "ButteryStancakes",
+   "name": "EnemySoundFixes",
+   "description": "Fixes numerous issues with missing sound effects, or SFX playing when they shouldn't.",
+   "downloads": 4287858,
+   "last_updated": "2026-10-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-EnemySoundFixes-1.9.23.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside",
+    "monsters",
+    "bug-fixes"
+   ],
+   "rank": 48,
+   "section": "monsters",
+   "why_here": "Bug fixes for enemy sounds.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "sfDesat/Aquatis",
+   "namespace": "sfDesat",
+   "name": "Aquatis",
+   "description": "A new moon. [The Creature Update]",
+   "downloads": 4166754,
+   "last_updated": "2025-12-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/sfDesat-Aquatis-2.2.8.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "rank": 49,
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "FlipMods/FasterItemDropship",
+   "namespace": "FlipMods",
+   "name": "FasterItemDropship",
+   "description": "V62 Compatible! Makes the Item Dropship arrive and leave faster. Any items bought while delivering but before fully landed will be added to the dropship. All settings are now configurable.",
+   "downloads": 4081818,
+   "last_updated": "2024-08-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-FasterItemDropship-1.3.1.png",
+   "thunderstore_tags": [
+    "serverside"
+   ],
+   "rank": 50,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "mrgrm7/LethalCasino",
+   "namespace": "mrgrm7",
+   "name": "LethalCasino",
+   "description": "The Company has invested in a new vertical, gambling! Gamble your scrap at the Casino for a chance to multiply your earnings! Did you know 90% of gamblers quit right before they hit it big? Includes slot machines, roulette, and more.",
+   "downloads": 4003843,
+   "last_updated": "2025-10-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mrgrm7-LethalCasino-1.1.3.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "items",
+    "ai-generated"
+   ],
+   "rank": 51,
+   "section": "quota",
+   "why_here": "Gambling scrap for money, so it changes how quota gets met.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "PopleZoo/BetterItemScan",
+   "namespace": "PopleZoo",
+   "name": "BetterItemScan",
+   "description": "Better Item Scan makes it easier to scan a group of items to see the price of each of them listed as well as their combined total. Now with a built in smart quota calculator and UI adjustment",
+   "downloads": 3981301,
+   "last_updated": "2024-02-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/PopleZoo-BetterItemScan-3.0.2.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "rank": 52,
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "LethalResonance/LETHALRESONANCE",
+   "namespace": "LethalResonance",
+   "name": "LETHALRESONANCE",
+   "description": "MELTDOWN FIXED! STREAM FRIENDLY. Immerse in 700+ enhanced audio tweaks and custom sounds for a scarier, deeper experience. Feel sound roll off objects, blending intense bass and subtle reverb for a captivating, immersive experience.",
+   "downloads": 3933800,
+   "last_updated": "2025-02-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LethalResonance-LETHALRESONANCE-4.7.8.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "rank": 53,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "KlutzyBubbles/BetterEmotes",
+   "namespace": "KlutzyBubbles",
+   "name": "BetterEmotes",
+   "description": "Alters the integration method of more emotes and adds some config options. See github for more info.",
+   "downloads": 3870451,
+   "last_updated": "2025-10-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/KlutzyBubbles-BetterEmotes-1.5.8.png",
+   "thunderstore_tags": [
+    "clientside",
+    "cosmetics",
+    "emotes"
+   ],
+   "rank": 54,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Gemumoddo/BadAssCompany",
+   "namespace": "Gemumoddo",
+   "name": "BadAssCompany",
+   "description": "One of the emote mods of all time",
+   "downloads": 3856708,
+   "last_updated": "2025-01-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Gemumoddo-BadAssCompany-1.3.1.png",
+   "thunderstore_tags": [
+    "emotes"
+   ],
+   "rank": 55,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "WhiteSpike/Interactive_Terminal_API",
+   "namespace": "WhiteSpike",
+   "name": "Interactive_Terminal_API",
+   "description": "API focused on making interactable UI in the terminal",
+   "downloads": 3787767,
+   "last_updated": "2026-04-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WhiteSpike-Interactive_Terminal_API-1.3.3.png",
+   "thunderstore_tags": [
+    "libraries"
+   ],
+   "rank": 56,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "mrov/MrovLib",
+   "namespace": "mrov",
+   "name": "MrovLib",
+   "description": "Common methods for my mods.",
+   "downloads": 3787574,
+   "last_updated": "2026-07-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mrov-MrovLib-0.4.15.png",
+   "thunderstore_tags": [
+    "libraries",
+    "misc"
+   ],
+   "rank": 57,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Hexnet111/SuitSaver",
+   "namespace": "Hexnet111",
+   "name": "SuitSaver",
+   "description": "A plugin for saving your last used suit. (Compatible with v55)",
+   "downloads": 3678716,
+   "last_updated": "2024-07-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Hexnet111-SuitSaver-1.2.1.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "rank": 58,
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Renegades/WalkieUse",
+   "namespace": "Renegades",
+   "name": "WalkieUse",
+   "description": "Press R to use a walkie talkie in your inventory. CLIENT SIDE. REBINDABLE IN-GAME",
+   "downloads": 3630379,
+   "last_updated": "2024-01-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Renegades-WalkieUse-1.5.0.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "rank": 59,
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Zaggy1024/OpenBodyCams",
+   "namespace": "Zaggy1024",
+   "name": "OpenBodyCams",
+   "description": "An open-source implementation of a body/head camera that is displayed on the bottom right monitor in the ship, with the goal of appearing almost identical to the player's actual perspective while providing good performance.",
+   "downloads": 3613767,
+   "last_updated": "2026-10-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zaggy1024-OpenBodyCams-3.0.13.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "rank": 60,
+   "section": "other",
+   "why_here": "Ship monitor body cam.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "KayNetsua/E_Gypt_Moon",
+   "namespace": "KayNetsua",
+   "name": "E_Gypt_Moon",
+   "description": "Adds the intermediate-level moon 10-EGypt to the game.",
+   "downloads": 3558451,
+   "last_updated": "2026-07-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/KayNetsua-E_Gypt_Moon-2.0.27.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "serverside",
+    "moons"
+   ],
+   "rank": 61,
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Pooble/LCBetterSaves",
+   "namespace": "Pooble",
+   "name": "LCBetterSaves",
+   "description": "Have as many saves as you want! (And rename them, too!)",
+   "downloads": 3541219,
+   "last_updated": "2024-01-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Pooble-LCBetterSaves-1.7.3.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "rank": 62,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Zaggy1024/PathfindingLagFix",
+   "namespace": "Zaggy1024",
+   "name": "PathfindingLagFix",
+   "description": "Improves overall performance by threading vanilla AI pathfinding and patching slow methods.",
+   "downloads": 3490072,
+   "last_updated": "2026-05-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zaggy1024-PathfindingLagFix-2.4.2.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "rank": 63,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "willis81808/LethalSettings",
+   "namespace": "willis81808",
+   "name": "LethalSettings",
+   "description": "A centralized place for configuring mods from in-game",
+   "downloads": 3407852,
+   "last_updated": "2024-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/willis81808-LethalSettings-1.4.1.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "clientside"
+   ],
+   "rank": 64,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Zingar/SecretLabs",
+   "namespace": "Zingar",
+   "name": "SecretLabs",
+   "description": "[3.4 Release] A custom moon based on the game SCP:Secret Lab and located on the facility Site-02. An abandoned lab once known as Site-02. Proceed with caution, entities once contained here now roam its halls.",
+   "downloads": 3315276,
+   "last_updated": "2025-01-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zingar-SecretLabs-3.4.5.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "rank": 65,
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "TheFluff/FairAI",
+   "namespace": "TheFluff",
+   "name": "FairAI",
+   "description": "Mod To Make Entities Less Racist. Everyone that can die will die by most if not all traps.",
+   "downloads": 3268900,
+   "last_updated": "2026-07-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheFluff-FairAI-1.6.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside",
+    "monsters",
+    "hazards",
+    "tweaks-and-quality-of-life"
+   ],
+   "rank": 66,
+   "section": "monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "ShaosilGaming/GeneralImprovements",
+   "namespace": "ShaosilGaming",
+   "name": "GeneralImprovements",
+   "description": "Fixes many bugs and adds many QoL improvements and optional tweaks. Very configurable.",
+   "downloads": 3266012,
+   "last_updated": "2026-04-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ShaosilGaming-GeneralImprovements-1.5.5.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "items"
+   ],
+   "rank": 67,
+   "section": "other",
+   "why_here": "Many fixes and QoL bits, some of them HUD.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Magic_Wesley/Wesleys_Moons",
+   "namespace": "Magic_Wesley",
+   "name": "Wesleys_Moons",
+   "description": "All of my moons & progression story mode.",
+   "downloads": 3244479,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Wesleys_Moons-7.0.18.png",
+   "thunderstore_tags": [
+    "items",
+    "moons",
+    "interiors",
+    "hazards"
+   ],
+   "rank": 68,
+   "section": "moons",
+   "why_here": "Moons plus a progression story mode.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Bobbie/NAudio",
+   "namespace": "Bobbie",
+   "name": "NAudio",
+   "description": "Audio and MIDI library for .NET",
+   "downloads": 3240076,
+   "last_updated": "2024-01-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Bobbie-NAudio-2.2.2.png",
+   "thunderstore_tags": [
+    "libraries",
+    "audio"
+   ],
+   "rank": 69,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Zingar/Atlas_Abyss",
+   "namespace": "Zingar",
+   "name": "Atlas_Abyss",
+   "description": "[1.2 Release] A new moon of dark secrets, jagged terrain and carved stone. Below the surface, the Masked Men have broken free. The abyss below extends *redacted* metres and none have survived the fall.",
+   "downloads": 3236367,
+   "last_updated": "2025-01-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zingar-Atlas_Abyss-1.2.6.png",
+   "thunderstore_tags": [
+    "moons"
+   ],
+   "rank": 70,
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Magic_Wesley/WesleysInteriors",
+   "namespace": "Magic_Wesley",
+   "name": "WesleysInteriors",
+   "description": "A few new interiors.",
+   "downloads": 3209891,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-WesleysInteriors-5.0.19.png",
+   "thunderstore_tags": [
+    "interiors",
+    "hazards"
+   ],
+   "rank": 71,
+   "section": "interiors",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "FlipMods/MoreBlood",
+   "namespace": "FlipMods",
+   "name": "MoreBlood",
+   "description": "V62 Compatibility! Adds more blood for you psychopaths, and for those who want more creepy vibes!",
+   "downloads": 3148714,
+   "last_updated": "2024-08-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-MoreBlood-1.0.3.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "rank": 72,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "matsuura/HealthMetrics",
+   "namespace": "matsuura",
+   "name": "HealthMetrics",
+   "description": "Add a simple health counter on your HUD",
+   "downloads": 3138928,
+   "last_updated": "2023-12-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/matsuura-HealthMetrics-1.0.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "rank": 73,
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Entity378/SellBodiesFixed",
+   "namespace": "Entity378",
+   "name": "SellBodiesFixed",
+   "description": "Sell the bodies of dead enemies. This is an updated version of the SellBodies mod",
+   "downloads": 3112658,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Entity378-SellBodiesFixed-1.14.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "rank": 74,
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "xilophor/StaticNetcodeLib",
+   "namespace": "xilophor",
+   "name": "StaticNetcodeLib",
+   "description": "A library/patcher for NGO in a static context.",
+   "downloads": 3073208,
+   "last_updated": "2026-01-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/xilophor-StaticNetcodeLib-1.2.0.png",
+   "thunderstore_tags": [
+    "libraries",
+    "clientside",
+    "serverside"
+   ],
+   "rank": 75,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "IntegrityChaos/Diversity",
+   "namespace": "IntegrityChaos",
+   "name": "Diversity",
+   "description": "Diversity is a mod that revamps few aspects of the game. Generally the entities itself.",
+   "downloads": 3056957,
+   "last_updated": "2025-11-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/IntegrityChaos-Diversity-3.1.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside",
+    "monsters"
+   ],
+   "rank": 76,
+   "section": "monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "qwbarch/MirageCore",
+   "namespace": "qwbarch",
+   "name": "MirageCore",
+   "description": "Core dependencies for Mirage.",
+   "downloads": 3019729,
+   "last_updated": "2025-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/qwbarch-MirageCore-1.0.4.png",
+   "thunderstore_tags": [
+    "libraries"
+   ],
+   "rank": 77,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "mattymatty/AsyncLoggers",
+   "namespace": "mattymatty",
+   "name": "AsyncLoggers",
+   "description": "YEET the logs to their own thread!",
+   "downloads": 3012333,
+   "last_updated": "2026-10-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mattymatty-AsyncLoggers-2.2.4.png",
+   "thunderstore_tags": [
+    "performance"
+   ],
+   "rank": 78,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Vulf/GokuBracken",
+   "namespace": "Vulf",
+   "name": "GokuBracken",
+   "description": "Replaces the bracken's model with a model of Goku from the Tenkaichi games",
+   "downloads": 2868366,
+   "last_updated": "2024-09-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Vulf-GokuBracken-1.5.9.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "monsters",
+    "asset-replacements"
+   ],
+   "rank": 79,
+   "section": "cosmetics-3d",
+   "why_here": "Replaces a monster's model.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Steven/Custom_Boombox_Music",
+   "namespace": "Steven",
+   "name": "Custom_Boombox_Music",
+   "description": "Allows you to use your own music in the boombox.",
+   "downloads": 2847099,
+   "last_updated": "2023-12-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Steven-Custom_Boombox_Music-1.4.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "rank": 80,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "quackandcheese/MirrorDecor",
+   "namespace": "quackandcheese",
+   "name": "MirrorDecor",
+   "description": "Adds a working mirror decoration that you can buy for your ship!",
+   "downloads": 2810380,
+   "last_updated": "2024-11-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/quackandcheese-MirrorDecor-1.3.3.png",
+   "thunderstore_tags": [
+    "serverside",
+    "furniture",
+    "cosmetics"
+   ],
+   "rank": 81,
+   "section": "cosmetics-3d",
+   "why_here": "Ship decoration.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "ButteryStancakes/MaskFixes",
+   "namespace": "ButteryStancakes",
+   "name": "MaskFixes",
+   "description": "Fixes several problems with mask items and masked enemies.",
+   "downloads": 2789059,
+   "last_updated": "2026-09-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-MaskFixes-1.6.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters",
+    "bug-fixes",
+    "performance",
+    "tweaks-and-quality-of-life"
+   ],
+   "rank": 82,
+   "section": "monsters",
+   "why_here": "Bug fixes for masks and Masked.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Alice/DungeonGenerationPlus",
+   "namespace": "Alice",
+   "name": "DungeonGenerationPlus",
+   "description": "API to expand the compatibilities of Lethal Company's dungeon generation",
+   "downloads": 2774643,
+   "last_updated": "2026-05-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Alice-DungeonGenerationPlus-1.5.1.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "interiors"
+   ],
+   "rank": 83,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Kittenji/Herobrine",
+   "namespace": "Kittenji",
+   "name": "Herobrine",
+   "description": "Adds Herobrine from Minecraft as an entity that will haunt you.",
+   "downloads": 2677878,
+   "last_updated": "2026-10-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Kittenji-Herobrine-1.3.12.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "rank": 84,
+   "section": "monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "mrov/WeatherRegistry",
+   "namespace": "mrov",
+   "name": "WeatherRegistry",
+   "description": "A mod for controlling the game's weather system: scrap multipliers, weather chances, blacklisting and more!",
+   "downloads": 2659329,
+   "last_updated": "2026-04-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mrov-WeatherRegistry-0.8.8.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "clientside",
+    "serverside",
+    "weather"
+   ],
+   "rank": 85,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Zaggy1024/PathfindingLib",
+   "namespace": "Zaggy1024",
+   "name": "PathfindingLib",
+   "description": "Provides functionality for mod authors to run pathfinding off of the main thread.",
+   "downloads": 2652358,
+   "last_updated": "2026-11-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zaggy1024-PathfindingLib-2.4.2.png",
+   "thunderstore_tags": [
+    "libraries",
+    "misc",
+    "performance"
+   ],
+   "rank": 86,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "FutureSavior/Hold_Scan_Button",
+   "namespace": "FutureSavior",
+   "name": "Hold_Scan_Button",
+   "description": "This mod allows you to hold the scan button to continuously keep scanning instead of having to spam the button.",
+   "downloads": 2620292,
+   "last_updated": "2024-08-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FutureSavior-Hold_Scan_Button-1.1.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "rank": 87,
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "TeamXiaolan/DawnLib",
+   "namespace": "TeamXiaolan",
+   "name": "DawnLib",
+   "description": "A modern API for Lethal Company content and all sizes of mods [V81]",
+   "downloads": 2601773,
+   "last_updated": "2026-11-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TeamXiaolan-DawnLib-0.9.27.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "clientside",
+    "serverside"
+   ],
+   "rank": 88,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "BatTeam/LethalFashion",
+   "namespace": "BatTeam",
+   "name": "LethalFashion",
+   "description": "Unlocks all of the base game suits immediately for free.",
+   "downloads": 2572927,
+   "last_updated": "2025-07-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BatTeam-LethalFashion-1.0.8.png",
+   "thunderstore_tags": [
+    "serverside",
+    "suits",
+    "cosmetics"
+   ],
+   "rank": 89,
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "zealsprince/Locker",
+   "namespace": "zealsprince",
+   "name": "Locker",
+   "description": "A new and unique enemy that acts as a situational threat, praying on player's perception",
+   "downloads": 2508633,
+   "last_updated": "2026-04-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/zealsprince-Locker-1.6.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "rank": 90,
+   "section": "monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Yorimor/CustomStoryLogs",
+   "namespace": "Yorimor",
+   "name": "CustomStoryLogs",
+   "description": "Allows the addition of custom story logs.",
+   "downloads": 2464978,
+   "last_updated": "2026-04-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Yorimor-CustomStoryLogs-1.6.0.png",
+   "thunderstore_tags": [
+    "libraries"
+   ],
+   "rank": 91,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "OrtonLongGaming/FreddyBracken",
+   "namespace": "OrtonLongGaming",
+   "name": "FreddyBracken",
+   "description": "Replaces the Bracken (Flowerman) with Freddy Fazbear. Works in v45!",
+   "downloads": 2462654,
+   "last_updated": "2023-12-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/OrtonLongGaming-FreddyBracken-1.0.6.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "monsters",
+    "asset-replacements"
+   ],
+   "rank": 92,
+   "section": "cosmetics-3d",
+   "why_here": "Replaces a monster's model.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Bobbie/UniTask",
+   "namespace": "Bobbie",
+   "name": "UniTask",
+   "description": "Provides an efficient allocation free async/await integration for Unity.",
+   "downloads": 2429515,
+   "last_updated": "2023-12-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Bobbie-UniTask-2.5.0.png",
+   "thunderstore_tags": [
+    "libraries"
+   ],
+   "rank": 93,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "Alice/ScarletDevilMansion",
+   "namespace": "Alice",
+   "name": "ScarletDevilMansion",
+   "description": "Adds the Scarlet Devil Mansion from Touhou as a possible dungeon to the snow maps.",
+   "downloads": 2416250,
+   "last_updated": "2026-05-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Alice-ScarletDevilMansion-2.4.0.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters",
+    "moons",
+    "interiors"
+   ],
+   "rank": 94,
+   "section": "interiors",
+   "why_here": "Interior; its page also lists items, monsters and moons tags.",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "HGG/JigglePhysicsPlugin",
+   "namespace": "HGG",
+   "name": "JigglePhysicsPlugin",
+   "description": "Dependency for adding jiggle physics to cosmetics. Please read the README for a tutorial and the CHANGELOG for updates!",
+   "downloads": 2410198,
+   "last_updated": "2024-05-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/HGG-JigglePhysicsPlugin-1.1.21.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "cosmetics"
+   ],
+   "rank": 95,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "mrov/TerminalFormatter",
+   "namespace": "mrov",
+   "name": "TerminalFormatter",
+   "description": "Rework of terminal's pages.",
+   "downloads": 2393463,
+   "last_updated": "2026-10-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mrov-TerminalFormatter-0.3.9.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside"
+   ],
+   "rank": 96,
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "EladNLG/EladsHUD",
+   "namespace": "EladNLG",
+   "name": "EladsHUD",
+   "description": "Now with anti-aliasing!",
+   "downloads": 2375510,
+   "last_updated": "2024-06-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/EladNLG-EladsHUD-1.3.0.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "rank": 97,
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "DiFFoZ/BepInEx_Faster_Load_AssetBundles_Patcher",
+   "namespace": "DiFFoZ",
+   "name": "BepInEx_Faster_Load_AssetBundles_Patcher",
+   "description": "Makes start up loading time faster",
+   "downloads": 2367036,
+   "last_updated": "2026-09-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DiFFoZ-BepInEx_Faster_Load_AssetBundles_Patcher-1.2.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "performance"
+   ],
+   "rank": 98,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "IntegrityChaos/LCCutscene",
+   "namespace": "IntegrityChaos",
+   "name": "LCCutscene",
+   "description": "LCCutscene is a tool to create cutscenes and immersive animations to Lethal Company.",
+   "downloads": 2352039,
+   "last_updated": "2025-04-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/IntegrityChaos-LCCutscene-2.0.1.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "misc",
+    "clientside"
+   ],
+   "rank": 99,
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  },
+  {
+   "id": "sunnobunno/LandMineFartReverb",
+   "namespace": "sunnobunno",
+   "name": "LandMineFartReverb",
+   "description": "They say you fart up to three hours after you die. Better go out with a big one.",
+   "downloads": 2287600,
+   "last_updated": "2024-01-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/sunnobunno-LandMineFartReverb-1.0.3.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "rank": 100,
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": ""
+  }
+ ]
+}

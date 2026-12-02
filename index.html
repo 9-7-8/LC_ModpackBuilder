@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modpack Builder — Lethal Company v81</title>
+<style>
+/* theme.css, from SmallPages <https://github.com/9-7-8/SmallPages>
+   Copyright (C) 2026 9-7-8. SPDX-License-Identifier: GPL-3.0-or-later */
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@200;300;400;500;600&display=swap");
+:root{
+  --sat:0;--h:288;
+  --s-accent:calc(var(--sat)*100%);--s-deep:calc(var(--sat)*85%);--s-line:calc(var(--sat)*45%);--s-ink:calc(var(--sat)*18%);
+  --l-neon:calc(68% + (1 - var(--sat))*30%);--l-hot:calc(80% + (1 - var(--sat))*20%);
+  --l-deep:calc(46% + (1 - var(--sat))*16%);--l-glow:calc(62% + (1 - var(--sat))*38%);
+  --tint:var(--h) var(--s-accent) var(--l-glow);
+  --bg:#000000;--raised:hsl(var(--h) var(--s-line) 6%);--sunken:hsl(var(--h) var(--s-line) 3%);
+  --neon:hsl(var(--h) var(--s-accent) var(--l-neon));--neon-hot:hsl(var(--h) var(--s-accent) var(--l-hot));
+  --neon-deep:hsl(var(--h) var(--s-deep) var(--l-deep));
+  --glow:0 0 14px hsl(var(--tint)/.40);--glow-soft:0 0 8px hsl(var(--tint)/.22);--text-glow:0 0 10px hsl(var(--tint)/.45);
+  --text:hsl(var(--h) var(--s-ink) 94%);--text-dim:hsl(var(--h) var(--s-ink) 58%);--text-faint:hsl(var(--h) var(--s-ink) 38%);
+  --line:hsl(var(--h) var(--s-line) 22%);--line-soft:hsl(var(--h) var(--s-line) 14%);
+  --sans:"Lexend Deca","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:dark;accent-color:var(--neon);
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;font-size:15px;line-height:1.6;letter-spacing:.005em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:hsl(var(--tint)/.28);color:#fff}
+:focus-visible{outline:1px solid var(--neon);outline-offset:2px}
+*{scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+h1{font-weight:200;font-size:1.9rem;letter-spacing:.02em;color:var(--neon);text-shadow:var(--text-glow);margin:0 0 .3rem}
+button{display:inline-block;font-family:var(--sans);font-weight:400;font-size:13px;letter-spacing:.04em;background:transparent;color:var(--text-dim);border:1px solid var(--line);border-radius:0;padding:.3rem .7rem;cursor:pointer;transition:color .15s ease,border-color .15s ease,background .15s ease,box-shadow .15s ease}
+button:hover{color:var(--neon-hot);border-color:var(--neon);background:hsl(var(--tint)/.07);box-shadow:var(--glow)}
+button[aria-pressed=true]{color:var(--neon);border-color:var(--neon);box-shadow:var(--glow-soft)}
+input[type=search]{font-family:var(--sans);font-weight:300;background:var(--sunken);color:var(--text);border:1px solid var(--line);border-radius:0;padding:.5rem .6rem;font-size:15px;width:100%;max-width:360px}
+input[type=search]:focus{border-color:var(--neon);box-shadow:var(--glow-soft);outline:none}
+a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--line)}
+a:hover{color:var(--neon-hot);border-color:var(--neon)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* page-specific */
+main{max-width:1000px;margin:0 auto;padding:28px 16px 60px}
+p.sub{color:var(--text-dim);margin:0 0 22px;max-width:62ch}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+nav.toc{display:flex;flex-wrap:wrap;gap:4px 14px;margin:14px 0 26px;font-size:13px}
+nav.toc a{border:0;color:var(--text-dim)}
+nav.toc a:hover{color:var(--neon)}
+nav.toc .n{color:var(--text-faint);margin-left:4px}
+section{margin-top:34px}
+h2{font-weight:300;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;color:var(--neon);margin:0 0 4px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02em}
+.blurb{color:var(--text-faint);font-size:13px;margin:4px 0 8px}
+.mod{display:grid;grid-template-columns:48px 1fr auto;gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--line-soft)}
+.mod img{width:48px;height:48px;background:var(--sunken)}
+.mod .title{font-weight:400}
+.mod .by{color:var(--text-faint);font-size:13px;margin-left:6px}
+.mod .desc{color:var(--text-dim);font-size:14px}
+.mod .why{color:var(--text-faint);font-size:13px;font-style:italic}
+.mod .notes{font-size:14px;border-left:2px solid var(--neon);padding-left:.5rem;margin-top:4px}
+.mod .meta{text-align:right;font-size:12px;color:var(--text-faint);font-variant-numeric:tabular-nums;white-space:nowrap}
+.status{display:inline-block;border:1px solid var(--line);padding:0 7px;font-size:12px;letter-spacing:.04em;color:var(--text-dim)}
+.status.in-pack{color:var(--neon);border-color:var(--neon);text-shadow:var(--text-glow)}
+.status.partial{color:var(--text);border-color:var(--text-dim);border-style:dashed}
+.status.rejected{color:var(--text-faint);text-decoration:line-through}
+.mod.rejected{opacity:.55}
+.empty{color:var(--text-faint);font-size:13px;padding:10px 0}
+footer{margin-top:50px;color:var(--text-faint);font-size:12px}
+@media (max-width:560px){.mod{grid-template-columns:40px 1fr}.mod img{width:40px;height:40px}.mod .meta{grid-column:2;text-align:left}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Modpack Builder</h1>
+  <p class="sub">An honors list of Lethal Company mods for <span id="ver">v81</span>, sorted by what they do. Each mod gets tested before it goes in the pack.</p>
+
+  <div class="bar">
+    <input type="search" id="q" placeholder="Search mods" aria-label="Search mods">
+  </div>
+  <div class="bar" id="filters" role="group" aria-label="Show status"></div>
+  <nav class="toc" id="toc"></nav>
+  <div id="list"><p class="empty">Loading…</p></div>
+  <footer id="foot"></footer>
+</main>
+<script>
+const SECTION_INFO = {
+  "moons": ["Moons", ""],
+  "interiors": ["Interiors", ""],
+  "monsters": ["Monsters", ""],
+  "cosmetics-3d": ["Cosmetics: 3D models", "Model replacements and decorations."],
+  "cosmetics-suits": ["Cosmetics: suits", ""],
+  "fired-team-wipe": ["Fired / team wipe tweaks", "What happens when you're fired or everyone dies."],
+  "after-death": ["After-death tweaks", "Spectating and what the dead can do."],
+  "quota": ["Quota tweaks", ""],
+  "scrap": ["Scrap", ""],
+  "gear": ["Gear", ""],
+  "hud": ["HUD", ""],
+  "late-game": ["Late game", ""],
+  "library": ["Library", "Only supports other mods."],
+  "other": ["Other", ""],
+};
+const STATUS = {
+  "untested": "Untested",
+  "testing": "Testing",
+  "in-pack": "In the pack",
+  "partial": "Partly: make my own",
+  "rejected": "Rejected",
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1) + "M" : n >= 1e3 ? Math.round(n/1e3) + "k" : String(n);
+
+let data, shown = new Set(Object.keys(STATUS));
+
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const list = document.getElementById("list"), toc = document.getElementById("toc");
+  let html = "", tocHtml = "";
+  for (const key of data.sections) {
+    const [label, blurb] = SECTION_INFO[key] || [key, ""];
+    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) &&
+      (!q || (m.name + " " + m.namespace + " " + m.description + " " + m.notes).toLowerCase().includes(q)))
+      .sort((a, b) => b.downloads - a.downloads);
+    tocHtml += `<a href="#${key}">${esc(label)}<span class="n">${mods.length}</span></a>`;
+    html += `<section id="${key}"><h2>${esc(label)}<span class="n">${mods.length}</span></h2>`;
+    if (blurb) html += `<p class="blurb">${esc(blurb)}</p>`;
+    if (!mods.length) html += `<p class="empty">Nothing here yet.</p>`;
+    for (const m of mods) {
+      const url = `https://thunderstore.io/c/lethal-company/p/${encodeURIComponent(m.namespace)}/${encodeURIComponent(m.name)}/`;
+      html += `<div class="mod ${esc(m.status)}">
+        <img src="${esc(m.icon)}" alt="" loading="lazy" width="48" height="48">
+        <div>
+          <a class="title" href="${url}" target="_blank" rel="noopener">${esc(m.name.replace(/_/g, " "))}</a><span class="by">by ${esc(m.namespace)}</span>
+          <div class="desc">${esc(m.description)}</div>
+          ${m.why_here ? `<div class="why">${esc(m.why_here)}</div>` : ""}
+          ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
+        </div>
+        <div class="meta"><span class="status ${esc(m.status)}">${esc(STATUS[m.status] || m.status)}</span><br>
+          ${fmt(m.downloads)} downloads<br>updated ${esc(m.last_updated)}</div>
+      </div>`;
+    }
+    html += `</section>`;
+  }
+  list.innerHTML = html;
+  toc.innerHTML = tocHtml;
+}
+
+fetch("data/mods.json").then(r => r.json()).then(d => {
+  data = d;
+  document.getElementById("ver").textContent = d.game_version;
+  const f = document.getElementById("filters");
+  for (const [k, label] of Object.entries(STATUS)) {
+    const n = d.mods.filter(m => m.status === k).length;
+    const b = document.createElement("button");
+    b.textContent = `${label} (${n})`;
+    b.setAttribute("aria-pressed", "true");
+    b.onclick = () => { shown.has(k) ? shown.delete(k) : shown.add(k); b.setAttribute("aria-pressed", shown.has(k)); render(); };
+    f.appendChild(b);
+  }
+  document.getElementById("foot").textContent =
+    `${d.mods.length} mods listed. Download counts and dates from Thunderstore on ${d.updated}. Dates are when the mod was last updated, not proof it works on ${d.game_version}.`;
+  document.getElementById("q").addEventListener("input", render);
+  render();
+}).catch(e => { document.getElementById("list").innerHTML = `<p class="empty">Couldn't load the list: ${esc(e.message)}</p>`; });
+</script>
+</body>
+</html>

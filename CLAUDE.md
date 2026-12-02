@@ -1,0 +1,30 @@
+# Modpack Builder — read this first
+
+Loaded automatically in every session here. The user's working preferences are in `~/.claude/CLAUDE.md` and the memory index; this file is about this project.
+
+## What this is
+A hand-tested honors list of Lethal Company mods for v81, sorted into her sections, hosted with GitHub Pages. Not a Thunderstore release. Started 2026-12-01. Read `SPEC-raw.md` (her exact words; private, gitignored) first.
+
+## Map
+| Path | What's in it |
+|---|---|
+| `index.html` | The whole site; loads `data/mods.json` (house style inlined) |
+| `data/mods.json` | Every listed mod: `section`, `status`, `notes`, `why_here`, Thunderstore stats |
+| `tools/fetch-top.py` | Downloads Thunderstore's most-downloaded listing (cyberstorm API) to a JSON file |
+| `tools/categories-first-pass.py` | The 2026-12-01 first pass: top 100 → `data/mods.json`. **Re-running it wipes statuses and notes** |
+
+## How the list works
+- Sections, in her order, are in `data/mods.json` → `sections`. She may add more.
+- `status`: `untested`, `testing`, `in-pack`, `partial` (she likes some of it: candidate for her own stand-alone mod), `rejected`. Only she decides a status past `untested`.
+- `notes` holds her verdicts; `why_here` holds my reason for a non-obvious section (Claude's guess).
+- Skip anything Thunderstore tags as a modpack.
+
+## End goal: an import code (her ask, 2026-12-01)
+The site should produce a code you paste into r2modman / Thunderstore Mod Manager ("Import profile → From code").
+- How codes work: the manager uploads `#r2modman\n` + base64(zip with `export.r2x`, a YAML list of `Author-Mod` + version) to `https://thunderstore.io/api/experimental/legacyprofile/create/` and gets back a key.
+- **That endpoint sends no CORS header** (checked 2026-12-01), so the GitHub Pages page can't make the code in the browser. Plan: a local script (or later a GitHub Action) builds the profile from `in-pack` mods and makes the code; the page shows the latest code, plus a downloadable `.r2z` file as a fallback. Making a code uploads to Thunderstore, so each one needs her yes.
+- Needs a pinned `version` on each in-pack mod (the one she tested). Not built yet: nothing is in the pack.
+
+## House rules
+- Same as the top-level `CLAUDE.md`. Never name her in any file that goes to GitHub (`SPEC-raw.md` is gitignored for that reason); run the name check from memory (`no-name-in-github-files`) before each commit.
+- Nothing is pushed without her yes.
