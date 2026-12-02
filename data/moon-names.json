@@ -38,6 +38,12 @@
   "Windfall Island",
   "XEN"
  ],
+ "DemonMae/Espira_moon": [
+  "61 Espira"
+ ],
+ "DemonMae/Halation_moon": [
+  "64 Halation"
+ ],
  "DemonMae/Nightmare_Moons": [
   "137 Whisper",
   "161 Abaddon",
@@ -50,6 +56,12 @@
   "611 Occipitas",
   "The Iris"
  ],
+ "DemonMae/oneshotmoons": [
+  "Barrens",
+  "Glen",
+  "Lighthouse",
+  "Refuge"
+ ],
  "Guodan/Crest": [
   "38 Crest"
  ],
@@ -59,14 +71,98 @@
  "LethalMatt/Bozoros": [
   "823 Bozoros"
  ],
+ "LustrousLuna/Lunar_Lights": [
+  "00 Tenebrous",
+  "103 Precipice",
+  "12 Boreal",
+  "17 Incalescence",
+  "27 Calamitous",
+  "32 Rampart",
+  "51 Verdance"
+ ],
+ "Magic_Wesley/Alcatras": [
+  "240 Alcatras"
+ ],
  "Magic_Wesley/Asteroid13": [
   "57 Asteroid-13"
+ ],
+ "Magic_Wesley/Asteroid14": [
+  "58 Hyve"
+ ],
+ "Magic_Wesley/Berunah": [
+  "288 Berunah"
+ ],
+ "Magic_Wesley/Calist": [
+  "235 Calist"
+ ],
+ "Magic_Wesley/Carnate": [
+  "934 Carnate"
+ ],
+ "Magic_Wesley/Core": [
+  "842 Core"
+ ],
+ "Magic_Wesley/Cosmocos": [
+  "42 Cosmocos"
+ ],
+ "Magic_Wesley/Cosmocos_Last_Known_Position": [
+  "Last Known Position of Cosmocos"
+ ],
+ "Magic_Wesley/Crowd": [
+  "328 Crowd"
+ ],
+ "Magic_Wesley/Cubatres": [
+  "537 Cubatres"
+ ],
+ "Magic_Wesley/Demetrica": [
+  "354 Demetrica"
+ ],
+ "Magic_Wesley/Descent": [
+  "724 Descent"
+ ],
+ "Magic_Wesley/Dreck": [
+  "164 Dreck"
+ ],
+ "Magic_Wesley/Empra": [
+  "555 Empra"
+ ],
+ "Magic_Wesley/Extort": [
+  "475 Extort"
+ ],
+ "Magic_Wesley/Facto": [
+  "446 Facto"
+ ],
+ "Magic_Wesley/Faith": [
+  "29 Faith"
+ ],
+ "Magic_Wesley/Filitrios": [
+  "141 Filitrios"
+ ],
+ "Magic_Wesley/Fission": [
+  "25 Fission-C"
+ ],
+ "Magic_Wesley/Galetry": [
+  "98 Galetry"
  ],
  "Magic_Wesley/Gratar": [
   "147 Gratar"
  ],
+ "Magic_Wesley/Hyx": [
+  "-42 Hyx"
+ ],
  "Magic_Wesley/Infernis": [
   "46 Infernis"
+ ],
+ "Magic_Wesley/Lecaro": [
+  "35 Lecaro"
+ ],
+ "Magic_Wesley/MorvDonalds": [
+  "348 MorvDonalds"
+ ],
+ "Magic_Wesley/Motra": [
+  "234 Motra"
+ ],
+ "Magic_Wesley/Narcotic": [
+  "495 Narcotic"
  ],
  "Magic_Wesley/Oldred": [
   "134 Oldred"
@@ -74,23 +170,99 @@
  "Magic_Wesley/Polarus": [
   "94 Polarus"
  ],
+ "Magic_Wesley/Release": [
+  "214 Release"
+ ],
+ "Magic_Wesley/Repress": [
+  "648 Repress"
+ ],
+ "Magic_Wesley/Roart": [
+  "84-2 Roart"
+ ],
+ "Magic_Wesley/Thalasso": [
+  "4 Thalasso"
+ ],
+ "Magic_Wesley/Trite": [
+  "132 Trite"
+ ],
+ "Magic_Wesley/Utril": [
+  "67 Utril"
+ ],
+ "Magic_Wesley/Vindict": [
+  "67-2 Vindict"
+ ],
+ "Magic_Wesley/Xenphir": [
+  "994 Xenphir"
+ ],
+ "Metrollen/FNAF_Moon": [
+  "1983 Pizzeria"
+ ],
+ "MoonriseProject/Springfield": [],
  "MrUnrealTeam/SchoolMoon": [
   "15-MAOY School"
+ ],
+ "NeatWolf/Tranquillity": [
+  "42 Tranquillity"
+ ],
+ "Nikki/130_Gorgonzola": [
+  "130 Gorgonzola"
+ ],
+ "PowerFull/Tauralis": [
+  "281 Tauralis"
+ ],
+ "RealeStudios/BigBoosHaunt": [
+  "5 Big Boos Haunt"
  ],
  "Repyl/PeterGriffinHouse": [
   "Peter"
  ],
+ "RosiePies/607_Tunere": [
+  "607 Tunere"
+ ],
+ "RosiePies/93_Ichor": [
+  "93 Ichor"
+ ],
  "RosiePies/Gordion_Sect0": [
   "71 Sector-0"
+ ],
+ "ScienceBird/Wither": [
+  "115 Wither"
  ],
  "Skeleton_Studios/Welcome_To_Ooblterra": [
   "Ooblterra"
  ],
+ "SolidStone/LethalMinecraftVillage": [
+  "MinecraftVillage"
+ ],
+ "Tolian/Argent": [
+  "32 Argent"
+ ],
+ "Tolian/Azure": [
+  "39 Azure"
+ ],
+ "Tolian/CaltPrime": [
+  "CaltPrime"
+ ],
+ "Tolian/Crystallum": [
+  "Crystallum"
+ ],
  "Tolian/Maritopia": [
   "153 Maritopia"
  ],
+ "Tolian/Nyx": [
+  "34 Nyx"
+ ],
+ "Tolian/Sanguine": [
+  "Sanguine"
+ ],
+ "Tolian/Spectralis": [
+  "Spectralis"
+ ],
  "Tolian/Zenit": [
   "37 Zenit"
+ ],
+ "WaterGun/57_Harbringer": [
+  "57 Harbringer"
  ],
  "Zingar/Atlas_Abyss": [
   "Atlas Abyss"
@@ -98,8 +270,17 @@
  "Zingar/SecretLabs": [
   "Secret Labs"
  ],
+ "cl1ck/Xen_Moon": [
+  "Xen"
+ ],
+ "fiufki/Siabudabu": [
+  "597 Siabudabu"
+ ],
  "luakite/Synthesis_Moon": [
   "86 Synthesis"
+ ],
+ "luakite/Zeranos_Moon": [
+  "7510 Zeranos"
  ],
  "s1ckboy/Seichi": [
   "692 Seichi"
@@ -112,5 +293,8 @@
  ],
  "sfDesat/Orion": [
   "43 Orion"
+ ],
+ "zepsun/Conviction": [
+  "571 Conviction"
  ]
 }

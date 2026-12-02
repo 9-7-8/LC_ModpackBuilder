@@ -21,6 +21,7 @@ for m in d["mods"]:
     key = m["id"].replace("/", "-", 1)
     tags = []
     if m.get("test_flags"): tags.append("errors")
+    if m.get("update_candidate"): tags.append("ours")
     if m.get("pre_v81"): tags.append("pre-v81")
     if key != "IAmBatby-LethalLevelLoader" and "IAmBatby-LethalLevelLoader" in closure(key): tags.append("lll")
     m["tags"] = tags

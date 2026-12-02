@@ -428,14 +428,15 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [
-    "2026-12-01 test: its Lethal Company add-on (loaforcsSoundAPI_LethalCompany 1.0.2) had one patch fail while the interior was built (TypeLoadException, report only). Sounds still loaded."
+    "Solo test 2026-12-01: its add-on loaforcsSoundAPI_LethalCompany 1.0.2 logs one failed patch on its own too (a report-only patch that expects LethalLevelLoader). Sounds still load; not really broken."
    ],
    "sources": [
     "top100"
    ],
    "tags": [
     "errors"
-   ]
+   ],
+   "update_candidate": false
   },
   {
    "id": "sunnobunno/YippeeMod",
@@ -930,15 +931,17 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "2026-12-01 test: threw an error while the game saved on quitting (HotbarPlus.SaveManager.OnSaveGameValues). Could interfere with saving; check before trusting it."
+    "Solo test 2026-12-01: on its own it still throws while the game saves on quit (SaveManager.OnSaveGameValues), and the game's settings loader errors at the menu. Gameplay tweak; no newer mod does the same (v80's own tool slot covers a little of it)."
    ],
    "sources": [
     "top100"
    ],
    "tags": [
     "errors",
+    "ours",
     "pre-v81"
-   ]
+   ],
+   "update_candidate": true
   },
   {
    "id": "TwinDimensionalProductions/CoilHeadStare",
@@ -1331,7 +1334,7 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "2026-12-01 test: its main-menu patch calls a game method v81 removed (MissingMethodException, twice). The casino itself wasn't tried."
+    "Solo test 2026-12-01: errors on v81 on its own (its main-menu patch calls a method v81 removed). Content mod. Someone made lethal_coder/Casino_v81_Patch (2026-04-12) for it; not tested."
    ],
    "sources": [
     "top100"
@@ -1339,7 +1342,8 @@
    "tags": [
     "errors",
     "pre-v81"
-   ]
+   ],
+   "update_candidate": false
   },
   {
    "id": "PopleZoo/BetterItemScan",
@@ -1615,15 +1619,17 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "2026-12-01 test: its save menu fails to set up on the main menu (5 errors: panel, delete button, save list, files panel, init). Likely broken on v81."
+    "Solo test 2026-12-01: still broken on its own. Its save menu fails to set up (5 errors). Gameplay tweak; no newer mod that does the same turned up (LCBetterSavesFix is from 2024 and fixes something else)."
    ],
    "sources": [
     "top100"
    ],
    "tags": [
     "errors",
+    "ours",
     "pre-v81"
-   ]
+   ],
+   "update_candidate": true
   },
   {
    "id": "Zaggy1024/PathfindingLagFix",
@@ -1963,7 +1969,7 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "2026-12-01 test: its DiversityDungeonGen.dll never loads (the mod looks for it in the wrong folder, a packaging bug). The rest loaded; no monster was met."
+    "Solo test 2026-12-01: errors on its own: DiversityDungeonGen.dll never loads (the mod looks for it in the wrong folder, a packaging bug rather than v81). The rest loaded."
    ],
    "sources": [
     "top100"
@@ -1971,7 +1977,8 @@
    "tags": [
     "errors",
     "pre-v81"
-   ]
+   ],
+   "update_candidate": false
   },
   {
    "id": "qwbarch/MirageCore",
@@ -2356,7 +2363,7 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "2026-12-01 test: crashes while starting up (NullReferenceException in its Awake, inside LethalNetworkAPI). Its logs probably don't work."
+    "Solo test 2026-12-01: crashes on its own while starting up (NullReferenceException in its Awake). Library: try Magic_Wesley/CustomStoryLogsFixed instead (updated 2026-09-12, \"fixes a couple bugs until the original gets updated\"). Not tested yet."
    ],
    "sources": [
     "top100"
@@ -2364,7 +2371,9 @@
    "tags": [
     "errors",
     "pre-v81"
-   ]
+   ],
+   "update_candidate": false,
+   "replacement": "Magic_Wesley/CustomStoryLogsFixed"
   },
   {
    "id": "OrtonLongGaming/FreddyBracken",
@@ -3902,6 +3911,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "115 Wither"
    ]
   },
   {
@@ -3927,6 +3939,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "42 Cosmocos"
    ]
   },
   {
@@ -3951,6 +3966,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "34 Nyx"
    ]
   },
   {
@@ -3977,6 +3995,12 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Barrens",
+    "Glen",
+    "Lighthouse",
+    "Refuge"
    ]
   },
   {
@@ -4030,6 +4054,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "1983 Pizzeria"
    ]
   },
   {
@@ -4054,6 +4081,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Spectralis"
    ]
   },
   {
@@ -4079,6 +4109,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "Xen"
    ]
   },
   {
@@ -4103,6 +4136,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Sanguine"
    ]
   },
   {
@@ -4157,6 +4193,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "5 Big Boos Haunt"
    ]
   },
   {
@@ -4207,6 +4246,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "571 Conviction"
    ]
   },
   {
@@ -4234,6 +4276,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "42 Tranquillity"
    ]
   },
   {
@@ -4259,6 +4304,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "25 Fission-C"
    ]
   },
   {
@@ -4283,6 +4331,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "CaltPrime"
    ]
   },
   {
@@ -4332,6 +4383,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "32 Argent"
    ]
   },
   {
@@ -4356,6 +4410,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Crystallum"
    ]
   },
   {
@@ -4415,6 +4472,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "MinecraftVillage"
    ]
   },
   {
@@ -4440,6 +4500,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "39 Azure"
    ]
   },
   {
@@ -4465,6 +4528,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "607 Tunere"
    ]
   },
   {
@@ -4491,6 +4557,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "597 Siabudabu"
    ]
   },
   {
@@ -4515,6 +4584,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "64 Halation"
    ]
   },
   {
@@ -4539,6 +4611,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "57 Harbringer"
    ]
   },
   {
@@ -4571,6 +4646,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "7510 Zeranos"
    ]
   },
   {
@@ -4626,6 +4704,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "281 Tauralis"
    ]
   },
   {
@@ -4676,6 +4757,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "130 Gorgonzola"
    ]
   },
   {
@@ -4729,6 +4813,9 @@
    "tags": [
     "pre-v81",
     "lll"
+   ],
+   "game_names": [
+    "93 Ichor"
    ]
   },
   {
@@ -4753,6 +4840,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "61 Espira"
    ]
   },
   {
@@ -4832,6 +4922,15 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "00 Tenebrous",
+    "103 Precipice",
+    "12 Boreal",
+    "17 Incalescence",
+    "27 Calamitous",
+    "32 Rampart",
+    "51 Verdance"
    ]
   },
   {
@@ -4857,6 +4956,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "235 Calist"
    ]
   },
   {
@@ -4882,6 +4984,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "58 Hyve"
    ]
   },
   {
@@ -4908,6 +5013,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "240 Alcatras"
    ]
   },
   {
@@ -4934,6 +5042,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "-42 Hyx"
    ]
   },
   {
@@ -4960,6 +5071,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "67 Utril"
    ]
   },
   {
@@ -4986,6 +5100,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "234 Motra"
    ]
   },
   {
@@ -5012,6 +5129,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "132 Trite"
    ]
   },
   {
@@ -5037,6 +5157,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "29 Faith"
    ]
   },
   {
@@ -5062,6 +5185,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "555 Empra"
    ]
   },
   {
@@ -5087,6 +5213,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "141 Filitrios"
    ]
   },
   {
@@ -5112,6 +5241,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "354 Demetrica"
    ]
   },
   {
@@ -5138,6 +5270,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "537 Cubatres"
    ]
   },
   {
@@ -5164,6 +5299,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "35 Lecaro"
    ]
   },
   {
@@ -5189,6 +5327,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "648 Repress"
    ]
   },
   {
@@ -5214,6 +5355,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "4 Thalasso"
    ]
   },
   {
@@ -5240,6 +5384,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "98 Galetry"
    ]
   },
   {
@@ -5265,6 +5412,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "164 Dreck"
    ]
   },
   {
@@ -5290,6 +5440,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "842 Core"
    ]
   },
   {
@@ -5314,6 +5467,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "328 Crowd"
    ]
   },
   {
@@ -5339,6 +5495,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "214 Release"
    ]
   },
   {
@@ -5364,6 +5523,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "495 Narcotic"
    ]
   },
   {
@@ -5389,6 +5551,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "475 Extort"
    ]
   },
   {
@@ -5414,6 +5579,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "288 Berunah"
    ]
   },
   {
@@ -5439,6 +5607,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "84-2 Roart"
    ]
   },
   {
@@ -5464,6 +5635,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "Last Known Position of Cosmocos"
    ]
   },
   {
@@ -5488,6 +5662,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "724 Descent"
    ]
   },
   {
@@ -5513,6 +5690,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "446 Facto"
    ]
   },
   {
@@ -5538,6 +5718,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "348 MorvDonalds"
    ]
   },
   {
@@ -5562,6 +5745,9 @@
    "test_flags": [],
    "tags": [
     "lll"
+   ],
+   "game_names": [
+    "994 Xenphir"
    ]
   },
   {
