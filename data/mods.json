@@ -6894,18 +6894,15 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "broken",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [
-    "Oldest-50 test 2026-12-01: needs LethalExpansion, which fails to load on v81 (TypeLoadException: DunGen.RuntimeDungeon moved in v80). Content mod: flagged. It also floods the log with SoftMask errors every frame (6,700+ in one run; found by halving the oldest 50 until only it was left)."
-   ],
+   "test_flags": [],
    "tags": [
     "content",
     "meme",
     "pop-culture",
     "popular",
-    "broken",
     "needs-deprecated",
     "pre-v81"
    ],
@@ -6917,17 +6914,13 @@
     "meme",
     "pop-culture"
    ],
-   "broken_v81": true,
    "deprecated_via": [
     "HolographicWings-LethalExpansion"
    ],
    "tested": {
-    "level": "group",
-    "how": "2026-12-01: tested in a group of 71 mods (see the warning)"
-   },
-   "broken_via": [
-    "HolographicWings/LethalExpansion"
-   ]
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansion v81 Fork)"
+   }
   },
   {
    "id": "ironthumb/BetterFog",
@@ -20539,7 +20532,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -20553,16 +20546,16 @@
     "content",
     "immersive",
     "popular",
-    "broken",
     "needs-deprecated",
     "pre-v81"
    ],
    "deprecated_via": [
     "jockie-LethalExpansionCore"
    ],
-   "broken_via": [
-    "jockie/LethalExpansionCore"
-   ]
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansionCore v81 Fork)"
+   }
   },
   {
    "id": "RogueCodes/ReservedKeySlot",
@@ -20939,7 +20932,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -20953,16 +20946,16 @@
     "content",
     "immersive",
     "popular",
-    "broken",
     "needs-deprecated",
     "pre-v81"
    ],
    "deprecated_via": [
     "HolographicWings-LethalExpansion"
    ],
-   "broken_via": [
-    "HolographicWings/LethalExpansion"
-   ]
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansion v81 Fork)"
+   }
   },
   {
    "id": "TheWildSkelaah/SkelaahsWildMoons",
@@ -21441,7 +21434,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -21455,16 +21448,16 @@
     "content",
     "meme",
     "popular",
-    "broken",
     "needs-deprecated",
     "pre-v81"
    ],
    "deprecated_via": [
     "HolographicWings-LethalExpansion"
    ],
-   "broken_via": [
-    "HolographicWings/LethalExpansion"
-   ]
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansion v81 Fork)"
+   }
   },
   {
    "id": "necrowing/DramaMask",
@@ -22102,11 +22095,11 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "broken",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Oldest-50 test 2026-12-01: fails to load on v81 (TypeLoadException on DunGen types) and floods the log with SoftMask errors. Our LethalExpansion v81 fork passed a two-copy LAN run."
+    "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only."
    ],
    "deprecated": true,
    "kind": [
@@ -22115,7 +22108,7 @@
    "tags": [
     "tweak",
     "deprecated",
-    "broken",
+    "errors",
     "pre-v81"
    ],
    "needed_by": [
@@ -22124,11 +22117,12 @@
     "goblinfiend/Druggie",
     "goblinfiend/Trophy"
    ],
-   "broken_v81": true,
    "tested": {
-    "level": "group",
-    "how": "2026-12-01: tested"
-   }
+    "level": "lan",
+    "how": "2026-12-02: our v81 fork, two game copies on one PC, host and client"
+   },
+   "install_instead": "9_7_8/LethalExpansion_v81_Fork",
+   "github_only": "https://github.com/9-7-8/LC_ModForks/releases/tag/LethalExpansion_v81_Fork-v81.0.0"
   },
   {
    "id": "IntegrityChaos/GraphicsAPI",
@@ -23265,11 +23259,11 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "broken",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Solo test 2026-12-02: about 6,800 SoftMask errors and a DunGen type that no longer loads on v81. Our LethalExpansionCore v81 fork passed a two-copy LAN run."
+    "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only."
    ],
    "deprecated": true,
    "kind": [
@@ -23278,7 +23272,7 @@
    "tags": [
     "tweak",
     "deprecated",
-    "broken",
+    "errors",
     "pre-v81"
    ],
    "needed_by": [
@@ -23287,10 +23281,11 @@
     "rainbow137/MikuScrap"
    ],
    "tested": {
-    "level": "solo",
-    "how": "2026-12-02: tested on its own (with only its dependencies)"
+    "level": "lan",
+    "how": "2026-12-02: our v81 fork, two game copies on one PC, host and client"
    },
-   "broken_v81": true
+   "install_instead": "9_7_8/LethalExpansionCore_v81_Fork",
+   "github_only": "https://github.com/9-7-8/LC_ModForks/releases/tag/LethalExpansionCore_v81_Fork-v81.0.0"
   },
   {
    "id": "loaforc/loaforcsSoundAPI_LethalCompany",
@@ -24972,7 +24967,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -24989,13 +24984,13 @@
     "content",
     "immersive",
     "popular",
-    "broken",
     "needs-deprecated",
     "pre-v81"
    ],
-   "broken_via": [
-    "jockie/LethalExpansionCore"
-   ]
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansionCore v81 Fork)"
+   }
   },
   {
    "id": "JusteLoneWolf/MoreScraps",
@@ -25115,7 +25110,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -25134,13 +25129,13 @@
     "immersive",
     "pop-culture",
     "popular",
-    "broken",
     "needs-deprecated",
     "pre-v81"
    ],
-   "broken_via": [
-    "jockie/LethalExpansionCore"
-   ]
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansionCore v81 Fork)"
+   }
   },
   {
    "id": "RealeStudios/WhompsFortress",
@@ -25406,7 +25401,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -25423,13 +25418,13 @@
     "content",
     "immersive",
     "popular",
-    "broken",
     "needs-deprecated",
     "pre-v81"
    ],
-   "broken_via": [
-    "HolographicWings/LethalExpansion"
-   ]
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansion v81 Fork)"
+   }
   },
   {
    "id": "bcs4313/Lethal_Nuke",

@@ -19,7 +19,7 @@ def closure(key):
         seen.add(k); stack += pk.get(k, {}).get("deps", [])
     return seen
 
-broken = {m["id"].replace("/", "-", 1): m["id"] for m in d["mods"] if m.get("broken_v81")}
+broken = {m["id"].replace("/", "-", 1): m["id"] for m in d["mods"] if m.get("broken_v81") and not m.get("install_instead")}
 for m in d["mods"]:
     key = m["id"].replace("/", "-", 1)
     via = sorted(broken[k] for k in closure(key) - {key} if k in broken)

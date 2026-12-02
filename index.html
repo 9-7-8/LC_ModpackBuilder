@@ -234,16 +234,26 @@ function zipFiles(files) {   // files: [[name, Uint8Array]]
   e.setUint32(12, size, true); e.setUint32(16, off, true);
   return new Blob([...parts, ...central, new Uint8Array(e.buffer)], { type: "application/zip" });
 }
+// Originals the list replaces with our fork (install_instead): any mod that needs the original gets the fork.
+function swapKey(k) {
+  const m = data.mods.find(x => x.id.replace("/", "-") === k);
+  return m?.install_instead ? m.install_instead.replace("/", "-") : k;
+}
+function githubOnly(keys) {   // forks that aren't on Thunderstore: the mod manager can't fetch them from a pack file
+  return data.mods.filter(m => m.github_only && keys.includes(m.install_instead.replace("/", "-")));
+}
 function packPackages() {   // every package the picked mods install: their replacements, patches and dependencies
   const byId = Object.fromEntries(data.mods.map(m => [m.id, m]));
   const roots = [...picked].map(id => byId[id]?.install_instead || id);
   const auto = [...picked].flatMap(id => byId[id]?.auto_add || []);
   const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...roots, ...auto].map(id => id.replace("/", "-"))];
-  while (stack.length) { const k = stack.pop(); if (need.has(k)) continue; need.add(k); for (const d of (pkgs[k]?.deps || [])) stack.push(d); }
+  while (stack.length) { const k = swapKey(stack.pop()); if (need.has(k)) continue; need.add(k); for (const d of (pkgs[k]?.deps || [])) stack.push(d); }
   return [...need].sort();
 }
 function downloadPack() {
-  const keys = packPackages();
+  const all = packPackages(), gh = githubOnly(all);
+  const keys = all.filter(k => !gh.some(m => m.install_instead.replace("/", "-") === k));
+  if (gh.length) alert("Also import these by hand (mod manager: Settings > Import local mod), they are GitHub releases only:\n" + gh.map(m => m.install_instead + ": " + m.github_only).join("\n"));
   let y = "profileName: Modpack Builder\nmods:\n";
   for (const k of keys) {
     const [ma, mi, pa] = (pkgs[k]?.version || "0.0.0").split(".").map(Number);
@@ -262,7 +272,7 @@ function tray() {
   const auto = [...picked].flatMap(id => byId[id]?.auto_add || []);
   const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...roots, ...auto].map(id => id.replace("/", "-"))];
   while (stack.length) {
-    const k = stack.pop();
+    const k = swapKey(stack.pop());
     if (need.has(k)) continue;
     need.add(k);
     for (const d of (pkgs[k]?.deps || [])) if (!need.has(d)) stack.push(d);
@@ -332,7 +342,7 @@ function render() {
           ${m.broken_via ? `<div class="via">Needs ${m.broken_via.map(esc).join(", ")}, which ${m.broken_via.length > 1 ? "are" : "is"} broken on v81.</div>` : ""}
           ${m.fork ? `<div class="fork">Use instead: <a href="${esc(m.fork.url)}" target="_blank" rel="noopener">${esc(m.fork.label)}</a>${m.fork.github ? ` (<a href="${esc(m.fork.github)}" target="_blank" rel="noopener">source</a>)` : ""}. ${esc(m.fork.note)}</div>` : ""}
           ${(m.auto_add || []).length ? `<div class="auto">Picking it also adds ${m.auto_add.map(esc).join(", ")}.</div>` : ""}
-          ${m.install_instead ? `<div class="auto">Picking it installs ${esc(m.install_instead)} instead of the original.</div>` : ""}
+          ${m.install_instead ? `<div class="auto">Picking it installs ${esc(m.install_instead)} instead of the original${m.github_only ? `, from <a href="${esc(m.github_only)}" target="_blank" rel="noopener">its GitHub release</a> (not on Thunderstore). Mods that need the original get the fork too` : ""}.</div>` : ""}
           ${(m.needed_by || []).length ? `<div class="via">Deprecated, but ${m.needed_by.length} mod${m.needed_by.length > 1 ? "s" : ""} here need${m.needed_by.length > 1 ? "" : "s"} it: ${m.needed_by.map(esc).join(", ")}.</div>` : ""}
           ${(m.deprecated_via || []).length ? `<div class="flag">Needs deprecated: ${m.deprecated_via.map(esc).join(", ")}.</div>` : ""}
           ${(m.patch_explain || []).map(t => `<div class="patch">${esc(t)}</div>`).join("")}

@@ -37,11 +37,21 @@ LAN = {
     "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork": "", "loaforc/loaforcsSoundAPI": "",
     "IntegrityChaos/Diversity": " (with our Diversity v81 Patch; the client saw one more Floppy Disk than the host)",
     "9_7_8/Diversity_v81_Patch": " (the client saw one more Floppy Disk than the host)",
+    "MoonriseProject/Springfield": " (with our LethalExpansion v81 Fork)", "ViViKo/AllTheScrap": " (with our LethalExpansion v81 Fork)",
+    "goblinfiend/Druggie": " (with our LethalExpansion v81 Fork)", "goblinfiend/Trophy": " (with our LethalExpansion v81 Fork)",
+    "czech_lethal/AlltheScrapsMod": " (with our LethalExpansionCore v81 Fork)", "goblinfiend/PlushiesPlus": " (with our LethalExpansionCore v81 Fork)",
+    "rainbow137/MikuScrap": " (with our LethalExpansionCore v81 Fork)",
 }
+# old verdicts that were only about the original LethalExpansion: cleared once a mod passes with our fork
+LE_ONLY = {"MoonriseProject/Springfield"}
 # tested and broken on v81 (errors of its own), with why
-BROKEN = {
-    "HolographicWings/LethalExpansion": "Oldest-50 test 2026-12-01: fails to load on v81 (TypeLoadException on DunGen types) and floods the log with SoftMask errors. Our LethalExpansion v81 fork passed a two-copy LAN run.",
-    "jockie/LethalExpansionCore": "Solo test 2026-12-02: about 6,800 SoftMask errors and a DunGen type that no longer loads on v81. Our LethalExpansionCore v81 fork passed a two-copy LAN run.",
+BROKEN = {}
+# originals that fail on v81 and that the list replaces with our fork (install_instead): the row describes the fork
+FORKED = {
+    "HolographicWings/LethalExpansion": ("9_7_8/LethalExpansion_v81_Fork", "LethalExpansion_v81_Fork-v81.0.0",
+        "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only."),
+    "jockie/LethalExpansionCore": ("9_7_8/LethalExpansionCore_v81_Fork", "LethalExpansionCore_v81_Fork-v81.0.0",
+        "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only."),
 }
 FLAGS = {
     "PopleZoo/BetterItemScan": "Solo test 2026-12-01: clean apart from 2 errors in the game's own meteor shower code.",
@@ -70,8 +80,18 @@ for mid, why in BROKEN.items():
     m = by[mid]; m["status"] = "broken"; m["broken_v81"] = True
     if why not in m.setdefault("test_flags", []): m["test_flags"].append(why)
     give(mid, "solo" if mid in SOLO else "group", why.split(":")[0].replace("Oldest-50 test ", "").replace("Solo test ", "") + ": tested")
-for mid in ("MoonriseProject/Springfield", "YippieDev/LethalApertureDunGen"):
+for mid in LE_ONLY:
+    m = by[mid]; m.pop("broken_v81", None); m["status"] = "works"
+    m["test_flags"] = [f for f in m.get("test_flags", []) if "LethalExpansion" not in f]
+for mid in ("YippieDev/LethalApertureDunGen",):
     give(mid, "group", "2026-12-01: tested in a group of 71 mods (see the warning)")
+for mid, (fork, tag, why) in FORKED.items():
+    m = by[mid]; m["status"] = "works"; m.pop("broken_v81", None)
+    m["install_instead"] = fork
+    m["github_only"] = f"https://github.com/9-7-8/LC_ModForks/releases/tag/{tag}"
+    m["test_flags"] = [f for f in m.get("test_flags", []) if not f.startswith(("Oldest-50 test", "Solo test"))]
+    m["tested"] = {"level": "lan", "how": "2026-12-02: our v81 fork, two game copies on one PC, host and client"}
+    if why not in m["test_flags"]: m["test_flags"].append(why)
 for mid, f in FLAGS.items():
     if f not in by[mid].setdefault("test_flags", []): by[mid]["test_flags"].append(f)
 # solo runs that came out clean
