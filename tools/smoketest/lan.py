@@ -139,9 +139,11 @@ def run(profile, out, extra):
     def done(side):
         try: return not open(results[side], encoding="utf-8", errors="replace").read().startswith("RUNNING")
         except FileNotFoundError: return False
-    t0 = time.time()
+    t0, host_end = time.time(), None
     while time.time() - t0 < 1500:
         if all(done(s) or p.poll() is not None for s, p in procs): break
+        if host_end is None and (done("host") or procs[0][1].poll() is not None): host_end = time.time()
+        if host_end and time.time() - host_end > 120: print("the host finished 2 minutes ago: stopping the wait"); break
         time.sleep(5)
     time.sleep(20)
     for side, p in procs:

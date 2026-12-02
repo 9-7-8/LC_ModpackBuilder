@@ -9,13 +9,18 @@ notes = open(sys.argv[5], encoding="utf-8").read().strip() if len(sys.argv) > 5 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(os.environ["APPDATA"], "Thunderstore Mod Manager", "DataFolder", "LethalCompany", "profiles")
 date = time.strftime("%Y-%m-%d", time.localtime(os.path.getmtime(os.path.join(run, "host-mb-smoke.txt"))))
-out = os.path.join(dest, f"{date}-automated-2client-lan")
+out = os.path.join(dest, f"{date}-automated-2client-lan" + os.environ.get("MB_LAN_SUFFIX", ""))   # e.g. -combined-pack
 os.makedirs(out, exist_ok=True)
 files = []
 for f in ("host-LogOutput.log", "client-LogOutput.log", "host-mb-smoke.txt", "client-mb-smoke.txt"):
     if os.path.exists(os.path.join(run, f)):
         shutil.copy2(os.path.join(run, f), os.path.join(out, f)); files.append(os.path.join(out, f))
 print(subprocess.run([sys.executable, "-I", os.path.join(HERE, "scrub.py")] + files, capture_output=True, text=True).stdout)
+trimmed = []
+for f in files:
+    if f.endswith(".log") and os.path.getsize(f) > 5 * 1024 * 1024:
+        r = subprocess.run([sys.executable, "-I", os.path.join(HERE, "trim_log.py"), f], capture_output=True, text=True).stdout.strip()
+        print(r); trimmed.append(r)
 
 def read(f):
     try: return open(os.path.join(out, f), encoding="utf-8", errors="replace").read()
@@ -63,7 +68,7 @@ summary = f"""# {mod}: automated two-client LAN check, {date}
 never part of a release). It catches basic multiplayer errors before a real two-player session; it doesn't replace one.
 
 ## Setup
-- Game version: v{game.group(1) if game else '?'} (BepInEx {bep.group(1) if bep else '?'}), LAN mode, no Steam
+- Game: Lethal Company v81 (the game's internal version number: {game.group(1) if game else '?'}), BepInEx {bep.group(1) if bep else '?'}, LAN mode, no Steam
 - Two profile copies (host and client), so each has its own config and log. Mods in the profile:
 {chr(10).join(mods)}
 - Plus `ModpackBuilderSmokeTest` (the driver, test profiles only).
@@ -104,6 +109,7 @@ Client:
 ## Files
 - `host-LogOutput.log`, `client-LogOutput.log`: BepInEx logs. `host-mb-smoke.txt`, `client-mb-smoke.txt`: the driver's steps, facts and errors.
 - Logs are scrubbed: the user folder is `%USERPROFILE%`, players are "Host" and "Client".
+{chr(10).join('- Too big for GitHub, so repeated identical entries were cut after 5 copies (counts at the end of the file): ' + t for t in trimmed)}
 """
 open(os.path.join(out, "summary.md"), "w", encoding="utf-8", newline="\n").write(summary)
 print("wrote", out, "result:", result)
