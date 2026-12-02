@@ -2238,7 +2238,8 @@
    "test_flags": [],
    "sources": [
     "top100",
-    "moons-top100"
+    "moons-top100",
+    "scp-search"
    ],
    "tags": [
     "content",
@@ -13031,7 +13032,8 @@
     "asset-replacements"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "Replaces the Coilhead with SCP-173 (model and sounds).",
@@ -13169,7 +13171,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "",
@@ -13205,7 +13208,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "",
@@ -13574,7 +13578,8 @@
    ],
    "sources": [
     "monsters-top100",
-    "items-top100"
+    "items-top100",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "",
@@ -13610,7 +13615,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "",
@@ -13746,7 +13752,8 @@
    ],
    "sources": [
     "monsters-top100",
-    "items-top100"
+    "items-top100",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "SCP items that come with a monster.",
@@ -14763,7 +14770,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "",
@@ -15131,7 +15139,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "",
@@ -16878,7 +16887,8 @@
     "interiors"
    ],
    "sources": [
-    "interiors-top100"
+    "interiors-top100",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "(SCP; would otherwise be in interiors)",
@@ -17853,7 +17863,8 @@
     "interiors"
    ],
    "sources": [
-    "interiors-top100"
+    "interiors-top100",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "(SCP; would otherwise be in interiors)",
@@ -21140,7 +21151,8 @@
    "thunderstore_tags": [],
    "sources": [
     "dependency",
-    "deprecated-swap"
+    "deprecated-swap",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "Adds Shy Guy (SCP-096).",
@@ -21443,7 +21455,21 @@
     "Mugen/FreeJesterPlus",
     "SkrimpGang/AAAAAGHH",
     "Juustiiin/DIO_Thumper",
-    "PersonalizedDevelopmentHell/FreddyBrackenSounds"
+    "PersonalizedDevelopmentHell/FreddyBrackenSounds",
+    "zyaeth/SCP_Containment_Breach_AudioPack",
+    "Shabubu/JesterSCP",
+    "potato117/SCPDuck",
+    "HzCs/SCPCBMainMenuMuzak",
+    "Inculta/SCP087B_Death_Music_Replacement",
+    "Clemonade_Stand/ClemsAudio",
+    "Razz/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+    "Ezio_Bugmaker/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+    "Pounderinos/MTFVoices",
+    "lilscp/dreggman_music",
+    "Eiterbrocken/EiterbrockensCustomSoundsEDBP",
+    "Zealryn/SCP_CB_SL_AudioPack_Edit",
+    "MemeSCP/MrKiplingSounds",
+    "TENDO2/edited_resonance_soundoverhaul_for_friends20"
    ],
    "deprecated_via": [
     "no00ob-LCSoundTool"
@@ -21985,7 +22011,10 @@
     "pre-v81",
     "lll"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "game_names": [
+    "069 USC Vortex"
+   ]
   },
   {
    "id": "Ozone/Runtime_Netcode_Patcher",
@@ -22030,7 +22059,8 @@
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-PSCPLibrary-0.1.1.png",
    "thunderstore_tags": [],
    "sources": [
-    "dependency"
+    "dependency",
+    "scp-search"
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
@@ -22921,7 +22951,21 @@
     "SkrimpGang/AAAAAGHH",
     "Juustiiin/DIO_Thumper",
     "Clementinise/CustomSounds",
-    "PersonalizedDevelopmentHell/FreddyBrackenSounds"
+    "PersonalizedDevelopmentHell/FreddyBrackenSounds",
+    "zyaeth/SCP_Containment_Breach_AudioPack",
+    "Shabubu/JesterSCP",
+    "potato117/SCPDuck",
+    "HzCs/SCPCBMainMenuMuzak",
+    "Inculta/SCP087B_Death_Music_Replacement",
+    "Clemonade_Stand/ClemsAudio",
+    "Razz/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+    "Ezio_Bugmaker/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+    "Pounderinos/MTFVoices",
+    "lilscp/dreggman_music",
+    "Eiterbrocken/EiterbrockensCustomSoundsEDBP",
+    "Zealryn/SCP_CB_SL_AudioPack_Edit",
+    "MemeSCP/MrKiplingSounds",
+    "TENDO2/edited_resonance_soundoverhaul_for_friends20"
    ],
    "fork": {
     "label": "LCSoundTool v81 Fork (ours)",
@@ -24603,7 +24647,10 @@
     "popular",
     "lll"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "game_names": [
+    "2 Whomps Fortress"
+   ]
   },
   {
    "id": "InfectedCompany/InfectedCompany",
@@ -25023,7 +25070,10 @@
     "pre-v81",
     "lll"
    ],
-   "subsection": "desert"
+   "subsection": "desert",
+   "game_names": [
+    "8 Shifting Sand Land"
+   ]
   },
   {
    "id": "DaanSmoki/ShipLootTotal",
@@ -25306,7 +25356,8 @@
     "items"
    ],
    "sources": [
-    "scrap-top100"
+    "scrap-top100",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "SCP scrap.",
@@ -25584,7 +25635,10 @@
     "pre-v81",
     "lll"
    ],
-   "subsection": "other"
+   "subsection": "other",
+   "game_names": [
+    "117 Schalttafel"
+   ]
   },
   {
    "id": "GuysNight/Balanced_Items",
@@ -26012,7 +26066,8 @@
     "cosmetics"
    ],
    "sources": [
-    "toomanycosmetics-pack"
+    "toomanycosmetics-pack",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "",
@@ -33774,12 +33829,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "PersonalizedDevelopmentHell/FreddyBrackenSounds",
@@ -33884,13 +33939,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "jombi/SuitsAndCosmetics",
@@ -33919,13 +33974,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "POTATOH/MoreCompanyCosmeticSorter",
@@ -34153,13 +34208,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-tweaks",
    "tags": [
     "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Hexa/Hexas_Cosmetics",
@@ -34221,12 +34276,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "bandaidroo/BandaidsMegaCosmetics",
@@ -34554,13 +34609,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "actibytes/SkellyGlowSuits",
@@ -34588,13 +34643,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "SpookyDookies/Spooky_Dookies_Glowsuits",
@@ -34624,13 +34679,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Crab_imitation/Space_Pajamas_Suit",
@@ -34660,13 +34715,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Ozone/BepInUtils",
@@ -34776,7 +34831,8 @@
     "monsters"
    ],
    "sources": [
-    "friends-pack-2025-05"
+    "friends-pack-2025-05",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "",
@@ -34810,7 +34866,8 @@
     "monsters"
    ],
    "sources": [
-    "friends-pack-2025-05"
+    "friends-pack-2025-05",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "",
@@ -34844,7 +34901,8 @@
     "monsters"
    ],
    "sources": [
-    "friends-pack-2025-05"
+    "friends-pack-2025-05",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "",
@@ -34878,7 +34936,8 @@
     "items"
    ],
    "sources": [
-    "friends-pack-2025-05"
+    "friends-pack-2025-05",
+    "scp-search"
    ],
    "section": "scp",
    "why_here": "",
@@ -34927,12 +34986,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "new-mesh",
    "tags": [
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "funtime_freddy488/FuntimeFoxy",
@@ -34996,13 +35055,13 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "new-mesh",
    "tags": [
     "content",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "Yakka_Productions/LeadMeOut",
@@ -35074,6 +35133,9 @@
     "popular",
     "new",
     "lll"
+   ],
+   "game_names": [
+    "141 Sludgeld"
    ]
   },
   {
@@ -35103,12 +35165,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "mrov/LightsOut",
@@ -35168,12 +35230,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-tweaks",
    "tags": [
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "ZetaArcade/SpectateEnemiesFork",
@@ -35435,7 +35497,8 @@
    ],
    "tags": [
     "tweak",
-    "immersive"
+    "immersive",
+    "new"
    ]
   },
   {
@@ -35528,12 +35591,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "WolfGang/GoobasteraModel",
@@ -35562,12 +35625,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "new-mesh",
    "tags": [
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "RandowSilver/Random_Suits",
@@ -35595,12 +35658,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Wataame/EternalFlashLights",
@@ -35629,12 +35692,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-tweaks",
    "tags": [
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Bananegame/PlayerModelsBG",
@@ -35663,12 +35726,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "new-mesh",
    "tags": [
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "nicolengo1/LegoYoda3DModel",
@@ -35696,12 +35759,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "new-mesh",
    "tags": [
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "COREsEND/A_Rather_Silly_Player_Model",
@@ -35729,12 +35792,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "new-mesh",
    "tags": [
     "content",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "ItsMazingerZ/Xenomorph_Suit",
@@ -35763,12 +35826,12 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "new-mesh",
    "tags": [
     "content",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "CubeMathsTeam/Masked_Model_Replacement",
@@ -35839,6 +35902,9 @@
     "new",
     "needs-deprecated",
     "lll"
+   ],
+   "game_names": [
+    "502 Xenos"
    ]
   },
   {
@@ -35865,6 +35931,2989 @@
    "tags": [
     "tweak",
     "new"
+   ]
+  },
+  {
+   "id": "TeamClark/SCP_Foundation_Suit",
+   "namespace": "TeamClark",
+   "name": "SCP_Foundation_Suit",
+   "description": "Adds an SCP Facility Guard suit to the game. Requires the More Suits mod to appear.",
+   "downloads": 1484566,
+   "last_updated": "2024-01-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TeamClark-SCP_Foundation_Suit-1.1.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Orion/DontBlink",
+   "namespace": "Orion",
+   "name": "DontBlink",
+   "description": "Adds a blinking mechanic à la SCP: Containment Breach to the game.",
+   "downloads": 546599,
+   "last_updated": "2024-01-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Orion-DontBlink-1.1.1.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "FEB/SCP_Suits",
+   "namespace": "FEB",
+   "name": "SCP_Suits",
+   "description": "Suits for places that are not secure, contained or protectable. Contains 3 suits: D-class, Security and Containment",
+   "downloads": 197267,
+   "last_updated": "2023-12-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FEB-SCP_Suits-1.1.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "quackinggander/SCPPosters",
+   "namespace": "quackinggander",
+   "name": "SCPPosters",
+   "description": "Adds several SCP posters to the ship",
+   "downloads": 149252,
+   "last_updated": "2023-12-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/quackinggander-SCPPosters-1.1.1.png",
+   "thunderstore_tags": [
+    "poster"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "femboytv-LethalPosters"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "s1ckboy/SCP_Intro",
+   "namespace": "s1ckboy",
+   "name": "SCP_Intro",
+   "description": "[100] customized SFXs for better SCP experience",
+   "downloads": 148094,
+   "last_updated": "2024-10-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/s1ckboy-SCP_Intro-1.5.12.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Frostty/SCP173Coilhead",
+   "namespace": "Frostty",
+   "name": "SCP173Coilhead",
+   "description": "Replaces Coilhead with SCP173 A.K.A Peanut.",
+   "downloads": 135185,
+   "last_updated": "2023-12-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Frostty-SCP173Coilhead-1.2.0.png",
+   "thunderstore_tags": [
+    "monsters",
+    "asset-replacements"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "2018-LC_API"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TomatoRob/SCP999",
+   "namespace": "TomatoRob",
+   "name": "SCP999",
+   "description": "Changes the blob enemy into scp-999. Changes the damage done to the player to 0. Changes player speed for 5 seconds",
+   "downloads": 115834,
+   "last_updated": "2024-01-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TomatoRob-SCP999-1.6.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters",
+    "cosmetics"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ProjectSCP/DevilDeal",
+   "namespace": "ProjectSCP",
+   "name": "DevilDeal",
+   "description": "bleh xu you need to fill thissss",
+   "downloads": 104873,
+   "last_updated": "2024-11-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-DevilDeal-1.0.4.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "ProjectSCP/SCP3166",
+   "namespace": "ProjectSCP",
+   "name": "SCP3166",
+   "description": "Adds SCP3166 (aka Gorefield) to the game",
+   "downloads": 99846,
+   "last_updated": "2026-09-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP3166-1.1.1.png",
+   "thunderstore_tags": [
+    "audio",
+    "equipment",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular"
+   ]
+  },
+  {
+   "id": "Sconeys/AnomalousDucks",
+   "namespace": "Sconeys",
+   "name": "AnomalousDucks",
+   "description": "Remember SCP-1356 from SCP: Containment Breach? Well; this is that!",
+   "downloads": 97520,
+   "last_updated": "2024-10-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Sconeys-AnomalousDucks-1.1.5.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "serverside",
+    "monsters",
+    "hazards"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ProjectSCP/SCP4666",
+   "namespace": "ProjectSCP",
+   "name": "SCP4666",
+   "description": "Adds the Yuleman to the game",
+   "downloads": 95156,
+   "last_updated": "2026-09-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP4666-1.2.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "serverside",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular"
+   ]
+  },
+  {
+   "id": "BrotherPig/Dclass_Suits",
+   "namespace": "BrotherPig",
+   "name": "Dclass_Suits",
+   "description": "Adds Dclass from SCP Foundation. Requires the More Suits mod to appear.",
+   "downloads": 63020,
+   "last_updated": "2023-12-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BrotherPig-Dclass_Suits-1.0.5.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "s1ckboy/SCP_Theme",
+   "namespace": "s1ckboy",
+   "name": "SCP_Theme",
+   "description": "Custom menu for SCP theme",
+   "downloads": 60903,
+   "last_updated": "2024-06-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/s1ckboy-SCP_Theme-1.3.3.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Lethal_Global_Occult/Lethal_Foundation_Suits",
+   "namespace": "Lethal_Global_Occult",
+   "name": "Lethal_Foundation_Suits",
+   "description": "Attention all Personnel! I'm not the creator of some of these SCP Suits, I just edited the Textures for my personal use Originally published by FEB, you can find more information on our Website!",
+   "downloads": 59746,
+   "last_updated": "2024-02-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Lethal_Global_Occult-Lethal_Foundation_Suits-1.3.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "waitstop/Scp035Mask",
+   "namespace": "waitstop",
+   "name": "Scp035Mask",
+   "description": "Mask of SCP-035 (CB version)",
+   "downloads": 55383,
+   "last_updated": "2024-02-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/waitstop-Scp035Mask-1.0.0.png",
+   "thunderstore_tags": [
+    "asset-replacements"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "S12Researchers/ResearchStaffSuit",
+   "namespace": "S12Researchers",
+   "name": "ResearchStaffSuit",
+   "description": "Adds a W.I.P Researcher suit to Lethal Company, based off of the SCP Foundation. Requires the More Suits mod.",
+   "downloads": 53100,
+   "last_updated": "2023-12-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/S12Researchers-ResearchStaffSuit-2.5.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "2018-LC_API"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ProjectSCP/SCP_Suits",
+   "namespace": "ProjectSCP",
+   "name": "SCP_Suits",
+   "description": "Suits for places that are not secure, contained or protectable. Contains 7 suits",
+   "downloads": 52542,
+   "last_updated": "2024-09-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP_Suits-1.1.2.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "sapphlre/SCPSecretLaboratoryEscapeMusic",
+   "namespace": "sapphlre",
+   "name": "SCPSecretLaboratoryEscapeMusic",
+   "description": "Plays music from SCP: Secret Laboratory when the apparatus is taken. PLEASE check readme/changelogs before you use it.",
+   "downloads": 48579,
+   "last_updated": "2024-05-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/sapphlre-SCPSecretLaboratoryEscapeMusic-1.0.2.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "zyaeth/SCP_Containment_Breach_AudioPack",
+   "namespace": "zyaeth",
+   "name": "SCP_Containment_Breach_AudioPack",
+   "description": "SCP: Containment Breach Audio For Lethal Company (Includes 143 sounds!) v1.4.0 Ambience Update",
+   "downloads": 43417,
+   "last_updated": "2024-02-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/zyaeth-SCP_Containment_Breach_AudioPack-1.4.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Shabubu/JesterSCP",
+   "namespace": "Shabubu",
+   "name": "JesterSCP",
+   "description": "Changes the sound of the Jester to SCP 096",
+   "downloads": 42832,
+   "last_updated": "2023-12-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Shabubu-JesterSCP-1.0.2.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ProjectSCP/ProjectSCP_Suits",
+   "namespace": "ProjectSCP",
+   "name": "ProjectSCP_Suits",
+   "description": "Suits of members of the projectSCP server",
+   "downloads": 38266,
+   "last_updated": "2025-01-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-ProjectSCP_Suits-1.0.8.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "potato117/SCPDuck",
+   "namespace": "potato117",
+   "name": "SCPDuck",
+   "description": "Replaces Duck sounds with SCP: CB's Anomolous duck sounds.",
+   "downloads": 36253,
+   "last_updated": "2024-01-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/potato117-SCPDuck-1.0.1.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ProjectSCP/SCP2006",
+   "namespace": "ProjectSCP",
+   "name": "SCP2006",
+   "description": "Adds SCP-2006 to the game",
+   "downloads": 34595,
+   "last_updated": "2026-09-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP2006-1.1.0.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters",
+    "furniture"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular"
+   ]
+  },
+  {
+   "id": "TFE/Simple_Suits_for_More_Suits",
+   "namespace": "TFE",
+   "name": "Simple_Suits_for_More_Suits",
+   "description": "Basically Narobic's Simple Suits minus the plumber suit, SCP Suit and Pyro Suit, but configured to work with the MoreSuits' Framework.",
+   "downloads": 33352,
+   "last_updated": "2024-01-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TFE-Simple_Suits_for_More_Suits-1.0.1.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "Simple suits; the SCP suit was taken out.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "vanilla-mesh",
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ProjectSCP/ProjectSCP_Hats",
+   "namespace": "ProjectSCP",
+   "name": "ProjectSCP_Hats",
+   "description": "Project scp themed hats as well as other things!",
+   "downloads": 29528,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-ProjectSCP_Hats-1.0.8.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular"
+   ]
+  },
+  {
+   "id": "itekso/SCP_Posters",
+   "namespace": "itekso",
+   "name": "SCP_Posters",
+   "description": "Adds many SCP:Containment Breach posters to the ship",
+   "downloads": 26735,
+   "last_updated": "2024-12-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/itekso-SCP_Posters-1.0.4.png",
+   "thunderstore_tags": [
+    "poster"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "femboytv-LethalPosters"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "HzCs/SCPCBMainMenuMuzak",
+   "namespace": "HzCs",
+   "name": "SCPCBMainMenuMuzak",
+   "description": "This mod replaces main menu music with the one from SCP CB",
+   "downloads": 25852,
+   "last_updated": "2024-01-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/HzCs-SCPCBMainMenuMuzak-1.0.0.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Inculta/SCP087B_Death_Music_Replacement",
+   "namespace": "Inculta",
+   "name": "SCP087B_Death_Music_Replacement",
+   "description": "",
+   "downloads": 24103,
+   "last_updated": "2024-01-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Inculta-SCP087B_Death_Music_Replacement-1.1.0.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MemeSCP/53_Alketras",
+   "namespace": "MemeSCP",
+   "name": "53_Alketras",
+   "description": "Adds a new moon called 53-Alketras",
+   "downloads": 23273,
+   "last_updated": "2024-09-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MemeSCP-53_Alketras-1.5.1.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "itekso/SCPCB_Theme",
+   "namespace": "itekso",
+   "name": "SCPCB_Theme",
+   "description": "Custom Theme for SCP: Company Breach",
+   "downloads": 22716,
+   "last_updated": "2025-01-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/itekso-SCPCB_Theme-1.0.5.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ModdingCompany/SCP_Containment_Breach_ModelReplacement",
+   "namespace": "ModdingCompany",
+   "name": "SCP_Containment_Breach_ModelReplacement",
+   "description": "This mod includes suits from SCP Containment Breach",
+   "downloads": 18511,
+   "last_updated": "2025-07-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ModdingCompany-SCP_Containment_Breach_ModelReplacement-0.4.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "suits",
+    "cosmetics",
+    "asset-replacements"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "itekso/SCPCB_Soundpack",
+   "namespace": "itekso",
+   "name": "SCPCB_Soundpack",
+   "description": "Adds 154 Sounds From SCP: Containment Breach To Provide a Grim Experience",
+   "downloads": 18431,
+   "last_updated": "2024-12-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/itekso-SCPCB_Soundpack-1.0.4.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Clemonade_Stand/ClemsSCP914Patch",
+   "namespace": "Clemonade_Stand",
+   "name": "ClemsSCP914Patch",
+   "description": "A patch to expand the use of BadHamKnibbs' SCP 914",
+   "downloads": 17527,
+   "last_updated": "2024-02-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Clemonade_Stand-ClemsSCP914Patch-1.0.3.png",
+   "thunderstore_tags": [
+    "misc",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Badham_Mods-SCPFoundationDungeon"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Slendcorp/SCP_Lore_TV",
+   "namespace": "Slendcorp",
+   "name": "SCP_Lore_TV",
+   "description": "Bunch of YouTube clips for my crew to give em some lore on SCP",
+   "downloads": 16438,
+   "last_updated": "2024-01-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Slendcorp-SCP_Lore_TV-1.0.1.png",
+   "thunderstore_tags": [
+    "video"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "BrotherPig/BrotherPigs_Suits",
+   "namespace": "BrotherPig",
+   "name": "BrotherPigs_Suits",
+   "description": "Adds my own few suits, Dclass and Dead Space Issac, and some others that aren't mine. ODST, Combine, SCP Guard.",
+   "downloads": 16316,
+   "last_updated": "2024-01-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BrotherPig-BrotherPigs_Suits-3.0.5.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "spookyrobbie/SCP_DClassSuit",
+   "namespace": "spookyrobbie",
+   "name": "SCP_DClassSuit",
+   "description": "Faithful, inspired by SCP: Containment Breach!",
+   "downloads": 16262,
+   "last_updated": "2024-03-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/spookyrobbie-SCP_DClassSuit-1.0.1.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ProjectSCP/SCPequipment",
+   "namespace": "ProjectSCP",
+   "name": "SCPequipment",
+   "description": "Adds a pincer, containment box, Jailbird, scp batteries and amnestics",
+   "downloads": 14272,
+   "last_updated": "2025-03-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCPequipment-1.0.0.png",
+   "thunderstore_tags": [
+    "equipment"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Juustiiin/Alpha_Warhead_Meltdown_UPDATED",
+   "namespace": "Juustiiin",
+   "name": "Alpha_Warhead_Meltdown_UPDATED",
+   "description": "Uses alpha nuclear warhead music from scp sl",
+   "downloads": 14220,
+   "last_updated": "2024-07-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Juustiiin-Alpha_Warhead_Meltdown_UPDATED-1.0.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "monsters",
+    "interiors",
+    "hazards"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "skypenguin/Alpha_Warhead_Meltdown",
+   "namespace": "skypenguin",
+   "name": "Alpha_Warhead_Meltdown",
+   "description": "Uses alpha nuclear warhead music from scp sl",
+   "downloads": 13818,
+   "last_updated": "2024-08-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/skypenguin-Alpha_Warhead_Meltdown-1.0.0.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "elmish/LCJailbird",
+   "namespace": "elmish",
+   "name": "LCJailbird",
+   "description": "adds the jailbird from SCP:SL",
+   "downloads": 12655,
+   "last_updated": "2025-04-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/elmish-LCJailbird-1.0.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "CapitanHacha/SCP_suit",
+   "namespace": "CapitanHacha",
+   "name": "SCP_suit",
+   "description": "Simple black uniform with SCP logo",
+   "downloads": 11389,
+   "last_updated": "2024-01-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/CapitanHacha-SCP_suit-1.0.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "AboveFire/SCP3199Config",
+   "namespace": "AboveFire",
+   "name": "SCP3199Config",
+   "description": "This mod makes it so you can configure the spawn rate of SCP1399 which has no config as of yet.",
+   "downloads": 11335,
+   "last_updated": "2025-02-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AboveFire-SCP3199Config-1.0.2.png",
+   "thunderstore_tags": [
+    "tools",
+    "serverside"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "TheWeavers-LethalBestiary"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "gerpy/Gerpys_Ambience_and_Escape_Music",
+   "namespace": "gerpy",
+   "name": "Gerpys_Ambience_and_Escape_Music",
+   "description": "Adds spooky ambience into the facility from SCP CB and SL. Includes insanity ambience mechanics and changing escape music if you are inside or outside the facility!",
+   "downloads": 11015,
+   "last_updated": "2024-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/gerpy-Gerpys_Ambience_and_Escape_Music-1.2.0.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Clemonade_Stand/ClemsAudio",
+   "namespace": "Clemonade_Stand",
+   "name": "ClemsAudio",
+   "description": "This mod is a fork of AbyssalSounds/LethalResonance for compatability of my pack. To also allow sounds I didn't like to be removed and added some I did from the SCP Intro Mod that conflict otherwise",
+   "downloads": 10648,
+   "last_updated": "2024-02-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Clemonade_Stand-ClemsAudio-1.2.4.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "H3reward/Scp1471_Malo_CryptiaEdit",
+   "namespace": "H3reward",
+   "name": "Scp1471_Malo_CryptiaEdit",
+   "description": "READ: Remove the H3reward- from the folder name for this mod to load correctly, working on a fix. Adds the Scp Malo as a suit. The model was made by Cryptia & rigged by RBD.",
+   "downloads": 10236,
+   "last_updated": "2025-04-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/H3reward-Scp1471_Malo_CryptiaEdit-1.0.1.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ProjectSCP/ItemSCPs",
+   "namespace": "ProjectSCP",
+   "name": "ItemSCPs",
+   "description": "A collection of fully functional item SCPs",
+   "downloads": 9872,
+   "last_updated": "2026-10-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-ItemSCPs-0.1.5.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "new"
+   ]
+  },
+  {
+   "id": "TrashRamen/Trashramens_Random_Models",
+   "namespace": "TrashRamen",
+   "name": "Trashramens_Random_Models",
+   "description": "A simple playermodel mod that adds SCP-049, Rayman, and Jack Skellington as suits that I made for a friend and I to use and uploaded for easier use. Not really intended for anyone else to use but idrc tbh. Ray has physics and expressions.",
+   "downloads": 8888,
+   "last_updated": "2024-03-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TrashRamen-Trashramens_Random_Models-1.6.0.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ProjectSCP/SCPWeapons",
+   "namespace": "ProjectSCP",
+   "name": "SCPWeapons",
+   "description": "A collection of weapons from the SCP Foundation.",
+   "downloads": 8318,
+   "last_updated": "2026-06-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCPWeapons-1.0.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "items"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "new"
+   ]
+  },
+  {
+   "id": "TamTeam/SCPFoundationDungeonFork",
+   "namespace": "TamTeam",
+   "name": "SCPFoundationDungeonFork",
+   "description": "Adds the SCP foundation as a potential dungeon to explore.",
+   "downloads": 7365,
+   "last_updated": "2026-10-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TamTeam-SCPFoundationDungeonFork-4.6.2.png",
+   "thunderstore_tags": [
+    "interiors"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "new",
+    "lll"
+   ]
+  },
+  {
+   "id": "Razz/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+   "namespace": "Razz",
+   "name": "Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+   "description": "Changes most of game sounds to sounds from SCP: Secret Laboratory",
+   "downloads": 6662,
+   "last_updated": "2024-02-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Razz-Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music-1.1.0.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "FxRbit_PixelParty/Custom_Meltdown",
+   "namespace": "FxRbit_PixelParty",
+   "name": "Custom_Meltdown",
+   "description": "Uses alpha nuclear warhead music from scp sl combined with Cave Story - Run! by DM DOKURO",
+   "downloads": 6647,
+   "last_updated": "2024-08-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FxRbit_PixelParty-Custom_Meltdown-1.0.1.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "AZoT22/Alpha_Warhead_Meltdown_Lightweight",
+   "namespace": "AZoT22",
+   "name": "Alpha_Warhead_Meltdown_Lightweight",
+   "description": "Uses alpha nuclear warhead music from scp sl",
+   "downloads": 6224,
+   "last_updated": "2024-12-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AZoT22-Alpha_Warhead_Meltdown_Lightweight-1.0.3.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "GhostCN/SCPGHOST_Boombox_Pack",
+   "namespace": "GhostCN",
+   "name": "SCPGHOST_Boombox_Pack",
+   "description": "A Extra Boombox Music Pack for Lethal Company Gameplay.Contains 10+ Audios.For chinese guys.",
+   "downloads": 5715,
+   "last_updated": "2024-01-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/GhostCN-SCPGHOST_Boombox_Pack-1.1.0.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "sounds",
+   "why_here": "Matched only by the author's name; boombox music.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Ezio_Bugmaker/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+   "namespace": "Ezio_Bugmaker",
+   "name": "Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+   "description": "Changes most of game sounds to sounds from SCP: Secret Laboratory",
+   "downloads": 4454,
+   "last_updated": "2024-01-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Ezio_Bugmaker-Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music-1.0.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "asset-replacements"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Lucah08/SCPSecretLaboratoryEscapeMusic",
+   "namespace": "Lucah08",
+   "name": "SCPSecretLaboratoryEscapeMusic",
+   "description": "Plays music from SCP: Secret Laboratory when the apparatus is taken. PLEASE check readme/changelogs before you use it.",
+   "downloads": 3022,
+   "last_updated": "2024-09-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Lucah08-SCPSecretLaboratoryEscapeMusic-1.0.2.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "YourFurnace/DclassModels",
+   "namespace": "YourFurnace",
+   "name": "DclassModels",
+   "description": "Dclass,Janitor, And Scientist playermodels from SCP containment breach",
+   "downloads": 2949,
+   "last_updated": "2024-09-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/YourFurnace-DclassModels-1.0.1.png",
+   "thunderstore_tags": [
+    "asset-replacements"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Fudoki/SCPSL_ESCAPE_MELTDOWN",
+   "namespace": "Fudoki",
+   "name": "SCPSL_ESCAPE_MELTDOWN",
+   "description": "SCP:SL Escape music, includes the music and alarm",
+   "downloads": 2779,
+   "last_updated": "2024-04-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Fudoki-SCPSL_ESCAPE_MELTDOWN-1.0.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "novanator/CASSIEAparatusDetonationSequence",
+   "namespace": "novanator",
+   "name": "CASSIEAparatusDetonationSequence",
+   "description": "Plays music from SCP Secret Lab when the Facility Meltdown sequence is engaged",
+   "downloads": 2707,
+   "last_updated": "2024-02-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/novanator-CASSIEAparatusDetonationSequence-2.3.4.png",
+   "thunderstore_tags": [
+    "audio",
+    "asset-replacements"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "CptDristyler/DontBlinkV81",
+   "namespace": "CptDristyler",
+   "name": "DontBlinkV81",
+   "description": "Unofficial rebuild. Adds an SCP: Containment Breach style blinking mechanic. Rebuilt for current Lethal Company (v81) by Cpt.Dristyler — fixes HasLineOfSightToPosition MissingMethodException. Original by Orion.",
+   "downloads": 2646,
+   "last_updated": "2026-05-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/CptDristyler-DontBlinkV81-1.1.2.png",
+   "thunderstore_tags": [
+    "ai-generated"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "new"
+   ]
+  },
+  {
+   "id": "Pounderinos/MTFVoices",
+   "namespace": "Pounderinos",
+   "name": "MTFVoices",
+   "description": "Changes some of the Hoarder Bug noises to voice lines from The Nine-Tailed Fox MTF Unit from SCP: Nine-Tailed Fox",
+   "downloads": 2343,
+   "last_updated": "2024-07-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Pounderinos-MTFVoices-1.0.2.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Serj4458/SCP_FilesPlus",
+   "namespace": "Serj4458",
+   "name": "SCP_FilesPlus",
+   "description": "SCP Youtube videos",
+   "downloads": 2043,
+   "last_updated": "2024-08-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Serj4458-SCP_FilesPlus-1.0.2.png",
+   "thunderstore_tags": [
+    "video"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Nino/SCPRecolor",
+   "namespace": "Nino",
+   "name": "SCPRecolor",
+   "description": "3 Alternative Suit colors",
+   "downloads": 1844,
+   "last_updated": "2024-12-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Nino-SCPRecolor-1.0.1.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "BTW/SCPMeltdown1000QuotaStareEscapeMusic",
+   "namespace": "BTW",
+   "name": "SCPMeltdown1000QuotaStareEscapeMusic",
+   "description": "Plays music from SCP: Secret Laboratory when the apparatus is taken and the 10pm escape-or-return 1000QuotaStareEscapeMusic.PLEASE check readme/changelogs before you use it.",
+   "downloads": 1538,
+   "last_updated": "2024-11-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BTW-SCPMeltdown1000QuotaStareEscapeMusic-1.0.1.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "The_Autumn_Reign/SCP_Videos_Redone_The_2nd_Time",
+   "namespace": "The_Autumn_Reign",
+   "name": "SCP_Videos_Redone_The_2nd_Time",
+   "description": "I'm dumb and don't know how to update mods, so I'm just deprecating the old one and using this. Removed an annoying video, and added a few that fit the vibe of Lethal a little more.",
+   "downloads": 1488,
+   "last_updated": "2024-01-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/The_Autumn_Reign-SCP_Videos_Redone_The_2nd_Time-1.0.0.png",
+   "thunderstore_tags": [
+    "video"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Tailsfan90k/Markiplier_Horror_Game_Pack_2012_",
+   "namespace": "Tailsfan90k",
+   "name": "Markiplier_Horror_Game_Pack_2012_",
+   "description": "A collection of Markiplier's horror game playthroughs from 2012 (mostly SCP stuff and Slenderman stuff)",
+   "downloads": 1474,
+   "last_updated": "2025-08-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tailsfan90k-Markiplier_Horror_Game_Pack_2012_-1.0.0.png",
+   "thunderstore_tags": [
+    "video"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "lilscp/dreggman_music",
+   "namespace": "lilscp",
+   "name": "dreggman_music",
+   "description": "la musiquita del sonic.exe y voces a la nena fantasma",
+   "downloads": 1060,
+   "last_updated": "2024-12-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/lilscp-dreggman_music-1.1.0.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "sounds",
+   "why_here": "Matched only by the author's name; Sonic.exe music.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "BLKT/SCPSecretLaboratoryEscapeMusicRussianEdition",
+   "namespace": "BLKT",
+   "name": "SCPSecretLaboratoryEscapeMusicRussianEdition",
+   "description": "Adds custom music when the complex is detonated, now completely in Russian, based on this mod:https://thunderstore.io/c/lethal-company/p/sapphlre/SCPSecretLaboratoryEscapeMusic/",
+   "downloads": 1036,
+   "last_updated": "2025-06-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BLKT-SCPSecretLaboratoryEscapeMusicRussianEdition-1.0.1.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Eiterbrocken/EiterbrockensCustomSoundsEDBP",
+   "namespace": "Eiterbrocken",
+   "name": "EiterbrockensCustomSoundsEDBP",
+   "description": "A soundpack with sounds from FNAF and SCP CB",
+   "downloads": 1009,
+   "last_updated": "2024-06-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Eiterbrocken-EiterbrockensCustomSoundsEDBP-1.2.0.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "V0id/SCP3166Fix",
+   "namespace": "V0id",
+   "name": "SCP3166Fix",
+   "description": "Preloader compatibility patch fixing MissingMethodException and MissingFieldException crashes in ProjectSCP's SCP3166 for modern Lethal Company versions.",
+   "downloads": 782,
+   "last_updated": "2026-09-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/V0id-SCP3166Fix-1.0.1.png",
+   "thunderstore_tags": [
+    "bug-fixes",
+    "ai-generated"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "new"
+   ]
+  },
+  {
+   "id": "Zealryn/SCP_CB_SL_AudioPack_Edit",
+   "namespace": "Zealryn",
+   "name": "SCP_CB_SL_AudioPack_Edit",
+   "description": "My personal preferences of the SCP:CB and SCP:SL audiopacks combined into one.",
+   "downloads": 749,
+   "last_updated": "2024-06-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zealryn-SCP_CB_SL_AudioPack_Edit-1.0.3.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MemeSCP/MrKiplingSounds",
+   "namespace": "MemeSCP",
+   "name": "MrKiplingSounds",
+   "description": "ModThatChangesSounds",
+   "downloads": 648,
+   "last_updated": "2024-08-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MemeSCP-MrKiplingSounds-0.0.4.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TENDO2/edited_resonance_soundoverhaul_for_friends20",
+   "namespace": "TENDO2",
+   "name": "edited_resonance_soundoverhaul_for_friends20",
+   "description": "edited resonance soundoverhaul for friends, replaced sounds i did not like with sounds from SCP secret lab and black mesa",
+   "downloads": 278,
+   "last_updated": "2024-02-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TENDO2-edited_resonance_soundoverhaul_for_friends20-4.0.5.png",
+   "thunderstore_tags": [
+    "audio",
+    "asset-replacements"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "lilscp/musicacancerosa",
+   "namespace": "lilscp",
+   "name": "musicacancerosa",
+   "description": "para cuando son las 10 o sacas el apparatus",
+   "downloads": 276,
+   "last_updated": "2024-09-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/lilscp-musicacancerosa-2.4.0.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "sounds",
+   "why_here": "Matched only by the author's name; meltdown music.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "gugger/LegacyDunGenFix",
+   "namespace": "gugger",
+   "name": "LegacyDunGenFix",
+   "description": "Fixes interiors built before the game moved DunGen into DunGen.dll, e.g. the infinite loading screen caused by SCP Foundation Dungeon. Install alongside the broken mod. Everyone in the lobby should have it.",
+   "downloads": 261,
+   "last_updated": "2026-11-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/gugger-LegacyDunGenFix-0.1.0.png",
+   "thunderstore_tags": [
+    "bug-fixes"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "interior-fixes",
+   "why_here": "Fixes older interiors built before v80 moved DunGen into its own DLL.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Ameboids/ameboidmiscpack",
+   "namespace": "Ameboids",
+   "name": "ameboidmiscpack",
+   "description": "does a couple things (for ame group and co)",
+   "downloads": 189,
+   "last_updated": "2026-01-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Ameboids-ameboidmiscpack-1.0.0.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "scp-search"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "2018/LC_API",
+   "namespace": "2018",
+   "name": "LC_API",
+   "description": "Multipurpose modding API for Lethal Company",
+   "downloads": 0,
+   "last_updated": "2024-01-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/2018-LC_API-3.4.5.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": [
+    "Frostty/SCP173Coilhead",
+    "S12Researchers/ResearchStaffSuit"
+   ]
+  },
+  {
+   "id": "BGN/PizzaTowerEscapeMusic",
+   "namespace": "BGN",
+   "name": "PizzaTowerEscapeMusic",
+   "description": "Plays music from Pizza Tower when the early ship leave alert appears",
+   "downloads": 1598858,
+   "last_updated": "2026-05-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BGN-PizzaTowerEscapeMusic-2.5.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
+  },
+  {
+   "id": "Badham_Mods/SCPFoundationDungeon",
+   "namespace": "Badham_Mods",
+   "name": "SCPFoundationDungeon",
+   "description": "Adds the SCP foundation as a potential dungeon to explore.",
+   "downloads": 0,
+   "last_updated": "2024-08-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Badham_Mods-SCPFoundationDungeon-4.3.4.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "deprecated",
+    "pre-v81",
+    "lll"
+   ],
+   "needed_by": [
+    "Clemonade_Stand/ClemsSCP914Patch"
+   ]
+  },
+  {
+   "id": "CodeEnder/Custom_Boombox_Fix",
+   "namespace": "CodeEnder",
+   "name": "Custom_Boombox_Fix",
+   "description": "Allows basic content mods to integrate with Custom Boombox Music",
+   "downloads": 2010247,
+   "last_updated": "2024-06-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/CodeEnder-Custom_Boombox_Fix-1.2.5.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "FutureSavior/Boombox_Sync_Fix",
+   "namespace": "FutureSavior",
+   "name": "Boombox_Sync_Fix",
+   "description": "This mod fixes a base game bug where an already spawned boombox does not play the same song between the client and host.",
+   "downloads": 1131582,
+   "last_updated": "2024-08-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FutureSavior-Boombox_Sync_Fix-1.1.3.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Rattenbonkers/TVLoader",
+   "namespace": "Rattenbonkers",
+   "name": "TVLoader",
+   "description": "Allows players to add custom videos to the Television.",
+   "downloads": 0,
+   "last_updated": "2024-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Rattenbonkers-TVLoader-1.1.2.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Steven/Custom_Boombox_Music",
+   "namespace": "Steven",
+   "name": "Custom_Boombox_Music",
+   "description": "Allows you to use your own music in the boombox.",
+   "downloads": 2847235,
+   "last_updated": "2023-12-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Steven-Custom_Boombox_Music-1.4.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TheWeavers/LethalBestiary",
+   "namespace": "TheWeavers",
+   "name": "LethalBestiary",
+   "description": "A library for registering new monsters which brings a bunch of useful methods for monsters!",
+   "downloads": 0,
+   "last_updated": "2024-04-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWeavers-LethalBestiary-1.2.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": [
+    "AboveFire/SCP3199Config"
+   ]
+  },
+  {
+   "id": "femboytv/LethalPosters",
+   "namespace": "femboytv",
+   "name": "LethalPosters",
+   "description": "COMPATIBLE WITH v45. Allows for editing of posters inside of the ship",
+   "downloads": 0,
+   "last_updated": "2024-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/femboytv-LethalPosters-1.2.3.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": [
+    "quackinggander/SCPPosters",
+    "itekso/SCP_Posters"
    ]
   }
  ],
@@ -36212,9 +39261,36 @@
   "Sehelitar/HazardControl",
   "deB/WILDCARD_Cosmetics",
   "Ozone/Glow_Steps",
-  "CptDristyler/InsanityModV81",
   "COREsEND/A_Rather_Silly_Player_Model",
-  "ItsMazingerZ/Xenomorph_Suit"
+  "ItsMazingerZ/Xenomorph_Suit",
+  "TrashRamen/Trashramens_Random_Models",
+  "Razz/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+  "FxRbit_PixelParty/Custom_Meltdown",
+  "AZoT22/Alpha_Warhead_Meltdown_Lightweight",
+  "GhostCN/SCPGHOST_Boombox_Pack",
+  "Ezio_Bugmaker/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+  "Lucah08/SCPSecretLaboratoryEscapeMusic",
+  "YourFurnace/DclassModels",
+  "Fudoki/SCPSL_ESCAPE_MELTDOWN",
+  "novanator/CASSIEAparatusDetonationSequence",
+  "Pounderinos/MTFVoices",
+  "Serj4458/SCP_FilesPlus",
+  "Nino/SCPRecolor",
+  "BTW/SCPMeltdown1000QuotaStareEscapeMusic",
+  "The_Autumn_Reign/SCP_Videos_Redone_The_2nd_Time",
+  "Tailsfan90k/Markiplier_Horror_Game_Pack_2012_",
+  "lilscp/dreggman_music",
+  "BLKT/SCPSecretLaboratoryEscapeMusicRussianEdition",
+  "Eiterbrocken/EiterbrockensCustomSoundsEDBP",
+  "Zealryn/SCP_CB_SL_AudioPack_Edit",
+  "MemeSCP/MrKiplingSounds",
+  "TENDO2/edited_resonance_soundoverhaul_for_friends20",
+  "lilscp/musicacancerosa",
+  "2018/LC_API",
+  "Badham_Mods/SCPFoundationDungeon",
+  "Rattenbonkers/TVLoader",
+  "TheWeavers/LethalBestiary",
+  "femboytv/LethalPosters"
  ],
  "subsections": {
   "cosmetics-suits": [

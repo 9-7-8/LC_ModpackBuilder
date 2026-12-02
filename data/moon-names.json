@@ -472,8 +472,14 @@
  "Nikki/130_Gorgonzola": [
   "130 Gorgonzola"
  ],
+ "Nikki/USC_Vortex": [
+  "069 USC Vortex"
+ ],
  "Plastered_Crab/Black_Mesa_Half_Life_Moon_Interior": [
   "Black Mesa"
+ ],
+ "PowerFull/Sludgeld": [
+  "141 Sludgeld"
  ],
  "PowerFull/Tauralis": [
   "281 Tauralis"
@@ -483,6 +489,12 @@
  ],
  "RealeStudios/CastleGrounds": [
   "64 Castle Grounds"
+ ],
+ "RealeStudios/ShiftingSandLand": [
+  "8 Shifting Sand Land"
+ ],
+ "RealeStudios/WhompsFortress": [
+  "2 Whomps Fortress"
  ],
  "Repyl/PeterGriffinHouse": [
   "Peter"
@@ -672,6 +684,9 @@
  "WaterGun/57_Harbringer": [
   "57 Harbringer"
  ],
+ "WiderStein/SchalttafelMod": [
+  "117 Schalttafel"
+ ],
  "ZeRowe/BeyondTheQuota": [
   "27 Cull",
   "4 Grand",
@@ -683,6 +698,9 @@
  ],
  "Zingar/SecretLabs": [
   "Secret Labs"
+ ],
+ "atapono02/Xenos": [
+  "502 Xenos"
  ],
  "cl1ck/Xen_Moon": [
   "Xen"
