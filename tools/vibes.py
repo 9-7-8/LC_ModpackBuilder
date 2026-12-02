@@ -48,7 +48,7 @@ for m in d["mods"]:
     if m["section"] in UNSEEN_SECTIONS or m["id"] in UNSEEN:
         m.pop("vibe", None); counts["none"] += 1; continue
     v = ["meme" if m["id"] in MEME else "immersive"]
-    if m["id"] in POP or m["section"] == "scp-monsters" or m.get("subsection") == "pop-culture":
+    if m["id"] in POP or m["section"] in ("scp", "mascot-horror") or m.get("subsection") == "pop-culture":
         v.append("pop-culture")
     m["vibe"] = v
     for x in v: counts[x] += 1

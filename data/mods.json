@@ -7,7 +7,8 @@
   "interiors",
   "interior-fixes",
   "new-monsters",
-  "scp-monsters",
+  "scp",
+  "mascot-horror",
   "masked",
   "monster-fixes",
   "kill-monsters",
@@ -1387,12 +1388,15 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest-50 test 2026-12-01: logged one error registering DawnLib's SoundAPI compatibility types (an old library meeting a newer one). Everything else loaded."
+   ],
    "sources": [
     "top100"
    ],
    "tags": [
     "tweak",
+    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -2126,8 +2130,8 @@
     "moons"
    ],
    "rank": 65,
-   "section": "moons",
-   "why_here": "",
+   "section": "scp",
+   "why_here": "(SCP; would otherwise be in moons)",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -2143,10 +2147,6 @@
     "pre-v81",
     "lll"
    ],
-   "game_names": [
-    "Secret Labs"
-   ],
-   "subsection": "pop-culture",
    "kind": [
     "content"
    ],
@@ -3031,8 +3031,8 @@
     "asset-replacements"
    ],
    "rank": 92,
-   "section": "model-replacers",
-   "why_here": "",
+   "section": "mascot-horror",
+   "why_here": "(mascot horror; would otherwise be in model-replacers)",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -5287,8 +5287,8 @@
    "sources": [
     "moons-top100"
    ],
-   "section": "moons",
-   "why_here": "",
+   "section": "mascot-horror",
+   "why_here": "(mascot horror; would otherwise be in moons)",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -5300,10 +5300,6 @@
     "pre-v81",
     "lll"
    ],
-   "game_names": [
-    "1983 Pizzeria"
-   ],
-   "subsection": "pop-culture",
    "kind": [
     "content"
    ],
@@ -6369,14 +6365,17 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest-50 test 2026-12-01: needs LethalExpansion, which fails to load on v81 (TypeLoadException: DunGen.RuntimeDungeon moved in v80). Content mod: flagged."
+   ],
    "tags": [
     "content",
     "meme",
     "pop-culture",
+    "broken",
     "pre-v81"
    ],
    "subsection": "pop-culture",
@@ -6386,7 +6385,8 @@
    "vibe": [
     "meme",
     "pop-culture"
-   ]
+   ],
+   "broken_v81": true
   },
   {
    "id": "ironthumb/BetterFog",
@@ -12632,7 +12632,7 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "scp-monsters",
+   "section": "scp",
    "why_here": "Replaces the Coilhead with SCP-173 (model and sounds).",
    "status": "untested",
    "notes": "",
@@ -12797,7 +12797,7 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "scp-monsters",
+   "section": "scp",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -12832,7 +12832,7 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "scp-monsters",
+   "section": "scp",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -13172,7 +13172,7 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "scp-monsters",
+   "section": "scp",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -13207,7 +13207,7 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "scp-monsters",
+   "section": "scp",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -13337,7 +13337,7 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "scp-monsters",
+   "section": "scp",
    "why_here": "SCP items that come with a monster.",
    "status": "untested",
    "notes": "",
@@ -13575,8 +13575,8 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "sounds",
-   "why_here": "",
+   "section": "mascot-horror",
+   "why_here": "(mascot horror; would otherwise be in sounds)",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -14316,7 +14316,7 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "scp-monsters",
+   "section": "scp",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -14693,7 +14693,7 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "scp-monsters",
+   "section": "scp",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -15549,10 +15549,12 @@
    ],
    "section": "interiors",
    "why_here": "",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest-50 test 2026-12-01: can't load on v81 (TypeLoadException: DunGen.Graph.DungeonFlow moved out of the game's main assembly in v80), so its interior is never registered. Content mod: flagged."
+   ],
    "kind": [
     "content"
    ],
@@ -15564,9 +15566,11 @@
     "content",
     "meme",
     "pop-culture",
+    "broken",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "broken_v81": true
   },
   {
    "id": "DemonMae/CIDOM_Metro_Interior",
@@ -16374,8 +16378,8 @@
    "sources": [
     "interiors-top100"
    ],
-   "section": "interiors",
-   "why_here": "",
+   "section": "scp",
+   "why_here": "(SCP; would otherwise be in interiors)",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -17341,8 +17345,8 @@
    "sources": [
     "interiors-top100"
    ],
-   "section": "interiors",
-   "why_here": "",
+   "section": "scp",
+   "why_here": "(SCP; would otherwise be in interiors)",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -17424,7 +17428,7 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "tags": [
     "content",
     "immersive",
@@ -18241,5 +18245,9 @@
    "id": "ebkr/r2modman",
    "why": "The mod manager app itself, not a mod (2026-12-01)."
   }
- ]
+ ],
+ "section_rules": {
+  "scp": "everything SCP-related, any kind of mod",
+  "mascot-horror": "FNAF-style mascot horror, any kind of mod"
+ }
 }

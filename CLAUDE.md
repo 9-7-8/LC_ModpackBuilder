@@ -26,6 +26,8 @@ A hand-tested honors list of Lethal Company mods for v81, sorted into her sectio
 - **Broken on v81 (her rule, 2026-12-01):** confirm with a solo run (`tools/smoketest/run-solo.sh`: the mod + its dependencies only). Then: a *gameplay tweak* → look for a newer mod that does the same and suggest it; none → prime candidate for us to update. A *content mod* (cosmetics, monsters, moons…) → just flag it as erroring on v81.
 - **Every mod is CONTENT, TWEAK or both** (her rule, 2026-12-01), shown as the first tags: `kind` set by `tools/kinds.py` (section defaults + exceptions). Libraries count as TWEAK.
 - `install_instead`: picking the mod installs that package instead (Diversity -> our fork).
+- **SCP and mascot horror (FNAF etc.) each get one section for everything of theirs**, whatever kind of mod (her rule, 2026-12-01).
+- Tags after CONTENT/TWEAK: IMMERSIVE or MEME, plus POP CULTURE for references to other properties, only on mods players see (`tools/vibes.py`; her corrections are in there).
 - `broad` = touches many parts of the game; her prime candidates to split into her own mods.
 
 ## End goal: an import code (her ask, 2026-12-01)
