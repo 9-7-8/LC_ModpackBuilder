@@ -6,21 +6,27 @@ by: claude, reviewed: no. Follows `2026-12-01-deprecated.md`. LCSoundTool and Cu
 
 Downloads are all-time Thunderstore totals. "Solo test" = the mod plus its dependencies, alone, through `tools/smoketest/run-solo.sh` (new save, land, die, ship leaves, orbit), one player.
 
+## Verdict (tests 2026-12-02)
+- **Worth forking: LethalExpansion + LethalExpansionCore.** Both are broken on v81, both MIT, 12.8M downloads together, and 7 listed mods need them (Springfield, AllTheScrap, Druggie, Trophy, PlushiesPlus, AlltheScrapsMod, MikuScrap). One fork can cover both.
+- **Maybe: CodeRebirth.** It's broken, but probably only through a DawnLib version mismatch. Try a pinned DawnLib first.
+- **The other 8 tested all still work on v81** (6/6 steps, 0 errors), so they don't need a fork. They stay marked deprecated, and they could be marked "works".
+- 7 have live replacements to swap in, 4 are covered by the base game or ButteryFixes, and 3 aren't worth it (tables below).
+
 ## Fork candidates
 
 | Package | Downloads | Licence | Needed by | v81 solo test | Recommendation |
 |---|---|---|---|---|---|
-| HolographicWings/LethalExpansion | 9.2M | MIT | Springfield, AllTheScrap, Druggie, Trophy | broken (2026-12-01: SoftMask spam, DunGen moved in v80) | SOLO_LE |
-| jockie/LethalExpansionCore | 3.6M | MIT | PlushiesPlus, AlltheScrapsMod, MikuScrap | SOLO_LEC | SOLO_LEC_R |
-| Ozone/Runtime_Netcode_Patcher | 6.7M | unclear (GitHub says NOASSERTION) | BetterEmotes, ExtraDaysToDeadline | SOLO_RNP | SOLO_RNP_R |
-| sfDesat/ViewExtension | 2.9M | none given | Celestria, SchalttafelMod | SOLO_VE | SOLO_VE_R |
-| WhiteSpike/Moon_Day_Speed_Multiplier_Patcher | 1.1M | MIT | Siabudabu, Lunar_Lights | SOLO_MDS | SOLO_MDS_R |
-| Hamunii/JetpackWarning | 548k | GPL-3.0 | (none) | SOLO_JW | SOLO_JW_R |
-| Terraformer9x/JesterDoorSlam | 207k | MIT | (none) | SOLO_JDS | SOLO_JDS_R |
-| XuXiaolan/CodeRebirth | 1.3M | MIT | (none) | SOLO_CR | SOLO_CR_R |
-| BMX/LobbyCompatibility | 2.6M | LGPL-3.0 | SCP_Scrap_Breached | SOLO_LC | SOLO_LC_R |
-| fiufki/Orbits | 203k | MIT | (none) | SOLO_OR | SOLO_OR_R |
-| Fusition/BetterSpectate | 138k | none given | (none) | SOLO_BS | SOLO_BS_R |
+| HolographicWings/LethalExpansion | 9.2M | MIT | Springfield, AllTheScrap, Druggie, Trophy | broken (2026-12-01: SoftMask spam, DunGen moved in v80) | **Fork, top pick** (see Core) |
+| jockie/LethalExpansionCore | 3.6M | MIT | PlushiesPlus, AlltheScrapsMod, MikuScrap | **broken**: same DunGen TypeLoadException, 6,800 SoftMask errors | **Fork, top pick** (with LethalExpansion: one v81 fork of the MIT code, keeping both GUIDs, would bring back 7 listed mods) |
+| Ozone/Runtime_Netcode_Patcher | 6.7M | unclear (GitHub says NOASSERTION) | BetterEmotes, ExtraDaysToDeadline | works (6/6, 0 errors) | No fork: still works |
+| sfDesat/ViewExtension | 2.9M | none given | Celestria, SchalttafelMod | works (6/6, 0 errors) | No fork: still works |
+| WhiteSpike/Moon_Day_Speed_Multiplier_Patcher | 1.1M | MIT | Siabudabu, Lunar_Lights | works (6/6, 0 errors) | No fork: still works |
+| Hamunii/JetpackWarning | 548k | GPL-3.0 | (none) | works (6/6, 0 errors) | No fork: still works |
+| Terraformer9x/JesterDoorSlam | 207k | MIT | (none) | works (6/6, 0 errors) | No fork: still works |
+| XuXiaolan/CodeRebirth | 1.3M | MIT | (none) | **broken**: MissingMethodException in DawnLib's `DuskMod.RegisterMod`, so its content never registers | **Maybe.** First check whether pinning an older DawnLib fixes it (no code needed). If not, it's a big content mod: fork only if you want it |
+| BMX/LobbyCompatibility | 2.6M | LGPL-3.0 | SCP_Scrap_Breached | works (6/6, 0 errors) | No fork: still works |
+| fiufki/Orbits | 203k | MIT | (none) | works (6/6, 0 errors) | No fork: still works |
+| Fusition/BetterSpectate | 138k | none given | (none) | works (6/6, 0 errors) | No fork: still works |
 
 ## Not worth forking: a live replacement exists
 | Package | Replacement | What to do on the page |
