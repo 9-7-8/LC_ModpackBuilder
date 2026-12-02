@@ -66,6 +66,7 @@ h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02
 .status.rejected{color:var(--text-faint);text-decoration:line-through}
 .mod.rejected{opacity:.55}
 .old{display:inline-block;border:1px dashed var(--text-faint);color:var(--text-faint);padding:0 6px;font-size:11px;letter-spacing:.04em;margin-left:6px;vertical-align:1px}
+.flag{font-size:13px;color:var(--text);border-left:2px dashed var(--text-dim);padding-left:.5rem;margin-top:4px}
 .empty{color:var(--text-faint);font-size:13px;padding:10px 0}
 footer{margin-top:50px;color:var(--text-faint);font-size:12px}
 @media (max-width:560px){.mod{grid-template-columns:40px 1fr}.mod img{width:40px;height:40px}.mod .meta{grid-column:2;text-align:left}}
@@ -141,6 +142,7 @@ function render() {
           <a class="title" href="${url}" target="_blank" rel="noopener">${esc(m.name.replace(/_/g, " "))}</a><span class="by">by ${esc(m.namespace)}</span>${m.pre_v81 ? `<span class="old" title="Last updated before v81 (${esc(data.v81_cutoff)}). It may still work.">pre v81</span>` : ""}
           <div class="desc">${esc(m.description)}</div>
           ${m.why_here ? `<div class="why">${esc(m.why_here)}</div>` : ""}
+          ${(m.test_flags || []).map(t => `<div class="flag">⚠ ${esc(t)}</div>`).join("")}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
         </div>
         <div class="meta"><span class="status ${esc(m.status)}">${esc(STATUS[m.status] || m.status)}</span><br>
