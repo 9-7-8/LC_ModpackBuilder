@@ -7,7 +7,10 @@
   "interiors",
   "interior-fixes",
   "new-monsters",
+  "scp-monsters",
+  "masked",
   "monster-fixes",
+  "kill-monsters",
   "model-replacers",
   "cosmetics-3d",
   "cosmetics-suits",
@@ -265,7 +268,8 @@
    "pre_v81": true,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": [
     "pre-v81"
@@ -300,7 +304,8 @@
    "test_flags": [],
    "sources": [
     "top100",
-    "moons-top100"
+    "moons-top100",
+    "monsters-top100"
    ],
    "tags": []
   },
@@ -801,14 +806,15 @@
     "monsters"
    ],
    "rank": 31,
-   "section": "monster-fixes",
-   "why_here": "Changes the Masked (voice mimicking), no new monster.",
+   "section": "masked",
+   "why_here": "Voice mimicking for the Masked.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": []
   },
@@ -970,7 +976,8 @@
    "pre_v81": true,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": [
     "pre-v81"
@@ -1260,7 +1267,8 @@
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": []
   },
@@ -1745,7 +1753,8 @@
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": []
   },
@@ -1921,14 +1930,15 @@
     "monsters"
    ],
    "rank": 74,
-   "section": "scrap",
-   "why_here": "",
+   "section": "kill-monsters",
+   "why_here": "Sell the bodies of monsters you kill.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": []
   },
@@ -1983,7 +1993,8 @@
     "Solo test 2026-12-01: errors on its own: DiversityDungeonGen.dll never loads (the mod looks for it in the wrong folder, a packaging bug rather than v81). The rest loaded."
    ],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": [
     "broken",
@@ -2068,7 +2079,8 @@
    "pre_v81": true,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": [
     "pre-v81"
@@ -2144,14 +2156,15 @@
     "tweaks-and-quality-of-life"
    ],
    "rank": 82,
-   "section": "monster-fixes",
-   "why_here": "Bug fixes for masks and Masked.",
+   "section": "masked",
+   "why_here": "Fixes for masks and the Masked.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": []
   },
@@ -2201,7 +2214,8 @@
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": []
   },
@@ -2357,7 +2371,8 @@
    "pre_v81": true,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": [
     "pre-v81"
@@ -2416,7 +2431,8 @@
    "pre_v81": true,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "monsters-top100"
    ],
    "tags": [
     "pre-v81"
@@ -2470,7 +2486,8 @@
    "test_flags": [],
    "sources": [
     "top100",
-    "moons-top100"
+    "moons-top100",
+    "monsters-top100"
    ],
    "tags": [
     "lll"
@@ -3282,7 +3299,8 @@
     "hazards"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "monsters-top100"
    ],
    "section": "moons",
    "why_here": "A moon plus its own interior, monsters and scrap.",
@@ -3602,7 +3620,8 @@
     "tweaks-and-quality-of-life"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "monsters-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4349,7 +4368,8 @@
     "interiors"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "monsters-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -9131,6 +9151,2040 @@
    "game_names": [
     "98 Retinue"
    ]
+  },
+  {
+   "id": "Sparble/FacelessStalker",
+   "namespace": "Sparble",
+   "name": "FacelessStalker",
+   "description": "Adds Slenderman as a unique enemy to Lethal Company, as well as haunted pages to collect! [v73 Update]",
+   "downloads": 2041218,
+   "last_updated": "2025-10-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Sparble-FacelessStalker-1.2.1.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "serverside",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Kittenji/Dont_Touch_Me",
+   "namespace": "Kittenji",
+   "name": "Dont_Touch_Me",
+   "description": "Adds a new entity to the game, from Lobotomy Corporation. Can you and your friends survive the temptation?",
+   "downloads": 2029051,
+   "last_updated": "2026-04-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Kittenji-Dont_Touch_Me-1.2.8.png",
+   "thunderstore_tags": [
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "NiceHairs/Symbiosis",
+   "namespace": "NiceHairs",
+   "name": "Symbiosis",
+   "description": "Make items, monsters and players interact together.",
+   "downloads": 1892008,
+   "last_updated": "2024-07-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/NiceHairs-Symbiosis-1.0.8.png",
+   "thunderstore_tags": [
+    "misc",
+    "items",
+    "monsters",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "interior-fixes",
+   "why_here": "Like FairAI: items, monsters and players can hurt each other.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Ccode_lang/SirenHead",
+   "namespace": "Ccode_lang",
+   "name": "SirenHead",
+   "description": "Adds Trevor Henderson's Siren Head to Lethal Company",
+   "downloads": 1811794,
+   "last_updated": "2026-04-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Ccode_lang-SirenHead-2.0.7.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "x753/Peepers",
+   "namespace": "x753",
+   "name": "Peepers",
+   "description": "Adds a cute new non-lethal monster to the game with unique mechanics and interactions.",
+   "downloads": 1797895,
+   "last_updated": "2026-04-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/x753-Peepers-1.0.5.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "AmesBoys/ImmortalSnail",
+   "namespace": "AmesBoys",
+   "name": "ImmortalSnail",
+   "description": "Adds the legendary Immortal Snail as an enemy.",
+   "downloads": 1676812,
+   "last_updated": "2026-07-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AmesBoys-ImmortalSnail-0.7.8.png",
+   "thunderstore_tags": [
+    "misc",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Bob123/Haunted_Harpist",
+   "namespace": "Bob123",
+   "name": "Haunted_Harpist",
+   "description": "Adds several ghost enemies to the game.",
+   "downloads": 1499081,
+   "last_updated": "2025-10-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Bob123-Haunted_Harpist-1.3.24.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "YaBoiDucki/men_stalker",
+   "namespace": "YaBoiDucki",
+   "name": "men_stalker",
+   "description": "add a new dungeon monster who heavily rely on prolonged stalking phase and explosive chase phase",
+   "downloads": 1496362,
+   "last_updated": "2026-04-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/YaBoiDucki-men_stalker-3.1.2.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "ButteryStancakes/BarberFixes",
+   "namespace": "ButteryStancakes",
+   "name": "BarberFixes",
+   "description": "Fixes several issues with Barbers. Now allows restoring spawn behaviors from previous versions of the game.",
+   "downloads": 1439381,
+   "last_updated": "2026-04-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-BarberFixes-1.3.1.png",
+   "thunderstore_tags": [
+    "monsters",
+    "bug-fixes"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Kittenji/Football",
+   "namespace": "Kittenji",
+   "name": "Football",
+   "description": "Adds Football from mazingDOG Comics as an entity, she wants to play Simon Says... just do as she says.",
+   "downloads": 1330242,
+   "last_updated": "2026-04-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Kittenji-Football-1.1.14.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "slayer6409/Emergency_Dice_Updated",
+   "namespace": "slayer6409",
+   "name": "Emergency_Dice_Updated",
+   "description": "Last ray of hope in a hopeless situation?",
+   "downloads": 1241422,
+   "last_updated": "2026-06-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/slayer6409-Emergency_Dice_Updated-1.14.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "equipment",
+    "items",
+    "monsters",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "broad",
+   "why_here": "A dice scrap item that sets off random events.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "DrinkableWater/Brutal_Company_Minus",
+   "namespace": "DrinkableWater",
+   "name": "Brutal_Company_Minus",
+   "description": "Updated for v81, BrutalCompany like mod with over 40+ events(certain modded ones aswell) that will scale harder overtime, includes weather multipliers. Highly configurable.",
+   "downloads": 1205044,
+   "last_updated": "2026-10-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DrinkableWater-Brutal_Company_Minus-0.13.22.png",
+   "thunderstore_tags": [
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "broad",
+   "why_here": "40+ random events each day.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Magic_Wesley/Wesleys_Ememy_Variants",
+   "namespace": "Magic_Wesley",
+   "name": "Wesleys_Ememy_Variants",
+   "description": "Variants of vanilla enemies for my projects.",
+   "downloads": 1056863,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Magic_Wesley-Wesleys_Ememy_Variants-1.3.14.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "Variants of vanilla monsters, made for his moons.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": [
+    "lll"
+   ]
+  },
+  {
+   "id": "SillySquad/Arachnophilia",
+   "namespace": "SillySquad",
+   "name": "Arachnophilia",
+   "description": "Makes several improvements to spiders, currently one new feature with more to come. The mod also makes spiders very configurable.",
+   "downloads": 1030245,
+   "last_updated": "2024-04-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SillySquad-Arachnophilia-1.8.1.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Fandovec03/SpiderPositionFix",
+   "namespace": "Fandovec03",
+   "name": "SpiderPositionFix",
+   "description": "Host fixes for bunker spider. Fixes desync/separation between agent and mesh container. Client-side fix for the offset idle animation",
+   "downloads": 1023242,
+   "last_updated": "2026-07-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Fandovec03-SpiderPositionFix-1.6.5.png",
+   "thunderstore_tags": [
+    "serverside",
+    "monsters",
+    "bug-fixes"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "HoffmanTV/angry_british_bug",
+   "namespace": "HoffmanTV",
+   "name": "angry_british_bug",
+   "description": "Replaces Hoarder Bug audio with an Angry British Guy From an Xbox Voice Chat Message.",
+   "downloads": 1000947,
+   "last_updated": "2026-03-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/HoffmanTV-angry_british_bug-1.6.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside",
+    "monsters",
+    "asset-replacements"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "atg/FreeJester",
+   "namespace": "atg",
+   "name": "FreeJester",
+   "description": "Makes the Jester's wind up song Free Bird guitar solo, read the read me to pick the correct version",
+   "downloads": 936343,
+   "last_updated": "2023-12-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/atg-FreeJester-1.0.3.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "super_fucking_cool_and_badass_team/Biodiversity",
+   "namespace": "super_fucking_cool_and_badass_team",
+   "name": "Biodiversity",
+   "description": "[V81] Expanding the flora and fauna of Lethal Company!",
+   "downloads": 925609,
+   "last_updated": "2026-09-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/super_fucking_cool_and_badass_team-Biodiversity-0.2.95.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "SurfacedTeam/Surfaced",
+   "namespace": "SurfacedTeam",
+   "name": "Surfaced",
+   "description": "Adds Sea Creatures on land",
+   "downloads": 911796,
+   "last_updated": "2026-05-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SurfacedTeam-Surfaced-1.7.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "equipment",
+    "items",
+    "monsters",
+    "hazards"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Wexop/CountryRoadCreature",
+   "namespace": "Wexop",
+   "name": "CountryRoadCreature",
+   "description": "Add a new monster to the game, he's looking at you... Also add 2 scraps items related to him",
+   "downloads": 900859,
+   "last_updated": "2026-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Wexop-CountryRoadCreature-1.0.9.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "raydenoir/SCP173CoilheadSFX",
+   "namespace": "raydenoir",
+   "name": "SCP173CoilheadSFX",
+   "description": "Replaces  Coilhead (Springman) with SCP-173 (The Sculpture). Sounds are included.",
+   "downloads": 890946,
+   "last_updated": "2024-01-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/raydenoir-SCP173CoilheadSFX-1.3.1.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "monsters",
+    "asset-replacements"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "scp-monsters",
+   "why_here": "Replaces the Coilhead with SCP-173 (model and sounds).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "doggosuki/Huntdown",
+   "namespace": "doggosuki",
+   "name": "Huntdown",
+   "description": "Each day a mission is given to hunt down a specific monster, which drops a scrap reward when hunted. Missions are configurable and toggleable.",
+   "downloads": 784916,
+   "last_updated": "2025-08-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/doggosuki-Huntdown-1.6.5.png",
+   "thunderstore_tags": [
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "kill-monsters",
+   "why_here": "A daily monster to hunt for a scrap reward.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Wexop/TheThing",
+   "namespace": "Wexop",
+   "name": "TheThing",
+   "description": "Add a new monster to the game, don't look at it too much...",
+   "downloads": 762043,
+   "last_updated": "2026-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Wexop-TheThing-1.0.8.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "QuokkaCrew/MoreMonsters",
+   "namespace": "QuokkaCrew",
+   "name": "MoreMonsters",
+   "description": "Allows you to customize how many of each monster spawns, and how frequently a monster will spawn. Press Insert to open the menu. Ideal for when there are more than 4 players (via lobby increasing mods like MoreCompany). For BepInEx.",
+   "downloads": 685583,
+   "last_updated": "2023-12-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/QuokkaCrew-MoreMonsters-1.2.1.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "How many of each monster spawn.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "bcs4313/Moai_Enemy",
+   "namespace": "bcs4313",
+   "name": "Moai_Enemy",
+   "description": "Adds a funny little easter man to your game. Spawns outside with variants.",
+   "downloads": 639671,
+   "last_updated": "2026-06-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/bcs4313-Moai_Enemy-2.8.2.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "ProjectSCP/SCP1507",
+   "namespace": "ProjectSCP",
+   "name": "SCP1507",
+   "description": "Adds SCP-1507 to Lethal Company as a new enemy",
+   "downloads": 585688,
+   "last_updated": "2026-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP1507-1.1.5.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "scp-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "ProjectSCP/SCP966",
+   "namespace": "ProjectSCP",
+   "name": "SCP966",
+   "description": "Adds Scp966 as a monster in Lethal company",
+   "downloads": 585501,
+   "last_updated": "2026-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP966-1.1.7.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "scp-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "AriDev/JesterFree",
+   "namespace": "AriDev",
+   "name": "JesterFree",
+   "description": "Makes the jesters cranking a Free Bird intro and its scream the Free Bird guitar solo. Check README for more information and versions.",
+   "downloads": 578788,
+   "last_updated": "2023-12-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AriDev-JesterFree-2.0.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Crazybloglog/Horrifying_Bracken",
+   "namespace": "Crazybloglog",
+   "name": "Horrifying_Bracken",
+   "description": "Brackens now have new chase sound that's terrifying [UPDATED]",
+   "downloads": 571761,
+   "last_updated": "2024-04-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Crazybloglog-Horrifying_Bracken-2.0.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MeatBallDemon/VileVendingMachine",
+   "namespace": "MeatBallDemon",
+   "name": "VileVendingMachine",
+   "description": "Adds a new Entity The Vile Vending Machine and new Scrap The Company Cola.",
+   "downloads": 562566,
+   "last_updated": "2024-09-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MeatBallDemon-VileVendingMachine-1.1.2.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MoonsweptTeam/Moonswept",
+   "namespace": "MoonsweptTeam",
+   "name": "Moonswept",
+   "description": "A variety content mod for Lethal Company. Currently adding 2 enemies.",
+   "downloads": 530982,
+   "last_updated": "2026-04-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MoonsweptTeam-Moonswept-1.4.0.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "DistinctBlaze/ExtraEnemyVariety",
+   "namespace": "DistinctBlaze",
+   "name": "ExtraEnemyVariety",
+   "description": "[v73] Adds more unique & varied reskins for most vanilla creatures. Highly configurable!",
+   "downloads": 527179,
+   "last_updated": "2026-02-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DistinctBlaze-ExtraEnemyVariety-1.14.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "monsters",
+    "cosmetics"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "model-replacers",
+   "why_here": "Reskins of vanilla monsters.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Zehs/ToilHead",
+   "namespace": "Zehs",
+   "name": "ToilHead",
+   "description": "[v81+] CoilHeads, Manticoils, and other entities can sometimes spawn with a turret on their head. Highly Configurable.",
+   "downloads": 524595,
+   "last_updated": "2026-04-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zehs-ToilHead-1.9.1.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "Monster variants (some with turrets on their heads).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Panton/Racist_Hoarding_Bugs",
+   "namespace": "Panton",
+   "name": "Racist_Hoarding_Bugs",
+   "description": "(Optimization) No Slurs were used in the making of Racist Bugs, That's a Promise.",
+   "downloads": 520844,
+   "last_updated": "2025-07-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Panton-Racist_Hoarding_Bugs-3.0.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "Changes an existing monster (a tweak more than a fix).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "PureFPSZac/NestFix",
+   "namespace": "PureFPSZac",
+   "name": "NestFix",
+   "description": "v81 | A mod that fixes Baboon Hawk nest spawn positions",
+   "downloads": 483949,
+   "last_updated": "2026-05-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/PureFPSZac-NestFix-1.3.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside",
+    "monsters",
+    "bug-fixes"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Sconeys/Gnomes",
+   "namespace": "Sconeys",
+   "name": "Gnomes",
+   "description": "Adds TWO unique new enemies to the game! Have you ever wanted gnomes? No? (or yes) Then this is for you!",
+   "downloads": 467165,
+   "last_updated": "2025-04-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Sconeys-Gnomes-2.1.21.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside",
+    "serverside",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ProjectSCP/SCP999",
+   "namespace": "ProjectSCP",
+   "name": "SCP999",
+   "description": "Adds a friendly slime to the game that heals you and eats candy (NOT A RESKIN)",
+   "downloads": 456207,
+   "last_updated": "2026-08-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP999-2.4.0.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "scp-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "ProjectSCP/SCP3199",
+   "namespace": "ProjectSCP",
+   "name": "SCP3199",
+   "description": "Adds SCP 3199, the Humans, Refuted to Lethal Company as a new enemy [V56 Compatible]",
+   "downloads": 447588,
+   "last_updated": "2026-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP3199-1.0.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "scp-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Wexop/BigMouth",
+   "namespace": "Wexop",
+   "name": "BigMouth",
+   "description": "Add a new monster to the game. Be careful, sometimes an item can hide a monster...",
+   "downloads": 428625,
+   "last_updated": "2026-11-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Wexop-BigMouth-1.1.5.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "VirusTLNR/LethalIntelligenceExperimental",
+   "namespace": "VirusTLNR",
+   "name": "LethalIntelligenceExperimental",
+   "description": "[V81][EXPERIMENTAL]Improved AI in Lethal Company, Currently only improved AI for the masked, but other vanilla entities will get new features once masked is in a stable place.",
+   "downloads": 427524,
+   "last_updated": "2026-05-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/VirusTLNR-LethalIntelligenceExperimental-0.4.9.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "masked",
+   "why_here": "Better AI for the Masked (experimental).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Wexop/BigEyes",
+   "namespace": "Wexop",
+   "name": "BigEyes",
+   "description": "Add a new monster to the game, be careful if he is awake... Configurable !",
+   "downloads": 415646,
+   "last_updated": "2026-11-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Wexop-BigEyes-1.3.11.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "ProjectSCP/HeavyItemSCPs",
+   "namespace": "ProjectSCP",
+   "name": "HeavyItemSCPs",
+   "description": "A collection of SCP items with a monster attached to it",
+   "downloads": 408704,
+   "last_updated": "2026-08-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-HeavyItemSCPs-2.0.0.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "scp-monsters",
+   "why_here": "SCP items that come with a monster.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Cabinet_crew/TheCabinet",
+   "namespace": "Cabinet_crew",
+   "name": "TheCabinet",
+   "description": "A monster that is more than it seems",
+   "downloads": 407604,
+   "last_updated": "2026-04-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Cabinet_crew-TheCabinet-1.12.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "DistinctBlaze/ColorfulEnemyVariety",
+   "namespace": "DistinctBlaze",
+   "name": "ColorfulEnemyVariety",
+   "description": "[v73] Adds different colored reskins for most vanilla creatures. Highly configurable!",
+   "downloads": 402105,
+   "last_updated": "2026-02-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DistinctBlaze-ColorfulEnemyVariety-2.4.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "monsters",
+    "cosmetics"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "model-replacers",
+   "why_here": "Reskins of vanilla monsters.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Caseuhdeeyuh/MolesterLootBug",
+   "namespace": "Caseuhdeeyuh",
+   "name": "MolesterLootBug",
+   "description": "The Loot Bug has a 50% chance to pick you up and steal you if you collide.",
+   "downloads": 395667,
+   "last_updated": "2023-12-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Caseuhdeeyuh-MolesterLootBug-1.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "Changes an existing monster (a tweak more than a fix).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "AudioKnight/StarlancerEnemyEscape",
+   "namespace": "AudioKnight",
+   "name": "StarlancerEnemyEscape",
+   "description": "Allows enemies to travel both into and out of the facility while seamlessly switching AI modes.",
+   "downloads": 389150,
+   "last_updated": "2026-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AudioKnight-StarlancerEnemyEscape-3.0.0.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "XuXiaolan/PjonkGoose",
+   "namespace": "XuXiaolan",
+   "name": "PjonkGoose",
+   "description": "PjonkGoose for Lethal Company.",
+   "downloads": 377699,
+   "last_updated": "2026-02-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/XuXiaolan-PjonkGoose-2.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "raydenoir/WeepingAngels",
+   "namespace": "raydenoir",
+   "name": "WeepingAngels",
+   "description": "Replaces Coilhead (Springman) with Weeping Angel.",
+   "downloads": 375045,
+   "last_updated": "2024-01-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/raydenoir-WeepingAngels-1.1.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "model-replacers",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "J_Mods/CreepyBrackens",
+   "namespace": "J_Mods",
+   "name": "CreepyBrackens",
+   "description": "Adds Freddy's Laugh audio to the Bracken whenever it decides to hunt you.",
+   "downloads": 371090,
+   "last_updated": "2023-12-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/J_Mods-CreepyBrackens-1.0.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Electric131/IsThisTheWayICame",
+   "namespace": "Electric131",
+   "name": "IsThisTheWayICame",
+   "description": "This mod will make you hate fire exits with a burning passion.",
+   "downloads": 367675,
+   "last_updated": "2024-01-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Electric131-IsThisTheWayICame-1.1.4.png",
+   "thunderstore_tags": [
+    "misc",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "interior-fixes",
+   "why_here": "Fire exits.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TheFluff/GetLootForKills",
+   "namespace": "TheFluff",
+   "name": "GetLootForKills",
+   "description": "Mod To Add Spawnable Loot/Mob Drops On All Entity Deaths.",
+   "downloads": 360806,
+   "last_updated": "2024-07-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheFluff-GetLootForKills-1.2.5.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "kill-monsters",
+   "why_here": "Loot drops when monsters die.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Fandovec03/Natural_selection",
+   "namespace": "Fandovec03",
+   "name": "Natural_selection",
+   "description": "Rewamps the ecosystem an enemies to feel more alive and interactable. Enemies will fight each other and hunt to survive.",
+   "downloads": 335409,
+   "last_updated": "2026-04-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Fandovec03-Natural_selection-0.4.19.png",
+   "thunderstore_tags": [
+    "misc",
+    "monsters",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "Monsters fight each other.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "BaronDrakula/MoreCounterplay",
+   "namespace": "BaronDrakula",
+   "name": "MoreCounterplay",
+   "description": "More counterplay for some Lethal Company mobs",
+   "downloads": 330795,
+   "last_updated": "2026-05-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BaronDrakula-MoreCounterplay-1.5.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Fandovec03/NaturalSelectionLib",
+   "namespace": "Fandovec03",
+   "name": "NaturalSelectionLib",
+   "description": "Personal Library with functions for getting, sorting and filtering enemies",
+   "downloads": 327868,
+   "last_updated": "2025-09-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Fandovec03-NaturalSelectionLib-0.8.2.png",
+   "thunderstore_tags": [
+    "libraries",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "347956/JPOGTrex",
+   "namespace": "347956",
+   "name": "JPOGTrex",
+   "description": "JPOGTrex for Lethal Company",
+   "downloads": 317155,
+   "last_updated": "2026-10-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/347956-JPOGTrex-1.1.7.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters",
+    "ai-generated"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Mikusch/SkullEnemy",
+   "namespace": "Mikusch",
+   "name": "SkullEnemy",
+   "description": "Adds a new custom enemy, the floating skull.",
+   "downloads": 311594,
+   "last_updated": "2024-03-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Mikusch-SkullEnemy-1.2.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "enmaai0737/RollerEnemy",
+   "namespace": "enmaai0737",
+   "name": "RollerEnemy",
+   "description": "New spiky enemy, which rolls towards targets!",
+   "downloads": 308586,
+   "last_updated": "2024-11-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/enmaai0737-RollerEnemy-1.0.6.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "dopadream/ClaySurgeonOverhaul",
+   "namespace": "dopadream",
+   "name": "ClaySurgeonOverhaul",
+   "description": "Adds the Clay Surgeon, my personal take on the Barber.",
+   "downloads": 297219,
+   "last_updated": "2025-03-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/dopadream-ClaySurgeonOverhaul-1.3.9.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "Reworks the Barber as the Clay Surgeon.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "woah25/LethalEscapeUpdated",
+   "namespace": "woah25",
+   "name": "LethalEscapeUpdated",
+   "description": "A mod that aims to allow almost every inside creature to escape to the outside so that nowhere is safe, a fork that is getting updated by me, xCeezyx is the king.",
+   "downloads": 296292,
+   "last_updated": "2026-07-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/woah25-LethalEscapeUpdated-2.5.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "monsters",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "mattplays/HoarderBugUseItems",
+   "namespace": "mattplays",
+   "name": "HoarderBugUseItems",
+   "description": "Allows the HoarderBug to use certain items",
+   "downloads": 292735,
+   "last_updated": "2023-12-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mattplays-HoarderBugUseItems-1.0.3.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "Changes an existing monster (a tweak more than a fix).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "CommanderJoJo/ThiccCoilHead",
+   "namespace": "CommanderJoJo",
+   "name": "ThiccCoilHead",
+   "description": "Replaces the coil head model to a much more voluptuous physique.",
+   "downloads": 287530,
+   "last_updated": "2024-01-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/CommanderJoJo-ThiccCoilHead-1.2.2.png",
+   "thunderstore_tags": [
+    "clientside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "model-replacers",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "nihl/HungryCompany",
+   "namespace": "nihl",
+   "name": "HungryCompany",
+   "description": "The company monster will now kill everyone in its path, not just one employee.",
+   "downloads": 283169,
+   "last_updated": "2024-01-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/nihl-HungryCompany-1.1.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "Changes an existing monster (a tweak more than a fix).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "reindogfan1372/ReindogAndFriends",
+   "namespace": "reindogfan1372",
+   "name": "ReindogAndFriends",
+   "description": "Adds 1 enemy and many different scrap with custom functionality! Highly configurable!",
+   "downloads": 271849,
+   "last_updated": "2026-05-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/reindogfan1372-ReindogAndFriends-2.4.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "equipment",
+    "items",
+    "monsters",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": [
+    "lll"
+   ]
+  },
+  {
+   "id": "bcs4313/Soul_Devourer_Enemy",
+   "namespace": "bcs4313",
+   "name": "Soul_Devourer_Enemy",
+   "description": "Adds a disgusting skeletal giant to tear you limb from limb. Spawns outside at night. Configurable.",
+   "downloads": 255765,
+   "last_updated": "2026-04-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/bcs4313-Soul_Devourer_Enemy-1.3.5.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "necrowing/StopBeesOpeningDoors",
+   "namespace": "necrowing",
+   "name": "StopBeesOpeningDoors",
+   "description": "According to all known laws of aviation, there is no way a bee should be able to open a door...",
+   "downloads": 250563,
+   "last_updated": "2024-04-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/necrowing-StopBeesOpeningDoors-1.1.0.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Tim_Shaw/Wendigos_Voice_Cloning",
+   "namespace": "Tim_Shaw",
+   "name": "Wendigos_Voice_Cloning",
+   "description": "The masked can now mimic the voices of your friends",
+   "downloads": 249986,
+   "last_updated": "2026-03-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tim_Shaw-Wendigos_Voice_Cloning-2.0.5.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "masked",
+   "why_here": "The Masked copy your friends' voices.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Snowlance/Rats",
+   "namespace": "Snowlance",
+   "name": "Rats",
+   "description": "Rats rats were the rats",
+   "downloads": 239921,
+   "last_updated": "2026-08-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Snowlance-Rats-1.4.2.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items",
+    "monsters",
+    "hazards"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Goobius/Scary_Coil_Head",
+   "namespace": "Goobius",
+   "name": "Scary_Coil_Head",
+   "description": "This mod aims at making the Coil Heads more frightening than they already are.",
+   "downloads": 239368,
+   "last_updated": "2024-04-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Goobius-Scary_Coil_Head-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "Changes an existing monster (a tweak more than a fix).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MiffyL/Kill_It_With_Shovel",
+   "namespace": "MiffyL",
+   "name": "Kill_It_With_Shovel",
+   "description": "Let you disable a turret by shoveling it.",
+   "downloads": 235121,
+   "last_updated": "2024-01-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MiffyL-Kill_It_With_Shovel-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "interior-fixes",
+   "why_here": "Turrets can be disabled with a shovel (trap).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "299792458/ScanForEnemies",
+   "namespace": "299792458",
+   "name": "ScanForEnemies",
+   "description": "Scan for the type and amount of each enemy on the map.",
+   "downloads": 234132,
+   "last_updated": "2024-01-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/299792458-ScanForEnemies-1.2.1.png",
+   "thunderstore_tags": [
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "hud",
+   "why_here": "Scan shows the type and number of monsters on the map.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ProjectSCP/SCP173",
+   "namespace": "ProjectSCP",
+   "name": "SCP173",
+   "description": "[BETA] SCP-173 has breached containment",
+   "downloads": 231316,
+   "last_updated": "2026-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-SCP173-1.0.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "scp-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "VELD/Enhanced_Monsters",
+   "namespace": "VELD",
+   "name": "Enhanced_Monsters",
+   "description": "This mod adds ranking and allows killable mobs to be sold, even modded ones!\nIncompatible with SellBodiesFixed !",
+   "downloads": 229386,
+   "last_updated": "2026-05-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/VELD-Enhanced_Monsters-1.4.0.png",
+   "thunderstore_tags": [
+    "libraries",
+    "clientside",
+    "serverside",
+    "items",
+    "monsters",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "kill-monsters",
+   "why_here": "Monster ranks, and killed monsters can be sold.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "Astanpaeus/CreepyGirl",
+   "namespace": "Astanpaeus",
+   "name": "CreepyGirl",
+   "description": "Makes the Ghost Girl a little more creepy.",
+   "downloads": 228313,
+   "last_updated": "2024-01-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Astanpaeus-CreepyGirl-1.0.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "monster-fixes",
+   "why_here": "Changes an existing monster (a tweak more than a fix).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MamboDancer/MobDrops",
+   "namespace": "MamboDancer",
+   "name": "MobDrops",
+   "description": "All killable mobs drop VALUABLE SCRAP! (even mod included)!",
+   "downloads": 227886,
+   "last_updated": "2024-01-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MamboDancer-MobDrops-1.3.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "kill-monsters",
+   "why_here": "Loot drops when monsters die.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Mugen/FreeJesterPlus",
+   "namespace": "Mugen",
+   "name": "FreeJesterPlus",
+   "description": "Changes the Jesters music to Free Bird with the guitar solo playing after it pops",
+   "downloads": 226390,
+   "last_updated": "2023-12-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Mugen-FreeJesterPlus-1.0.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MadCows/LinkStatue",
+   "namespace": "MadCows",
+   "name": "LinkStatue",
+   "description": "FINALLY FIXED!!! A mod that adds the link statue from majora's mask to factories. Please be nice to him :)",
+   "downloads": 224818,
+   "last_updated": "2024-09-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MadCows-LinkStatue-1.2.3.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Cantan/VoodooEnemy",
+   "namespace": "Cantan",
+   "name": "VoodooEnemy",
+   "description": "Adds VOODOO to the game as an enemy. Find, scan and read its entry in the bestiary for more information.",
+   "downloads": 221116,
+   "last_updated": "2024-02-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Cantan-VoodooEnemy-2.1.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "swaptzy/SonicThumper",
+   "namespace": "swaptzy",
+   "name": "SonicThumper",
+   "description": "Sonic SFX and Model mod for Thumper",
+   "downloads": 220586,
+   "last_updated": "2023-12-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/swaptzy-SonicThumper-1.0.2.png",
+   "thunderstore_tags": [
+    "audio",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "model-replacers",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "SkrimpGang/AAAAAGHH",
+   "namespace": "SkrimpGang",
+   "name": "AAAAAGHH",
+   "description": "Replaces angry/attacking Lootbug noises. Pairs well with SunnoBunno yippee SFX mod.",
+   "downloads": 219628,
+   "last_updated": "2023-12-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SkrimpGang-AAAAAGHH-1.0.1.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "gewdz/AmberAlert",
+   "namespace": "gewdz",
+   "name": "AmberAlert",
+   "description": "Plays a missing child amber alert when the ghost girl appears.",
+   "downloads": 218802,
+   "last_updated": "2023-12-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/gewdz-AmberAlert-1.0.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "tags": [
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "slayer6409/NightOfTheLivingMimic",
+   "namespace": "slayer6409",
+   "name": "NightOfTheLivingMimic",
+   "description": "Dead Bodies and Mimics can now come back to life! Now with (optional) Twitch integration!",
+   "downloads": 213470,
+   "last_updated": "2026-06-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/slayer6409-NightOfTheLivingMimic-1.2.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "masked",
+   "why_here": "Dead bodies and mimics come back to life.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
+  },
+  {
+   "id": "ProjectSCP/PSCP106",
+   "namespace": "ProjectSCP",
+   "name": "PSCP106",
+   "description": "Add SCP106 as a monster. Be careful, he's everywhere...",
+   "downloads": 201881,
+   "last_updated": "2026-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ProjectSCP-PSCP106-1.1.4.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "monsters-top100"
+   ],
+   "section": "scp-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "tags": []
   }
  ],
  "v81_cutoff": "2026-04-08",
