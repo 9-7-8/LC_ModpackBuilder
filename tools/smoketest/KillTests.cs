@@ -1,0 +1,175 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Text;
+using BepInEx;
+using BepInEx.Bootstrap;
+using BepInEx.Configuration;
+using Unity.Netcode;
+using UnityEngine;
+
+namespace ModpackBuilderSmokeTest
+{
+    public partial class SmokeTest
+    {
+        /// <summary>Kill tests, only with --mb-kill on the command line (added 2026-12-02 for the Kill Enemies Harmonizer). After landing, the host
+        /// runs the steps in BepInEx/mb-kill.txt, one per line, fields separated by "|":
+        ///   kill|enemy name|player, none, destroy or direct|seconds to watch|label   spawn the enemy inside (or outside, for outside enemies) and kill it:
+        ///        player = hits from the local player, none = hits from nobody (a trap), destroy = KillEnemyOnOwnerClient(true) (a clean-up), direct = KillEnemyOnOwnerClient(false)
+        ///   targets|Full.Type.Name|static field or property holding a list of enemies|player or none|seconds   kill every enemy in it (e.g. Huntdown's targets)
+        ///   set|plugin GUID|section|key|value   change a plugin's setting while the game runs
+        ///   probe|Full.Type.Name|static field   print its value after each kill
+        ///   wait|seconds
+        /// Then it reports where the enemy went (hidden at -10000, removed), every item that appeared while watching and where it ended up,
+        /// and the ship's credits before and after. Without --mb-kill none of this runs.</summary>
+        internal partial class Driver
+        {
+            static bool KillTestsWanted => Environment.GetCommandLineArgs().Contains("--mb-kill");
+            readonly StringBuilder kills = new StringBuilder();
+            readonly List<(Type type, string member)> probes = new List<(Type, string)>();
+            int node;
+            static readonly Vector3 Void = new Vector3(-10000f, -10000f, -10000f);
+
+            static string P(Vector3 v) => $"({v.x:0.0}, {v.y:0.0}, {v.z:0.0})";
+            static bool InVoid(Vector3 v) => (v - Void).sqrMagnitude < 500f * 500f;
+
+            static Type FindType(string name) => AppDomain.CurrentDomain.GetAssemblies().Select(a => { try { return a.GetType(name, false); } catch { return null; } }).FirstOrDefault(t => t != null);
+
+            static object Static(Type t, string member)
+            {
+                const BindingFlags all = BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
+                if (t.GetField(member, all) is FieldInfo f) return f.GetValue(null);
+                if (t.GetProperty(member, all) is PropertyInfo p) return p.GetValue(null);
+                return "(no such member)";
+            }
+
+            IEnumerator KillTests(StartOfRound sor)
+            {
+                string file = Path.Combine(Paths.BepInExRootPath, "mb-kill.txt");
+                if (!File.Exists(file)) { Step(false, "kill tests: no BepInEx/mb-kill.txt"); yield break; }
+                int run = 0, failed = 0;
+                foreach (string raw in File.ReadAllLines(file))
+                {
+                    string line = raw.Trim();
+                    if (line == "" || line.StartsWith("#")) continue;
+                    var f = line.Split('|').Select(x => x.Trim()).ToArray();
+                    switch (f[0])
+                    {
+                        case "wait":
+                            yield return new WaitForSeconds(float.Parse(f[1], System.Globalization.CultureInfo.InvariantCulture));
+                            break;
+                        case "probe":
+                            var pt = FindType(f[1]);
+                            if (pt == null) kills.AppendLine($"PROBE {f[1]}: type not found");
+                            else probes.Add((pt, f[2]));
+                            break;
+                        case "set":
+                            kills.AppendLine(Set(f[1], f[2], f[3], f[4]));
+                            yield return new WaitForSeconds(1f);
+                            break;
+                        case "kill":
+                            {
+                                run++;
+                                bool ok = false;
+                                yield return KillOne(sor, f[1], f[2], float.Parse(f[3], System.Globalization.CultureInfo.InvariantCulture), f.Length > 4 ? f[4] : f[1], r => ok = r);
+                                if (!ok) failed++;
+                                break;
+                            }
+                        case "targets":
+                            {
+                                var t = FindType(f[1]);
+                                var list = t == null ? null : Static(t, f[2]) as IEnumerable;
+                                var enemies = list?.OfType<EnemyAI>().ToList() ?? new List<EnemyAI>();
+                                kills.AppendLine($"TARGETS {f[1]}.{f[2]}: {enemies.Count} ({string.Join(", ", enemies.Select(e => e.enemyType.enemyName))})");
+                                foreach (var e in enemies)
+                                {
+                                    run++;
+                                    bool ok = false;
+                                    yield return Watch(sor, e, f[3], float.Parse(f[4], System.Globalization.CultureInfo.InvariantCulture), "target " + e.enemyType.enemyName, r => ok = r);
+                                    if (!ok) failed++;
+                                }
+                                break;
+                            }
+                        default:
+                            kills.AppendLine("UNKNOWN STEP: " + line);
+                            break;
+                    }
+                }
+                Step(failed == 0, $"kill tests: {run} kills, {failed} didn't die");
+            }
+
+            static string Set(string guid, string section, string key, string value)
+            {
+                if (!Chainloader.PluginInfos.TryGetValue(guid, out var info) || info.Instance is null) return $"SET {guid}: not installed";
+                var cfg = info.Instance.Config;
+                var entry = cfg.Keys.Where(k => k.Section == section && k.Key == key).Select(k => cfg[k]).FirstOrDefault();
+                if (entry == null) return $"SET {guid} [{section}] {key}: no such setting";
+                entry.SetSerializedValue(value);
+                return $"SET {info.Metadata.Name} [{section}] {key} = {entry.GetSerializedValue()}";
+            }
+
+            IEnumerator KillOne(StartOfRound sor, string name, string how, float watch, string label, Action<bool> done)
+            {
+                var type = Resources.FindObjectsOfTypeAll<EnemyType>().FirstOrDefault(t => t.enemyName == name);
+                if (type == null) { kills.AppendLine($"KILL {label}: no enemy called {name}"); done(false); yield break; }
+                var rm = RoundManager.Instance;
+                var nodes = type.isOutsideEnemy ? rm.outsideAINodes : rm.insideAINodes;
+                if (nodes == null || nodes.Length == 0) { kills.AppendLine($"KILL {label}: no AI nodes"); done(false); yield break; }
+                var at = nodes[(node++ * 7) % nodes.Length].transform.position;
+                var made = rm.SpawnEnemyGameObject(at, 0f, -1, type);
+                if (!made.TryGet(out NetworkObject no)) { kills.AppendLine($"KILL {label}: couldn't spawn {name}"); done(false); yield break; }
+                yield return new WaitForSeconds(2f);
+                yield return Watch(sor, no.GetComponent<EnemyAI>(), how, watch, label, done);
+            }
+
+            IEnumerator Watch(StartOfRound sor, EnemyAI e, string how, float watch, string label, Action<bool> done)
+            {
+                if (e == null) { kills.AppendLine($"KILL {label}: the enemy is gone"); done(false); yield break; }
+                string name = e.enemyType.enemyName;
+                ulong id = e.NetworkObjectId;
+                var before = new HashSet<int>(FindObjectsOfType<GrabbableObject>().Select(g => g.GetInstanceID()));
+                var term = FindObjectOfType<Terminal>();
+                int credits = term != null ? term.groupCredits : -1;
+                Vector3 where = e.transform.position;
+                float start = Time.time;
+                for (int i = 0; i < 12 && e != null && !e.isEnemyDead; i++)
+                {
+                    where = e.transform.position;
+                    if (how == "player") e.HitEnemyOnLocalClient(20, Vector3.forward, sor.localPlayerController, true, -1);
+                    else if (how == "none") e.HitEnemyOnLocalClient(20, Vector3.forward, null, true, -1);
+                    else if (how == "destroy") e.KillEnemyOnOwnerClient(true);
+                    else e.KillEnemyOnOwnerClient(false);
+                    yield return new WaitForSeconds(0.3f);
+                }
+                bool dead = e == null || e.isEnemyDead;
+                float died = Time.time;
+                kills.AppendLine($"KILL {label}: {name} by {how}: {(dead ? "died" : "DIDN'T DIE")} at {P(where)}");
+                float hidden = -1, gone = -1;
+                var seen = new Dictionary<int, (GrabbableObject item, float when)>();
+                while (Time.time - died < watch)
+                {
+                    if (gone < 0 && e == null) gone = Time.time - died;
+                    if (hidden < 0 && e != null && InVoid(e.transform.position)) hidden = Time.time - died;
+                    foreach (var g in FindObjectsOfType<GrabbableObject>())
+                        if (!before.Contains(g.GetInstanceID()) && !seen.ContainsKey(g.GetInstanceID())) seen[g.GetInstanceID()] = (g, Time.time - died);
+                    yield return new WaitForSeconds(0.1f);
+                }
+                kills.AppendLine($"    enemy: {(hidden >= 0 ? $"hidden at -10000 after {hidden:0.0} s; " : "")}{(gone >= 0 ? $"removed after {gone:0.0} s" : e != null ? $"still there at the end, at {P(e.transform.position)}" : "removed")}");
+                if (term != null) kills.AppendLine($"    credits: {credits} -> {term.groupCredits}");
+                foreach (var (item, when) in seen.Values)
+                {
+                    if (item == null) { kills.AppendLine($"    item (gone again), appeared after {when:0.0} s"); continue; }
+                    var pos = item.transform.position;
+                    string place = InVoid(pos) ? "IN THE VOID" : $"{Vector3.Distance(pos, where):0.0} m from where it died";
+                    kills.AppendLine($"    item {item.itemProperties?.itemName} ({item.scrapValue}) appeared after {when:0.0} s, now at {P(pos)}: {place}");
+                }
+                if (seen.Count == 0) kills.AppendLine("    no items");
+                foreach (var (t, member) in probes) kills.AppendLine($"    probe {t.Name}.{member} = {Static(t, member)} (this enemy's NetworkObjectId: {id})");
+                done(dead);
+            }
+        }
+    }
+}

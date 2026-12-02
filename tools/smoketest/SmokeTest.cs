@@ -12,7 +12,7 @@ namespace ModpackBuilderSmokeTest
     /// host a LAN game on a throwaway save, land on the first moon, die, wait for the ship to leave, quit.
     /// Writes BepInEx/mb-smoke.txt (steps, plus every error and exception the game logged, tagged with the step).</summary>
     [BepInPlugin("modpackbuilder.smoketest", "Modpack Builder smoke test", "1.0.0")]
-    public class SmokeTest : BaseUnityPlugin
+    public partial class SmokeTest : BaseUnityPlugin
     {
         internal static string Out => Path.Combine(Paths.BepInExRootPath, "mb-smoke.txt");
 
@@ -25,10 +25,10 @@ namespace ModpackBuilderSmokeTest
             go.AddComponent<Driver>();
         }
 
-        internal class Driver : MonoBehaviour
+        internal partial class Driver : MonoBehaviour
         {
             const string SaveName = "MBSmokeTest";
-            const float GiveUpAfter = 900f;
+            static float GiveUpAfter => KillTestsWanted ? 2400f : 900f;
             readonly StringBuilder steps = new StringBuilder(), errors = new StringBuilder();
             string phase = "loading";
             int errorCount, exceptionCount;
@@ -104,6 +104,8 @@ namespace ModpackBuilderSmokeTest
                 {
                     phase = "routing";
                     int id = Array.FindIndex(sor.levels, l => l != null && l.sceneName == moon);
+                    // modded moons that share a scene (LethalExpansion's are all "InitSceneLaunchOptions"): match the planet name
+                    if (id < 0) id = Array.FindIndex(sor.levels, l => l != null && l.PlanetName != null && l.PlanetName.IndexOf(moon, StringComparison.OrdinalIgnoreCase) >= 0);
                     Step(id >= 0, $"found moon scene {moon}");
                     if (id >= 0)
                     {
@@ -130,6 +132,7 @@ namespace ModpackBuilderSmokeTest
                     var hits = Resources.FindObjectsOfTypeAll<GameObject>().Where(g => g.scene.IsValid() && g.name.IndexOf(find, StringComparison.OrdinalIgnoreCase) >= 0).ToList();
                     Step(hits.Count > 0, $"objects named *{find}* in the world: {hits.Count} ({string.Join(", ", hits.Select(h => h.name).Distinct().Take(8))})");
                 }
+                if (KillTestsWanted) { phase = "kill tests"; yield return KillTests(sor); }
                 phase = "dying";
                 sor.allowLocalPlayerDeath = true;
                 sor.localPlayerController.KillPlayer(Vector3.zero);
@@ -151,7 +154,7 @@ namespace ModpackBuilderSmokeTest
                 quitting = true;
                 phase = "quitting";
                 string body;
-                lock (errors) body = $"{how}\n{exceptionCount} exceptions, {errorCount} errors\n\n{steps}\n--- errors and exceptions ---\n{errors}";
+                lock (errors) body = $"{how}\n{exceptionCount} exceptions, {errorCount} errors\n\n{steps}{(kills.Length > 0 ? "\n--- kill tests ---\n" + kills : "")}\n--- errors and exceptions ---\n{errors}";
                 File.WriteAllText(Out, body);
                 Application.quitting += DeleteSave;
                 DeleteSave();

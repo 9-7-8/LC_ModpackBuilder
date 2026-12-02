@@ -1,9 +1,9 @@
 #!/bin/sh
-# Usage: sh tools/smoketest/run.sh <profile>   (only profiles called MB-something, so it can never touch a real pack)
+# Usage: sh tools/smoketest/run.sh <profile>   (only profiles called MB- or KEH-something, so it can never touch a real pack)
 # One run: main menu, new save, land, die, ship leaves, quit. Results: <profile>/BepInEx/mb-smoke.txt and LogOutput.log.
 # Never runs while the game is open, or with less than 5.5 GB of memory free.
 PROFILE="$1"; shift; EXTRA="$*"   # extra args go to the game, e.g. --mb-moon=CompanyBuilding --mb-find=Casino
-case "$PROFILE" in MB-*) ;; *) echo "Only profiles called MB-something"; exit 2;; esac
+case "$PROFILE" in MB-*|KEH-*) ;; *) echo "Only profiles called MB- or KEH-something"; exit 2;; esac
 BASE="$APPDATA/Thunderstore Mod Manager/DataFolder/LethalCompany/profiles/$PROFILE"
 OUT="$BASE/BepInEx/mb-smoke.txt"
 STEAM="/c/Program Files (x86)/Steam/steam.exe"
