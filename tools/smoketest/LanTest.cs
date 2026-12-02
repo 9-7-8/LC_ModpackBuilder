@@ -26,6 +26,8 @@ namespace ModpackBuilderSmokeTest
             const ushort LanPort = 7777;
             readonly StringBuilder facts = new StringBuilder();
 
+            static string ObjPath(Transform t) { var s = t.name; for (var p = t.parent; p != null; p = p.parent) s = p.name + "/" + s; return s; }
+
             void Fact(string key, object value) => facts.AppendLine($"FACT {key} = {value}");
 
             static UnityTransport Transport => NetworkManager.Singleton?.NetworkConfig?.NetworkTransport as UnityTransport;
@@ -100,6 +102,19 @@ namespace ModpackBuilderSmokeTest
                 var sor = StartOfRound.Instance;
                 Step(sor != null && sor.localPlayerController != null, "hosting a LAN lobby on 127.0.0.1, in the ship");
                 if (sor == null || sor.localPlayerController == null) { Finish("INCOMPLETE"); yield break; }
+
+                yield return new WaitForSecondsRealtime(10f);
+                // When a client joins, Netcode sends every spawned object, and for each spawned root object with children it also sends
+                // every NetworkObject below it (SceneEventData.SortParentedNetworkObjects), spawned or not. One that was never spawned has
+                // IsSceneObject == null, and HostCheckForGlobalObjectIdHashOverride throws "Nullable object must have a value": nobody can join.
+                var unflagged = NetworkManager.Singleton.SpawnManager.SpawnedObjectsList
+                    .Where(o => o != null && o.transform.parent == null && o.transform.childCount > 0)
+                    .SelectMany(o => o.GetComponentsInChildren<NetworkObject>())
+                    .Where(o => o != null && !o.IsSceneObject.HasValue).Distinct()
+                    .Select(o => ObjPath(o.transform)).ToList();
+                if (unflagged.Count > 0) Step(true, $"note: {unflagged.Count} unspawned network objects under spawned ones; vanilla Netcode refuses joining players over these unless a mod skips them (see facts)");
+                Fact("orbit.unspawned_nested_network_objects", string.Join(" | ", unflagged.Take(20)));
+                if (unflagged.Count > 0) System.IO.File.WriteAllText(System.IO.Path.Combine(BepInEx.Paths.BepInExRootPath, "mb-probe.txt"), string.Join("\n", unflagged) + "\n");
 
                 phase = "waiting for the client";
                 bool joined = false;
