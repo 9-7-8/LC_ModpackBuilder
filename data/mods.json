@@ -4,6 +4,7 @@
  "sections": [
   "moons",
   "interiors",
+  "interior-fixes",
   "new-monsters",
   "monster-fixes",
   "model-replacers",
@@ -629,8 +630,8 @@
     "performance"
    ],
    "rank": 32,
-   "section": "other",
-   "why_here": "",
+   "section": "interior-fixes",
+   "why_here": "Performance: stops drawing interior rooms you can't see.",
    "status": "untested",
    "notes": "",
    "pre_v81": false
@@ -883,8 +884,8 @@
     "items"
    ],
    "rank": 45,
-   "section": "other",
-   "why_here": "Apparatus event: pulling it starts a meltdown.",
+   "section": "interior-fixes",
+   "why_here": "Changes the apparatus: pulling it starts a meltdown.",
    "status": "untested",
    "notes": "",
    "pre_v81": false

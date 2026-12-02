@@ -1,0 +1,138 @@
+using System;
+using System.Collections;
+using System.IO;
+using System.Linq;
+using System.Text;
+using BepInEx;
+using UnityEngine;
+
+namespace ModpackBuilderSmokeTest
+{
+    /// <summary>One quick run through a profile, only with --mb-smoke on the command line (test profiles only):
+    /// host a LAN game on a throwaway save, land on the first moon, die, wait for the ship to leave, quit.
+    /// Writes BepInEx/mb-smoke.txt (steps, plus every error and exception the game logged, tagged with the step).</summary>
+    [BepInPlugin("modpackbuilder.smoketest", "Modpack Builder smoke test", "1.0.0")]
+    public class SmokeTest : BaseUnityPlugin
+    {
+        internal static string Out => Path.Combine(Paths.BepInExRootPath, "mb-smoke.txt");
+
+        void Awake()
+        {
+            if (!Environment.GetCommandLineArgs().Contains("--mb-smoke")) return;
+            File.WriteAllText(Out, "RUNNING\n");
+            var go = new GameObject("MBSmokeTest") { hideFlags = HideFlags.HideAndDontSave };
+            DontDestroyOnLoad(go);
+            go.AddComponent<Driver>();
+        }
+
+        internal class Driver : MonoBehaviour
+        {
+            const string SaveName = "MBSmokeTest";
+            const float GiveUpAfter = 900f;
+            readonly StringBuilder steps = new StringBuilder(), errors = new StringBuilder();
+            string phase = "loading";
+            int errorCount, exceptionCount;
+            bool quitting;
+
+            void Awake() => Application.logMessageReceivedThreaded += OnLog;
+
+            void OnLog(string msg, string stack, LogType type)
+            {
+                if (type != LogType.Error && type != LogType.Exception && type != LogType.Assert) return;
+                lock (errors)
+                {
+                    if (type == LogType.Exception) exceptionCount++; else errorCount++;
+                    if (errors.Length < 400000)
+                        errors.AppendLine($"[{phase}] {type}: {msg}\n    {string.Join("\n    ", (stack ?? "").Split('\n').Where(l => l.Trim().Length > 0).Take(6))}");
+                }
+            }
+
+            void Step(bool ok, string what) => steps.AppendLine($"{Time.realtimeSinceStartup,7:0.0} s  {(ok ? "OK  " : "FAIL")} {what}");
+
+            void Start() => StartCoroutine(Run());
+
+            void Update()
+            {
+                if (!quitting && Time.realtimeSinceStartup > GiveUpAfter) Finish($"GAVE UP after {GiveUpAfter:0} s during '{phase}'");
+            }
+
+            static void DeleteSave()
+            {
+                foreach (var n in new[] { SaveName, SaveName + ".moddata" })
+                    try { var f = Path.Combine(Application.persistentDataPath, n); if (File.Exists(f)) File.Delete(f); } catch { }
+            }
+
+            IEnumerator Run()
+            {
+                phase = "main menu";
+                PreInitSceneScript pre = null;
+                for (float t = 0; t < 300 && pre == null; t += 0.5f) { pre = FindObjectOfType<PreInitSceneScript>(); yield return new WaitForSecondsRealtime(0.5f); }
+                if (pre != null) pre.ChooseLaunchOption(false);
+                MenuManager menu = null;
+                for (float t = 0; t < 180; t += 0.5f)
+                {
+                    menu = FindObjectOfType<MenuManager>();
+                    if (menu != null && !menu.isInitScene) break;
+                    menu = null;
+                    yield return new WaitForSecondsRealtime(0.5f);
+                }
+                Step(menu != null, "reached the main menu");
+                if (menu == null) { Finish("INCOMPLETE"); yield break; }
+                yield return new WaitForSecondsRealtime(20f);
+
+                phase = "hosting";
+                DeleteSave();
+                var gnm = GameNetworkManager.Instance;
+                gnm.currentSaveFileName = SaveName;
+                gnm.lobbyHostSettings = new HostSettings("Modpack Builder test", false);
+                gnm.StartHost();
+                for (float t = 0; t < 180; t += 0.5f)
+                {
+                    var s0 = StartOfRound.Instance;
+                    if (s0 != null && s0.localPlayerController != null && s0.inShipPhase && TimeOfDay.Instance != null) break;
+                    yield return new WaitForSecondsRealtime(0.5f);
+                }
+                var sor = StartOfRound.Instance;
+                Step(sor != null && sor.localPlayerController != null, "new save, in the ship");
+                if (sor == null || sor.localPlayerController == null) { Finish("INCOMPLETE"); yield break; }
+                yield return new WaitForSecondsRealtime(15f);
+
+                phase = "landing";
+                sor.StartGameServerRpc();
+                for (float t = 0; t < 240 && !(sor.shipHasLanded && RoundManager.Instance.dungeonCompletedGenerating); t += 1f) yield return new WaitForSecondsRealtime(1f);
+                bool landed = sor.shipHasLanded && RoundManager.Instance.dungeonCompletedGenerating;
+                Step(landed, $"landed on {sor.currentLevel?.PlanetName} (interior built: {RoundManager.Instance.dungeonCompletedGenerating})");
+                if (!sor.shipHasLanded) { Finish("INCOMPLETE"); yield break; }
+
+                phase = "on the moon";
+                yield return new WaitForSecondsRealtime(20f);
+                phase = "dying";
+                sor.allowLocalPlayerDeath = true;
+                sor.localPlayerController.KillPlayer(Vector3.zero);
+                yield return new WaitForSecondsRealtime(3f);
+                Step(sor.localPlayerController.isPlayerDead, "died");
+
+                phase = "ship leaving";
+                for (float t = 0; t < 180 && !sor.inShipPhase; t += 1f) yield return new WaitForSecondsRealtime(1f);
+                Step(sor.inShipPhase, "ship took off, back in orbit");
+                phase = "in orbit";
+                yield return new WaitForSecondsRealtime(20f);
+                Step(sor.localPlayerController != null && !sor.localPlayerController.isPlayerDead, "alive again in orbit");
+                Finish(sor.inShipPhase ? "DONE" : "INCOMPLETE");
+            }
+
+            void Finish(string how)
+            {
+                if (quitting) return;
+                quitting = true;
+                phase = "quitting";
+                string body;
+                lock (errors) body = $"{how}\n{exceptionCount} exceptions, {errorCount} errors\n\n{steps}\n--- errors and exceptions ---\n{errors}";
+                File.WriteAllText(Out, body);
+                Application.quitting += DeleteSave;
+                DeleteSave();
+                Application.Quit();
+            }
+        }
+    }
+}

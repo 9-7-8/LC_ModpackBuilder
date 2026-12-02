@@ -1,0 +1,34 @@
+#!/bin/sh
+# Usage: sh tools/smoketest/run.sh <profile>   (only profiles called MB-something, so it can never touch a real pack)
+# One run: main menu, new save, land, die, ship leaves, quit. Results: <profile>/BepInEx/mb-smoke.txt and LogOutput.log.
+# Never runs while the game is open, or with less than 5.5 GB of memory free.
+PROFILE="$1"
+case "$PROFILE" in MB-*) ;; *) echo "Only profiles called MB-something"; exit 2;; esac
+BASE="$APPDATA/Thunderstore Mod Manager/DataFolder/LethalCompany/profiles/$PROFILE"
+OUT="$BASE/BepInEx/mb-smoke.txt"
+STEAM="/c/Program Files (x86)/Steam/steam.exe"
+running() { tasklist //FI "IMAGENAME eq Lethal Company.exe" //NH | grep -qi "lethal company"; }
+
+if running; then echo "Lethal Company is already running: not starting."; exit 2; fi
+[ -d "$BASE" ] || { echo "No $PROFILE profile"; exit 2; }
+FREE=$(powershell -NoProfile -Command "[int]((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory/1024)" | tr -d '\r')
+echo "Memory available: $FREE MB"
+[ "$FREE" -ge 5500 ] || { echo "Not enough memory: not starting."; exit 3; }
+HERE="$(cd "$(dirname "$0")" && pwd)"
+mkdir -p "$BASE/BepInEx/plugins/ModpackBuilderSmokeTest"
+cp "$HERE/bin/Release/netstandard2.1/ModpackBuilderSmokeTest.dll" "$BASE/BepInEx/plugins/ModpackBuilderSmokeTest/" || exit 2
+rm -f "$OUT"
+PRELOADER="$(cygpath -w "$BASE/BepInEx/core/BepInEx.Preloader.dll")"
+echo "Starting Lethal Company ($PROFILE)..."
+"$STEAM" -applaunch 1966720 --doorstop-enabled true --doorstop-target-assembly "$PRELOADER" --mb-smoke >/dev/null 2>&1 </dev/null &
+
+for i in $(seq 1 90); do running && break; sleep 2; done
+running || { echo "The game didn't start."; exit 1; }
+for i in $(seq 1 600); do
+  if [ -f "$OUT" ] && ! grep -q '^RUNNING' "$OUT"; then break; fi
+  running || break
+  sleep 2
+done
+for i in $(seq 1 30); do running || break; sleep 2; done
+running && echo "WARNING: the game is still open."
+head -12 "$OUT" 2>/dev/null || { echo "No result (the game closed early?). See $BASE/BepInEx/LogOutput.log"; exit 1; }
