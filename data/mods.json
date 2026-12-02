@@ -21139,7 +21139,8 @@
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/AuroraBytes-Scopophobia-1.3.5.png",
    "thunderstore_tags": [],
    "sources": [
-    "dependency"
+    "dependency",
+    "deprecated-swap"
    ],
    "section": "scp",
    "why_here": "Adds Shy Guy (SCP-096).",
@@ -21998,8 +21999,8 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
-   "notes": "",
+   "status": "works",
+   "notes": "Deprecated, but works on v81: solo test 2026-12-02, 6/6 steps, 0 errors.",
    "pre_v81": true,
    "test_flags": [],
    "deprecated": true,
@@ -22522,8 +22523,8 @@
    ],
    "section": "moon-fixes",
    "why_here": "Day length per moon.",
-   "status": "untested",
-   "notes": "",
+   "status": "works",
+   "notes": "Deprecated, but works on v81: solo test 2026-12-02, 6/6 steps, 0 errors.",
    "pre_v81": true,
    "test_flags": [],
    "deprecated": true,
@@ -23190,8 +23191,8 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
-   "notes": "",
+   "status": "works",
+   "notes": "Deprecated, but works on v81: solo test 2026-12-02, 6/6 steps, 0 errors.",
    "pre_v81": true,
    "test_flags": [],
    "deprecated": true,
@@ -25053,43 +25054,6 @@
    ]
   },
   {
-   "id": "Nexor/GrabToSell",
-   "namespace": "Nexor",
-   "name": "GrabToSell",
-   "description": "When you pick up scrap (customizable) in the company, automatically puts it on the store table, can press the F11 (config adjustable) key to turn it on / off当你在公司捡起废料（可自定义白名单过滤）时自动将其放到商店的台子上，可以摁F11(config中可调)键来开关",
-   "downloads": 91240,
-   "last_updated": "2024-04-27",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Nexor-GrabToSell-0.0.5.png",
-   "thunderstore_tags": [
-    "clientside"
-   ],
-   "sources": [
-    "scrap-top100"
-   ],
-   "section": "quota",
-   "why_here": "Selling scrap.",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": true,
-   "test_flags": [],
-   "kind": [
-    "tweak"
-   ],
-   "vibe": [
-    "immersive"
-   ],
-   "deprecated_via": [
-    "ViViKo-NoSellLimit"
-   ],
-   "tags": [
-    "tweak",
-    "immersive",
-    "popular",
-    "needs-deprecated",
-    "pre-v81"
-   ]
-  },
-  {
    "id": "Konspat/TooManyItems",
    "namespace": "Konspat",
    "name": "TooManyItems",
@@ -25722,8 +25686,8 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
-   "notes": "",
+   "status": "works",
+   "notes": "Deprecated, but works on v81: solo test 2026-12-02, 6/6 steps, 0 errors.",
    "pre_v81": true,
    "test_flags": [],
    "deprecated": true,
@@ -25764,37 +25728,6 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
-  },
-  {
-   "id": "ViViKo/NoSellLimit",
-   "namespace": "ViViKo",
-   "name": "NoSellLimit",
-   "description": "Remove the limit of items that can be placed on the deposit desk",
-   "downloads": 0,
-   "last_updated": "2024-01-03",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ViViKo-NoSellLimit-1.0.1.png",
-   "thunderstore_tags": [],
-   "sources": [
-    "dependency"
-   ],
-   "section": "library",
-   "why_here": "Needed by mods on this list.",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": true,
-   "test_flags": [],
-   "deprecated": true,
-   "kind": [
-    "tweak"
-   ],
-   "tags": [
-    "tweak",
-    "deprecated",
-    "pre-v81"
-   ],
-   "needed_by": [
-    "Nexor/GrabToSell"
    ]
   },
   {
@@ -27184,39 +27117,6 @@
    ]
   },
   {
-   "id": "Woecust/Immersive_Visor",
-   "namespace": "Woecust",
-   "name": "Immersive_Visor",
-   "description": "More reactive visor mod. \nCurrently in BETA",
-   "downloads": 0,
-   "last_updated": "2024-03-24",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Woecust-Immersive_Visor-0.5.2.png",
-   "thunderstore_tags": [],
-   "sources": [
-    "morebrutal-pack"
-   ],
-   "section": "hud",
-   "why_here": "",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": true,
-   "test_flags": [],
-   "deprecated": true,
-   "kind": [
-    "tweak"
-   ],
-   "vibe": [
-    "immersive"
-   ],
-   "tags": [
-    "tweak",
-    "immersive",
-    "deprecated",
-    "pre-v81"
-   ],
-   "needed_by": []
-  },
-  {
    "id": "CTNOriginals/CrossHair",
    "namespace": "CTNOriginals",
    "name": "CrossHair",
@@ -27251,39 +27151,6 @@
    ]
   },
   {
-   "id": "thej01/FearOverhauled",
-   "namespace": "thej01",
-   "name": "FearOverhauled",
-   "description": "Gives the \"fear\" mechanic (seeing a dead body, seeing a forest giant) a gameplay purpose.",
-   "downloads": 0,
-   "last_updated": "2024-04-17",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/thej01-FearOverhauled-1.1.1.png",
-   "thunderstore_tags": [],
-   "sources": [
-    "morebrutal-pack"
-   ],
-   "section": "other",
-   "why_here": "",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": true,
-   "test_flags": [],
-   "deprecated": true,
-   "kind": [
-    "tweak"
-   ],
-   "vibe": [
-    "immersive"
-   ],
-   "tags": [
-    "tweak",
-    "immersive",
-    "deprecated",
-    "pre-v81"
-   ],
-   "needed_by": []
-  },
-  {
    "id": "Fusition/BetterSpectate",
    "namespace": "Fusition",
    "name": "BetterSpectate",
@@ -27297,8 +27164,8 @@
    ],
    "section": "after-death",
    "why_here": "",
-   "status": "untested",
-   "notes": "",
+   "status": "works",
+   "notes": "Deprecated, but works on v81: solo test 2026-12-02, 6/6 steps, 0 errors.",
    "pre_v81": true,
    "test_flags": [],
    "deprecated": true,
@@ -27433,8 +27300,8 @@
    ],
    "section": "monster-fixes",
    "why_here": "",
-   "status": "untested",
-   "notes": "",
+   "status": "works",
+   "notes": "Deprecated, but works on v81: solo test 2026-12-02, 6/6 steps, 0 errors.",
    "pre_v81": true,
    "test_flags": [],
    "deprecated": true,
@@ -29380,41 +29247,6 @@
    ]
   },
   {
-   "id": "theunknowncod3r/Scopophobia",
-   "namespace": "theunknowncod3r",
-   "name": "Scopophobia",
-   "description": "Adds the Shy Guy (SCP-096) to Lethal Company. Fully custom animations and behavior. Model from SCP: Containment Breach.",
-   "downloads": 0,
-   "last_updated": "2026-04-02",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/theunknowncod3r-Scopophobia-1.3.4.png",
-   "thunderstore_tags": [],
-   "sources": [
-    "morebrutal-pack"
-   ],
-   "section": "scp",
-   "why_here": "",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": true,
-   "test_flags": [],
-   "deprecated": true,
-   "kind": [
-    "content"
-   ],
-   "vibe": [
-    "immersive",
-    "pop-culture"
-   ],
-   "tags": [
-    "content",
-    "immersive",
-    "pop-culture",
-    "deprecated",
-    "pre-v81"
-   ],
-   "needed_by": []
-  },
-  {
    "id": "Beaniebe/Beanies_Furniture",
    "namespace": "Beaniebe",
    "name": "Beanies_Furniture",
@@ -30448,8 +30280,8 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
-   "notes": "",
+   "status": "works",
+   "notes": "Deprecated, but works on v81: solo test 2026-12-02, 6/6 steps, 0 errors.",
    "pre_v81": false,
    "test_flags": [],
    "deprecated": true,
@@ -30563,40 +30395,6 @@
     "immersive",
     "popular"
    ]
-  },
-  {
-   "id": "mattymatty/Matty_Fixes_Experimental",
-   "namespace": "mattymatty",
-   "name": "Matty_Fixes_Experimental",
-   "description": "A collection of Fixes for the vanilla game, with focus on vanilla compatibility.",
-   "downloads": 0,
-   "last_updated": "2026-05-02",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mattymatty-Matty_Fixes_Experimental-1.1.41.png",
-   "thunderstore_tags": [],
-   "sources": [
-    "morebrutal-pack"
-   ],
-   "section": "broad",
-   "why_here": "",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": false,
-   "test_flags": [],
-   "deprecated": true,
-   "kind": [
-    "content",
-    "tweak"
-   ],
-   "vibe": [
-    "immersive"
-   ],
-   "tags": [
-    "content",
-    "tweak",
-    "immersive",
-    "deprecated"
-   ],
-   "needed_by": []
   },
   {
    "id": "DiFFoZ/LethalPerformance",
@@ -31527,8 +31325,8 @@
    ],
    "section": "moon-fixes",
    "why_here": "",
-   "status": "untested",
-   "notes": "",
+   "status": "works",
+   "notes": "Deprecated, but works on v81: solo test 2026-12-02, 6/6 steps, 0 errors.",
    "pre_v81": true,
    "test_flags": [],
    "deprecated": true,
@@ -33745,6 +33543,105 @@
     "popular",
     "pre-v81"
    ]
+  },
+  {
+   "id": "SleepyMiles/ImmersiveVisorFork",
+   "namespace": "SleepyMiles",
+   "name": "ImmersiveVisorFork",
+   "description": "Continuation of Immersive Visor by Woecust. Reactive visor: cracks, raindrops, blood, snow and visor fog.",
+   "downloads": 3990,
+   "last_updated": "2026-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SleepyMiles-ImmersiveVisorFork-1.1.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "client-side",
+    "ai-generated"
+   ],
+   "sources": [
+    "deprecated-swap"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "HQ_Team/FearOverhauledFORK",
+   "namespace": "HQ_Team",
+   "name": "FearOverhauledFORK",
+   "description": "Gives the \"fear\" mechanic (seeing a dead body, seeing a forest giant) a gameplay purpose.",
+   "downloads": 2163,
+   "last_updated": "2026-07-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/HQ_Team-FearOverhauledFORK-1.1.3.png",
+   "thunderstore_tags": [
+    "client-side",
+    "misc"
+   ],
+   "sources": [
+    "deprecated-swap"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Six_The_Dollar/GrabToSell_Without_NoSellLimit_Dependency",
+   "namespace": "Six_The_Dollar",
+   "name": "GrabToSell_Without_NoSellLimit_Dependency",
+   "description": "Nexor's GrabToSell but without ViViKo's NoSellLimit as a dependency, for those who already have a similar mod or just don't want to increase the sell limit. Created for use in The Six Pack.",
+   "downloads": 6089,
+   "last_updated": "2024-11-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Six_The_Dollar-GrabToSell_Without_NoSellLimit_Dependency-0.0.1.png",
+   "thunderstore_tags": [
+    "client-side"
+   ],
+   "sources": [
+    "deprecated-swap"
+   ],
+   "section": "quota",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -33981,6 +33878,30 @@
   {
    "id": "Piggy/ReservedWeaponSlotKR",
    "why": "A Korean-translation variant of a FlipMods slot (language packs are left off)."
+  },
+  {
+   "id": "theunknowncod3r/Scopophobia",
+   "why": "Deprecated; replaced on the list by AuroraBytes/Scopophobia, which is live and does the same job."
+  },
+  {
+   "id": "Woecust/Immersive_Visor",
+   "why": "Deprecated; replaced on the list by SleepyMiles/ImmersiveVisorFork, which is live and does the same job."
+  },
+  {
+   "id": "thej01/FearOverhauled",
+   "why": "Deprecated; replaced on the list by HQ_Team/FearOverhauledFORK, which is live and does the same job."
+  },
+  {
+   "id": "Nexor/GrabToSell",
+   "why": "Deprecated; replaced on the list by Six_The_Dollar/GrabToSell_Without_NoSellLimit_Dependency, which is live and does the same job."
+  },
+  {
+   "id": "mattymatty/Matty_Fixes_Experimental",
+   "why": "Merged back into mattymatty/Matty_Fixes (same author), which is listed."
+  },
+  {
+   "id": "ViViKo/NoSellLimit",
+   "why": "Deprecated; only GrabToSell needed it, and that's swapped for the version without it."
   }
  ],
  "section_rules": {
@@ -34042,18 +33963,13 @@
   "Lega/CycleRandomizer",
   "KF/LCRandomMoons",
   "BMX/LobbyCompatibility",
-  "ViViKo/NoSellLimit",
   "ExioMadeThis/Ahegao_Suit",
-  "Woecust/Immersive_Visor",
-  "thej01/FearOverhauled",
   "Fusition/BetterSpectate",
   "Terraformer9x/JesterDoorSlam",
   "Darkbrewery/Emblem",
   "taffyko/BetterSprayPaint",
-  "theunknowncod3r/Scopophobia",
   "HQ_Team/ReservedSlotPositionsForInventory",
   "Hamunii/JetpackWarning",
-  "mattymatty/Matty_Fixes_Experimental",
   "fiufki/Orbits",
   "Generic_GMD/Blue",
   "SimonTendo/LCLocalFixes",
@@ -34066,7 +33982,8 @@
   "Enchanted_Games/ReservedSoundboardSlot",
   "Shlygly/ReservedVitaminDetectorSlot",
   "SnackSBR/ReservedPeeperSlot",
-  "Azx/ReservedItemSlotCore_PlusNonScrapSlots"
+  "Azx/ReservedItemSlotCore_PlusNonScrapSlots",
+  "Six_The_Dollar/GrabToSell_Without_NoSellLimit_Dependency"
  ],
  "subsections": {
   "cosmetics-suits": [
