@@ -23,6 +23,7 @@ MEME = {
     "Spantle/BidenSoda", "Wexop/ColorfulJarOfPickles", "lvnqa/GojoScrap", "Zehs/TakeyPlush", "Taker/CannabisCompany",
     "MoonJuice/RubberChicken", "bcs4313/Lethal_Nuke", "Zehs/BlahajPlush", "MarshMan/DeezNuts", "DullHorses/MithzanScrap",
     "Pee_John_Labs/Lethal_Ugandan", "happyfrosty/FrostySuits", "ExioMadeThis/Ahegao_Suit", "PizzaTissa/Gen2Replacement", "Pee_John_Labs/Fortnite_Fishstick",
+    "Tubbbe/Mystery_Button", "SimonTendo/LCLegDayMod", "Generic_GMD/Blue",
     "Juustiiin/DIO_Thumper", "YippieDev/LethalApertureDunGen", "Jehlou/GottaGoLethal",
     # moons
     "Repyl/PeterGriffinHouse", "Magic_Wesley/MorvDonalds", "Magic_Wesley/Facto", "Dafini/Dafis_Mega_Moon_Pack_Emporium",

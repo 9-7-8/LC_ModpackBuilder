@@ -31182,6 +31182,1577 @@
     "popular",
     "new"
    ]
+  },
+  {
+   "id": "taffyko/NameplateTweaks",
+   "namespace": "taffyko",
+   "name": "NameplateTweaks",
+   "description": "Client-side options for player username billboards. Voice activity speaking indicators, options for better visibility or to hide nameplates completely, etc.",
+   "downloads": 1983969,
+   "last_updated": "2024-05-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/taffyko-NameplateTweaks-1.0.7.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "SimonTendo/LCLegDayMod",
+   "namespace": "SimonTendo",
+   "name": "LCLegDayMod",
+   "description": "Take a lot of steps and get a stamina boost, but stagnate or die and lose the gains!",
+   "downloads": 230592,
+   "last_updated": "2024-07-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SimonTendo-LCLegDayMod-2.3.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "tweak",
+    "meme",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "IntegrityChaos/Frailty",
+   "namespace": "IntegrityChaos",
+   "name": "Frailty",
+   "description": "Frailty is a mod that adds conditions to the players. Formerly \"Player Conditions\" from Diversity.",
+   "downloads": 202184,
+   "last_updated": "2024-09-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/IntegrityChaos-Frailty-1.0.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "taffyko/NiceChat",
+   "namespace": "taffyko",
+   "name": "NiceChat",
+   "description": "Better text chat. Chat for dead players / spectators, infinite scrolling message history, greatly increased character limit, bigger chat area, fade/hide chat when not in use, and more.",
+   "downloads": 1267727,
+   "last_updated": "2024-10-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/taffyko-NiceChat-1.2.7.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "RetrOxide/Cruiser_Radio_Classics",
+   "namespace": "RetrOxide",
+   "name": "Cruiser_Radio_Classics",
+   "description": "A collection of music from the 80s, 90s and 2000s to boost up those cruiser travels.",
+   "downloads": 139711,
+   "last_updated": "2024-12-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RetrOxide-Cruiser_Radio_Classics-0.1.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside",
+    "equipment",
+    "cosmetics",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TestAccount666/ScannableTools",
+   "namespace": "TestAccount666",
+   "name": "ScannableTools",
+   "description": "This mod allows you to scan tools, which are normally not scannable.",
+   "downloads": 366099,
+   "last_updated": "2024-12-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TestAccount666-ScannableTools-1.1.4.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside",
+    "equipment"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "dragonmcmx/AudibleHydraulics",
+   "namespace": "dragonmcmx",
+   "name": "AudibleHydraulics",
+   "description": "Dogs will hear the ship door. Be careful letting your friends in...",
+   "downloads": 167899,
+   "last_updated": "2024-12-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/dragonmcmx-AudibleHydraulics-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "monsters",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "fiufki/Orbits",
+   "namespace": "fiufki",
+   "name": "Orbits",
+   "description": "Modifies the descriptions of vanilla moons and adds a video preview to them.",
+   "downloads": 0,
+   "last_updated": "2025-02-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/fiufki-Orbits-1.0.6.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "Generic_GMD/Blue",
+   "namespace": "Generic_GMD",
+   "name": "Blue",
+   "description": "Adds blue to the game.",
+   "downloads": 0,
+   "last_updated": "2025-08-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-Blue-1.1.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "tweak",
+    "meme",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "WhiteSpike/Lategame_Company_Cruiser_Upgrades",
+   "namespace": "WhiteSpike",
+   "name": "Lategame_Company_Cruiser_Upgrades",
+   "description": "Mod that focuses on providing Lategame Upgrades related to the Company Cruiser vehicle.",
+   "downloads": 484613,
+   "last_updated": "2025-09-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WhiteSpike-Lategame_Company_Cruiser_Upgrades-1.1.5.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "late-game",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DaanSmoki/ReviveDesyncPatch",
+   "namespace": "DaanSmoki",
+   "name": "ReviveDesyncPatch",
+   "description": "Adds a timeout to a check if all players have been revived, to prevent a potential softlock.",
+   "downloads": 115069,
+   "last_updated": "2025-10-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DaanSmoki-ReviveDesyncPatch-1.0.0.png",
+   "thunderstore_tags": [
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DaXcess/NoMoreCompanyLogo",
+   "namespace": "DaXcess",
+   "name": "NoMoreCompanyLogo",
+   "description": "Tell me you are using MoreCompany, without telling me you are using MoreCompany. Updated for V66, MoreCompany v1.10.2.",
+   "downloads": 413338,
+   "last_updated": "2025-10-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DaXcess-NoMoreCompanyLogo-1.1.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Azx/LethalCasinoAtmFix",
+   "namespace": "Azx",
+   "name": "LethalCasinoAtmFix",
+   "description": "This fixes an annoying problem with LethalCasino where the ATM refuses to set an item's value to exactly 0.",
+   "downloads": 37214,
+   "last_updated": "2025-11-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Azx-LethalCasinoAtmFix-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "quota",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "4902/No_Console_Spam",
+   "namespace": "4902",
+   "name": "No_Console_Spam",
+   "description": "Adds a cooldown to messages that are logged every frame",
+   "downloads": 634740,
+   "last_updated": "2026-04-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/4902-No_Console_Spam-1.8.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "performance",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Tubbbe/Mystery_Button",
+   "namespace": "Tubbbe",
+   "name": "Mystery_Button",
+   "description": "No one knows what this button does. It could make you rich or bring disastrous and chaotic consequences.",
+   "downloads": 165886,
+   "last_updated": "2026-04-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tubbbe-Mystery_Button-1.2.2.png",
+   "thunderstore_tags": [
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MINE9289/BetterSprayPaintForkColors",
+   "namespace": "MINE9289",
+   "name": "BetterSprayPaintForkColors",
+   "description": "v81 +3 Colors - BetterSprayPaint",
+   "downloads": 52133,
+   "last_updated": "2026-04-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MINE9289-BetterSprayPaintForkColors-1.1.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "items",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "SimonTendo/LCLocalFixes",
+   "namespace": "SimonTendo",
+   "name": "LCLocalFixes",
+   "description": "Tweaks to oddities in the vanilla game or in other mods that bothered me.",
+   "downloads": 0,
+   "last_updated": "2026-04-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SimonTendo-LCLocalFixes-0.0.5.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "broad",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "zealsprince/Malfunctions",
+   "namespace": "zealsprince",
+   "name": "Malfunctions",
+   "description": "Adds random malfunctions to the ship and intends to improve the core game loop with interesting new events.",
+   "downloads": 1091448,
+   "last_updated": "2026-04-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/zealsprince-Malfunctions-1.10.3.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "lethal_coder/Casino_v81_Patch",
+   "namespace": "lethal_coder",
+   "name": "Casino_v81_Patch",
+   "description": "Fix for lethal casino v81",
+   "downloads": 112518,
+   "last_updated": "2026-04-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/lethal_coder-Casino_v81_Patch-1.0.0.png",
+   "thunderstore_tags": [
+    "bug-fixes"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "quota",
+   "why_here": "Added automatically when you pick LethalCasino.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "JacobG5/ReverbTriggerFix",
+   "namespace": "JacobG5",
+   "name": "ReverbTriggerFix",
+   "description": "Attempts to improve performance with AudioReverbTriggers",
+   "downloads": 672569,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/JacobG5-ReverbTriggerFix-0.4.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "bug-fixes",
+    "performance"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "performance",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
+  },
+  {
+   "id": "ZetaArcade/WeatherInjector",
+   "namespace": "ZetaArcade",
+   "name": "WeatherInjector",
+   "description": "[v81+] Addon for WeatherRegistry to overwrite what vanilla weathers are registered on moons",
+   "downloads": 67642,
+   "last_updated": "2026-04-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ZetaArcade-WeatherInjector-1.3.0.png",
+   "thunderstore_tags": [
+    "tools",
+    "clientside",
+    "serverside",
+    "weather",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "Ccode_lang/The_Rolling_Chair",
+   "namespace": "Ccode_lang",
+   "name": "The_Rolling_Chair",
+   "description": "A way out.",
+   "downloads": 147639,
+   "last_updated": "2026-04-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Ccode_lang-The_Rolling_Chair-1.0.4.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "DevEisia/PiggyVarietyModFixed",
+   "namespace": "DevEisia",
+   "name": "PiggyVarietyModFixed",
+   "description": "Fixed version of Piggy's Variety Mod - Adds new items including revolver, rifle, axe, and more!",
+   "downloads": 66864,
+   "last_updated": "2026-04-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DevEisia-PiggyVarietyModFixed-1.5.1.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items",
+    "hazards"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "ButteryStancakes/RevisitStingers",
+   "namespace": "ButteryStancakes",
+   "name": "RevisitStingers",
+   "description": "Allow an interior's unique stinger music track to replay under certain circumstances.",
+   "downloads": 547464,
+   "last_updated": "2026-05-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-RevisitStingers-1.3.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "confusingus/LethalCasinoTweaks",
+   "namespace": "confusingus",
+   "name": "LethalCasinoTweaks",
+   "description": "Patches the LethalCasino Blackjack game so that the deck is only shuffled when necessary.",
+   "downloads": 112900,
+   "last_updated": "2026-05-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/confusingus-LethalCasinoTweaks-2.0.1.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "quota",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "CptDristyler/ScaledFallDamageV81",
+   "namespace": "CptDristyler",
+   "name": "ScaledFallDamageV81",
+   "description": "Unofficial rebuild. Scales fall damage with carried weight. v81 multiplayer config-sync NullReferenceException fixed by Cpt.Dristyler. Original by windblownleaves.",
+   "downloads": 18326,
+   "last_updated": "2026-05-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/CptDristyler-ScaledFallDamageV81-1.0.6.png",
+   "thunderstore_tags": [
+    "ai-generated"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "coderCleric/Poltergeist",
+   "namespace": "coderCleric",
+   "name": "Poltergeist",
+   "description": "Lets players freecam on death as a ghost and do various interactions.",
+   "downloads": 1109885,
+   "last_updated": "2026-05-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/coderCleric-Poltergeist-1.2.12.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "after-death",
+   "why_here": "The dead roam as ghosts and can interact with things.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "SoftDiamond/RollingGiant",
+   "namespace": "SoftDiamond",
+   "name": "RollingGiant",
+   "description": "Adds the Rolling Giant as a new enemy type. Sounds are included. V81+",
+   "downloads": 80522,
+   "last_updated": "2026-06-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SoftDiamond-RollingGiant-2.6.3.png",
+   "thunderstore_tags": [
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "Zehs/ImmersiveEntrance",
+   "namespace": "Zehs",
+   "name": "ImmersiveEntrance",
+   "description": "[v81] See the other side through the main entrance doors.",
+   "downloads": 75472,
+   "last_updated": "2026-06-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zehs-ImmersiveEntrance-1.1.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "MelanieMelicious/Save_Before_Landing_MelanieMelicious",
+   "namespace": "MelanieMelicious",
+   "name": "Save_Before_Landing_MelanieMelicious",
+   "description": "Simple mod to always autosave before pulling the lever. Yeah, you can just reload the save, but sometimes you don't want to do that every time. You can find me in the Lethal Company Modding Discord.",
+   "downloads": 18866,
+   "last_updated": "2026-06-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MelanieMelicious-Save_Before_Landing_MelanieMelicious-1.0.0.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "XuXiaolan/CodeRebirth",
+   "namespace": "XuXiaolan",
+   "name": "CodeRebirth",
+   "description": "Content Expansion mod with Custom Moon, Enemies, Weathers, Items and more! [V80]",
+   "downloads": 0,
+   "last_updated": "2026-09-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/XuXiaolan-CodeRebirth-1.6.11.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "broad",
+   "why_here": "A content expansion: a moon, monsters, weathers, items and more.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "deprecated"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "Smxrez/SimpleScrap",
+   "namespace": "Smxrez",
+   "name": "SimpleScrap",
+   "description": "[Config and content update] A vanilla-like scrap pack that currently adds 17 new scrap",
+   "downloads": 54130,
+   "last_updated": "2026-07-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Smxrez-SimpleScrap-0.8.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new",
+    "lll"
+   ]
+  },
+  {
+   "id": "mattymatty/Matty_Fixes",
+   "namespace": "mattymatty",
+   "name": "Matty_Fixes",
+   "description": "A collection of Fixes for the vanilla game, with focus on vanilla compatibility.",
+   "downloads": 1572415,
+   "last_updated": "2026-07-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mattymatty-Matty_Fixes-1.1.41.png",
+   "thunderstore_tags": [
+    "tools",
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "broad",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "AuroraBytes/The_Fiend",
+   "namespace": "AuroraBytes",
+   "name": "The_Fiend",
+   "description": "This Entity is from game called Rinse And Repeat",
+   "downloads": 41983,
+   "last_updated": "2026-07-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AuroraBytes-The_Fiend-1.1.6.png",
+   "thunderstore_tags": [
+    "monsters"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "seechela/LethalElementsForky",
+   "namespace": "seechela",
+   "name": "LethalElementsForky",
+   "description": "[v81] A mod that adds five new weather effects! (Fork of LethalElementsTheta)",
+   "downloads": 38339,
+   "last_updated": "2026-08-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/seechela-LethalElementsForky-1.4.2.png",
+   "thunderstore_tags": [
+    "weather"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "ZaboomafooW/BetterDisconnectReasons",
+   "namespace": "ZaboomafooW",
+   "name": "BetterDisconnectReasons",
+   "description": "[v81] Shows short disconnect reasons and automatically tries to reconnect. Client-side only. Incompatible with V73dcfix; disable V73dcfix before using.",
+   "downloads": 10383,
+   "last_updated": "2026-08-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ZaboomafooW-BetterDisconnectReasons-1.0.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "Zigzag/LegendWeathers",
+   "namespace": "Zigzag",
+   "name": "LegendWeathers",
+   "description": "A mod that aims to add several new extreme weather effects to the game.",
+   "downloads": 232996,
+   "last_updated": "2026-08-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zigzag-LegendWeathers-2.2.2.png",
+   "thunderstore_tags": [
+    "weather"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "ZaboomafooW/BetterServerScrolling",
+   "namespace": "ZaboomafooW",
+   "name": "BetterServerScrolling",
+   "description": "Fixes public server browser scroll bounds, scrollbar visibility, empty scrolling space, overscroll, and mouse-wheel speed in Lethal Company v81.",
+   "downloads": 8312,
+   "last_updated": "2026-08-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ZaboomafooW-BetterServerScrolling-1.0.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Reiko88/BloodWitch",
+   "namespace": "Reiko88",
+   "name": "BloodWitch",
+   "description": "Adds a new enemy that leeches off blood to gain blood magic abilities and transform into it's true form",
+   "downloads": 46621,
+   "last_updated": "2026-08-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Reiko88-BloodWitch-1.1.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "cookiecaker/SigurdsScrap",
+   "namespace": "cookiecaker",
+   "name": "SigurdsScrap",
+   "description": "Scrap mod for items mentioned in Sigurd's logs that aren't present in vanilla.",
+   "downloads": 35992,
+   "last_updated": "2026-09-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/cookiecaker-SigurdsScrap-1.0.4.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "HQ_Team/LethalThingsReloaded",
+   "namespace": "HQ_Team",
+   "name": "LethalThingsReloaded",
+   "description": "[v81] Adds 9 scrap, 9 store items, 2 enemies, 4 decor, 1 map hazard and 1 game mechanic",
+   "downloads": 40467,
+   "last_updated": "2026-09-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/HQ_Team-LethalThingsReloaded-0.11.9.png",
+   "thunderstore_tags": [
+    "misc",
+    "equipment",
+    "items",
+    "monsters",
+    "furniture"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "broad",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "ZaboomafooW/BetterLoadingScreen",
+   "namespace": "ZaboomafooW",
+   "name": "BetterLoadingScreen",
+   "description": "Shows clear join and host progress with a rolling three-line loading status history.",
+   "downloads": 16096,
+   "last_updated": "2026-09-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ZaboomafooW-BetterLoadingScreen-1.0.2.png",
+   "thunderstore_tags": [
+    "clientside",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "ZaboomafooW/CancelJoiningLobby",
+   "namespace": "ZaboomafooW",
+   "name": "CancelJoiningLobby",
+   "description": "Adds a Cancel button and Esc support so you can back out of a stuck server join without restarting the game.",
+   "downloads": 11580,
+   "last_updated": "2026-09-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ZaboomafooW-CancelJoiningLobby-1.0.5.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "seechela/Camera_Overhaul",
+   "namespace": "seechela",
+   "name": "Camera_Overhaul",
+   "description": "Satisfying movement through dynamic camera rotations.",
+   "downloads": 77720,
+   "last_updated": "2026-09-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/seechela-Camera_Overhaul-1.4.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "seechela/First_Person_View",
+   "namespace": "seechela",
+   "name": "First_Person_View",
+   "description": "See your own body.",
+   "downloads": 64327,
+   "last_updated": "2026-10-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/seechela-First_Person_View-2.1.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "cosmetics",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "ThistleNebulaArchive/Thistle_Nebula_Archive_Scrap",
+   "namespace": "ThistleNebulaArchive",
+   "name": "Thistle_Nebula_Archive_Scrap",
+   "description": "Adds twenty four vanilla-friendly scrap items.",
+   "downloads": 45526,
+   "last_updated": "2026-11-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ThistleNebulaArchive-Thistle_Nebula_Archive_Scrap-3.1.2.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "lepe-core"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new",
+    "lll"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -31426,6 +32997,10 @@
   "theunknowncod3r/Scopophobia",
   "HQ_Team/ReservedSlotPositionsForInventory",
   "Hamunii/JetpackWarning",
-  "mattymatty/Matty_Fixes_Experimental"
+  "mattymatty/Matty_Fixes_Experimental",
+  "fiufki/Orbits",
+  "Generic_GMD/Blue",
+  "SimonTendo/LCLocalFixes",
+  "XuXiaolan/CodeRebirth"
  ]
 }
