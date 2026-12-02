@@ -27,7 +27,7 @@ EXCEPT = {
     "BatTeam/LethalFashion": TWEAK, "x753/More_Suits": BOTH, "Verity/TooManySuits": TWEAK,
     "Crafty/LunarConfig": TWEAK, "ShaosilGaming/GeneralImprovements": TWEAK,
     # content in tweak sections
-    "FlipMods/MoreBlood": CONTENT, "Zaggy1024/OpenBodyCams": BOTH, "quackandcheese/MirrorDecor": CONTENT,
+    "FlipMods/MoreBlood": CONTENT, "Snowlance/LethalWashing": TWEAK, "KawaiiBone/Remnants": BOTH, "Zaggy1024/OpenBodyCams": BOTH, "quackandcheese/MirrorDecor": CONTENT,
     "ButteryStancakes/ArtificeBlizzard": TWEAK, "Absolute_Lambda/Lambda_ExtraCoronerMessages": CONTENT, "Generic_GMD/Generic_Gordion_Overhaul": BOTH,
 }
 d = json.load(open("data/mods.json", encoding="utf-8"))

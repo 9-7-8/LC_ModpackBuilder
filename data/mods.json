@@ -430,7 +430,9 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game)."
   },
   {
    "id": "Evaisa/HookGenPatcher",
@@ -2227,7 +2229,9 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game)."
   },
   {
    "id": "Bobbie/NAudio",
@@ -14642,7 +14646,9 @@
    "tags": [
     "tweak",
     "mine"
-   ]
+   ],
+   "pinned": true,
+   "highlight": "yellow"
   },
   {
    "id": "9_7_8/ColliderFix",
@@ -17964,6 +17970,634 @@
     "tweak",
     "immersive",
     "pre-v81"
+   ]
+  },
+  {
+   "id": "RaspberryProgramming/NoDeathDespawn",
+   "namespace": "RaspberryProgramming",
+   "name": "NoDeathDespawn",
+   "description": "A mod for Lethal Company which prevents scrap from despawning after a round when all players die.",
+   "downloads": 434257,
+   "last_updated": "2023-12-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RaspberryProgramming-NoDeathDespawn-1.0.0.png",
+   "thunderstore_tags": [
+    "serverside"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Dammsugare/KeepScrap",
+   "namespace": "Dammsugare",
+   "name": "KeepScrap",
+   "description": "Saves your scrap from being lost when all players die",
+   "downloads": 162361,
+   "last_updated": "2024-01-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Dammsugare-KeepScrap-1.0.0.png",
+   "thunderstore_tags": [
+    "serverside"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "guy7cc/LCNoPropsLost",
+   "namespace": "guy7cc",
+   "name": "LCNoPropsLost",
+   "description": "This is a Lethal Company modification that allows you to keep your scraps after all the players die. Only the host needs to install it.",
+   "downloads": 22625,
+   "last_updated": "2023-12-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/guy7cc-LCNoPropsLost-1.0.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MrHydralisk/SaveOurLoot",
+   "namespace": "MrHydralisk",
+   "name": "SaveOurLoot",
+   "description": "Mod for Lethal Company, that allow adjusting item loss after mission",
+   "downloads": 136727,
+   "last_updated": "2026-05-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MrHydralisk-SaveOurLoot-1.5.4.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "ascendtv/ScrapLossBalancer",
+   "namespace": "ascendtv",
+   "name": "ScrapLossBalancer",
+   "description": "Change team death to lose a percentage of scrap, scaled by number of players.",
+   "downloads": 41592,
+   "last_updated": "2024-01-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ascendtv-ScrapLossBalancer-1.0.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ButteryStancakes/SafeSoloScrap",
+   "namespace": "ButteryStancakes",
+   "name": "SafeSoloScrap",
+   "description": "Lets you keep some scrap on the ship after dying in singleplayer, for a more casual solo-friendly experience.",
+   "downloads": 114132,
+   "last_updated": "2026-10-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-SafeSoloScrap-2.1.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "neahyu_friends/PreventLoosingScrap",
+   "namespace": "neahyu_friends",
+   "name": "PreventLoosingScrap",
+   "description": "This mod allows you to adjust the loss rate of scrap items in case of a party wipe",
+   "downloads": 9170,
+   "last_updated": "2024-06-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/neahyu_friends-PreventLoosingScrap-1.0.2.png",
+   "thunderstore_tags": [
+    "serverside"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "PixL/KeepFurniture",
+   "namespace": "PixL",
+   "name": "KeepFurniture",
+   "description": "Attempts to stop the game from removing unlocked furniture and ship upgrades when you're fired.",
+   "downloads": 18335,
+   "last_updated": "2024-01-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/PixL-KeepFurniture-1.0.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "furniture"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ButteryStancakes/KeepUnlocks",
+   "namespace": "ButteryStancakes",
+   "name": "KeepUnlocks",
+   "description": "Saves certain unlockables when the run resets. Configurable to keep suits, furniture, and/or ship upgrades.",
+   "downloads": 159687,
+   "last_updated": "2025-03-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-KeepUnlocks-1.0.5.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ScienceBird/ScienceBird_Tweaks",
+   "namespace": "ScienceBird",
+   "name": "ScienceBird_Tweaks",
+   "description": "Various niche adjustments.",
+   "downloads": 521397,
+   "last_updated": "2026-06-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ScienceBird-ScienceBird_Tweaks-4.7.5.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "broad",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Snowlance/LethalWashing",
+   "namespace": "Snowlance",
+   "name": "LethalWashing",
+   "description": "Prevents scrap with 0 scrap value from despawning on team wipe and adds a washing machine to convert scrap value on items into coins",
+   "downloads": 83296,
+   "last_updated": "2026-08-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Snowlance-LethalWashing-1.4.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "equipment",
+    "items",
+    "furniture",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "WhiteSpike/Scrap_Insurance",
+   "namespace": "WhiteSpike",
+   "name": "Scrap_Insurance",
+   "description": "Mod focused on providing a purchase where in the next moon landing, incase the team gets fully wiped, the scrap stored inside will not be removed.",
+   "downloads": 236333,
+   "last_updated": "2025-10-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WhiteSpike-Scrap_Insurance-1.0.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Zigzag/SelfSortingStorage",
+   "namespace": "Zigzag",
+   "name": "SelfSortingStorage",
+   "description": "Adds the SSS, a special storage container to the shop that automatically sorts equipment items (scraps are also supported).",
+   "downloads": 261814,
+   "last_updated": "2026-08-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zigzag-SelfSortingStorage-1.5.3.png",
+   "thunderstore_tags": [
+    "equipment",
+    "furniture",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Not tested).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "LethalCompanyModding/ShipInventoryUpdated",
+   "namespace": "LethalCompanyModding",
+   "name": "ShipInventoryUpdated",
+   "description": "Adds an inventory to the ship, allowing it to store items and retrieve them.",
+   "downloads": 80540,
+   "last_updated": "2026-06-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LethalCompanyModding-ShipInventoryUpdated-2.0.10.png",
+   "thunderstore_tags": [
+    "furniture",
+    "performance",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Code and scan).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "KawaiiBone/Remnants",
+   "namespace": "KawaiiBone",
+   "name": "Remnants",
+   "description": "Adds store items as scrap, to be found on moons as scrap in Lethal Company. You can now also find the bodies of previous crews accompanying their former gear.",
+   "downloads": 796134,
+   "last_updated": "2026-05-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/KawaiiBone-Remnants-1.4.4.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Code and scan).",
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "AlexTheDragonnn/NoQuota",
+   "namespace": "AlexTheDragonnn",
+   "name": "NoQuota",
+   "description": "Makes you unable to get fired.",
+   "downloads": 79832,
+   "last_updated": "2023-12-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AlexTheDragonnn-NoQuota-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "quota",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Installed in the tests, but missing a quota wasn't tested).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TheWilczur/CupboardWipeProtection",
+   "namespace": "TheWilczur",
+   "name": "CupboardWipeProtection",
+   "description": "Keeps ship-cupboard items after a full-crew wipe, with independent total-value and per-item scrap limits.",
+   "downloads": 497,
+   "last_updated": "2026-09-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheWilczur-CupboardWipeProtection-1.2.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "furniture",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Code and scan).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Rudeman/SimpleTeamLives",
+   "namespace": "Rudeman",
+   "name": "SimpleTeamLives",
+   "description": "Shared team lives, off by default (the host turns them on): a full wipe costs a life and a wipe with none left ends the run. Also keeps the ship's scrap when the whole crew dies, with lives on or off.",
+   "downloads": 86,
+   "last_updated": "2026-11-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Rudeman-SimpleTeamLives-1.5.1.png",
+   "thunderstore_tags": [
+    "serverside",
+    "ai-generated"
+   ],
+   "sources": [
+    "firing-patcher"
+   ],
+   "section": "fired-team-wipe",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Code only).",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
    ]
   }
  ],

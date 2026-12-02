@@ -28,6 +28,7 @@ A hand-tested honors list of Lethal Company mods for v81, sorted into her sectio
 - `install_instead`: picking the mod installs that package instead (Diversity -> our fork).
 - **Franchise sections (SCP, mascot horror, Unreal/UT, Oneshot & Deltarune, Minecraft) each get one section for everything of theirs**, whatever kind of mod (her rule, 2026-12-01).
 - Tags after CONTENT/TWEAK: IMMERSIVE or MEME, plus POP CULTURE for references to other properties, only on mods players see (`tools/vibes.py`; her corrections are in there).
+- `patched_by` / `patcher_note`: mods our Firing & Team Wipe Patcher supports (`tools/add-patcher-mods.py`). The patcher is `pinned` + yellow at the top of its section, and the tray recommends it when 2+ supported mods are picked.
 - `broad` = touches many parts of the game; her prime candidates to split into her own mods.
 
 ## End goal: an import code (her ask, 2026-12-01)
