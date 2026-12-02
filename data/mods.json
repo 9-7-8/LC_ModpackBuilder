@@ -17,6 +17,9 @@
   "gear",
   "hud",
   "late-game",
+  "sounds",
+  "emotes",
+  "performance",
   "broad",
   "library",
   "other"
@@ -147,8 +150,8 @@
     "emotes"
    ],
    "rank": 7,
-   "section": "other",
-   "why_here": "Emotes (no emotes section yet).",
+   "section": "emotes",
+   "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": false
@@ -349,7 +352,7 @@
     "clientside"
    ],
    "rank": 17,
-   "section": "other",
+   "section": "sounds",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -630,7 +633,7 @@
     "performance"
    ],
    "rank": 32,
-   "section": "interior-fixes",
+   "section": "performance",
    "why_here": "Performance: stops drawing interior rooms you can't see.",
    "status": "untested",
    "notes": "",
@@ -769,7 +772,7 @@
     "clientside"
    ],
    "rank": 39,
-   "section": "other",
+   "section": "sounds",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -921,8 +924,8 @@
     "audio"
    ],
    "rank": 47,
-   "section": "gear",
-   "why_here": "Boombox music from a link.",
+   "section": "sounds",
+   "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": true
@@ -1038,7 +1041,7 @@
     "clientside"
    ],
    "rank": 53,
-   "section": "other",
+   "section": "sounds",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -1058,7 +1061,7 @@
     "emotes"
    ],
    "rank": 54,
-   "section": "other",
+   "section": "emotes",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -1076,7 +1079,7 @@
     "emotes"
    ],
    "rank": 55,
-   "section": "other",
+   "section": "emotes",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -1225,7 +1228,7 @@
     "misc"
    ],
    "rank": 63,
-   "section": "other",
+   "section": "performance",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -1516,7 +1519,7 @@
     "performance"
    ],
    "rank": 78,
-   "section": "other",
+   "section": "performance",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -1556,7 +1559,7 @@
     "clientside"
    ],
    "rank": 80,
-   "section": "other",
+   "section": "sounds",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -1916,7 +1919,7 @@
     "performance"
    ],
    "rank": 98,
-   "section": "other",
+   "section": "performance",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -1956,7 +1959,7 @@
     "clientside"
    ],
    "rank": 100,
-   "section": "other",
+   "section": "sounds",
    "why_here": "",
    "status": "untested",
    "notes": "",
