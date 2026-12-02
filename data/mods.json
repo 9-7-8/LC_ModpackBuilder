@@ -1727,19 +1727,17 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [
-    "Tests 2026-12-01 at the Company: on its own, its main-menu patch errors on v81 (a method v81 removed), but the casino building still appears. With lethal_coder/Casino_v81_Patch 1.0.0 the error is gone and the building appears. Gambling itself wasn't tried."
-   ],
    "sources": [
     "top100",
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "tags": [
     "content",
     "tweak",
     "meme",
     "popular",
-    "errors",
+    "needs-patch",
     "pre-v81"
    ],
    "update_candidate": false,
@@ -1752,7 +1750,12 @@
    ],
    "vibe": [
     "meme"
-   ]
+   ],
+   "needs_patch": true,
+   "patch_explain": [
+    "Tests 2026-12-01 at the Company: on its own, its main-menu patch errors on v81 (a method v81 removed), but the casino building still appears. With lethal_coder/Casino_v81_Patch 1.0.0 the error is gone and the building appears. Gambling itself wasn't tried."
+   ],
+   "test_flags": []
   },
   {
    "id": "PopleZoo/BetterItemScan",
@@ -2577,9 +2580,6 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [
-    "The original 3.1.0 never sets up on v81. With our Diversity v81 Patch (added automatically when you pick it) it works: tested 2026-12-01, one player."
-   ],
    "sources": [
     "top100",
     "monsters-top100"
@@ -2589,7 +2589,7 @@
     "tweak",
     "immersive",
     "popular",
-    "errors",
+    "needs-patch",
     "pre-v81"
    ],
    "update_candidate": false,
@@ -2608,7 +2608,12 @@
     "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/Diversity_v81_Patch/",
     "github": "https://github.com/9-7-8/LC_ModForks/tree/main/Diversity",
     "note": "A small patch on top of the original; picking Diversity adds it."
-   }
+   },
+   "needs_patch": true,
+   "patch_explain": [
+    "The original 3.1.0 never sets up on v81. With our Diversity v81 Patch (added automatically when you pick it) it works: tested 2026-12-01, one player."
+   ],
+   "test_flags": []
   },
   {
    "id": "qwbarch/MirageCore",
@@ -2876,7 +2881,8 @@
    "pre_v81": false,
    "test_flags": [],
    "sources": [
-    "top100"
+    "top100",
+    "scrap-top100"
    ],
    "tags": [
     "tweak",
@@ -3948,7 +3954,8 @@
    ],
    "sources": [
     "moons-top100",
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4298,7 +4305,8 @@
     "moons-top100",
     "monsters-top100",
     "interiors-top100",
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "moons",
    "why_here": "A moon plus its own interior, monsters and scrap.",
@@ -4378,7 +4386,8 @@
    "sources": [
     "moons-top100",
     "interiors-top100",
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4576,7 +4585,8 @@
    ],
    "sources": [
     "moons-top100",
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -4797,9 +4807,6 @@
     "pre-v81",
     "lll"
    ],
-   "broken_via": [
-    "Yorimor/CustomStoryLogs"
-   ],
    "game_names": [
     "127 Eve-M"
    ],
@@ -4809,6 +4816,9 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "broken_via": [
+    "Yorimor/CustomStoryLogs"
    ]
   },
   {
@@ -5642,7 +5652,8 @@
    ],
    "sources": [
     "moons-top100",
-    "interiors-top100"
+    "interiors-top100",
+    "scrap-top100"
    ],
    "section": "moons",
    "why_here": "",
@@ -6373,7 +6384,8 @@
     "moons"
    ],
    "sources": [
-    "moons-top100"
+    "moons-top100",
+    "scrap-top100"
    ],
    "section": "moon-fixes",
    "why_here": "Cheaper routing (2023).",
@@ -12966,7 +12978,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "scrap-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -13037,7 +13050,8 @@
     "monsters"
    ],
    "sources": [
-    "monsters-top100"
+    "monsters-top100",
+    "scrap-top100"
    ],
    "section": "kill-monsters",
    "why_here": "A daily monster to hunt for a scrap reward.",
@@ -13289,7 +13303,8 @@
    ],
    "sources": [
     "monsters-top100",
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -14451,7 +14466,8 @@
    ],
    "sources": [
     "monsters-top100",
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "new-monsters",
    "why_here": "",
@@ -18644,7 +18660,8 @@
     "serverside"
    ],
    "sources": [
-    "firing-patcher"
+    "firing-patcher",
+    "scrap-top100"
    ],
    "section": "fired-team-wipe",
    "why_here": "",
@@ -18679,7 +18696,8 @@
     "serverside"
    ],
    "sources": [
-    "firing-patcher"
+    "firing-patcher",
+    "scrap-top100"
    ],
    "section": "fired-team-wipe",
    "why_here": "",
@@ -18820,7 +18838,8 @@
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-SafeSoloScrap-2.1.1.png",
    "thunderstore_tags": [],
    "sources": [
-    "firing-patcher"
+    "firing-patcher",
+    "scrap-top100"
    ],
    "section": "fired-team-wipe",
    "why_here": "",
@@ -19003,10 +19022,11 @@
     "tweaks-and-quality-of-life"
    ],
    "sources": [
-    "firing-patcher"
+    "firing-patcher",
+    "scrap-top100"
    ],
-   "section": "scrap",
-   "why_here": "",
+   "section": "fired-team-wipe",
+   "why_here": "Protects gear from being lost (our firing patcher supports it).",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -19039,7 +19059,8 @@
     "items"
    ],
    "sources": [
-    "firing-patcher"
+    "firing-patcher",
+    "scrap-top100"
    ],
    "section": "fired-team-wipe",
    "why_here": "",
@@ -19076,7 +19097,8 @@
     "tweaks-and-quality-of-life"
    ],
    "sources": [
-    "firing-patcher"
+    "firing-patcher",
+    "scrap-top100"
    ],
    "section": "other",
    "why_here": "",
@@ -19147,7 +19169,8 @@
    ],
    "sources": [
     "firing-patcher",
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "fired-team-wipe",
    "why_here": "",
@@ -19332,7 +19355,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -19402,7 +19426,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -19436,7 +19461,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -19507,7 +19533,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -19540,7 +19567,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -19572,7 +19600,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -19641,7 +19670,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -19779,7 +19809,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "gear",
    "why_here": "Cruiser tweaks.",
@@ -19812,7 +19843,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -19922,7 +19954,8 @@
     "emotes"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -20026,7 +20059,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -20097,7 +20131,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -20133,7 +20168,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "gear",
    "why_here": "",
@@ -20236,7 +20272,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -20413,7 +20450,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -20485,7 +20523,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -20518,7 +20557,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "Some scrap is cursed: worth more, with a catch.",
@@ -20586,7 +20626,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -20903,7 +20944,8 @@
     "items"
    ],
    "sources": [
-    "items-top100"
+    "items-top100",
+    "scrap-top100"
    ],
    "section": "scrap",
    "why_here": "",
@@ -21550,7 +21592,8 @@
    "needed_by": [
     "MoonriseProject/Springfield",
     "ViViKo/AllTheScrap",
-    "goblinfiend/Druggie"
+    "goblinfiend/Druggie",
+    "goblinfiend/Trophy"
    ]
   },
   {
@@ -22053,15 +22096,15 @@
    "kind": [
     "tweak"
    ],
-   "broken_via": [
-    "Yorimor/CustomStoryLogs"
-   ],
    "tags": [
     "tweak",
     "popular",
     "broken",
     "pre-v81",
     "lll"
+   ],
+   "broken_via": [
+    "Yorimor/CustomStoryLogs"
    ]
   },
   {
@@ -22679,7 +22722,9 @@
     "pre-v81"
    ],
    "needed_by": [
-    "goblinfiend/PlushiesPlus"
+    "goblinfiend/PlushiesPlus",
+    "czech_lethal/AlltheScrapsMod",
+    "rainbow137/MikuScrap"
    ]
   },
   {
@@ -23108,7 +23153,8 @@
     "pre-v81"
    ],
    "needed_by": [
-    "Tolian/Celestria"
+    "Tolian/Celestria",
+    "WiderStein/SchalttafelMod"
    ]
   },
   {
@@ -23490,6 +23536,2240 @@
     "pre-v81",
     "lll"
    ]
+  },
+  {
+   "id": "NutNutty/SellTracker",
+   "namespace": "NutNutty",
+   "name": "SellTracker",
+   "description": "Displays your quota and the calculated value of the scrap you are currently selling on a new screen at the company building. (Now with configurable colors)",
+   "downloads": 1580597,
+   "last_updated": "2024-01-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/NutNutty-SellTracker-1.2.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Zehs/SellMyScrap",
+   "namespace": "Zehs",
+   "name": "SellMyScrap",
+   "description": "[v40/v81+] Adds a few terminal commands to sell your scrap from the ship or cruiser. Highly Configurable. Compatible with the ShipInventoryUpdated mod. SellFromTerminal +",
+   "downloads": 1172119,
+   "last_updated": "2026-04-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zehs-SellMyScrap-1.15.3.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "quota",
+   "why_here": "Selling scrap.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DaXcess/LethalCompanyVR",
+   "namespace": "DaXcess",
+   "name": "LethalCompanyVR",
+   "description": "Collecting Scrap in VR",
+   "downloads": 1162305,
+   "last_updated": "2026-04-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DaXcess-LethalCompanyVR-1.5.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "other",
+   "why_here": "Play in VR.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "fivetoofive/DetailedScan",
+   "namespace": "fivetoofive",
+   "name": "DetailedScan",
+   "description": "A terminal command for a detailed scan of the scrap still remaining outside the ship.",
+   "downloads": 678313,
+   "last_updated": "2024-01-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/fivetoofive-DetailedScan-1.2.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "LethalCompanyModding/RuntimeIcons",
+   "namespace": "LethalCompanyModding",
+   "name": "RuntimeIcons",
+   "description": "Generate Icons for scrap at runtime, replacing the gear icon.",
+   "downloads": 668310,
+   "last_updated": "2025-10-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LethalCompanyModding-RuntimeIcons-0.3.3.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Swaggies/BetterPaycheck",
+   "namespace": "Swaggies",
+   "name": "BetterPaycheck",
+   "description": "Reformats the Paycheck, listing one scrap per line and sorting by most valuable.",
+   "downloads": 512490,
+   "last_updated": "2026-07-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Swaggies-BetterPaycheck-0.9.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Nebulaetrix/ScanFix",
+   "namespace": "Nebulaetrix",
+   "name": "ScanFix",
+   "description": "Fixes the scan command in the terminal to display the total true value of scrap as well as adding an inside scan for when you're in orbit",
+   "downloads": 489820,
+   "last_updated": "2023-12-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Nebulaetrix-ScanFix-1.0.3.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "equipment"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ThePotato/scanForItemsFix",
+   "namespace": "ThePotato",
+   "name": "scanForItemsFix",
+   "description": "Fixes an error that occurs when scanning for scrap",
+   "downloads": 260361,
+   "last_updated": "2024-01-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ThePotato-scanForItemsFix-1.0.4.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "RedCrowbar/BuffedPresents",
+   "namespace": "RedCrowbar",
+   "name": "BuffedPresents",
+   "description": "Presents can give buyables or better value scrap",
+   "downloads": 247260,
+   "last_updated": "2024-01-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RedCrowbar-BuffedPresents-0.0.5.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "RKC/MoreItems",
+   "namespace": "RKC",
+   "name": "MoreItems",
+   "description": "Adds 3 shop items and 8 scraps",
+   "downloads": 238509,
+   "last_updated": "2025-10-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RKC-MoreItems-9.0.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MamboDancer/MobDrops",
+   "namespace": "MamboDancer",
+   "name": "MobDrops",
+   "description": "All killable mobs drop VALUABLE SCRAP! (even mod included)!",
+   "downloads": 227891,
+   "last_updated": "2024-01-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MamboDancer-MobDrops-1.3.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ohotdog/LootableMusicTapes",
+   "namespace": "ohotdog",
+   "name": "LootableMusicTapes",
+   "description": "Music cassettes spawn in the factory! Listen to them with the new Walkman item. Cassettes function as scrap that can be collected or sold to the company. Up to 20 hit songs can be found!",
+   "downloads": 219292,
+   "last_updated": "2023-12-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ohotdog-LootableMusicTapes-1.0.1.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Caigan/Tokucade_Scrap",
+   "namespace": "Caigan",
+   "name": "Tokucade_Scrap",
+   "description": "Toys, plushies, and silly things. A lot of various fun bits of scrap to find, all from the Tokucade!",
+   "downloads": 213847,
+   "last_updated": "2024-11-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Caigan-Tokucade_Scrap-1.7.0.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Dafini/Dafis_Mega_Scrap_Pack_Emporium",
+   "namespace": "Dafini",
+   "name": "Dafis_Mega_Scrap_Pack_Emporium",
+   "description": "Some ungodly Scrap creations, using LethalLevelLoader. Updated frequently. Feel free to suggest more Scrap items!!!",
+   "downloads": 202869,
+   "last_updated": "2025-08-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Dafini-Dafis_Mega_Scrap_Pack_Emporium-2.2.23.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Spantle/BidenSoda",
+   "namespace": "Spantle",
+   "name": "BidenSoda",
+   "description": "Makes Joe Biden yell SODA when you hold a red soda can scrap item. SUPPORTS ALL VERSIONS!",
+   "downloads": 193661,
+   "last_updated": "2024-09-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Spantle-BidenSoda-1.1.3.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Generic_GMD/Generic_Scraps",
+   "namespace": "Generic_GMD",
+   "name": "Generic_Scraps",
+   "description": "Currently adds 22 actual vanilla friendly scrap. Icon by Teserex. Now using moon based injection.",
+   "downloads": 191612,
+   "last_updated": "2026-09-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-Generic_Scraps-1.2.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "lll"
+   ]
+  },
+  {
+   "id": "Nikki/SlaughterhouseScraps",
+   "namespace": "Nikki",
+   "name": "SlaughterhouseScraps",
+   "description": "(LLL) Extra scraps to spice up your Slaughterhouse experience! Pre-configured and balanced out of the box.",
+   "downloads": 187035,
+   "last_updated": "2026-09-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Nikki-SlaughterhouseScraps-1.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "lll"
+   ]
+  },
+  {
+   "id": "granny/ScrapCalculator",
+   "namespace": "granny",
+   "name": "ScrapCalculator",
+   "description": "Highlights bare minimum scrap required to complete quota.",
+   "downloads": 179454,
+   "last_updated": "2024-01-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/granny-ScrapCalculator-1.1.0.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "debit_card_debit/UniqueItemSounds",
+   "namespace": "debit_card_debit",
+   "name": "UniqueItemSounds",
+   "description": "[WIP] Aims to give each item their own unique grab & drop audio. Currently has sounds for 19 items (+10 for some modded scrap) and a couple pieces of furniture.",
+   "downloads": 170669,
+   "last_updated": "2026-11-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/debit_card_debit-UniqueItemSounds-0.2.5.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside",
+    "items",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "TestAccount666/VoidLeak",
+   "namespace": "TestAccount666",
+   "name": "VoidLeak",
+   "description": "AssetWarehouse had a breach. (BONELAB/BONEWORKS scrap items)",
+   "downloads": 167351,
+   "last_updated": "2025-10-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TestAccount666-VoidLeak-1.14.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "4902/Minecraft_Scraps",
+   "namespace": "4902",
+   "name": "Minecraft_Scraps",
+   "description": "Adds 20 client sided Minecraft scraps, percentage based retexture of magnifying glass",
+   "downloads": 166831,
+   "last_updated": "2026-04-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/4902-Minecraft_Scraps-1.3.4.png",
+   "thunderstore_tags": [
+    "clientside",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "minecraft",
+   "why_here": "Minecraft scrap.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Wexop/ColorfulJarOfPickles",
+   "namespace": "Wexop",
+   "name": "ColorfulJarOfPickles",
+   "description": "Add multiple colorful animated jars of pickles scraps items, so cool !",
+   "downloads": 159199,
+   "last_updated": "2025-10-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Wexop-ColorfulJarOfPickles-1.1.5.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "lvnqa/GojoScrap",
+   "namespace": "lvnqa",
+   "name": "GojoScrap",
+   "description": "Satoru Gojo and other characters from Jujutsu Kaisen as sellable scrap items",
+   "downloads": 153339,
+   "last_updated": "2024-01-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/lvnqa-GojoScrap-3.2.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "czech_lethal/AlltheScrapsMod",
+   "namespace": "czech_lethal",
+   "name": "AlltheScrapsMod",
+   "description": "Bunch of new scrap!",
+   "downloads": 151976,
+   "last_updated": "2024-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/czech_lethal-AlltheScrapsMod-1.1.7.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "jockie-LethalExpansionCore"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "JusteLoneWolf/MoreScraps",
+   "namespace": "JusteLoneWolf",
+   "name": "MoreScraps",
+   "description": "Add 34 scraps in game, lightweight and optimised",
+   "downloads": 149862,
+   "last_updated": "2026-08-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/JusteLoneWolf-MoreScraps-0.3.1.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Zehs/TakeyPlush",
+   "namespace": "Zehs",
+   "name": "TakeyPlush",
+   "description": "[v81] Adds 3 scrap, 1 store item, and 1 decor. The Smol Takey plushie has over 22 variants with each one having a unique appearence, special abilities, and interactions. There are more secrets to be discovered 😈",
+   "downloads": 141930,
+   "last_updated": "2026-06-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zehs-TakeyPlush-1.24.0.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items",
+    "furniture"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "popular"
+   ]
+  },
+  {
+   "id": "SillySquad/CustomDeathPenalty",
+   "namespace": "SillySquad",
+   "name": "CustomDeathPenalty",
+   "description": "Adds a config for fines, quota increase on player death, and contains settings for dynamic scrap value and interior size.",
+   "downloads": 139514,
+   "last_updated": "2024-04-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SillySquad-CustomDeathPenalty-1.9.5.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "quota",
+   "why_here": "Fines and quota changes when players die.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "rainbow137/MikuScrap",
+   "namespace": "rainbow137",
+   "name": "MikuScrap",
+   "description": "Adds Hatsune Miku figure as a scrap!",
+   "downloads": 132892,
+   "last_updated": "2024-01-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rainbow137-MikuScrap-1.3.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "jockie-LethalExpansionCore"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "RealeStudios/WhompsFortress",
+   "namespace": "RealeStudios",
+   "name": "WhompsFortress",
+   "description": "(LLL) (v81) Port of Whomp's Fortress as a moon with custom scrap.",
+   "downloads": 130438,
+   "last_updated": "2026-09-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RealeStudios-WhompsFortress-1.8.0.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "lll"
+   ]
+  },
+  {
+   "id": "InfectedCompany/InfectedCompany",
+   "namespace": "InfectedCompany",
+   "name": "InfectedCompany",
+   "description": "One or more of your crewmates are infected! Trust no-one, collect scrap and survive!",
+   "downloads": 127067,
+   "last_updated": "2025-07-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/InfectedCompany-InfectedCompany-0.4.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "equipment",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "broad",
+   "why_here": "A social-deduction game mode: infected crewmates.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DeviousEquine/Company_Globes",
+   "namespace": "DeviousEquine",
+   "name": "Company_Globes",
+   "description": "[v80] Adds globe scrap that change depending on the moon.",
+   "downloads": 126120,
+   "last_updated": "2026-10-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DeviousEquine-Company_Globes-1.2.2.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "BLB_Thunderstore_Mods_LOL/Boom_Scraps",
+   "namespace": "BLB_Thunderstore_Mods_LOL",
+   "name": "Boom_Scraps",
+   "description": "[V81] Adds in 90+ new scraps/items and items for you to play with.",
+   "downloads": 119981,
+   "last_updated": "2026-11-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BLB_Thunderstore_Mods_LOL-Boom_Scraps-2.8.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "lll"
+   ]
+  },
+  {
+   "id": "Taker/CannabisCompany",
+   "namespace": "Taker",
+   "name": "CannabisCompany",
+   "description": "Bring cannabis to your game with weed-themed scrap items.",
+   "downloads": 110299,
+   "last_updated": "2024-01-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Taker-CannabisCompany-1.0.3.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "BoboBoba/XIVItems",
+   "namespace": "BoboBoba",
+   "name": "XIVItems",
+   "description": "Custom Items and Scraps used in Bobo's ffxiv moons",
+   "downloads": 107336,
+   "last_updated": "2024-05-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BoboBoba-XIVItems-1.7.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "MoonJuice/RubberChicken",
+   "namespace": "MoonJuice",
+   "name": "RubberChicken",
+   "description": "Adds a new noisemaker scrap that your friends will totally not hate you for!",
+   "downloads": 106248,
+   "last_updated": "2024-01-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MoonJuice-RubberChicken-1.0.3.png",
+   "thunderstore_tags": [
+    "audio",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "goblinfiend/Trophy",
+   "namespace": "goblinfiend",
+   "name": "Trophy",
+   "description": "Adds 9 rare scraps into the game",
+   "downloads": 103831,
+   "last_updated": "2024-03-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/goblinfiend-Trophy-2.5.0.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "HolographicWings-LethalExpansion"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "bcs4313/Lethal_Nuke",
+   "namespace": "bcs4313",
+   "name": "Lethal_Nuke",
+   "description": "Adds a nuke as a scrap that may or may not be extremely dangerous",
+   "downloads": 102355,
+   "last_updated": "2026-02-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/bcs4313-Lethal_Nuke-1.1.4.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Zehs/BlahajPlush",
+   "namespace": "Zehs",
+   "name": "BlahajPlush",
+   "description": "[v73+] Adds a customizable Blåhaj plushie scrap item.",
+   "downloads": 101470,
+   "last_updated": "2025-10-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zehs-BlahajPlush-1.2.0.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Swaggies/AccurateClockItem",
+   "namespace": "Swaggies",
+   "name": "AccurateClockItem",
+   "description": "Shows the actual in-game day time on the new Clock scrap, and shows the current real life time while in orbit or on The Company Building.",
+   "downloads": 96448,
+   "last_updated": "2024-08-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Swaggies-AccurateClockItem-1.0.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DuskWise/WiseWilderness",
+   "namespace": "DuskWise",
+   "name": "WiseWilderness",
+   "description": "Adds enviromental, vanilla friendly scrap.",
+   "downloads": 96182,
+   "last_updated": "2026-03-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DuskWise-WiseWilderness-2.0.0.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "RealeStudios/ShiftingSandLand",
+   "namespace": "RealeStudios",
+   "name": "ShiftingSandLand",
+   "description": "(LLL) (v73) Port of Shifting Sand Land as a moon with custom scrap.",
+   "downloads": 92371,
+   "last_updated": "2026-03-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RealeStudios-ShiftingSandLand-0.7.2.png",
+   "thunderstore_tags": [
+    "items",
+    "moons"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "DaanSmoki/ShipLootTotal",
+   "namespace": "DaanSmoki",
+   "name": "ShipLootTotal",
+   "description": "Simply shows the total value of scrap in the ship when scanning, no overcomplicated info!",
+   "downloads": 91814,
+   "last_updated": "2025-10-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DaanSmoki-ShipLootTotal-1.1.2.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Nexor/GrabToSell",
+   "namespace": "Nexor",
+   "name": "GrabToSell",
+   "description": "When you pick up scrap (customizable) in the company, automatically puts it on the store table, can press the F11 (config adjustable) key to turn it on / off当你在公司捡起废料（可自定义白名单过滤）时自动将其放到商店的台子上，可以摁F11(config中可调)键来开关",
+   "downloads": 91240,
+   "last_updated": "2024-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Nexor-GrabToSell-0.0.5.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "quota",
+   "why_here": "Selling scrap.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "ViViKo-NoSellLimit"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Konspat/TooManyItems",
+   "namespace": "Konspat",
+   "name": "TooManyItems",
+   "description": "Adds 12 New Scrap With Much More To Come",
+   "downloads": 91143,
+   "last_updated": "2024-09-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Konspat-TooManyItems-1.1.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Reiko88/Observer",
+   "namespace": "Reiko88",
+   "name": "Observer",
+   "description": "Adds an enemy that is angered by scrap collection from players.",
+   "downloads": 89450,
+   "last_updated": "2026-11-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Reiko88-Observer-2.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "new-monsters",
+   "why_here": "Angered when players collect scrap.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "MarshMan/DeezNuts",
+   "namespace": "MarshMan",
+   "name": "DeezNuts",
+   "description": "Adds a 'Deez Nuts' button to the scrap pool for every map. About the same rarity as a clown horn, about the same scrap value as a remote.",
+   "downloads": 85639,
+   "last_updated": "2026-08-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MarshMan-DeezNuts-1.1.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "popular"
+   ]
+  },
+  {
+   "id": "Pineguys/SillyScrap",
+   "namespace": "Pineguys",
+   "name": "SillyScrap",
+   "description": "New Scrap And Now Achievements?! This mod has it all!",
+   "downloads": 82812,
+   "last_updated": "2026-10-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Pineguys-SillyScrap-6.2.2.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "SillySquad/BetterTotalScrap",
+   "namespace": "SillySquad",
+   "name": "BetterTotalScrap",
+   "description": "Changes the end game screen to display the real amount of scrap in the level instead of just the spawned scrap at the start of the round.",
+   "downloads": 80044,
+   "last_updated": "2024-02-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SillySquad-BetterTotalScrap-1.1.1.png",
+   "thunderstore_tags": [
+    "tools"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Zehs/ZombiesPlush",
+   "namespace": "Zehs",
+   "name": "ZombiesPlush",
+   "description": "[v81] Adds 1 scrap and 1 enemy skin. The Smol Zombies plushie has over 11 variants with each one having a unique appearence and voice lines. Some variants have special interactions and behaviours.",
+   "downloads": 75557,
+   "last_updated": "2026-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zehs-ZombiesPlush-1.3.0.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Pikmanfan2002/PikminScrap",
+   "namespace": "Pikmanfan2002",
+   "name": "PikminScrap",
+   "description": "Now uses LethalLevelLoader! Adds 121 Pikmin 2 treasures as scrap.",
+   "downloads": 74828,
+   "last_updated": "2024-09-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Pikmanfan2002-PikminScrap-2.0.0.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Badham_Mods/SCP_Scrap_Breached",
+   "namespace": "Badham_Mods",
+   "name": "SCP_Scrap_Breached",
+   "description": "Adds new scrap based on various SCP entities.",
+   "downloads": 73590,
+   "last_updated": "2024-05-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Badham_Mods-SCP_Scrap_Breached-1.0.1.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scp",
+   "why_here": "SCP scrap.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "BMX-LobbyCompatibility"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "RealeStudios/SM64Scrap",
+   "namespace": "RealeStudios",
+   "name": "SM64Scrap",
+   "description": "SM64 scrap from my SM64 moons! Spawns on vanilla moons by default. Can be configured to spawn on custom moons as well.",
+   "downloads": 73086,
+   "last_updated": "2025-06-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RealeStudios-SM64Scrap-2.2.4.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Canigou_Sudio/Sonic_Scraps",
+   "namespace": "Canigou_Sudio",
+   "name": "Sonic_Scraps",
+   "description": "Add some scrap/cosmetic from Sonic ( chao , Emerald , Tails, etc )",
+   "downloads": 72669,
+   "last_updated": "2024-06-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Canigou_Sudio-Sonic_Scraps-1.6.1.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Kaza/GamblingMachineAtTheCompanyFork",
+   "namespace": "Kaza",
+   "name": "GamblingMachineAtTheCompanyFork",
+   "description": "Adds a gambling machine to gamble your scraps at The Company moon. A great last ditch effort to not get ejected... or maybe you're just a gambling addict. Clients automatically sync with hosts gambling configuration when they join. Good luck!",
+   "downloads": 72381,
+   "last_updated": "2026-01-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Kaza-GamblingMachineAtTheCompanyFork-1.3.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "quota",
+   "why_here": "A gambling machine at the Company.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Um_no/QualityCompany",
+   "namespace": "Um_no",
+   "name": "QualityCompany",
+   "description": "QualityCompany adds many features: inventory scrap values & shotgun ammo counter, terminal commands for various auto-sell operations, calculating overtime (which integrate into the auto-sell commands) and fully network sync capable.",
+   "downloads": 70668,
+   "last_updated": "2026-04-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Um_no-QualityCompany-1.5.2.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside",
+    "serverside",
+    "bug-fixes"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "broad",
+   "why_here": "Many features: inventory values, ammo counter and more.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "DullHorses/MithzanScrap",
+   "namespace": "DullHorses",
+   "name": "MithzanScrap",
+   "description": "Adds some fun items for Mithzan and his crew.",
+   "downloads": 70403,
+   "last_updated": "2024-05-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DullHorses-MithzanScrap-1.3.2.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "kerotein/TeleporterItems",
+   "namespace": "kerotein",
+   "name": "TeleporterItems",
+   "description": "Keep your inventory (items and scrap) when using the inverse teleporter!",
+   "downloads": 68141,
+   "last_updated": "2024-08-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/kerotein-TeleporterItems-1.0.3.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items",
+    "furniture",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "other",
+   "why_here": "Keep your items through the inverse teleporter.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "WiderStein/SchalttafelMod",
+   "namespace": "WiderStein",
+   "name": "SchalttafelMod",
+   "description": "V68+ The company has found its abandoned base and will generously reward for scrap from there",
+   "downloads": 67132,
+   "last_updated": "2024-11-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WiderStein-SchalttafelMod-1.2.2.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "moons",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "sfDesat-ViewExtension"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "needs-deprecated",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "GuysNight/Balanced_Items",
+   "namespace": "GuysNight",
+   "name": "Balanced_Items",
+   "description": "This mod gives you the power to customize item weights, scrap values, and spawn rates - even for custom items from other mods, and make equipment items sellable. With a unique approach to config files, you can dynamically adjust some settings as you play.",
+   "downloads": 65006,
+   "last_updated": "2024-02-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/GuysNight-Balanced_Items-1.6.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "Customize item weights, values and spawns.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "zMods/DynamicScrapsAmount",
+   "namespace": "zMods",
+   "name": "DynamicScrapsAmount",
+   "description": "The mod will spawn additional scraps in the dungeon when required quota has surpassed 1000.",
+   "downloads": 62895,
+   "last_updated": "2024-01-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/zMods-DynamicScrapsAmount-1.0.4.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "scrap-top100"
+   ],
+   "section": "scrap",
+   "why_here": "More scrap spawns once the quota is passed.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "9_7_8/Diversity_v81_Patch",
+   "namespace": "9_7_8",
+   "name": "Diversity_v81_Patch",
+   "description": "Makes IntegrityChaos's Diversity 3.1.0 work on v81. A small patch on top of the original; needs Diversity installed.",
+   "downloads": 1,
+   "last_updated": "2026-12-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-Diversity_v81_Patch-81.0.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new"
+   ]
+  },
+  {
+   "id": "BMX/LobbyCompatibility",
+   "namespace": "BMX",
+   "name": "LobbyCompatibility",
+   "description": "Towards a future with fewer lobby incompatibility errors.",
+   "downloads": 0,
+   "last_updated": "2025-05-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BMX-LobbyCompatibility-1.5.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": [
+    "Badham_Mods/SCP_Scrap_Breached"
+   ]
+  },
+  {
+   "id": "LethalCompanyModding/VertexLibrary",
+   "namespace": "LethalCompanyModding",
+   "name": "VertexLibrary",
+   "description": "Provides extension methods for obtaining the oriented bounding box (OBB) of Unity objects.",
+   "downloads": 1374407,
+   "last_updated": "2024-10-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LethalCompanyModding-VertexLibrary-1.1.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ViViKo/NoSellLimit",
+   "namespace": "ViViKo",
+   "name": "NoSellLimit",
+   "description": "Remove the limit of items that can be placed on the deposit desk",
+   "downloads": 0,
+   "last_updated": "2024-01-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ViViKo-NoSellLimit-1.0.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": [
+    "Nexor/GrabToSell"
+   ]
+  },
+  {
+   "id": "Zehs/TwitchChatAPI_LethalCompany",
+   "namespace": "Zehs",
+   "name": "TwitchChatAPI_LethalCompany",
+   "description": "TwitchChatAPI wrapper for Lethal Company.",
+   "downloads": 23997,
+   "last_updated": "2025-05-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zehs-TwitchChatAPI_LethalCompany-1.0.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -23630,6 +25910,14 @@
   {
    "id": "InnohvaCorp/RandomMoons",
    "why": "Superseded by 4902/Random_Moons (random moon from the terminal; newer and more downloads)."
+  },
+  {
+   "id": "stormytuna/SellFromTerminal",
+   "why": "Superseded by Zehs/SellMyScrap (sell from the terminal; newer and more downloads)."
+  },
+  {
+   "id": "Nebulaetrix/BetterPresents",
+   "why": "Superseded by RedCrowbar/BuffedPresents (better presents; newer and more downloads)."
   }
  ],
  "section_rules": {
@@ -23689,6 +25977,8 @@
   "score/MiscFixes",
   "sfDesat/ViewExtension",
   "Lega/CycleRandomizer",
-  "KF/LCRandomMoons"
+  "KF/LCRandomMoons",
+  "BMX/LobbyCompatibility",
+  "ViViKo/NoSellLimit"
  ]
 }

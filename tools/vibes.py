@@ -20,6 +20,8 @@ MEME = {
     "Gemumoddo/BadAssCompany", "FlipMods/TooManyEmotes", "mrgrm7/LethalCasino", "slayer6409/Emergency_Dice_Updated",
     "AinaVT/YippeeScrap", "Kittenji/Groan_Tube_Scrap", "Kittenji/Maxwell_ScrapItem", "Flof/MemeSoundboard",
     "Badham_Mods/CirnoFumoScrap", "silhygames/FumoCompany", "goblinfiend/Druggie", "CTMods/KarmaForBeingAnnoying", "Jordo/BombCollar",
+    "Spantle/BidenSoda", "Wexop/ColorfulJarOfPickles", "lvnqa/GojoScrap", "Zehs/TakeyPlush", "Taker/CannabisCompany",
+    "MoonJuice/RubberChicken", "bcs4313/Lethal_Nuke", "Zehs/BlahajPlush", "MarshMan/DeezNuts", "DullHorses/MithzanScrap",
     "Juustiiin/DIO_Thumper", "YippieDev/LethalApertureDunGen", "Jehlou/GottaGoLethal",
     # moons
     "Repyl/PeterGriffinHouse", "Magic_Wesley/MorvDonalds", "Magic_Wesley/Facto", "Dafini/Dafis_Mega_Moon_Pack_Emporium",
@@ -29,6 +31,9 @@ MEME = {
 # her third tag (2026-12-01): anything that references another property (games, films, comics, SCP, internet memes),
 # on top of immersive or meme. Moons in the pop-culture sub-section get it automatically.
 POP = {
+    "Spantle/BidenSoda", "TestAccount666/VoidLeak", "lvnqa/GojoScrap", "rainbow137/MikuScrap", "BoboBoba/XIVItems",
+    "Pikmanfan2002/PikminScrap", "RealeStudios/SM64Scrap", "Canigou_Sudio/Sonic_Scraps", "RealeStudios/WhompsFortress",
+    "RealeStudios/ShiftingSandLand", "Zehs/BlahajPlush",
     "Kittenji/Maxwell_ScrapItem", "Badham_Mods/CirnoFumoScrap", "silhygames/FumoCompany", "AinaVT/YippeeScrap",
     "Vulf/GokuBracken", "OrtonLongGaming/FreddyBracken", "Kittenji/Herobrine", "Ccode_lang/SirenHead", "Kittenji/Football",
     "reindogfan1372/ReindogAndFriends", "Sparble/FacelessStalker", "Kittenji/Dont_Touch_Me", "MadCows/LinkStatue",

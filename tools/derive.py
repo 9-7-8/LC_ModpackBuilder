@@ -34,6 +34,7 @@ for m in d["mods"]:
     if m.get("ours_mod"): tags.append("mine")
     if m.get("broken_v81") or m.get("broken_via"): tags.append("broken")
     if m.get("test_flags") and not m.get("broken_v81"): tags.append("errors")
+    if m.get("needs_patch"): tags.append("needs-patch")
     if m.get("update_candidate"): tags.append("ours")
     dv = sorted(k for k in closure(key) - {key} if pk.get(k, {}).get("deprecated"))
     if dv: tags.append("needs-deprecated"); m["deprecated_via"] = dv

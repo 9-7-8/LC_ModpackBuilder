@@ -91,6 +91,7 @@ h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02
 .mod .fork{font-size:13px;color:#7fc98f;border-left:2px solid #7fc98f;padding-left:.5rem;margin-top:4px}
 .mod .fork a{color:#7fc98f;border-color:#7fc98f}
 .mod .auto{font-size:13px;color:var(--text-dim);margin-top:4px}
+button.big{font-size:16px;padding:.7rem 1.6rem;color:var(--neon);border-color:var(--neon)}
 .secbtns{float:right;display:flex;gap:6px;text-transform:none}
 .secbtns button{font-size:11px;padding:.15rem .5rem}
 #tray{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0;margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
@@ -107,6 +108,7 @@ footer{margin-top:50px;color:var(--text-faint);font-size:12px}
   <h1>Modpack Builder</h1>
   <p class="sub">An honors list of Lethal Company mods for <span id="ver">v81</span>, sorted by what they do. Each mod gets tested before it goes in the pack.</p>
 
+  <div class="bar"><button id="resetpack" class="big">Reset modpack</button></div>
   <div class="bar" id="hidebar" role="group" aria-label="Hide"></div>
   <div class="bar">
     <input type="search" id="q" placeholder="Search mods" aria-label="Search mods">
@@ -173,6 +175,7 @@ const TAGS = {
   "new":     { label: "NEW",     color: "#9cf06b", title: "First published in the last 12 months." },
   "deprecated": { label: "DEPRECATED", color: "#8a8a8a", title: "Its author marked it deprecated on Thunderstore." },
   "needs-deprecated": { label: "NEEDS DEPRECATED", color: "#b0b0b0", title: "Depends on a package its author marked deprecated." },
+  "needs-patch": { label: "NEEDS PATCH", color: "#ffd23f", title: "Works on v81 with a patch that's added automatically when you pick it." },
   "mine":    { label: "OUR MOD",  color: "#ffffff", title: "Made by us." },
   "broken":  { label: "broken on v81", color: "#e06c6c", title: "Broken on v81 in our tests, or needs a mod that is." },
   "errors":  { label: "errors on v81", color: "#e06c6c", title: "Showed errors in our v81 test. See the note under it." },
@@ -222,7 +225,7 @@ function tray() {
        <span class="muted">Added up from each mod's download size, which is close to what it takes in the profile folder.${unknown ? ` ${unknown} have no size yet.` : ""}</span>`
     : `<span class="muted">Tick mods to see how big your modpack folder would be.</span>`;
   const c = document.getElementById("clearall");
-  if (c) c.onclick = () => { picked.clear(); save(); render(); };
+  if (c) c.onclick = () => { picked.clear(); autoPicked.clear(); localStorage.setItem("mb-autopicked", "[]"); save(); render(); };
 }
 
 function render() {
@@ -273,6 +276,7 @@ function render() {
           ${m.install_instead ? `<div class="auto">Picking it installs ${esc(m.install_instead)} instead of the original.</div>` : ""}
           ${(m.needed_by || []).length ? `<div class="via">Deprecated, but ${m.needed_by.length} mod${m.needed_by.length > 1 ? "s" : ""} here need${m.needed_by.length > 1 ? "" : "s"} it: ${m.needed_by.map(esc).join(", ")}.</div>` : ""}
           ${(m.deprecated_via || []).length ? `<div class="flag">Needs deprecated: ${m.deprecated_via.map(esc).join(", ")}.</div>` : ""}
+          ${(m.patch_explain || []).map(t => `<div class="patch">${esc(t)}</div>`).join("")}
           ${m.patcher_note ? `<div class="patch">${esc(m.patcher_note)}</div>` : ""}
           ${m.highlight === "yellow" && m.id.endsWith("Firing_And_Team_Wipe_Patcher") ? `<div class="patch">Picking two or more mods it supports? Add this to make them work together.</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
@@ -318,17 +322,40 @@ function addWithDeps(id) {
   while (stack.length) {
     const cur = stack.pop();
     if (seen.has(cur)) continue;
-    seen.add(cur); picked.add(cur);
+    seen.add(cur);
+    if (cur !== id && !picked.has(cur)) autoPicked.add(cur);
+    if (cur === id) autoPicked.delete(cur);
+    picked.add(cur);
     const m = data.mods.find(x => x.id === cur);
     const key = (m?.install_instead || cur).replace("/", "-");
     for (const dep of (pkgs[key]?.deps || [])) if (byKey[dep] && !seen.has(byKey[dep])) stack.push(byKey[dep]);
   }
 }
+// Mods ticked only because something needed them ("autoPicked") are dropped when nothing picked needs them any more.
+let autoPicked = new Set(JSON.parse(localStorage.getItem("mb-autopicked") || "[]"));
+function dropOrphans() {
+  const byKey = Object.fromEntries(data.mods.map(m => [m.id.replace("/", "-"), m.id]));
+  const needed = new Set();
+  for (const id of picked) {
+    if (autoPicked.has(id)) continue;
+    const stack = [id];
+    while (stack.length) {
+      const cur = stack.pop();
+      const m = data.mods.find(x => x.id === cur);
+      for (const dep of (pkgs[(m?.install_instead || cur).replace("/", "-")]?.deps || []))
+        if (byKey[dep] && !needed.has(byKey[dep])) { needed.add(byKey[dep]); stack.push(byKey[dep]); }
+    }
+  }
+  let changed = false;
+  for (const id of [...autoPicked]) if (!needed.has(id) && picked.has(id)) { picked.delete(id); autoPicked.delete(id); changed = true; }
+  localStorage.setItem("mb-autopicked", JSON.stringify([...autoPicked]));
+  return changed;
+}
 document.addEventListener("change", e => {
   if (!e.target.classList.contains("pick")) return;
   const id = e.target.dataset.id;
   if (e.target.checked) { const before = picked.size; addWithDeps(id); save(); if (picked.size > before + 1) { render(); return; } }
-  else picked.delete(id);
+  else { picked.delete(id); if (dropOrphans()) { save(); render(); return; } }
   e.target.closest(".mod").classList.toggle("picked", e.target.checked);
   save(); tray();
 });
@@ -345,6 +372,8 @@ document.addEventListener("click", e => {
   const all = e.target.dataset && e.target.dataset.all, none = e.target.dataset && e.target.dataset.none;
   if (!all && !none) return;
   for (const id of visible[all || none] || []) all ? addWithDeps(id) : picked.delete(id);
+  if (none) dropOrphans();
+  localStorage.setItem("mb-autopicked", JSON.stringify([...autoPicked]));
   save(); render();
 });
 
@@ -414,6 +443,7 @@ Promise.all([
   document.getElementById("foot").textContent =
     `${d.mods.length} mods listed. Download counts and dates from Thunderstore on ${d.updated}. Dates are when the mod was last updated, not proof it works on ${d.game_version}.`;
   document.getElementById("q").addEventListener("input", render);
+  document.getElementById("resetpack").onclick = () => { picked.clear(); autoPicked.clear(); localStorage.setItem("mb-autopicked", "[]"); save(); render(); };
   render();
 }).catch(e => { document.getElementById("list").innerHTML = `<p class="empty">Couldn't load the list: ${esc(e.message)}</p>`; });
 </script>

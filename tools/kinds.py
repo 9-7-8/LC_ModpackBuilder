@@ -32,6 +32,9 @@ EXCEPT = {
     "RedCrowbar/BuffedPresents": TWEAK, "Lega/CursedScraps": BOTH, "Toybox/LittleCompany": BOTH, "Electric131/OuijaBoard": BOTH,
     "Yoshify/DiscJockey": TWEAK, "kerotein/YPlayBoombox": TWEAK, "Alice/YourOwnPersonalBoombox": BOTH,
     "necrowing/DramaMask": BOTH, "SalakStudios/BetterShotgunShells": BOTH,
+    "Kaza/GamblingMachineAtTheCompanyFork": BOTH, "InfectedCompany/InfectedCompany": BOTH, "Um_no/QualityCompany": TWEAK,
+    "GuysNight/Balanced_Items": TWEAK, "zMods/DynamicScrapsAmount": TWEAK, "Spantle/BidenSoda": CONTENT,
+    "DaXcess/LethalCompanyVR": TWEAK, "kerotein/TeleporterItems": TWEAK, "RKC/MoreItems": BOTH,
     "FlipMods/MoreBlood": CONTENT, "Snowlance/LethalWashing": TWEAK, "KawaiiBone/Remnants": BOTH, "Zaggy1024/OpenBodyCams": BOTH, "quackandcheese/MirrorDecor": CONTENT,
     "ButteryStancakes/ArtificeBlizzard": TWEAK, "Absolute_Lambda/Lambda_ExtraCoronerMessages": CONTENT, "Generic_GMD/Generic_Gordion_Overhaul": BOTH,
 }
