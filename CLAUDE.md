@@ -18,6 +18,7 @@ A hand-tested honors list of Lethal Company mods for v81, sorted into her sectio
 2. `tools/kinds.py` (CONTENT/TWEAK), `tools/vibes.py` (IMMERSIVE/MEME/POP CULTURE), `tools/moon-themes.py` (moon sub-sections), `tools/moon-names.py <workdir>` for new moons.
 3. `tools/fetch-sizes.py` (sizes, deps, created dates; re-run after 429s), `tools/add-deps.py` (every dependency on the list), then kinds/vibes/fetch-sizes again.
 4. `tools/subsections.py` (suits and gear sub-sections), then `tools/derive.py` last: tags (popular, new, deprecated, needs-deprecated, needs-patch, broken...), `broken_via`, `needed_by`, `neither_popular_nor_new`.
+Batches of the oldest untested: `tools/smoketest/next-batch.py <list> 25`, build the profile, then `swap-forks.py <profile>` (our LethalExpansion forks), run, add the run to `tools/test-levels.py`.
 Tests: `tools/smoketest/run.sh MB-<profile> [--mb-moon=Scene --mb-find=name]`, `run-solo.sh`, `bisect.sh <list> <log pattern>`, `errors.py <LogOutput.log>`. Two-client LAN check on one PC: `python -I tools/smoketest/lan.py build MP-<Mod> <zip>` then `lan.py run MP-<Mod> <out dir> [--mb-moon= --mb-find=a,b]` (host + client, both exe copies started directly; see the docstring). Automated checks, never "tested by players".
 
 ## How the list works

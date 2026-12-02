@@ -19,6 +19,8 @@ GROUPS = [
                                  "IntegrityChaos/Diversity", "loaforc/loaforcsSoundAPI_LethalCompany"}),
     ("MB-Oldest50", "2026-12-01", {"MoonriseProject/Springfield", "HolographicWings/LethalExpansion", "YippieDev/LethalApertureDunGen",
                                    "Pooble/LCBetterSaves", "MaxWasUnavailable/LethalModDataLib"}),
+    ("MB-Oldest-C", "2026-12-02", set()),
+    ("MB-Oldest-D", "2026-12-02", set()),
 ]
 # solo runs: mod -> date (the mod + its own dependencies)
 SOLO = {
