@@ -4,6 +4,7 @@
  "sections": [
   "moons",
   "moon-fixes",
+  "random-route",
   "interiors",
   "interior-fixes",
   "new-monsters",
@@ -23015,6 +23016,305 @@
     "popular",
     "pre-v81"
    ]
+  },
+  {
+   "id": "stormytuna/RouteRandom",
+   "namespace": "stormytuna",
+   "name": "RouteRandom",
+   "description": "Route Random adds a couple commands for routing to a random moon, including modded moons. 'route random' will get a random moon. 'route randomfilterweather' will get a random moon, filtering out disallowed weathers",
+   "downloads": 416052,
+   "last_updated": "2024-02-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/stormytuna-RouteRandom-1.3.2.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "random-route-search"
+   ],
+   "section": "random-route",
+   "why_here": "The classic: 'route random' terminal commands, modded moons included, with filters (e.g. free only, by weather). Pick it if you choose when to go random. The most downloaded by far, but last updated 2024.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Index154/RouteRandomRedexed",
+   "namespace": "Index154",
+   "name": "RouteRandomRedexed",
+   "description": "Route Random adds a couple commands for routing to a random moon, including modded moons. With LethalConstellations support",
+   "downloads": 39517,
+   "last_updated": "2026-11-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Index154-RouteRandomRedexed-1.7.0.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "random-route-search"
+   ],
+   "section": "random-route",
+   "why_here": "RouteRandom brought up to date (2026) and works with LethalConstellations. Same commands; pick it over the original for a current version, though it has fewer downloads.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Index154/RandomRouteOnly",
+   "namespace": "Index154",
+   "name": "RandomRouteOnly",
+   "description": "Makes the ship travel to a random moon every day. With configurable limited rerolls per player!",
+   "downloads": 39373,
+   "last_updated": "2025-04-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Index154-RandomRouteOnly-1.6.2.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "random-route-search"
+   ],
+   "section": "random-route",
+   "why_here": "Takes the choice away: the ship goes to a random moon every day, with a limited number of rerolls per player. Pick it for a full roguelike run.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Friteus/RandomRouteTweaked",
+   "namespace": "Friteus",
+   "name": "RandomRouteTweaked",
+   "description": "Tweaked version of RandomRouteOnly mostly just for personal use",
+   "downloads": 148,
+   "last_updated": "2026-10-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Friteus-RandomRouteTweaked-1.6.3.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "random-route-search"
+   ],
+   "section": "random-route",
+   "why_here": "A tweak of RandomRouteOnly that its author made mostly for personal use. Only if RandomRouteOnly's limits don't suit you.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Zigzag/RandomMoonFX",
+   "namespace": "Zigzag",
+   "name": "RandomMoonFX",
+   "description": "Randomize the moon every day upon using the ship's lever. Configurable free moons for modpack testing and compatible with LethalLevelLoader, Celestial_Tint, Chameleon and modded Company Moons.",
+   "downloads": 54112,
+   "last_updated": "2026-08-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zigzag-RandomMoonFX-1.4.4.png",
+   "thunderstore_tags": [
+    "misc",
+    "moons"
+   ],
+   "sources": [
+    "random-route-search"
+   ],
+   "section": "random-route",
+   "why_here": "Picks a new random moon each day when the lever is pulled, with free moons configurable (handy for testing a pack). Automatic, no terminal command.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "4902/Random_Moons",
+   "namespace": "4902",
+   "name": "Random_Moons",
+   "description": "Adds an option to the terminal for routing to a random moon, including modded moons, with added challenge moon modifiers. client sided",
+   "downloads": 55599,
+   "last_updated": "2026-04-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/4902-Random_Moons-1.5.2.png",
+   "thunderstore_tags": [
+    "clientside",
+    "moons"
+   ],
+   "sources": [
+    "random-route-search"
+   ],
+   "section": "random-route",
+   "why_here": "A 'random' option in the terminal, modded moons included, with extra challenges for going random. Pick it for random routing with a reward or twist.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Lega/CycleRandomizer",
+   "namespace": "Lega",
+   "name": "CycleRandomizer",
+   "description": "Adds a command to select a random moon and allows cycling through all moons and dungeons for more diversified gameplay.",
+   "downloads": 7591,
+   "last_updated": "2026-05-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Lega-CycleRandomizer-1.0.4.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "random-route-search"
+   ],
+   "section": "random-route",
+   "why_here": "A random-moon command that also cycles through every moon and interior, so you see them all before any repeats. Pick it to tour a big moon pack.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "lll"
+   ]
+  },
+  {
+   "id": "KF/LCRandomMoons",
+   "namespace": "KF",
+   "name": "LCRandomMoons",
+   "description": "Mod allows you to travel the moons in random order keeping vanilla balance",
+   "downloads": 2439,
+   "last_updated": "2025-06-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/KF-LCRandomMoons-1.1.2.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "random-route-search"
+   ],
+   "section": "random-route",
+   "why_here": "Travel the moons in a random order while keeping vanilla balance (difficulty still rises sensibly).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Skit/BinaryMoonsOverhaul",
+   "namespace": "Skit",
+   "name": "BinaryMoonsOverhaul",
+   "description": "2 random FREE moons per day. Custom Moon compatible (LLL). Includes terminal sell command and reroll mechanics.",
+   "downloads": 4358,
+   "last_updated": "2026-04-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Skit-BinaryMoonsOverhaul-7.0.55.png",
+   "thunderstore_tags": [
+    "moons",
+    "weather",
+    "hazards",
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "random-route-search"
+   ],
+   "section": "random-route",
+   "why_here": "Offers 2 random FREE moons each day to choose between, with a reroll and a terminal sell command. A middle ground between choosing and pure random.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new",
+    "pre-v81",
+    "lll"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -23143,6 +23443,18 @@
   {
    "id": "Steven/Custom_Boombox_Music",
    "why": "Covered by Boombox_Controller (own music, newer); her call 2026-12-01."
+  },
+  {
+   "id": "Beepsterr/RandomMoon",
+   "why": "Superseded by Zigzag/RandomMoonFX (random moon on lever pull; newer and more downloads)."
+  },
+  {
+   "id": "Weables/WeablesMod",
+   "why": "Superseded by stormytuna/RouteRandom (random free moon from the terminal; newer and more downloads)."
+  },
+  {
+   "id": "InnohvaCorp/RandomMoons",
+   "why": "Superseded by 4902/Random_Moons (random moon from the terminal; newer and more downloads)."
   }
  ],
  "section_rules": {
@@ -23200,6 +23512,8 @@
   "pacoito/LethalLevelLoaderUpdated",
   "pseudopulse/SeekersPatcher",
   "score/MiscFixes",
-  "sfDesat/ViewExtension"
+  "sfDesat/ViewExtension",
+  "Lega/CycleRandomizer",
+  "KF/LCRandomMoons"
  ]
 }

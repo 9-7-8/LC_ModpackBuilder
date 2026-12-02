@@ -8,7 +8,7 @@ DEFAULT = {
     "moons": ["content"], "interiors": ["content"], "new-monsters": ["content"], "scp": ["content"], "mascot-horror": ["content"], "unreal": ["content"], "oneshot-deltarune": ["content"], "minecraft": ["content"],
     "model-replacers": ["content"], "enemy-reskins": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "scrap": ["content"],
     "gear": ["content"], "sounds": ["content"], "emotes": ["content"],
-    "moon-fixes": ["tweak"], "interior-fixes": ["tweak"], "monster-fixes": ["tweak"], "masked": ["tweak"],
+    "moon-fixes": ["tweak"], "random-route": ["tweak"], "interior-fixes": ["tweak"], "monster-fixes": ["tweak"], "masked": ["tweak"],
     "kill-monsters": ["tweak"], "fired-team-wipe": ["tweak"], "after-death": ["tweak"], "coroner": ["tweak"], "quota": ["tweak"],
     "hud": ["tweak"], "performance": ["tweak"], "library": ["tweak"], "other": ["tweak"],
     "late-game": ["content", "tweak"], "broad": ["content", "tweak"],
