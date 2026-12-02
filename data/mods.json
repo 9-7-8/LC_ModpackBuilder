@@ -2611,7 +2611,7 @@
    },
    "needs_patch": true,
    "patch_explain": [
-    "Needs our Diversity v81 Patch (added automatically). Version 81.1.0 works alone and in big packs with FixPluginTypesSerialization (tested 2026-12-02 in a 70-mod pack). The 81.0.x now on Thunderstore only works without FixPluginTypesSerialization; 81.1.0 goes up next."
+    "Needs our Diversity v81 Patch (added automatically). Version 81.1.0 works alone and in big packs with FixPluginTypesSerialization (tested 2026-12-02 in a 70-mod pack). Older 81.0.x versions only worked without FixPluginTypesSerialization; update to 81.1.0."
    ],
    "test_flags": []
   },
@@ -21411,8 +21411,9 @@
    ],
    "fork": {
     "label": "CustomSounds v81 Fork (ours)",
-    "url": "https://github.com/9-7-8/LC_ModForks/tree/main/CustomSounds",
-    "note": "The original still works on v81 (tested 2026-12-01 with DIO_Thumper, AAAAAGHH and JesterFree: 13 sounds replaced, no errors) but is deprecated. Our maintained fork replaces it when both are installed. Not on Thunderstore yet."
+    "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/CustomSounds_v81_Fork/",
+    "github": "https://github.com/9-7-8/LC_ModForks/tree/main/CustomSounds",
+    "note": "The original still works on v81 (tested 2026-12-01 with DIO_Thumper, AAAAAGHH and JesterFree: 13 sounds replaced, no errors) but is deprecated. Our maintained fork replaces it when both are installed."
    }
   },
   {
@@ -22880,8 +22881,9 @@
    ],
    "fork": {
     "label": "LCSoundTool v81 Fork (ours)",
-    "url": "https://github.com/9-7-8/LC_ModForks/tree/main/LCSoundTool",
-    "note": "The original still works on v81 (tested 2026-12-01 with DIO_Thumper, AAAAAGHH and JesterFree: 13 sounds replaced, no errors) but is deprecated. Our maintained fork replaces it when both are installed. Not on Thunderstore yet."
+    "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/LCSoundTool_v81_Fork/",
+    "github": "https://github.com/9-7-8/LC_ModForks/tree/main/LCSoundTool",
+    "note": "The original still works on v81 (tested 2026-12-01 with DIO_Thumper, AAAAAGHH and JesterFree: 13 sounds replaced, no errors) but is deprecated. Our maintained fork replaces it when both are installed."
    }
   },
   {
