@@ -21384,7 +21384,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -21408,7 +21408,12 @@
    ],
    "deprecated_via": [
     "no00ob-LCSoundTool"
-   ]
+   ],
+   "fork": {
+    "label": "CustomSounds v81 Fork (ours)",
+    "url": "https://github.com/9-7-8/LC_ModForks/tree/main/CustomSounds",
+    "note": "The original still works on v81 (tested 2026-12-01 with DIO_Thumper, AAAAAGHH and JesterFree: 13 sounds replaced, no errors) but is deprecated. Our maintained fork replaces it when both are installed. Not on Thunderstore yet."
+   }
   },
   {
    "id": "Dev1A3/YesFox",
@@ -22849,7 +22854,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -22872,7 +22877,12 @@
     "SkrimpGang/AAAAAGHH",
     "Juustiiin/DIO_Thumper",
     "Clementinise/CustomSounds"
-   ]
+   ],
+   "fork": {
+    "label": "LCSoundTool v81 Fork (ours)",
+    "url": "https://github.com/9-7-8/LC_ModForks/tree/main/LCSoundTool",
+    "note": "The original still works on v81 (tested 2026-12-01 with DIO_Thumper, AAAAAGHH and JesterFree: 13 sounds replaced, no errors) but is deprecated. Our maintained fork replaces it when both are installed. Not on Thunderstore yet."
+   }
   },
   {
    "id": "pacoito/LethalLevelLoaderUpdated",
