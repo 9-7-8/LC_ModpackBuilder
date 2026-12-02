@@ -28,6 +28,7 @@
   "scrap",
   "gear",
   "hud",
+  "scan",
   "late-game",
   "sounds",
   "emotes",
@@ -148,7 +149,7 @@
     "serverside"
    ],
    "rank": 5,
-   "section": "library",
+   "section": "gear",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -159,11 +160,16 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "popular"
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Rune580/LethalCompany_InputUtils",
@@ -262,7 +268,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "suit-tools"
   },
   {
    "id": "FlipMods/ReservedFlashlightSlot",
@@ -277,7 +284,7 @@
     "equipment"
    ],
    "rank": 9,
-   "section": "hud",
+   "section": "gear",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -297,7 +304,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "x753/Mimics",
@@ -389,7 +397,7 @@
     "equipment"
    ],
    "rank": 12,
-   "section": "hud",
+   "section": "gear",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -409,7 +417,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "malco/Lategame_Upgrades",
@@ -716,7 +725,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "suit-tools"
   },
   {
    "id": "Gemumoddo/LethalEmotesAPI",
@@ -1355,7 +1365,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Renegades/FlashlightToggle",
@@ -1389,7 +1400,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Sigurd/CSync",
@@ -1559,7 +1571,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "KoderTeh/Boombox_Controller",
@@ -1770,7 +1783,7 @@
     "clientside"
    ],
    "rank": 52,
-   "section": "hud",
+   "section": "scan",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -1988,7 +2001,8 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "subsection": "suit-tools"
   },
   {
    "id": "Renegades/WalkieUse",
@@ -2022,7 +2036,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Zaggy1024/OpenBodyCams",
@@ -2937,7 +2952,7 @@
     "clientside"
    ],
    "rank": 87,
-   "section": "hud",
+   "section": "scan",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -3025,7 +3040,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "suit-tools"
   },
   {
    "id": "zealsprince/Locker",
@@ -14714,8 +14730,8 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "hud",
-   "why_here": "Scan shows the type and number of monsters on the map.",
+   "section": "scan",
+   "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -15270,7 +15286,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "9_7_8/CompanyRnD",
@@ -15380,7 +15397,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "suit-tools"
   },
   {
    "id": "9_7_8/LazyMoons",
@@ -19519,7 +19537,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "SimonTendo/LCGoldScrapMod",
@@ -19656,7 +19675,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "Kittenji/Maxwell_ScrapItem",
@@ -19756,7 +19776,8 @@
     "meme",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Entity378/BuyableShotgunPlus",
@@ -19794,7 +19815,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "4902/Cruiser_Additions",
@@ -19830,7 +19852,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Zigzag/ChillaxScraps",
@@ -19902,7 +19925,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "Flof/MemeSoundboard",
@@ -19938,7 +19962,8 @@
     "meme",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "FlipMods/TooManyEmotesScrap",
@@ -20101,7 +20126,7 @@
    "sources": [
     "items-top100"
    ],
-   "section": "hud",
+   "section": "gear",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -20118,7 +20143,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Badham_Mods/CirnoFumoScrap",
@@ -20189,7 +20215,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "Jordo/BombCollar",
@@ -20224,7 +20251,8 @@
     "meme",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "ENZ/Lock_Doors_Mod",
@@ -20330,7 +20358,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "kerotein/YPlayBoombox",
@@ -20403,7 +20432,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "DistinctBlaze/DistinctMoonVariety",
@@ -20613,7 +20643,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "Terraformer9x/TerrasScrap",
@@ -20751,7 +20782,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Nases/Quick_Drop",
@@ -20894,7 +20926,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "SalakStudios/BetterShotgunShells",
@@ -20931,7 +20964,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "goblinfiend/Druggie",
@@ -21264,16 +21298,17 @@
    "pre_v81": false,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "ButteryStancakes/SpawnCycleFixes",
@@ -21360,16 +21395,17 @@
    "pre_v81": false,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Clementinise/CustomSounds",
@@ -21472,13 +21508,13 @@
    "test_flags": [],
    "deprecated": true,
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "deprecated",
     "pre-v81",
@@ -21486,7 +21522,8 @@
    ],
    "needed_by": [
     "Metrollen/FNAF_Moon"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Generic_GMD/Generic_Doorscript",
@@ -23666,7 +23703,7 @@
    "sources": [
     "scrap-top100"
    ],
-   "section": "hud",
+   "section": "scan",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -23767,7 +23804,7 @@
    "sources": [
     "scrap-top100"
    ],
-   "section": "hud",
+   "section": "scan",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -23798,7 +23835,7 @@
    "sources": [
     "scrap-top100"
    ],
-   "section": "hud",
+   "section": "scan",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -23889,7 +23926,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "MamboDancer/MobDrops",
@@ -24995,7 +25033,7 @@
    "sources": [
     "scrap-top100"
    ],
-   "section": "hud",
+   "section": "scan",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -25814,7 +25852,8 @@
     "content",
     "meme",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Crab_imitation/Reptilian_Suit",
@@ -25848,7 +25887,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Kats/Some_Suits",
@@ -25881,7 +25921,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "fonnymunkey/SimpleHats",
@@ -25949,7 +25990,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Sai/SaiCosmetics",
@@ -26015,7 +26057,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "JoshPack/SCP096",
@@ -26153,7 +26196,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "Pee_John_Labs/Lethal_Ugandan",
@@ -26188,7 +26232,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "Pee_John_Labs/Lethal_Master_Chief",
@@ -26223,7 +26268,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "Pee_John_Labs/Fortnite_Fishstick",
@@ -26258,7 +26304,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "My_Little_Team/Arctic_Survival_Suit",
@@ -26293,7 +26340,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "doppelwrangler/V1_and_V2_Suits",
@@ -26328,7 +26376,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "doppelwrangler/Gabriel_Suit",
@@ -26363,7 +26412,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "PizzaTissa/Gen2Replacement",
@@ -26460,7 +26510,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "ViViKo/MoreMaterials",
@@ -26528,7 +26579,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "happyfrosty/FrostySuits",
@@ -26564,7 +26616,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Dwarggo/Fashion_Company",
@@ -26597,7 +26650,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "AtomicStudio/Atomics_Cosmetics",
@@ -26755,17 +26809,18 @@
    "pre_v81": true,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "XuXiaolan/ReXuvination",
@@ -27276,7 +27331,7 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "hud",
+   "section": "scan",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -27627,17 +27682,18 @@
    "pre_v81": true,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "TheNameIsTyler/TurretSettings",
@@ -27728,17 +27784,18 @@
    "pre_v81": true,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Toshizuno/HideNotifications",
@@ -27996,17 +28053,18 @@
    "pre_v81": true,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "NotezyTeam/OopsAllFloodedFixed",
@@ -28074,7 +28132,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "dopadream/Motion_Tracker_V3",
@@ -28110,7 +28169,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "JacobG5/ReservedJsonSlots",
@@ -28127,7 +28187,7 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "other",
+   "section": "gear",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -28144,7 +28204,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "vy/JesterFearEffects",
@@ -28373,17 +28434,18 @@
    "pre_v81": true,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "fiufki/fiufkis_Scrap_Beta",
@@ -28755,20 +28817,21 @@
    "test_flags": [],
    "deprecated": true,
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "deprecated",
     "pre-v81"
    ],
    "needed_by": [
     "Aspect/BetterSprayPaint_v80Fix"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "rectorado/FontUpdate",
@@ -28853,7 +28916,7 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "hud",
+   "section": "scan",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -29165,17 +29228,18 @@
    "pre_v81": true,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Dev1A3/LobbyImprovements",
@@ -29704,16 +29768,17 @@
    "pre_v81": false,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Zigzag/Combined_Weathers_Toolkit",
@@ -29845,16 +29910,19 @@
    "pre_v81": false,
    "test_flags": [],
    "kind": [
-    "content"
+    "content",
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
     "content",
+    "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "ButteryStancakes/UpturnedVariety",
@@ -29983,16 +30051,17 @@
    "pre_v81": false,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "chuxiaaaa/LoadingInfo",
@@ -30070,7 +30139,7 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "other",
+   "section": "gear",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -30088,7 +30157,8 @@
     "immersive",
     "deprecated"
    ],
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "reserved-slots"
   },
   {
    "id": "s1ckboy/LethalHUD",
@@ -30278,13 +30348,13 @@
    "pre_v81": false,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular",
     "new"
@@ -30347,7 +30417,7 @@
    "pre_v81": false,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
@@ -30356,12 +30426,13 @@
     "taffyko-BetterSprayPaint"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular",
     "new",
     "needs-deprecated"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Hamunii/JetpackWarning",
@@ -30383,17 +30454,18 @@
    "test_flags": [],
    "deprecated": true,
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "deprecated"
    ],
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Lega/TheDoctor",
@@ -30572,7 +30644,7 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "hud",
+   "section": "scan",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -30979,16 +31051,17 @@
    "pre_v81": false,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "MikuOreo/LCStatsTracker",
@@ -31113,16 +31186,17 @@
    "pre_v81": false,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Scandal/Vandal_Electronics_Scanvan",
@@ -31159,7 +31233,8 @@
     "popular",
     "new",
     "lll"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "Scandal/ScandalLib",
@@ -31384,20 +31459,20 @@
    "sources": [
     "lepe-core"
    ],
-   "section": "gear",
+   "section": "scan",
    "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular",
     "pre-v81"
@@ -31725,18 +31800,19 @@
    "pre_v81": true,
    "test_flags": [],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular",
     "new",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "SimonTendo/LCLocalFixes",
@@ -31974,7 +32050,8 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "ButteryStancakes/RevisitStingers",
@@ -32994,6 +33071,680 @@
     "immersive",
     "pre-v81"
    ]
+  },
+  {
+   "id": "FlipMods/ReservedWeaponSlot",
+   "namespace": "FlipMods",
+   "name": "ReservedWeaponSlot",
+   "description": "Gives a dedicated Weapon slot on the right side of your screen that can optionally be purchased! This slot accepts all weapons, and even weapons from popular mods! Includes a Reserved ammo slot on the left side of the screen. (optional)",
+   "downloads": 1530136,
+   "last_updated": "2024-08-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-ReservedWeaponSlot-1.1.5.png",
+   "thunderstore_tags": [
+    "client-side",
+    "equipment"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "FlipMods/ReservedSprayPaintSlot",
+   "namespace": "FlipMods",
+   "name": "ReservedSprayPaintSlot",
+   "description": "Gives a dedicated SprayPaint slot on the right side of your screen that can optionally be purchased, and adds quality of life tweaks to them! Required ReservedItemSlotCore mod.",
+   "downloads": 924782,
+   "last_updated": "2025-02-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-ReservedSprayPaintSlot-1.1.3.png",
+   "thunderstore_tags": [
+    "client-side",
+    "equipment"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "FlipMods/ReservedUtilitySlot",
+   "namespace": "FlipMods",
+   "name": "ReservedUtilitySlot",
+   "description": "Gives a dedicated Utility slot on the right side of your screen that can optionally be purchased! Optional separate item slot for the key.",
+   "downloads": 564597,
+   "last_updated": "2025-02-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/FlipMods-ReservedUtilitySlot-1.0.7.png",
+   "thunderstore_tags": [
+    "tweaks-&-quality-of-life"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Squid/ReservedBeltBagSlot",
+   "namespace": "Squid",
+   "name": "ReservedBeltBagSlot",
+   "description": "A mod that adds a quickly made Utility Belt slot, created using the Reserved Slots and Reserved Json Slots mod.",
+   "downloads": 118483,
+   "last_updated": "2025-04-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Squid-ReservedBeltBagSlot-1.0.4.png",
+   "thunderstore_tags": [
+    "server-side",
+    "client-side",
+    "equipment"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Luck/LuckReservedBoombox",
+   "namespace": "Luck",
+   "name": "LuckReservedBoombox",
+   "description": "Reserve Ya Boombox",
+   "downloads": 213375,
+   "last_updated": "2024-02-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Luck-LuckReservedBoombox-1.0.8.png",
+   "thunderstore_tags": [
+    "server-side",
+    "client-side",
+    "equipment"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Luck/LuckReservedPersonalBoombox",
+   "namespace": "Luck",
+   "name": "LuckReservedPersonalBoombox",
+   "description": "Reserve Ya Personal Boombox",
+   "downloads": 19496,
+   "last_updated": "2024-02-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Luck-LuckReservedPersonalBoombox-1.0.4.png",
+   "thunderstore_tags": [
+    "server-side",
+    "client-side",
+    "equipment"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DeathWrench/ReservedBoomboxSlot",
+   "namespace": "DeathWrench",
+   "name": "ReservedBoomboxSlot",
+   "description": "Updated ReservedBoomboxSlot, for new ItemCore.",
+   "downloads": 67286,
+   "last_updated": "2024-04-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DeathWrench-ReservedBoomboxSlot-0.1.2.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DeathWrench/ReservedTZPSlot",
+   "namespace": "DeathWrench",
+   "name": "ReservedTZPSlot",
+   "description": "Dedicated TZP slot, that's all.",
+   "downloads": 32388,
+   "last_updated": "2024-04-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DeathWrench-ReservedTZPSlot-0.1.2.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "BaronDrakula/ReservedAnimalSlot",
+   "namespace": "BaronDrakula",
+   "name": "ReservedAnimalSlot",
+   "description": "Reserved slot for Lethal Company animals",
+   "downloads": 27757,
+   "last_updated": "2024-04-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/BaronDrakula-ReservedAnimalSlot-1.1.3.png",
+   "thunderstore_tags": [
+    "items",
+    "client-side"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Enchanted_Games/ReservedSoundboardSlot",
+   "namespace": "Enchanted_Games",
+   "name": "ReservedSoundboardSlot",
+   "description": "Adds an extra slot specifically for the soundboard!",
+   "downloads": 6475,
+   "last_updated": "2024-08-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Enchanted_Games-ReservedSoundboardSlot-1.0.1.png",
+   "thunderstore_tags": [
+    "items",
+    "client-side"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Zel/ReservedFlashPlus",
+   "namespace": "Zel",
+   "name": "ReservedFlashPlus",
+   "description": "Modified Reserved Flashlights by FlipMods To Support UltraFlashlight by 25BLUEMAN25",
+   "downloads": 18160,
+   "last_updated": "2024-08-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zel-ReservedFlashPlus-1.1.0.png",
+   "thunderstore_tags": [
+    "tweaks-&-quality-of-life"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Shlygly/ReservedVitaminDetectorSlot",
+   "namespace": "Shlygly",
+   "name": "ReservedVitaminDetectorSlot",
+   "description": "Gives a dedicated Vitamin Detector slot (an item from the Juices Mod) on the right side of your screen !",
+   "downloads": 2478,
+   "last_updated": "2024-08-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Shlygly-ReservedVitaminDetectorSlot-1.0.0.png",
+   "thunderstore_tags": [
+    "client-side",
+    "equipment"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Niro/LethalMonReservedSlot",
+   "namespace": "Niro",
+   "name": "LethalMonReservedSlot",
+   "description": "Reserved item slot addon for LethalMon",
+   "downloads": 18986,
+   "last_updated": "2024-08-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Niro-LethalMonReservedSlot-1.0.0.png",
+   "thunderstore_tags": [
+    "items",
+    "server-side"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "IceLCMods/MoreReservedItemSlots",
+   "namespace": "IceLCMods",
+   "name": "MoreReservedItemSlots",
+   "description": "A mod that just adds custom reserved item slots to hold items that are considered under the same category.",
+   "downloads": 15155,
+   "last_updated": "2024-10-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/IceLCMods-MoreReservedItemSlots-1.0.0.png",
+   "thunderstore_tags": [
+    "tweaks-&-quality-of-life"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "SnackSBR/ReservedRadarBoosterSlot",
+   "namespace": "SnackSBR",
+   "name": "ReservedRadarBoosterSlot",
+   "description": "Dedicated slot for the Radar Booster.",
+   "downloads": 10923,
+   "last_updated": "2024-03-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SnackSBR-ReservedRadarBoosterSlot-1.0.5.png",
+   "thunderstore_tags": [
+    "equipment"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "SnackSBR/ReservedPeeperSlot",
+   "namespace": "SnackSBR",
+   "name": "ReservedPeeperSlot",
+   "description": "Dedicated slot for the Peeper.",
+   "downloads": 9004,
+   "last_updated": "2024-03-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SnackSBR-ReservedPeeperSlot-1.0.5.png",
+   "thunderstore_tags": [
+    "equipment"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Azx/ReservedItemSlotCore_PlusNonScrapSlots",
+   "namespace": "Azx",
+   "name": "ReservedItemSlotCore_PlusNonScrapSlots",
+   "description": "This is a modified version of ReservedItemSlotCore which adds 2 dedicated non-scrap slots to the hotbar. Slot colors are configurable.",
+   "downloads": 9609,
+   "last_updated": "2025-12-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Azx-ReservedItemSlotCore_PlusNonScrapSlots-1.0.7.png",
+   "thunderstore_tags": [
+    "client-side",
+    "misc",
+    "equipment",
+    "items",
+    "server-side",
+    "tweaks-&-quality-of-life"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Vanilly/ReservedCustomScrapPosition",
+   "namespace": "Vanilly",
+   "name": "ReservedCustomScrapPosition",
+   "description": "Displays all scrap you have gathered on your body. All one handed vanilla scrap and Usual scrap is supported.",
+   "downloads": 661,
+   "last_updated": "2026-04-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Vanilly-ReservedCustomScrapPosition-1.0.0.png",
+   "thunderstore_tags": [
+    "tweaks-&-quality-of-life"
+   ],
+   "sources": [
+    "reserved-slots"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "reserved-slots",
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Feiryn/LethalMon",
+   "namespace": "Feiryn",
+   "name": "LethalMon",
+   "description": "[v64] Capture monsters and make them help you survive",
+   "downloads": 178277,
+   "last_updated": "2026-04-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Feiryn-LethalMon-0.6.10.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Shlygly/Juices_Mod",
+   "namespace": "Shlygly",
+   "name": "Juices_Mod",
+   "description": "Have you always wanted to sell juice to the company ? Strange, but anyway - now it's possible !",
+   "downloads": 64227,
+   "last_updated": "2025-11-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Shlygly-Juices_Mod-2.0.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -33190,6 +33941,46 @@
   {
    "id": "TinyTaurenTeam/TinyTaurenMurder",
    "why": "Superseded by Azx/LethalTraitor: newer, more downloads, same game mode."
+  },
+  {
+   "id": "DeathWrench/ReservedKeySlot",
+   "why": "Superseded by RogueCodes/ReservedKeySlot: newer, more downloads, same slot."
+  },
+  {
+   "id": "Graze/ReservedShotGunSlot",
+   "why": "Superseded by FlipMods/ReservedWeaponSlot: newer, more downloads, holds shotguns too."
+  },
+  {
+   "id": "riverbible/ReservedFlashlightSlotKR",
+   "why": "A Korean-translation variant of a FlipMods slot (language packs are left off)."
+  },
+  {
+   "id": "Viator/ReservedWalkieSlotKR",
+   "why": "A Korean-translation variant of a FlipMods slot (language packs are left off)."
+  },
+  {
+   "id": "samcha19/ReservedFlashlightSlotKR2",
+   "why": "A Korean-translation variant of a FlipMods slot (language packs are left off)."
+  },
+  {
+   "id": "Piggy/ReservedFlashlightSlotKR",
+   "why": "A Korean-translation variant of a FlipMods slot (language packs are left off)."
+  },
+  {
+   "id": "Piggy/ReservedSprayPaintSlotKR",
+   "why": "A Korean-translation variant of a FlipMods slot (language packs are left off)."
+  },
+  {
+   "id": "Piggy/ReservedWalkieSlotKR",
+   "why": "A Korean-translation variant of a FlipMods slot (language packs are left off)."
+  },
+  {
+   "id": "Piggy/ReservedUtilitySlotKR",
+   "why": "A Korean-translation variant of a FlipMods slot (language packs are left off)."
+  },
+  {
+   "id": "Piggy/ReservedWeaponSlotKR",
+   "why": "A Korean-translation variant of a FlipMods slot (language packs are left off)."
   }
  ],
  "section_rules": {
@@ -33271,6 +34062,22 @@
   "zeeblo/LethalMystery",
   "Jackexe/Lethal_Prop_Hunt",
   "Kesomannen/CompetitiveCompany",
-  "MillieTheSilly/SuperEclipse"
- ]
+  "MillieTheSilly/SuperEclipse",
+  "Enchanted_Games/ReservedSoundboardSlot",
+  "Shlygly/ReservedVitaminDetectorSlot",
+  "SnackSBR/ReservedPeeperSlot",
+  "Azx/ReservedItemSlotCore_PlusNonScrapSlots"
+ ],
+ "subsections": {
+  "cosmetics-suits": [
+   "vanilla-mesh",
+   "new-mesh",
+   "suit-tools"
+  ],
+  "gear": [
+   "gear-content",
+   "gear-tweaks",
+   "reserved-slots"
+  ]
+ }
 }
