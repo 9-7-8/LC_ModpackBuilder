@@ -43,7 +43,7 @@ Tests: `tools/smoketest/run.sh MB-<profile> [--mb-moon=Scene --mb-find=name]`, `
 The site should produce a code you paste into r2modman / Thunderstore Mod Manager ("Import profile → From code").
 - How codes work: the manager uploads `#r2modman\n` + base64(zip with `export.r2x`, a YAML list of `Author-Mod` + version) to `https://thunderstore.io/api/experimental/legacyprofile/create/` and gets back a key.
 - **That endpoint sends no CORS header** (checked 2026-12-01), so the GitHub Pages page can't make the code in the browser. Plan: a local script (or later a GitHub Action) builds the profile from `in-pack` mods and makes the code; the page shows the latest code, plus a downloadable `.r2z` file as a fallback. Making a code uploads to Thunderstore, so each one needs her yes.
-- Needs a pinned `version` on each in-pack mod (the one she tested). Not built yet: nothing is in the pack.
+- Needs a pinned `version` on each in-pack mod (the one she tested). **Built 2026-12-01:** the page's "Download modpack file" makes a .r2z (export.r2x, same format as the mod manager's own export; checked against her HomeBase-dev export) from the picks + patches + dependencies at their listed versions. `tools/make-code.py <r2z> --yes` turns it into a share code; that uploads to Thunderstore, so only with her yes. Not yet tried in the mod manager by hand.
 
 ## House rules
 - Same as the top-level `CLAUDE.md`. Never name her in any file that goes to GitHub (`SPEC-raw.md` is gitignored for that reason); run the name check from memory (`no-name-in-github-files`) before each commit.

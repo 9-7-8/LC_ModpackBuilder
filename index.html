@@ -199,6 +199,48 @@ const seenGroups = new Set(JSON.parse(localStorage.getItem("mb-groups-seen") || 
 let picked = new Set(JSON.parse(localStorage.getItem("mb-picked") || "[]"));
 const save = () => localStorage.setItem("mb-picked", JSON.stringify([...picked]));
 
+// ---- Modpack file (.r2z) for r2modman / Thunderstore Mod Manager: "Import profile" -> "From file" ----
+const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+const crc32 = b => { let c = 0xFFFFFFFF; for (const x of b) c = CRC[(c ^ x) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+function zipFiles(files) {   // files: [[name, Uint8Array]]
+  const enc = new TextEncoder(), parts = [], central = []; let off = 0;
+  for (const [name, data] of files) {
+    const nb = enc.encode(name), crc = crc32(data), h = new DataView(new ArrayBuffer(30));
+    h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint32(14, crc, true);
+    h.setUint32(18, data.length, true); h.setUint32(22, data.length, true); h.setUint16(26, nb.length, true);
+    parts.push(new Uint8Array(h.buffer), nb, data);
+    const c = new DataView(new ArrayBuffer(46));
+    c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint32(16, crc, true);
+    c.setUint32(20, data.length, true); c.setUint32(24, data.length, true); c.setUint16(28, nb.length, true); c.setUint32(42, off, true);
+    central.push(new Uint8Array(c.buffer), nb);
+    off += 30 + nb.length + data.length;
+  }
+  const size = central.reduce((a, x) => a + x.length, 0), e = new DataView(new ArrayBuffer(22));
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true);
+  e.setUint32(12, size, true); e.setUint32(16, off, true);
+  return new Blob([...parts, ...central, new Uint8Array(e.buffer)], { type: "application/zip" });
+}
+function packPackages() {   // every package the picked mods install: their replacements, patches and dependencies
+  const byId = Object.fromEntries(data.mods.map(m => [m.id, m]));
+  const roots = [...picked].map(id => byId[id]?.install_instead || id);
+  const auto = [...picked].flatMap(id => byId[id]?.auto_add || []);
+  const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...roots, ...auto].map(id => id.replace("/", "-"))];
+  while (stack.length) { const k = stack.pop(); if (need.has(k)) continue; need.add(k); for (const d of (pkgs[k]?.deps || [])) stack.push(d); }
+  return [...need].sort();
+}
+function downloadPack() {
+  const keys = packPackages();
+  let y = "profileName: Modpack Builder\nmods:\n";
+  for (const k of keys) {
+    const [ma, mi, pa] = (pkgs[k]?.version || "0.0.0").split(".").map(Number);
+    y += `  - name: ${k}\n    version:\n      major: ${ma}\n      minor: ${mi}\n      patch: ${pa || 0}\n    enabled: true\n`;
+  }
+  const blob = zipFiles([["export.r2x", new TextEncoder().encode(y)]]);
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "ModpackBuilder.r2z"; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+
 function tray() {
   const t = document.getElementById("tray");
   const byId = Object.fromEntries(data.mods.map(m => [m.id, m]));
@@ -221,9 +263,11 @@ function tray() {
     .map(([p, l]) => `<span class="rec">You picked ${l.length} mods ${esc(p.split("/")[1].replace(/_/g, " "))} supports: add it so they work together.</span>`).join("");
   t.innerHTML = picked.size
     ? `<span><b>${picked.size}</b> picked + ${deps} they need</span><span>about <b>${bytes(size)}</b></span>
-       <button id="clearall">Uncheck everything</button>${recs}${bad ? `<span style="color:#e06c6c">${bad} picked ${bad === 1 ? "is" : "are"} broken on v81</span>` : ""}
+       <button id="clearall">Uncheck everything</button><button id="dlpack">Download modpack file</button>${recs}${bad ? `<span style="color:#e06c6c">${bad} picked ${bad === 1 ? "is" : "are"} broken on v81</span>` : ""}
+       <span class="muted">The modpack file opens in r2modman or the Thunderstore Mod Manager: Import profile, then From file. ${""}</span>
        <span class="muted">Added up from each mod's download size, which is close to what it takes in the profile folder.${unknown ? ` ${unknown} have no size yet.` : ""}</span>`
     : `<span class="muted">Tick mods to see how big your modpack folder would be.</span>`;
+  const dl = document.getElementById("dlpack"); if (dl) dl.onclick = downloadPack;
   const c = document.getElementById("clearall");
   if (c) c.onclick = () => { picked.clear(); autoPicked.clear(); localStorage.setItem("mb-autopicked", "[]"); save(); render(); };
 }
