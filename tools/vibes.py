@@ -22,6 +22,7 @@ MEME = {
     "Badham_Mods/CirnoFumoScrap", "silhygames/FumoCompany", "goblinfiend/Druggie", "CTMods/KarmaForBeingAnnoying", "Jordo/BombCollar",
     "Spantle/BidenSoda", "Wexop/ColorfulJarOfPickles", "lvnqa/GojoScrap", "Zehs/TakeyPlush", "Taker/CannabisCompany",
     "MoonJuice/RubberChicken", "bcs4313/Lethal_Nuke", "Zehs/BlahajPlush", "MarshMan/DeezNuts", "DullHorses/MithzanScrap",
+    "Pee_John_Labs/Lethal_Ugandan", "happyfrosty/FrostySuits", "ExioMadeThis/Ahegao_Suit", "PizzaTissa/Gen2Replacement", "Pee_John_Labs/Fortnite_Fishstick",
     "Juustiiin/DIO_Thumper", "YippieDev/LethalApertureDunGen", "Jehlou/GottaGoLethal",
     # moons
     "Repyl/PeterGriffinHouse", "Magic_Wesley/MorvDonalds", "Magic_Wesley/Facto", "Dafini/Dafis_Mega_Moon_Pack_Emporium",
@@ -31,6 +32,7 @@ MEME = {
 # her third tag (2026-12-01): anything that references another property (games, films, comics, SCP, internet memes),
 # on top of immersive or meme. Moons in the pop-culture sub-section get it automatically.
 POP = {
+    "JoshPack/Kratos", "My_Little_Team/Arctic_Survival_Suit", "Pee_John_Labs/Fortnite_Fishstick", "Pee_John_Labs/LethalIsaac", "Pee_John_Labs/Lethal_Master_Chief", "Pee_John_Labs/Lethal_Ugandan", "doppelwrangler/Gabriel_Suit", "doppelwrangler/V1_and_V2_Suits", "happyfrosty/FrostySuits", "MordenX/KanamiReplacementMod",
     "Spantle/BidenSoda", "TestAccount666/VoidLeak", "lvnqa/GojoScrap", "rainbow137/MikuScrap", "BoboBoba/XIVItems",
     "Pikmanfan2002/PikminScrap", "RealeStudios/SM64Scrap", "Canigou_Sudio/Sonic_Scraps", "RealeStudios/WhompsFortress",
     "RealeStudios/ShiftingSandLand", "Zehs/BlahajPlush",

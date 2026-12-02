@@ -25770,6 +25770,5408 @@
     "popular",
     "pre-v81"
    ]
+  },
+  {
+   "id": "ExioMadeThis/Ahegao_Suit",
+   "namespace": "ExioMadeThis",
+   "name": "Ahegao_Suit",
+   "description": "Adds a scuffed ahegao suit.",
+   "downloads": 0,
+   "last_updated": "2023-11-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ExioMadeThis-Ahegao_Suit-1.0.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Crab_imitation/Reptilian_Suit",
+   "namespace": "Crab_imitation",
+   "name": "Reptilian_Suit",
+   "description": "Adds a glow in the dark crocodile themed suit.",
+   "downloads": 703028,
+   "last_updated": "2023-12-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Crab_imitation-Reptilian_Suit-1.0.1.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Kats/Some_Suits",
+   "namespace": "Kats",
+   "name": "Some_Suits",
+   "description": "Three fun new suits to run around in!",
+   "downloads": 781121,
+   "last_updated": "2023-12-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Kats-Some_Suits-1.0.6.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "fonnymunkey/SimpleHats",
+   "namespace": "fonnymunkey",
+   "name": "SimpleHats",
+   "description": "SimpleHats MoreCompany Cosmetic Pack",
+   "downloads": 751925,
+   "last_updated": "2023-12-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/fonnymunkey-SimpleHats-1.0.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "cosmetics"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ViViKo/ViViKoCosmetics",
+   "namespace": "ViViKo",
+   "name": "ViViKoCosmetics",
+   "description": "Adds all of ViViKo's cosmetics. More soon.",
+   "downloads": 742275,
+   "last_updated": "2023-12-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ViViKo-ViViKoCosmetics-1.5.0.png",
+   "thunderstore_tags": [
+    "suits",
+    "asset-replacements"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Sai/SaiCosmetics",
+   "namespace": "Sai",
+   "name": "SaiCosmetics",
+   "description": "Adds a few cosmetics to MoreCompany. Will be updated regularly",
+   "downloads": 573495,
+   "last_updated": "2023-12-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Sai-SaiCosmetics-1.1.0.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "happyfrosty/FrostySuits2",
+   "namespace": "happyfrosty",
+   "name": "FrostySuits2",
+   "description": "happy frosty happy suits 2",
+   "downloads": 906094,
+   "last_updated": "2024-01-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/happyfrosty-FrostySuits2-1.0.9.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "JoshPack/SCP096",
+   "namespace": "JoshPack",
+   "name": "SCP096",
+   "description": "Adds 096 from scp shyguy",
+   "downloads": 496467,
+   "last_updated": "2024-01-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/JoshPack-SCP096-1.0.1.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "EliteMasterEric/WackyCosmetics",
+   "namespace": "EliteMasterEric",
+   "name": "WackyCosmetics",
+   "description": "A cosmetics addon for MoreCompany.",
+   "downloads": 1897139,
+   "last_updated": "2024-01-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/EliteMasterEric-WackyCosmetics-2.0.0.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "JoshPack/Kratos",
+   "namespace": "JoshPack",
+   "name": "Kratos",
+   "description": "Adds a Kratos suit that replaces your model",
+   "downloads": 396836,
+   "last_updated": "2024-01-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/JoshPack-Kratos-1.0.1.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Pee_John_Labs/LethalIsaac",
+   "namespace": "Pee_John_Labs",
+   "name": "LethalIsaac",
+   "description": "Scavenge as the famous engineer Isaac Clarke from Dead Space",
+   "downloads": 510770,
+   "last_updated": "2024-01-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Pee_John_Labs-LethalIsaac-1.0.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Pee_John_Labs/Lethal_Ugandan",
+   "namespace": "Pee_John_Labs",
+   "name": "Lethal_Ugandan",
+   "description": "Do you know the way? Uganda Knucles does. This is a suit model replacer mod.",
+   "downloads": 524314,
+   "last_updated": "2024-01-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Pee_John_Labs-Lethal_Ugandan-0.1.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Pee_John_Labs/Lethal_Master_Chief",
+   "namespace": "Pee_John_Labs",
+   "name": "Lethal_Master_Chief",
+   "description": "Play Lethal Company as the demon himself, Master Chief. This is an additional suit with a custom model.",
+   "downloads": 738739,
+   "last_updated": "2024-01-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Pee_John_Labs-Lethal_Master_Chief-0.1.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Pee_John_Labs/Fortnite_Fishstick",
+   "namespace": "Pee_John_Labs",
+   "name": "Fortnite_Fishstick",
+   "description": "Fishstick from fortnite",
+   "downloads": 453002,
+   "last_updated": "2024-01-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Pee_John_Labs-Fortnite_Fishstick-0.1.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "My_Little_Team/Arctic_Survival_Suit",
+   "namespace": "My_Little_Team",
+   "name": "Arctic_Survival_Suit",
+   "description": "Adds Arctic Survival Suit from Dead Space 3 using x753's More Suits mod! Thanks Shaban Hafizsalim from sketchfab for the 3d model",
+   "downloads": 372182,
+   "last_updated": "2024-01-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/My_Little_Team-Arctic_Survival_Suit-1.0.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "doppelwrangler/V1_and_V2_Suits",
+   "namespace": "doppelwrangler",
+   "name": "V1_and_V2_Suits",
+   "description": "custom v1/v2 suit models from ULTRAKILL, created by hakita",
+   "downloads": 481908,
+   "last_updated": "2024-01-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/doppelwrangler-V1_and_V2_Suits-0.4.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "doppelwrangler/Gabriel_Suit",
+   "namespace": "doppelwrangler",
+   "name": "Gabriel_Suit",
+   "description": "custom gabriel suit model from ULTRAKILL, created by hakita",
+   "downloads": 430933,
+   "last_updated": "2024-01-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/doppelwrangler-Gabriel_Suit-0.2.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "PizzaTissa/Gen2Replacement",
+   "namespace": "PizzaTissa",
+   "name": "Gen2Replacement",
+   "description": "The worst model replacement project",
+   "downloads": 372808,
+   "last_updated": "2024-01-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/PizzaTissa-Gen2Replacement-0.0.5.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "model-replacers",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Mhz/MoreHead",
+   "namespace": "Mhz",
+   "name": "MoreHead",
+   "description": "Simple cosmetics, joy for you.",
+   "downloads": 1703883,
+   "last_updated": "2024-02-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Mhz-MoreHead-1.2.6.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "GhostbustingTrio/CustomFunSuits",
+   "namespace": "GhostbustingTrio",
+   "name": "CustomFunSuits",
+   "description": "Adds a selection of fun suits",
+   "downloads": 941152,
+   "last_updated": "2024-02-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/GhostbustingTrio-CustomFunSuits-1.8.3.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ViViKo/MoreMaterials",
+   "namespace": "ViViKo",
+   "name": "MoreMaterials",
+   "description": "More Suits Addon which adds custom materials to be used by other suit mods.",
+   "downloads": 1831502,
+   "last_updated": "2024-03-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ViViKo-MoreMaterials-1.3.2.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MordenX/KanamiReplacementMod",
+   "namespace": "MordenX",
+   "name": "KanamiReplacementMod",
+   "description": "Kanami MOD",
+   "downloads": 427036,
+   "last_updated": "2024-05-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MordenX-KanamiReplacementMod-1.3.0.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "happyfrosty/FrostySuits",
+   "namespace": "happyfrosty",
+   "name": "FrostySuits",
+   "description": "JOSH HUTCHERSON + PETER + BRIAN GRIFFIN UPDATE! Over a dozen suit skins, with more on the way! Join our server to suggest new skins: https://discord.gg/KpwNXzBAnC",
+   "downloads": 1990467,
+   "last_updated": "2024-07-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/happyfrosty-FrostySuits-2.0.0.png",
+   "thunderstore_tags": [
+    "suits",
+    "cosmetics"
+   ],
+   "sources": [
+    "toomanycosmetics-pack"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pop-culture",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Dwarggo/Fashion_Company",
+   "namespace": "Dwarggo",
+   "name": "Fashion_Company",
+   "description": "Our loyal [Suit Technicians] are dedicated to making sure you look your best while dying inside an abandoned facility! Our standard package includes 8 unique suits to choose from!",
+   "downloads": 870808,
+   "last_updated": "2024-01-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Dwarggo-Fashion_Company-1.3.1.png",
+   "thunderstore_tags": [
+    "suits"
+   ],
+   "sources": [
+    "lepe-cosmetics"
+   ],
+   "section": "cosmetics-suits",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "AtomicStudio/Atomics_Cosmetics",
+   "namespace": "AtomicStudio",
+   "name": "Atomics_Cosmetics",
+   "description": "Adds new cosmetics via the MoreCompany mod. 30+ Cosmetics by me!",
+   "downloads": 476354,
+   "last_updated": "2025-01-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AtomicStudio-Atomics_Cosmetics-1.3.4.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "lepe-cosmetics"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Smxrez/SimpleCompany",
+   "namespace": "Smxrez",
+   "name": "SimpleCompany",
+   "description": "[2.0.0 - Overhauled entire mod] Adds 21 new vanilla-esque equipment themed cosmetics via MoreCompany",
+   "downloads": 432423,
+   "last_updated": "2026-05-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Smxrez-SimpleCompany-2.0.4.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "lepe-cosmetics"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Smxrez/FashionableCompany",
+   "namespace": "Smxrez",
+   "name": "FashionableCompany",
+   "description": "Adds 20 new vanilla-esque fashion themed cosmetics via MoreCompany",
+   "downloads": 275205,
+   "last_updated": "2026-06-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Smxrez-FashionableCompany-1.2.1.png",
+   "thunderstore_tags": [
+    "cosmetics"
+   ],
+   "sources": [
+    "lepe-cosmetics"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Zehs/LCBetterSavesFix",
+   "namespace": "Zehs",
+   "name": "LCBetterSavesFix",
+   "description": "Fixes the LCBetterSaves mod to work properly with the LethalModDataLib mod.",
+   "downloads": 503681,
+   "last_updated": "2024-07-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zehs-LCBetterSavesFix-1.0.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "bug-fixes"
+   ],
+   "sources": [
+    "lepe-extra"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "broken_via": [
+    "Pooble/LCBetterSaves"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "broken",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "lolieg/CruiserVolumeControl",
+   "namespace": "lolieg",
+   "name": "CruiserVolumeControl",
+   "description": "Super simple mod to control the radio volume of the cruiser using LethalConfig",
+   "downloads": 174539,
+   "last_updated": "2024-11-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/lolieg-CruiserVolumeControl-1.0.2.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-extra"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "XuXiaolan/ReXuvination",
+   "namespace": "XuXiaolan",
+   "name": "ReXuvination",
+   "description": "Mod that currently completely optimises collision performance in the game.",
+   "downloads": 559870,
+   "last_updated": "2025-07-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/XuXiaolan-ReXuvination-1.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "performance"
+   ],
+   "sources": [
+    "lepe-extra"
+   ],
+   "section": "performance",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Mellowdy/CruiserTunes",
+   "namespace": "Mellowdy",
+   "name": "CruiserTunes",
+   "description": "Allows the use of custom music for the Company Cruiser radio (also adds other QoL config settings to the radio)",
+   "downloads": 493705,
+   "last_updated": "2026-05-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Mellowdy-CruiserTunes-1.3.8.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "audio",
+    "clientside",
+    "equipment",
+    "cosmetics",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "lepe-extra"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "DiFFoZ/HarmonyXTranspilerFix",
+   "namespace": "DiFFoZ",
+   "name": "HarmonyXTranspilerFix",
+   "description": "Fixes HarmonyX Transpiler cause patched method to behave incorrectly",
+   "downloads": 1443827,
+   "last_updated": "2026-09-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DiFFoZ-HarmonyXTranspilerFix-1.4.0.png",
+   "thunderstore_tags": [
+    "bug-fixes"
+   ],
+   "sources": [
+    "lepe-extra"
+   ],
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
+  },
+  {
+   "id": "mr_hat/HatLib",
+   "namespace": "mr_hat",
+   "name": "HatLib",
+   "description": "Library for my mods",
+   "downloads": 101701,
+   "last_updated": "2026-10-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mr_hat-HatLib-0.0.8.png",
+   "thunderstore_tags": [
+    "libraries"
+   ],
+   "sources": [
+    "lepe-extra"
+   ],
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "NutNutty/AlwaysPickup",
+   "namespace": "NutNutty",
+   "name": "AlwaysPickup",
+   "description": "Allows you to pickup equipment before the game has started.",
+   "downloads": 318844,
+   "last_updated": "2023-12-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/NutNutty-AlwaysPickup-1.2.0.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "taffyko/QuickQuitToMenu",
+   "namespace": "taffyko",
+   "name": "QuickQuitToMenu",
+   "description": "Instantly quit to the main menu with Ctrl-Alt-Shift-Q, even at times when you are soft-locked or unable to access the pause menu.",
+   "downloads": 181544,
+   "last_updated": "2024-01-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/taffyko-QuickQuitToMenu-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "flerouwu/LC_FastStartup",
+   "namespace": "flerouwu",
+   "name": "LC_FastStartup",
+   "description": "Lethal Company mod to skip the animations / splashes that play on game startup.",
+   "downloads": 419750,
+   "last_updated": "2024-02-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/flerouwu-LC_FastStartup-1.1.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "performance",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "quackandcheese/ToggleMute",
+   "namespace": "quackandcheese",
+   "name": "ToggleMute",
+   "description": "A mod for Lethal Company that adds a customizable toggle mute hotkey",
+   "downloads": 1366025,
+   "last_updated": "2024-02-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/quackandcheese-ToggleMute-1.3.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "gamehog44/LethalRadiation",
+   "namespace": "gamehog44",
+   "name": "LethalRadiation",
+   "description": "Adds repercussions for removing the apparatus. Including: damage every hour, and screen blur",
+   "downloads": 679356,
+   "last_updated": "2024-02-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/gamehog44-LethalRadiation-1.2.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TestAccount666/NoPocketSounds",
+   "namespace": "TestAccount666",
+   "name": "NoPocketSounds",
+   "description": "This mod disables sound coming from item while they're in your pocket.",
+   "downloads": 103492,
+   "last_updated": "2024-03-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TestAccount666-NoPocketSounds-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "SylviBlossom/TerminalConflictFix",
+   "namespace": "SylviBlossom",
+   "name": "TerminalConflictFix",
+   "description": "Narrows down terminal conflicts if more letters match one word than another",
+   "downloads": 682875,
+   "last_updated": "2024-03-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SylviBlossom-TerminalConflictFix-1.2.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Woecust/Immersive_Visor",
+   "namespace": "Woecust",
+   "name": "Immersive_Visor",
+   "description": "More reactive visor mod. \nCurrently in BETA",
+   "downloads": 0,
+   "last_updated": "2024-03-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Woecust-Immersive_Visor-0.5.2.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "CTNOriginals/CrossHair",
+   "namespace": "CTNOriginals",
+   "name": "CrossHair",
+   "description": "Adds a CrossHair to the center of your screen (-  +  -) to indicate where you are aiming.",
+   "downloads": 1260617,
+   "last_updated": "2024-04-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/CTNOriginals-CrossHair-1.1.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "thej01/FearOverhauled",
+   "namespace": "thej01",
+   "name": "FearOverhauled",
+   "description": "Gives the \"fear\" mechanic (seeing a dead body, seeing a forest giant) a gameplay purpose.",
+   "downloads": 0,
+   "last_updated": "2024-04-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/thej01-FearOverhauled-1.1.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "Fusition/BetterSpectate",
+   "namespace": "Fusition",
+   "name": "BetterSpectate",
+   "description": "This client-side mod aims to provide highly customizable improvements to the spectator camera.",
+   "downloads": 0,
+   "last_updated": "2024-05-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Fusition-BetterSpectate-1.0.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "after-death",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "DBJ/BetterScanVision",
+   "namespace": "DBJ",
+   "name": "BetterScanVision",
+   "description": "Light your way through the darkness with every scan. Highly configurable.",
+   "downloads": 243582,
+   "last_updated": "2024-05-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DBJ-BetterScanVision-0.0.6.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TestAccount666/PoisonPuffer",
+   "namespace": "TestAccount666",
+   "name": "PoisonPuffer",
+   "description": "The spore lizard has evolved to be poisonous!",
+   "downloads": 144942,
+   "last_updated": "2024-06-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TestAccount666-PoisonPuffer-1.3.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "monsters"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "WhiteSpike/Maneater_Damage_Patch",
+   "namespace": "WhiteSpike",
+   "name": "Maneater_Damage_Patch",
+   "description": "Mod focused on patching the maneater's behaviour in regards of taking damage to account for how much force the damage is dealt with rather than always consdering it as one point of damage",
+   "downloads": 195084,
+   "last_updated": "2024-08-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WhiteSpike-Maneater_Damage_Patch-1.0.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Terraformer9x/JesterDoorSlam",
+   "namespace": "Terraformer9x",
+   "name": "JesterDoorSlam",
+   "description": "Makes popped Jesters slam open doors, provided they've built up enough speed.",
+   "downloads": 0,
+   "last_updated": "2024-08-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Terraformer9x-JesterDoorSlam-1.0.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "Boniato/CustomPaintings",
+   "namespace": "Boniato",
+   "name": "CustomPaintings",
+   "description": "Add your own custom paintings to the game! This is an improved version of LethalPaintings.",
+   "downloads": 86134,
+   "last_updated": "2024-10-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Boniato-CustomPaintings-2.0.0.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "clientside",
+    "poster"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "WhiteSpike/Moon_Scrap_Limits_Patch",
+   "namespace": "WhiteSpike",
+   "name": "Moon_Scrap_Limits_Patch",
+   "description": "Mod focused on patching the scrap generation code to consider the selected level's minimum and maximum total scrap value fields stored in it. This is meant for people who wish to use these values and are able to configure them to their desire.",
+   "downloads": 18806,
+   "last_updated": "2024-10-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WhiteSpike-Moon_Scrap_Limits_Patch-1.0.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "moons"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Horsey4/RNGConfigurator",
+   "namespace": "Horsey4",
+   "name": "RNGConfigurator",
+   "description": "Allows the host to override the chance of random events.",
+   "downloads": 48327,
+   "last_updated": "2024-11-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Horsey4-RNGConfigurator-1.2.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "mrov/LethalRichPresenceExperimental",
+   "namespace": "mrov",
+   "name": "LethalRichPresenceExperimental",
+   "description": "Discord Rich Presence support in-game.",
+   "downloads": 225002,
+   "last_updated": "2024-11-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mrov-LethalRichPresenceExperimental-0.2.0.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "dopadream/BarberMaterialTweaks",
+   "namespace": "dopadream",
+   "name": "BarberMaterialTweaks",
+   "description": "Tweaks and fixes for the Barber's materials",
+   "downloads": 175442,
+   "last_updated": "2024-11-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/dopadream-BarberMaterialTweaks-1.1.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "monsters",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "giosuel/ToiletPaperNormalizer",
+   "namespace": "giosuel",
+   "name": "ToiletPaperNormalizer",
+   "description": "Makes it so toilet paper doesn't cover the whole screen when carried",
+   "downloads": 230499,
+   "last_updated": "2024-11-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/giosuel-ToiletPaperNormalizer-1.0.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "dopadream/HexiShotgunTweaks",
+   "namespace": "dopadream",
+   "name": "HexiShotgunTweaks",
+   "description": "Tweaks HexiBetterShotgun to have updated/configurable visuals.",
+   "downloads": 169642,
+   "last_updated": "2024-12-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/dopadream-HexiShotgunTweaks-1.0.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TheNameIsTyler/TurretSettings",
+   "namespace": "TheNameIsTyler",
+   "name": "TurretSettings",
+   "description": "Mod that allows for configuration of common Turret settings",
+   "downloads": 54269,
+   "last_updated": "2024-12-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheNameIsTyler-TurretSettings-1.2.0.png",
+   "thunderstore_tags": [
+    "hazards",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Darkbrewery/Emblem",
+   "namespace": "Darkbrewery",
+   "name": "Emblem",
+   "description": "Title & loading screen customizations",
+   "downloads": 0,
+   "last_updated": "2024-12-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Darkbrewery-Emblem-1.6.4.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "itekso/SlipperyShotgun",
+   "namespace": "itekso",
+   "name": "SlipperyShotgun",
+   "description": "Adds a chance to drop your gun after shooting... (Compatible with PiggysVarietyMod)",
+   "downloads": 90887,
+   "last_updated": "2025-01-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/itekso-SlipperyShotgun-1.3.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "equipment",
+    "hazards"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Toshizuno/HideNotifications",
+   "namespace": "Toshizuno",
+   "name": "HideNotifications",
+   "description": "Disables a majority of the notifications in the game for a more immersive or less annoying experience.",
+   "downloads": 41681,
+   "last_updated": "2025-01-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Toshizuno-HideNotifications-1.0.0.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Unyucord/TransmitPunctuation",
+   "namespace": "Unyucord",
+   "name": "TransmitPunctuation",
+   "description": "The transmit command removes punctuation, this mod removes that limitation.",
+   "downloads": 279222,
+   "last_updated": "2025-01-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Unyucord-TransmitPunctuation-1.0.3.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "darmuh/ShipColors",
+   "namespace": "darmuh",
+   "name": "ShipColors",
+   "description": "Style your ship with your own personal colors! (Now with visibility feature)",
+   "downloads": 58705,
+   "last_updated": "2025-02-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/darmuh-ShipColors-0.3.4.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "JacuJ/YippeeTwo",
+   "namespace": "JacuJ",
+   "name": "YippeeTwo",
+   "description": "An improved and configurable yippee bug - Powered by SoundAPI",
+   "downloads": 284636,
+   "last_updated": "2025-02-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/JacuJ-YippeeTwo-1.2.2.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DuskWise/DeadlyShotgun",
+   "namespace": "DuskWise",
+   "name": "DeadlyShotgun",
+   "description": "Enhances the shotgun's blast with a beefier sound.",
+   "downloads": 51009,
+   "last_updated": "2025-02-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DuskWise-DeadlyShotgun-1.0.1.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DaXcess/NoJumpDelay",
+   "namespace": "DaXcess",
+   "name": "NoJumpDelay",
+   "description": "Removes the delay when jumping",
+   "downloads": 676897,
+   "last_updated": "2025-03-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DaXcess-NoJumpDelay-1.1.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "dopadream/Atlas",
+   "namespace": "dopadream",
+   "name": "Atlas",
+   "description": "Adds dynamic HDRI skyboxes to moons based on theme",
+   "downloads": 226779,
+   "last_updated": "2025-03-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/dopadream-Atlas-1.0.7.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "AtomicStudio/Moved_Magnet_Switch",
+   "namespace": "AtomicStudio",
+   "name": "Moved_Magnet_Switch",
+   "description": "Ever hated going to the back of the ship? Now you don't have to!",
+   "downloads": 297350,
+   "last_updated": "2025-03-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/AtomicStudio-Moved_Magnet_Switch-1.5.0.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "NotezyTeam/OopsAllFloodedFixed",
+   "namespace": "NotezyTeam",
+   "name": "OopsAllFloodedFixed",
+   "description": "Fixes squirrelboydev's OopsAllFlooded mod",
+   "downloads": 37115,
+   "last_updated": "2025-03-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/NotezyTeam-OopsAllFloodedFixed-0.1.5.png",
+   "thunderstore_tags": [
+    "bug-fixes"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MissileMann/EliteFlashlight",
+   "namespace": "MissileMann",
+   "name": "EliteFlashlight",
+   "description": "Adds a new tier of flashlight that has a wider and longer light than the pro's and has a longer battery life.",
+   "downloads": 227492,
+   "last_updated": "2025-03-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MissileMann-EliteFlashlight-1.1.0.png",
+   "thunderstore_tags": [
+    "tools",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "dopadream/Motion_Tracker_V3",
+   "namespace": "dopadream",
+   "name": "Motion_Tracker_V3",
+   "description": "Adds a Motion Tracker similar to the one in Alien: Isolation. Now with SFX",
+   "downloads": 85250,
+   "last_updated": "2025-03-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/dopadream-Motion_Tracker_V3-1.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "JacobG5/ReservedJsonSlots",
+   "namespace": "JacobG5",
+   "name": "ReservedJsonSlots",
+   "description": "Allows adding item slots with JSON files.",
+   "downloads": 188278,
+   "last_updated": "2025-04-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/JacobG5-ReservedJsonSlots-1.2.0.png",
+   "thunderstore_tags": [
+    "tools",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "vy/JesterFearEffects",
+   "namespace": "vy",
+   "name": "JesterFearEffects",
+   "description": "If the player is indoors, give the player mid-level fear when jester winds, and high-level fear when jester is popped",
+   "downloads": 42942,
+   "last_updated": "2025-05-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/vy-JesterFearEffects-1.0.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "SysFAB/LCZoom",
+   "namespace": "SysFAB",
+   "name": "LCZoom",
+   "description": "Simple and customizable zoom mod for Lethal Company",
+   "downloads": 21243,
+   "last_updated": "2025-05-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SysFAB-LCZoom-1.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "baer1/CompatibleSaves",
+   "namespace": "baer1",
+   "name": "CompatibleSaves",
+   "description": "Removes the annoying \"Some saves files are incompatible\" popup",
+   "downloads": 35618,
+   "last_updated": "2025-06-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/baer1-CompatibleSaves-1.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ScienceBird/MoreCupboards",
+   "namespace": "ScienceBird",
+   "name": "MoreCupboards",
+   "description": "Allows you to buy more storage cupboards for your ship.",
+   "downloads": 61173,
+   "last_updated": "2025-06-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ScienceBird-MoreCupboards-1.4.0.png",
+   "thunderstore_tags": [
+    "furniture",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "super_fucking_cool_and_badass_team/MPLCPP",
+   "namespace": "super_fucking_cool_and_badass_team",
+   "name": "MPLCPP",
+   "description": "Stands for Monty's Pleasant Little Custom Paintings Pack, duh!",
+   "downloads": 29806,
+   "last_updated": "2025-06-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/super_fucking_cool_and_badass_team-MPLCPP-1.3.5.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "riveren/TurretSounds",
+   "namespace": "riveren",
+   "name": "TurretSounds",
+   "description": "Implements subtle turning sounds to turrets, alerting you of their presence nearby.",
+   "downloads": 42036,
+   "last_updated": "2025-06-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/riveren-TurretSounds-1.0.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Juzlus/FlickeringFlashlight",
+   "namespace": "Juzlus",
+   "name": "FlickeringFlashlight",
+   "description": "This mod adds random flashlight flickering at low battery levels, enhancing tension and realism during gameplay. Possible configuration.",
+   "downloads": 74088,
+   "last_updated": "2025-07-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Juzlus-FlickeringFlashlight-1.0.1.png",
+   "thunderstore_tags": [
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "fiufki/fiufkis_Scrap_Beta",
+   "namespace": "fiufki",
+   "name": "fiufkis_Scrap_Beta",
+   "description": "[2.0.0 Update] A mod of my vanilla styled scrap.",
+   "downloads": 39504,
+   "last_updated": "2025-07-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/fiufki-fiufkis_Scrap_Beta-2.0.2.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81",
+    "lll"
+   ]
+  },
+  {
+   "id": "Treyson/Frisbee",
+   "namespace": "Treyson",
+   "name": "Frisbee",
+   "description": "Adds a throwable frisbee with Variants and a Golden Friscoin???",
+   "downloads": 45545,
+   "last_updated": "2025-07-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Treyson-Frisbee-1.0.5.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "scrap",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DemonMae/Black_Fog_Weather",
+   "namespace": "DemonMae",
+   "name": "Black_Fog_Weather",
+   "description": "Adds a weather type based on an event of the same name from Voices of the Void.",
+   "downloads": 70577,
+   "last_updated": "2025-09-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DemonMae-Black_Fog_Weather-1.1.1.png",
+   "thunderstore_tags": [
+    "weather"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "mborsh/Entrance_Blocker",
+   "namespace": "mborsh",
+   "name": "Entrance_Blocker",
+   "description": "I don't know what to write here, I should probably describe the mod, but the title already does that..?",
+   "downloads": 53162,
+   "last_updated": "2025-10-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mborsh-Entrance_Blocker-1.0.6.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "hazards"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TestAccount666/DoorBreach",
+   "namespace": "TestAccount666",
+   "name": "DoorBreach",
+   "description": "Open doors with style",
+   "downloads": 226852,
+   "last_updated": "2025-10-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TestAccount666-DoorBreach-1.5.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "TestAccount666/MalfunctioningDoors",
+   "namespace": "TestAccount666",
+   "name": "MalfunctioningDoors",
+   "description": "Who needs working doors anyway?",
+   "downloads": 111983,
+   "last_updated": "2025-10-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TestAccount666-MalfunctioningDoors-1.14.0.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "mattymatty/FurnitureLock",
+   "namespace": "mattymatty",
+   "name": "FurnitureLock",
+   "description": "Nail Furniture into place",
+   "downloads": 274621,
+   "last_updated": "2025-10-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mattymatty-FurnitureLock-1.4.5.png",
+   "thunderstore_tags": [
+    "serverside",
+    "furniture",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DiFFoZ/DiFFoZTweaks",
+   "namespace": "DiFFoZ",
+   "name": "DiFFoZTweaks",
+   "description": "Silly Tweaks",
+   "downloads": 260378,
+   "last_updated": "2026-09-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DiFFoZ-DiFFoZTweaks-1.7.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "bug-fixes",
+    "performance",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "broad",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "slayer6409/LethalScrollFix",
+   "namespace": "slayer6409",
+   "name": "LethalScrollFix",
+   "description": "Fixes the scrolling jumping to the top and bottom for all UI scrolling",
+   "downloads": 154605,
+   "last_updated": "2025-11-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/slayer6409-LethalScrollFix-0.0.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "bug-fixes"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "mattymatty/LobbyControl",
+   "namespace": "mattymatty",
+   "name": "LobbyControl",
+   "description": "A collection of Patches for Lethal Company with Quality of life changes for the Host. ( LateJoin Included )",
+   "downloads": 1234759,
+   "last_updated": "2026-10-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mattymatty-LobbyControl-2.6.0.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "serverside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "broad",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "taffyko/BetterSprayPaint",
+   "namespace": "taffyko",
+   "name": "BetterSprayPaint",
+   "description": "Significantly more responsive and reliable painting, many bug-fixes, infinite spray paint, longer range, quieter sounds. Adds an erase feature, as well as the ability to control color and brush size. All configurable.",
+   "downloads": 0,
+   "last_updated": "2025-11-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/taffyko-BetterSprayPaint-2.1.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": [
+    "Aspect/BetterSprayPaint_v80Fix"
+   ]
+  },
+  {
+   "id": "rectorado/FontUpdate",
+   "namespace": "rectorado",
+   "name": "FontUpdate",
+   "description": "Updates LC's font, adding the expanded latin unicode characters list.",
+   "downloads": 113598,
+   "last_updated": "2025-11-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-FontUpdate-0.8.2.png",
+   "thunderstore_tags": [
+    "clientside",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "paradoxum/AmbientPackMusicFork",
+   "namespace": "paradoxum",
+   "name": "AmbientPackMusicFork",
+   "description": "A fork of AmbientPackMusic to support more recent versions of loaforcsSoundAPI [LethalResonance Compatible]",
+   "downloads": 40339,
+   "last_updated": "2025-12-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/paradoxum-AmbientPackMusicFork-1.1.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "XuXiaolan/ScannableLuck",
+   "namespace": "XuXiaolan",
+   "name": "ScannableLuck",
+   "description": "Adds a visual luck ScanNode to furniture with luck!",
+   "downloads": 9591,
+   "last_updated": "2025-12-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/XuXiaolan-ScannableLuck-1.0.1.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "WhiteSpike/Extend_Deadline",
+   "namespace": "WhiteSpike",
+   "name": "Extend_Deadline",
+   "description": "Mod focused on providing an interactive terminal application where you can increase the days before the deadline of current quota for some Company Credits",
+   "downloads": 260601,
+   "last_updated": "2026-01-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WhiteSpike-Extend_Deadline-1.0.4.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "quota",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Rminin/FinallyCorrectKeys",
+   "namespace": "Rminin",
+   "name": "FinallyCorrectKeys",
+   "description": "Corrects most UI elements to display the currently bound key (Keyboard).",
+   "downloads": 398252,
+   "last_updated": "2026-01-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Rminin-FinallyCorrectKeys-1.6.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Entity378/Lethal_Doors_Fixed",
+   "namespace": "Entity378",
+   "name": "Lethal_Doors_Fixed",
+   "description": "Updated version of Lethal Doors that works with V50 of the game",
+   "downloads": 443759,
+   "last_updated": "2026-01-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Entity378-Lethal_Doors_Fixed-1.2.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "mrov/MrovWeathers",
+   "namespace": "mrov",
+   "name": "MrovWeathers",
+   "description": "New weather conditions, by mrov",
+   "downloads": 355304,
+   "last_updated": "2026-02-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mrov-MrovWeathers-0.0.7.png",
+   "thunderstore_tags": [
+    "weather"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Bertogim/LoadingScreen",
+   "namespace": "Bertogim",
+   "name": "LoadingScreen",
+   "description": "A fork of BepInEx.SplashScreen, with a highly customizable UI, and some things fixed",
+   "downloads": 249214,
+   "last_updated": "2026-02-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Bertogim-LoadingScreen-1.1.4.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Swaggies/NaturalHealthRegen",
+   "namespace": "Swaggies",
+   "name": "NaturalHealthRegen",
+   "description": "Highly-configurable health regeneration with many built-in factors and multipliers.",
+   "downloads": 60370,
+   "last_updated": "2026-03-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Swaggies-NaturalHealthRegen-1.0.1.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Tomatobird/CompanyMoonConfig",
+   "namespace": "Tomatobird",
+   "name": "CompanyMoonConfig",
+   "description": "Enables some configuration of the Company moon.",
+   "downloads": 7904,
+   "last_updated": "2026-03-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tomatobird-CompanyMoonConfig-0.1.1.png",
+   "thunderstore_tags": [
+    "moons",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "chillosopher/DeathAnimations",
+   "namespace": "chillosopher",
+   "name": "DeathAnimations",
+   "description": "Provides death animations for previously immortal monsters.",
+   "downloads": 13976,
+   "last_updated": "2026-09-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/chillosopher-DeathAnimations-0.1.5.png",
+   "thunderstore_tags": [
+    "clientside",
+    "monsters"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "kill-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "Moroxide/ReservedCustomPosition",
+   "namespace": "Moroxide",
+   "name": "ReservedCustomPosition",
+   "description": "Multiple slots with customized position for various items, compatible with multiple mods.",
+   "downloads": 29588,
+   "last_updated": "2026-03-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Moroxide-ReservedCustomPosition-1.1.2.png",
+   "thunderstore_tags": [
+    "equipment",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Dev1A3/LobbyImprovements",
+   "namespace": "Dev1A3",
+   "name": "LobbyImprovements",
+   "description": "Various improvements for lan and online lobbies",
+   "downloads": 631368,
+   "last_updated": "2026-10-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Dev1A3-LobbyImprovements-1.1.5.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "lethal_coder/Advance_Features",
+   "namespace": "lethal_coder",
+   "name": "Advance_Features",
+   "description": "Very advanced features!",
+   "downloads": 212461,
+   "last_updated": "2026-04-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/lethal_coder-Advance_Features-1.3.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "broad",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "darmuh/darmuhsTerminalStuff",
+   "namespace": "darmuh",
+   "name": "darmuhsTerminalStuff",
+   "description": "(V80 Compatible) All-In-One Terminal expansion mod with lots of customization!",
+   "downloads": 1292232,
+   "last_updated": "2026-09-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/darmuh-darmuhsTerminalStuff-3.10.4.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "SoftDiamond/LethalPresents",
+   "namespace": "SoftDiamond",
+   "name": "LethalPresents",
+   "description": "A mod which gives Presents a configurable chance of spawning a random enemy when opened. v80 Compatible!",
+   "downloads": 50376,
+   "last_updated": "2026-04-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SoftDiamond-LethalPresents-2.0.4.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "monster-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "theunknowncod3r/Scopophobia",
+   "namespace": "theunknowncod3r",
+   "name": "Scopophobia",
+   "description": "Adds the Shy Guy (SCP-096) to Lethal Company. Fully custom animations and behavior. Model from SCP: Containment Breach.",
+   "downloads": 0,
+   "last_updated": "2026-04-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/theunknowncod3r-Scopophobia-1.3.4.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "scp",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "Beaniebe/Beanies_Furniture",
+   "namespace": "Beaniebe",
+   "name": "Beanies_Furniture",
+   "description": "A collection of vanilla plus furniture!",
+   "downloads": 127648,
+   "last_updated": "2026-09-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Beaniebe-Beanies_Furniture-1.0.6.png",
+   "thunderstore_tags": [
+    "serverside",
+    "furniture"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "lll"
+   ]
+  },
+  {
+   "id": "TestAccount666/ShipWindows",
+   "namespace": "TestAccount666",
+   "name": "ShipWindows",
+   "description": "Adds glass windows to the ship so you can see what's going on outside.",
+   "downloads": 2259207,
+   "last_updated": "2026-08-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TestAccount666-ShipWindows-2.11.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "furniture"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "mattymatty/EntranceTeleportOptimizations",
+   "namespace": "mattymatty",
+   "name": "EntranceTeleportOptimizations",
+   "description": "Mod to optimize EntranceTeleport scripts",
+   "downloads": 356667,
+   "last_updated": "2026-04-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mattymatty-EntranceTeleportOptimizations-1.0.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "performance"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "performance",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "WaterGun/V70PoweredLights_Fix",
+   "namespace": "WaterGun",
+   "name": "V70PoweredLights_Fix",
+   "description": "Fixes some zeekerss mistakes",
+   "downloads": 73908,
+   "last_updated": "2026-09-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WaterGun-V70PoweredLights_Fix-1.2.2.png",
+   "thunderstore_tags": [
+    "bug-fixes"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Dev1A3/LethalFixes",
+   "namespace": "Dev1A3",
+   "name": "LethalFixes",
+   "description": "Fixes for a bunch of common issues.",
+   "downloads": 1750569,
+   "last_updated": "2026-04-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Dev1A3-LethalFixes-1.3.3.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "bug-fixes"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "broad",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Tomatobird/MineshaftRescaler",
+   "namespace": "Tomatobird",
+   "name": "MineshaftRescaler",
+   "description": "Enables configuring the scale of the Mineshaft interior and the mineshaft scrap amount bonus. Scales mineshaft down by default.",
+   "downloads": 10079,
+   "last_updated": "2026-07-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tomatobird-MineshaftRescaler-1.2.0.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "Ardie/Ardies_Ambient_Music",
+   "namespace": "Ardie",
+   "name": "Ardies_Ambient_Music",
+   "description": "Custom day and ambient music that features piano, cello, ambient guitar, and some synths. COMPATIBLE WITH LETHAL RESONANCE AND AMBIENTMUSICPACK. Check website for preview of music",
+   "downloads": 61959,
+   "last_updated": "2026-04-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Ardie-Ardies_Ambient_Music-5.0.2.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "asset-replacements"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Zeldahu/LethalAnomalies",
+   "namespace": "Zeldahu",
+   "name": "LethalAnomalies",
+   "description": "A mod that aims to add the Pacific Drive anomalies into the game !",
+   "downloads": 175547,
+   "last_updated": "2026-04-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zeldahu-LethalAnomalies-0.3.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "monsters",
+    "hazards"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Zaggy1024/TwoRadarMaps",
+   "namespace": "Zaggy1024",
+   "name": "TwoRadarMaps",
+   "description": "Monitor different players' radar at the main monitor and the terminal simultaneously.",
+   "downloads": 442941,
+   "last_updated": "2026-04-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zaggy1024-TwoRadarMaps-1.6.5.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "mattymatty/AdditionalNetworking",
+   "namespace": "mattymatty",
+   "name": "AdditionalNetworking",
+   "description": "Use more Explicit networking for stuff like selected slot and inventory.",
+   "downloads": 747717,
+   "last_updated": "2026-04-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mattymatty-AdditionalNetworking-2.4.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "performance",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
+  },
+  {
+   "id": "Lunxara/BetterLaddersFixed",
+   "namespace": "Lunxara",
+   "name": "BetterLaddersFixed",
+   "description": "[v80!!!] Configurable climbing speed, extension ladder time, and climbing with two-handed items.",
+   "downloads": 65736,
+   "last_updated": "2026-04-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Lunxara-BetterLaddersFixed-2.2.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Zigzag/Combined_Weathers_Toolkit",
+   "namespace": "Zigzag",
+   "name": "Combined_Weathers_Toolkit",
+   "description": "Provides easy ways for developers and users to register combined weather effects in WeatherTweaks without needing to write code. Also comes with some predefined combined weathers!",
+   "downloads": 129802,
+   "last_updated": "2026-08-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zigzag-Combined_Weathers_Toolkit-1.1.3.png",
+   "thunderstore_tags": [
+    "tools",
+    "libraries",
+    "misc",
+    "weather"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "chuxiaaaa/ChuxiaFixes",
+   "namespace": "chuxiaaaa",
+   "name": "ChuxiaFixes",
+   "description": "(V81)A collection of Fixes for the vanilla game.(including LateJoin, Player Name, and various bug fixes.)",
+   "downloads": 283365,
+   "last_updated": "2026-06-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/chuxiaaaa-ChuxiaFixes-1.0.7.png",
+   "thunderstore_tags": [
+    "clientside",
+    "bug-fixes",
+    "performance",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "broad",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Ratijas/HookahPlace",
+   "namespace": "Ratijas",
+   "name": "HookahPlace",
+   "description": "Relaxing hookah as a ship upgrade",
+   "downloads": 23777,
+   "last_updated": "2026-04-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Ratijas-HookahPlace-4.20.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "furniture"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "consequential/Oxygen",
+   "namespace": "consequential",
+   "name": "Oxygen",
+   "description": "Don't forget to refill oxygen canisters!",
+   "downloads": 202441,
+   "last_updated": "2026-11-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/consequential-Oxygen-1.8.3.png",
+   "thunderstore_tags": [
+    "serverside",
+    "equipment",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "ButteryStancakes/UpturnedVariety",
+   "namespace": "ButteryStancakes",
+   "name": "UpturnedVariety",
+   "description": "Includes some additional variants for reused The Upturned assets. (1 boombox track, 14 item reskins, 1 record)",
+   "downloads": 207760,
+   "last_updated": "2026-04-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-UpturnedVariety-2.3.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "items",
+    "boombox"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Scoops/LethalSponge",
+   "namespace": "Scoops",
+   "name": "LethalSponge",
+   "description": "A performance and diagnosis suite focused on rendering and memory.",
+   "downloads": 652709,
+   "last_updated": "2026-04-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Scoops-LethalSponge-1.4.3.png",
+   "thunderstore_tags": [
+    "tools",
+    "clientside",
+    "bug-fixes",
+    "performance",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "performance",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
+  },
+  {
+   "id": "HQ_Team/abandonedcompanyassetsfork",
+   "namespace": "HQ_Team",
+   "name": "abandonedcompanyassetsfork",
+   "description": "[v81+] Over time many Company 'Assets' go missing, this mod will give you the opportunity to find some of them in the facility! (Spawns UNIQUE versions of shop items and new tools in the dungeon which can be sold or used!)",
+   "downloads": 116601,
+   "last_updated": "2026-04-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/HQ_Team-abandonedcompanyassetsfork-0.17.2.png",
+   "thunderstore_tags": [
+    "misc",
+    "audio",
+    "clientside",
+    "serverside",
+    "equipment",
+    "items"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "mr_hat/DimmingFlashlights",
+   "namespace": "mr_hat",
+   "name": "DimmingFlashlights",
+   "description": "[v81] Synced dimming flashlights",
+   "downloads": 50440,
+   "last_updated": "2026-09-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mr_hat-DimmingFlashlights-0.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "equipment"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "chuxiaaaa/LoadingInfo",
+   "namespace": "chuxiaaaa",
+   "name": "LoadingInfo",
+   "description": "display the players who have not yet finished loading.",
+   "downloads": 239221,
+   "last_updated": "2026-04-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/chuxiaaaa-LoadingInfo-1.1.4.png",
+   "thunderstore_tags": [
+    "serverside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "LethalCompanyModding/LCUltrawide_Community",
+   "namespace": "LethalCompanyModding",
+   "name": "LCUltrawide_Community",
+   "description": "Ultrawide monitor support for the game Lethal Company",
+   "downloads": 717024,
+   "last_updated": "2026-09-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/LethalCompanyModding-LCUltrawide_Community-1.4.0.png",
+   "thunderstore_tags": [
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "HQ_Team/ReservedSlotPositionsForInventory",
+   "namespace": "HQ_Team",
+   "name": "ReservedSlotPositionsForInventory",
+   "description": "It allows you to view the tools in your reserved slot in your normal inventory (v81)",
+   "downloads": 0,
+   "last_updated": "2026-04-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/HQ_Team-ReservedSlotPositionsForInventory-1.0.6.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "deprecated"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "s1ckboy/LethalHUD",
+   "namespace": "s1ckboy",
+   "name": "LethalHUD",
+   "description": "[v81] Quality of Life mod to improve HUD elements with config options and additional features, fixes, custom UIs",
+   "downloads": 134747,
+   "last_updated": "2026-09-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/s1ckboy-LethalHUD-1.6.3.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "mrov/WeatherTweaks",
+   "namespace": "mrov",
+   "name": "WeatherTweaks",
+   "description": "Difficulty tweaks to the weather system in Lethal Company.",
+   "downloads": 1257424,
+   "last_updated": "2026-08-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mrov-WeatherTweaks-1.1.11.png",
+   "thunderstore_tags": [
+    "tools",
+    "clientside",
+    "serverside",
+    "weather",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "JacobG5/LostEnemyFix",
+   "namespace": "JacobG5",
+   "name": "LostEnemyFix",
+   "description": "Fixes EnemyAI's that fail to locate NavMesh by killing them.",
+   "downloads": 498903,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/JacobG5-LostEnemyFix-1.1.1.png",
+   "thunderstore_tags": [
+    "bug-fixes",
+    "performance"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "performance",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
+  },
+  {
+   "id": "Swaggies/BetterEXP",
+   "namespace": "Swaggies",
+   "name": "BetterEXP",
+   "description": "Lethal Company mod to replace the vanilla EXP system with a more advanced system. Includes custom Performance Report notes too.",
+   "downloads": 960515,
+   "last_updated": "2026-04-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Swaggies-BetterEXP-3.0.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "lethal_coder/PizzaProbabilityUpdated",
+   "namespace": "lethal_coder",
+   "name": "PizzaProbabilityUpdated",
+   "description": "Adds per-moon chance to the FacilityMeltdown mod. Improves interoperability with PizzaTowerEscapeMusic. Includes optional extras.",
+   "downloads": 98328,
+   "last_updated": "2026-04-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/lethal_coder-PizzaProbabilityUpdated-1.2.6.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "mr_hat/BasedDecorPlacement",
+   "namespace": "mr_hat",
+   "name": "BasedDecorPlacement",
+   "description": "[v81] Overhauls build mode controls and fixes annoyances with unlockables",
+   "downloads": 60691,
+   "last_updated": "2026-09-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mr_hat-BasedDecorPlacement-0.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "furniture",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "ButteryStancakes/LethalCompletionist",
+   "namespace": "ButteryStancakes",
+   "name": "LethalCompletionist",
+   "description": "Displays Sigurd logs and bestiary entries in order, and also displays text for missing slots. Intended to make 100% collection cleaner and more intuitive.",
+   "downloads": 12288,
+   "last_updated": "2026-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ButteryStancakes-LethalCompletionist-1.0.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "Aspect/BetterSprayPaint_v80Fix",
+   "namespace": "Aspect",
+   "name": "BetterSprayPaint_v80Fix",
+   "description": "Fixes BetterSprayPaint mod for v80",
+   "downloads": 37069,
+   "last_updated": "2026-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Aspect-BetterSprayPaint_v80Fix-1.0.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "bug-fixes"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "taffyko-BetterSprayPaint"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new",
+    "needs-deprecated"
+   ]
+  },
+  {
+   "id": "Hamunii/JetpackWarning",
+   "namespace": "Hamunii",
+   "name": "JetpackWarning",
+   "description": "Adds visual and audio indicators for when your jetpack may explode, or at least when it used to in older LC versions.",
+   "downloads": 0,
+   "last_updated": "2026-04-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Hamunii-JetpackWarning-2.3.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "deprecated"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "Lega/TheDoctor",
+   "namespace": "Lega",
+   "name": "TheDoctor",
+   "description": "Adds a new \"mini-boss\" enemy, very rare to find. Avoid getting spotted and find The Doctor.",
+   "downloads": 190998,
+   "last_updated": "2026-04-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Lega-TheDoctor-1.0.6.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "new-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Tomatobird/InteriorFogConfig",
+   "namespace": "Tomatobird",
+   "name": "InteriorFogConfig",
+   "description": "Configure the interior fog to your preference for any moon.",
+   "downloads": 15609,
+   "last_updated": "2026-09-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tomatobird-InteriorFogConfig-2.0.0.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Tomatobird/NightVisionConfig",
+   "namespace": "Tomatobird",
+   "name": "NightVisionConfig",
+   "description": "Enables configuration of the player night vision.",
+   "downloads": 13519,
+   "last_updated": "2026-05-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tomatobird-NightVisionConfig-1.0.1.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "mattymatty/Matty_Fixes_Experimental",
+   "namespace": "mattymatty",
+   "name": "Matty_Fixes_Experimental",
+   "description": "A collection of Fixes for the vanilla game, with focus on vanilla compatibility.",
+   "downloads": 0,
+   "last_updated": "2026-05-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mattymatty-Matty_Fixes_Experimental-1.1.41.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "broad",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "deprecated": true,
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "deprecated"
+   ],
+   "needed_by": []
+  },
+  {
+   "id": "DiFFoZ/LethalPerformance",
+   "namespace": "DiFFoZ",
+   "name": "LethalPerformance",
+   "description": "Optimizes the game by caching frequently searchable components",
+   "downloads": 2257874,
+   "last_updated": "2026-10-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DiFFoZ-LethalPerformance-1.5.3.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "serverside",
+    "performance"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "performance",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
+  },
+  {
+   "id": "TestAccount666/GoodItemScan",
+   "namespace": "TestAccount666",
+   "name": "GoodItemScan",
+   "description": "Yet another scan mod",
+   "downloads": 718365,
+   "last_updated": "2026-10-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TestAccount666-GoodItemScan-2.2.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "PowerFull/PowerSounds",
+   "namespace": "PowerFull",
+   "name": "PowerSounds",
+   "description": "My addon for Resonance! Includes new immersive sounds for me and my friends.",
+   "downloads": 24972,
+   "last_updated": "2026-05-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/PowerFull-PowerSounds-2.0.3.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Enova/LoadingTips",
+   "namespace": "Enova",
+   "name": "LoadingTips",
+   "description": "Shows tips when the moon is loading.",
+   "downloads": 176182,
+   "last_updated": "2026-05-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Enova-LoadingTips-1.2.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "seechela/CustomPosters",
+   "namespace": "seechela",
+   "name": "CustomPosters",
+   "description": "Allows you to replaces the default posters in the ship with customized ones!",
+   "downloads": 67117,
+   "last_updated": "2026-05-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/seechela-CustomPosters-4.0.4.png",
+   "thunderstore_tags": [
+    "tools",
+    "clientside",
+    "serverside",
+    "poster"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "cosmetics-3d",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "rectorado/Kenjis_Weathers",
+   "namespace": "rectorado",
+   "name": "Kenjis_Weathers",
+   "description": "A collection of simple weathers I made.",
+   "downloads": 59555,
+   "last_updated": "2026-11-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/rectorado-Kenjis_Weathers-1.1.2.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside",
+    "weather"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "moon-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new",
+    "lll"
+   ]
+  },
+  {
+   "id": "Schizophrenics/SchizophreniaMod",
+   "namespace": "Schizophrenics",
+   "name": "SchizophreniaMod",
+   "description": "Adds 3D audio hallucinations inside the facility. Enemy sounds echo through corridors as your insanity grows. Being alone makes it worse.",
+   "downloads": 25134,
+   "last_updated": "2026-05-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Schizophrenics-SchizophreniaMod-1.2.1.png",
+   "thunderstore_tags": [
+    "audio",
+    "clientside",
+    "hazards"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "sounds",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "Nikki/MissileTurretsFork",
+   "namespace": "Nikki",
+   "name": "MissileTurretsFork",
+   "description": "[v81] Adds turrets that shoot missile to Lethal Company",
+   "downloads": 31968,
+   "last_updated": "2026-09-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Nikki-MissileTurretsFork-1.3.11.png",
+   "thunderstore_tags": [
+    "misc",
+    "hazards"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "MrHydralisk/MajorityVote",
+   "namespace": "MrHydralisk",
+   "name": "MajorityVote",
+   "description": "Mod for Lethal Company, that allow adjusting percentage of votes required for the ship to leave",
+   "downloads": 187810,
+   "last_updated": "2026-05-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MrHydralisk-MajorityVote-1.1.3.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "seechela/Configurable_Quota",
+   "namespace": "seechela",
+   "name": "Configurable_Quota",
+   "description": "Allows users to configure every aspect of the quota the way they want.",
+   "downloads": 28461,
+   "last_updated": "2026-10-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/seechela-Configurable_Quota-2.0.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "quota",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "Lutschlon/EverythingCanDieAlternative",
+   "namespace": "Lutschlon",
+   "name": "EverythingCanDieAlternative",
+   "description": "Allows every monster / enemy to be damageable / hitable / killable - with in game configuration menu - now with health bars",
+   "downloads": 119197,
+   "last_updated": "2026-09-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Lutschlon-EverythingCanDieAlternative-1.1.83.png",
+   "thunderstore_tags": [
+    "misc",
+    "monsters",
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "kill-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "MikuOreo/Fairer_Fire_Exits",
+   "namespace": "MikuOreo",
+   "name": "Fairer_Fire_Exits",
+   "description": "Adjust fire exit spawns to make them more likely to spawn deep in the dungeon",
+   "downloads": 180791,
+   "last_updated": "2026-07-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MikuOreo-Fairer_Fire_Exits-2.0.2.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "interior-fixes",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Sniper1_1/FlashlightToolLoader",
+   "namespace": "Sniper1_1",
+   "name": "FlashlightToolLoader",
+   "description": "A tool to dynamically load custom flashlights.",
+   "downloads": 68009,
+   "last_updated": "2026-05-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Sniper1_1-FlashlightToolLoader-1.0.4.png",
+   "thunderstore_tags": [
+    "tools"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "library",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
+  },
+  {
+   "id": "bluexephops/WeightedBeltBag",
+   "namespace": "bluexephops",
+   "name": "WeightedBeltBag",
+   "description": "A mod to make items weighted inside the belt bag.",
+   "downloads": 37723,
+   "last_updated": "2026-06-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/bluexephops-WeightedBeltBag-1.1.3.png",
+   "thunderstore_tags": [
+    "equipment"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "MikuOreo/LCStatsTracker",
+   "namespace": "MikuOreo",
+   "name": "LCStatsTracker",
+   "description": "Local Stats Tracker",
+   "downloads": 13075,
+   "last_updated": "2026-11-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MikuOreo-LCStatsTracker-1.3.1.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "hud",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "mr_hat/NicheTweaks",
+   "namespace": "mr_hat",
+   "name": "NicheTweaks",
+   "description": "[v81] Very niche small tweaks",
+   "downloads": 172459,
+   "last_updated": "2026-09-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mr_hat-NicheTweaks-0.5.8.png",
+   "thunderstore_tags": [
+    "clientside",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "broad",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "chuxiaaaa/LethalError",
+   "namespace": "chuxiaaaa",
+   "name": "LethalError",
+   "description": "Reduce the chances of \"An error occured!\"",
+   "downloads": 242307,
+   "last_updated": "2026-06-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/chuxiaaaa-LethalError-1.0.6.png",
+   "thunderstore_tags": [
+    "serverside",
+    "bug-fixes"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "performance",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
+  },
+  {
+   "id": "DiggC/CruiserImproved",
+   "namespace": "DiggC",
+   "name": "CruiserImproved",
+   "description": "Reliability improvements for the Company Cruiser.",
+   "downloads": 1152609,
+   "last_updated": "2026-09-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DiggC-CruiserImproved-1.6.4.png",
+   "thunderstore_tags": [
+    "clientside",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Scandal/Vandal_Electronics_Scanvan",
+   "namespace": "Scandal",
+   "name": "Vandal_Electronics_Scanvan",
+   "description": "YOUR KEYS ARE IN THE IGNITION.",
+   "downloads": 71553,
+   "last_updated": "2026-11-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Scandal-Vandal_Electronics_Scanvan-1.9.38.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "serverside",
+    "vehicles"
+   ],
+   "sources": [
+    "morebrutal-pack"
+   ],
+   "section": "gear",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new",
+    "lll"
+   ]
+  },
+  {
+   "id": "Scandal/ScandalLib",
+   "namespace": "Scandal",
+   "name": "ScandalLib",
+   "description": "A library containing useful scripts for use in my works",
+   "downloads": 60195,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Scandal-ScandalLib-1.0.27.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "new"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -25918,6 +31320,30 @@
   {
    "id": "Nebulaetrix/BetterPresents",
    "why": "Superseded by RedCrowbar/BuffedPresents (better presents; newer and more downloads)."
+  },
+  {
+   "id": "mod_divider/CONTENT",
+   "why": "A divider label inside a modpack, not a mod."
+  },
+  {
+   "id": "mod_divider/CORE",
+   "why": "A divider label inside a modpack, not a mod."
+  },
+  {
+   "id": "mod_divider/DEPENDENCIES",
+   "why": "A divider label inside a modpack, not a mod."
+  },
+  {
+   "id": "mod_divider/EXTRA",
+   "why": "A divider label inside a modpack, not a mod."
+  },
+  {
+   "id": "mod_divider/QOL",
+   "why": "A divider label inside a modpack, not a mod."
+  },
+  {
+   "id": "debit_card_debit/RuntimeIcons_BetterRotations",
+   "why": "Its page says it moved and should be uninstalled."
   }
  ],
  "section_rules": {
@@ -25979,6 +31405,17 @@
   "Lega/CycleRandomizer",
   "KF/LCRandomMoons",
   "BMX/LobbyCompatibility",
-  "ViViKo/NoSellLimit"
+  "ViViKo/NoSellLimit",
+  "ExioMadeThis/Ahegao_Suit",
+  "Woecust/Immersive_Visor",
+  "thej01/FearOverhauled",
+  "Fusition/BetterSpectate",
+  "Terraformer9x/JesterDoorSlam",
+  "Darkbrewery/Emblem",
+  "taffyko/BetterSprayPaint",
+  "theunknowncod3r/Scopophobia",
+  "HQ_Team/ReservedSlotPositionsForInventory",
+  "Hamunii/JetpackWarning",
+  "mattymatty/Matty_Fixes_Experimental"
  ]
 }
