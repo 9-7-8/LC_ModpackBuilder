@@ -40,7 +40,8 @@ GROUPS = [
     ("MB-Oldest-H", "2026-12-02", set()),
     ("MB-Oldest-I", "2026-12-02", {"Jackexe/Lethal_Prop_Hunt", "skypenguin/Alpha_Warhead_Meltdown", "FlipMods/ReservedItemSlotCore"}),
     ("MB-Oldest-J", "2026-12-02", {"cl1ck/Xen_Interior", "HardyBrosFlightSchool/MinecraftInteriors", "MemeSCP/53_Alketras", "Kesomannen/CompetitiveCompany", "EliteMasterEric/Coroner"}),
-    ("MB-Oldest-K", "2026-12-02", {"MrUnrealTeam/SchoolDungeon", "ProjectSCP/DevilDeal", "itekso/SCPCB_Soundpack", "mrov/LethalRichPresenceExperimental", "FlipMods/ReservedItemSlotCore"}),   # Emblem logs "no images" errors by default: not a fault   # 28 of 38 installed (Thunderstore 429s); credit comes from the saved mods.yml
+    ("MB-Oldest-K", "2026-12-02", {"MrUnrealTeam/SchoolDungeon", "ProjectSCP/DevilDeal", "itekso/SCPCB_Soundpack", "mrov/LethalRichPresenceExperimental", "FlipMods/ReservedItemSlotCore"}),
+    ("MB-Oldest-L", "2026-12-02", {"necrowing/DramaMask", "EliteMasterEric/Coroner", "FlipMods/ReservedItemSlotCore"}),   # Emblem logs "no images" errors by default: not a fault   # 28 of 38 installed (Thunderstore 429s); credit comes from the saved mods.yml
 ]
 # solo runs: mod -> date (the mod + its own dependencies)
 SOLO = {
@@ -86,6 +87,7 @@ FORKED = {
         "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only."),
 }
 FLAGS = {
+    "necrowing/DramaMask": "Oldest batch L 2026-12-02: one ReflectionTypeLoadException while it applies its patches (DramaMask.Extensions.HarmonyExtensions.PatchExcept), so at least one of its patches is likely skipped on v81. Landing, dying and leaving were fine.",
     "itekso/SCPCB_Soundpack": "Oldest batch K 2026-12-02: two of its sound files (Company building sounds, time-of-day sounds) point at settings that don't exist, so those two sets don't load. The rest loaded.",
     "mrov/LethalRichPresenceExperimental": "Oldest batch K 2026-12-02: one NullReferenceException in its Discord activity update (Discord wasn't running in the test). The rest was fine.",
     "Kesomannen/CompetitiveCompany": "Oldest batch J 2026-12-02: one of its player patches fails to apply on v81 (KeyNotFoundException inside its IL patch). The rest loaded; the game mode itself wasn't played.",

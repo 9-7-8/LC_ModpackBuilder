@@ -6862,7 +6862,7 @@
    ],
    "section": "moon-fixes",
    "why_here": "Picks which moons show up, for big moon lists.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -6878,7 +6878,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "RosiePies/93_Ichor",
@@ -10064,7 +10068,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -10084,7 +10088,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "RosiePies/26_Feign",
@@ -10102,7 +10110,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -10122,7 +10130,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "RosiePies/127_Eden",
@@ -10140,7 +10152,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -10160,7 +10172,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "RosiePies/813_Penumbra",
@@ -10178,7 +10194,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -10198,7 +10214,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "RosiePies/87_Haul",
@@ -10216,7 +10236,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -10236,7 +10256,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "RosiePies/576_Soreal",
@@ -10254,7 +10278,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -10273,7 +10297,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "RosiePies/707_Idiosyn",
@@ -10291,7 +10319,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -10310,7 +10338,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "rectorado/42_Kiri",
@@ -18593,7 +18625,7 @@
    ],
    "section": "scrap",
    "why_here": "Sonic-themed scrap.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -18610,7 +18642,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "MonesMonesowicz/Abandoned_Factory",
@@ -19230,7 +19266,7 @@
    ],
    "section": "coroner",
    "why_here": "An edited Coroner with messages for modded monsters (an alternative to the original).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -19244,7 +19280,11 @@
     "tweak",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "RaspberryProgramming/NoDeathDespawn",
@@ -20419,7 +20459,7 @@
    ],
    "section": "gear",
    "why_here": "Shotgun tweaks.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -20435,7 +20475,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-tweaks"
+   "subsection": "gear-tweaks",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "4902/Cruiser_Additions",
@@ -21720,7 +21764,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest batch L 2026-12-02: one ReflectionTypeLoadException while it applies its patches (DramaMask.Extensions.HarmonyExtensions.PatchExcept), so at least one of its patches is likely skipped on v81. Landing, dying and leaving were fine."
+   ],
    "kind": [
     "content",
     "tweak"
@@ -21733,6 +21779,7 @@
     "tweak",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ]
   },
@@ -23445,7 +23492,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -23456,7 +23503,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "dopadream/LLLHotreloadPatch",
@@ -27685,7 +27736,7 @@
    ],
    "section": "cosmetics-3d",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27700,7 +27751,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "Smxrez/SimpleCompany",
@@ -28749,7 +28804,7 @@
    ],
    "section": "interior-fixes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -28764,7 +28819,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "Darkbrewery/Emblem",
@@ -28820,7 +28879,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -28836,7 +28895,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-tweaks"
+   "subsection": "gear-tweaks",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "Toshizuno/HideNotifications",
@@ -28854,7 +28917,7 @@
    ],
    "section": "hud",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -28869,7 +28932,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "Unyucord/TransmitPunctuation",
@@ -28887,7 +28954,7 @@
    ],
    "section": "other",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -28902,7 +28969,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "darmuh/ShipColors",
@@ -28921,7 +28992,7 @@
    ],
    "section": "cosmetics-3d",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -28936,7 +29007,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "JacuJ/YippeeTwo",
@@ -32461,7 +32536,7 @@
    ],
    "section": "scan",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -32476,7 +32551,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "dragonmcmx/AudibleHydraulics",
@@ -32496,7 +32575,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -32511,7 +32590,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "fiufki/Orbits",
@@ -34153,7 +34236,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34169,7 +34252,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "FlipMods/ReservedUtilitySlot",
@@ -34187,7 +34274,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34203,7 +34290,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "Squid/ReservedBeltBagSlot",
@@ -38088,7 +38179,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38105,7 +38196,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "potato117/SCPDuck",
@@ -38454,7 +38549,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38471,7 +38566,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "ModdingCompany/SCP_Containment_Breach_ModelReplacement",
@@ -39839,7 +39938,7 @@
    ],
    "section": "sounds",
    "why_here": "Matched only by the author's name; Sonic.exe music.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39858,7 +39957,11 @@
     "immersive",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+   }
   },
   {
    "id": "BLKT/SCPSecretLaboratoryEscapeMusicRussianEdition",
