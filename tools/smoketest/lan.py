@@ -120,6 +120,12 @@ def run(profile, out, extra):
     if free < MIN_FREE_MB: sys.exit(f"Not enough memory ({MIN_FREE_MB} MB needed): not starting.")
     shutil.rmtree(client_dir, ignore_errors=True)
     shutil.copytree(host_dir, client_dir, ignore=shutil.ignore_patterns("LogOutput.log*", "mb-smoke.txt"))
+    # MB_LAN_CLIENT_EXTRA=<folder>: its subfolders go into the client's plugins only (to give the two sides different mods)
+    extra_dir = os.environ.get("MB_LAN_CLIENT_EXTRA")
+    if extra_dir:
+        for sub in os.listdir(extra_dir):
+            shutil.copytree(os.path.join(extra_dir, sub), os.path.join(client_dir, "BepInEx", "plugins", sub), dirs_exist_ok=True)
+            print("client only:", sub)
     procs, results = [], {}
     for side, d in (("host", host_dir), ("client", client_dir)):
         pdir = os.path.join(d, "BepInEx", "plugins", "ModpackBuilderSmokeTest"); os.makedirs(pdir, exist_ok=True)
