@@ -40765,7 +40765,7 @@
    "section": "mascot-horror",
    "why_here": "",
    "status": "untested",
-   "notes": "",
+   "notes": "Content warning: the mod itself names its suit and plugin NSFW (ppcatnapnsfw). Not looked at.",
    "pre_v81": false,
    "test_flags": [],
    "kind": [
@@ -40799,7 +40799,7 @@
    "section": "mascot-horror",
    "why_here": "",
    "status": "untested",
-   "notes": "",
+   "notes": "Content warning: the mod itself names its suit and plugin NSFW (com.shadowie.dogdaynsfw). Not looked at.",
    "pre_v81": false,
    "test_flags": [],
    "kind": [
@@ -41001,7 +41001,7 @@
    "section": "mascot-horror",
    "why_here": "",
    "status": "untested",
-   "notes": "",
+   "notes": "Don't install with Catnap_Adult_AU: it's the same mod (same GUID); use Catnap_Adult_AU.",
    "pre_v81": true,
    "test_flags": [],
    "kind": [
@@ -41037,7 +41037,7 @@
    "section": "mascot-horror",
    "why_here": "",
    "status": "untested",
-   "notes": "",
+   "notes": "Don't install with SmilingCritters: it adds the same CatNap item (duplicate network ID error).",
    "pre_v81": true,
    "test_flags": [],
    "kind": [
