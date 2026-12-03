@@ -36,7 +36,8 @@ GROUPS = [
     ("MB-Oldest-D", "2026-12-02", set()),
     ("MB-Oldest-E", "2026-12-02", {"Yoshify/DiscJockey"}),
     ("MB-Oldest-F", "2026-12-02", set()),
-    ("MB-Oldest-G", "2026-12-02", {"TheWeavers/LethalBestiary", "BaronDrakula/ReservedAnimalSlot", "FlipMods/ReservedItemSlotCore"}),   # 28 of 38 installed (Thunderstore 429s); credit comes from the saved mods.yml
+    ("MB-Oldest-G", "2026-12-02", {"TheWeavers/LethalBestiary", "BaronDrakula/ReservedAnimalSlot", "FlipMods/ReservedItemSlotCore"}),
+    ("MB-Oldest-H", "2026-12-02", set()),   # Emblem logs "no images" errors by default: not a fault   # 28 of 38 installed (Thunderstore 429s); credit comes from the saved mods.yml
 ]
 # solo runs: mod -> date (the mod + its own dependencies)
 SOLO = {
