@@ -38,7 +38,8 @@ GROUPS = [
     ("MB-Oldest-F", "2026-12-02", set()),
     ("MB-Oldest-G", "2026-12-02", {"TheWeavers/LethalBestiary", "BaronDrakula/ReservedAnimalSlot", "FlipMods/ReservedItemSlotCore"}),
     ("MB-Oldest-H", "2026-12-02", set()),
-    ("MB-Oldest-I", "2026-12-02", {"Jackexe/Lethal_Prop_Hunt", "skypenguin/Alpha_Warhead_Meltdown", "FlipMods/ReservedItemSlotCore"}),   # Emblem logs "no images" errors by default: not a fault   # 28 of 38 installed (Thunderstore 429s); credit comes from the saved mods.yml
+    ("MB-Oldest-I", "2026-12-02", {"Jackexe/Lethal_Prop_Hunt", "skypenguin/Alpha_Warhead_Meltdown", "FlipMods/ReservedItemSlotCore"}),
+    ("MB-Oldest-J", "2026-12-02", {"cl1ck/Xen_Interior", "HardyBrosFlightSchool/MinecraftInteriors", "MemeSCP/53_Alketras", "Kesomannen/CompetitiveCompany", "EliteMasterEric/Coroner"}),   # Emblem logs "no images" errors by default: not a fault   # 28 of 38 installed (Thunderstore 429s); credit comes from the saved mods.yml
 ]
 # solo runs: mod -> date (the mod + its own dependencies)
 SOLO = {
@@ -47,7 +48,7 @@ SOLO = {
     "PopleZoo/BetterItemScan": "2026-12-01", "matsuura/HealthMetrics": "2026-12-01", "299792458/ScanForEnemies": "2026-12-01",
     "Fusition/BetterSpectate": "2026-12-02", "Terraformer9x/JesterDoorSlam": "2026-12-02", "Hamunii/JetpackWarning": "2026-12-02",
     "jockie/LethalExpansionCore": "2026-12-02", "BMX/LobbyCompatibility": "2026-12-02", "WhiteSpike/Moon_Day_Speed_Multiplier_Patcher": "2026-12-02",
-    "fiufki/Orbits": "2026-12-02", "2018/LC_API": "2026-12-02", "Badham_Mods/SCPFoundationDungeon": "2026-12-02", "TheWeavers/LethalBestiary": "2026-12-02", "Jackexe/Lethal_Prop_Hunt": "2026-12-02", "Ozone/Runtime_Netcode_Patcher": "2026-12-02", "sfDesat/ViewExtension": "2026-12-02",
+    "fiufki/Orbits": "2026-12-02", "2018/LC_API": "2026-12-02", "Badham_Mods/SCPFoundationDungeon": "2026-12-02", "TheWeavers/LethalBestiary": "2026-12-02", "Jackexe/Lethal_Prop_Hunt": "2026-12-02", "cl1ck/Xen_Interior": "2026-12-02", "HardyBrosFlightSchool/MinecraftInteriors": "2026-12-02", "MemeSCP/53_Alketras": "2026-12-02", "Ozone/Runtime_Netcode_Patcher": "2026-12-02", "sfDesat/ViewExtension": "2026-12-02",
     "Clementinise/CustomSounds": "2026-12-01", "no00ob/LCSoundTool": "2026-12-01",
 }
 # two-copy LAN runs (tests/runs/2026-12-02-lan-*): same items, enemies and credits on host and client
@@ -66,6 +67,9 @@ LAN = {
 LE_ONLY = {"MoonriseProject/Springfield"}
 # tested and broken on v81 (errors of its own), with why
 BROKEN = {
+    "cl1ck/Xen_Interior": "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register its interior (Xen: null DungeonFlow, the DunGen change in v80), so it never appears. Content mod: flagged.",
+    "HardyBrosFlightSchool/MinecraftInteriors": "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register any of its three interiors (End City, Stronghold, Woodland Mansion: null DungeonFlow, the DunGen change in v80). Content mod: flagged.",
+    "MemeSCP/53_Alketras": "Solo test 2026-12-02: broken on v81. LethalLevelLoader rejects its moon (\"Null ExtendedContent ... Failed Validation Check\"), so it never appears. Content mod: flagged.",
     "Jackexe/Lethal_Prop_Hunt": "Solo test 2026-12-02: broken on v81. Its patches call two game methods v81 removed (PlayerControllerB.GetCurrentMaterialStandingOn, every time a player lands from a jump; RoundManager.GetRandomNavMeshPositionInBoxPredictable, when locked doors are set), and its five network messages aren't registered (KeyNotFoundException), so the game mode can't start a round. Gameplay mod; Thunderstore has no other prop hunt mod, so it's a candidate for us to update.",
     "TheWeavers/LethalBestiary": "Solo test 2026-12-02: broken on v81. Its terminal hook (Method not found: CompatibleNoun constructor) and its enemy registration (Method not found: SpawnableEnemyWithRarity constructor) both fail, so enemies registered through it never get added. Library: LethalLib does the same job and works on v81; every mod that needs LethalBestiary is red too.",
     "Badham_Mods/SCPFoundationDungeon": "Tested 2026-12-02: broken on v81. On its own it doesn't load (it needs HookGenPatcher's MMHOOK files but doesn't list HookGenPatcher). With HookGenPatcher installed (oldest batch F), its scrap-spawning hook throws a TypeLoadException, scrap never spawns and the landing never finishes; LethalLevelLoader also can't register its interior (null DungeonFlow). Content mod: flagged.",
@@ -79,6 +83,8 @@ FORKED = {
         "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only."),
 }
 FLAGS = {
+    "Kesomannen/CompetitiveCompany": "Oldest batch J 2026-12-02: one of its player patches fails to apply on v81 (KeyNotFoundException inside its IL patch). The rest loaded; the game mode itself wasn't played.",
+    "EliteMasterEric/Coroner": "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
     "skypenguin/Alpha_Warhead_Meltdown": "Oldest batch I 2026-12-02: its sound pack's warning.json has a comment in it, which SoundAPI can't read, so the warning announcer sounds aren't replaced. The rest loaded.",
     "TeamXiaolan/DawnLib": "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Not seen in other runs; landing, dying and leaving were fine.",
     "BaronDrakula/ReservedAnimalSlot": "Oldest batch G 2026-12-02: one load error of its own: its NeedyCats support patch runs even when NeedyCats isn't installed (TypeLoadException). The rest of the run was fine.",

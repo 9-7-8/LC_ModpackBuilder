@@ -896,14 +896,17 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause."
+   ],
    "sources": [
     "top100"
    ],
    "tags": [
     "tweak",
     "immersive",
-    "popular"
+    "popular",
+    "errors"
    ],
    "kind": [
     "tweak"
@@ -3987,7 +3990,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -4009,7 +4012,11 @@
    "vibe": [
     "meme",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "Tolian/Zenit",
@@ -4605,7 +4612,7 @@
    ],
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -4616,7 +4623,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "Skeleton_Studios/Welcome_To_Ooblterra",
@@ -5880,7 +5891,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -5889,6 +5900,7 @@
     "immersive",
     "pop-culture",
     "popular",
+    "broken",
     "pre-v81",
     "lll"
    ],
@@ -5902,6 +5914,13 @@
    "vibe": [
     "immersive",
     "pop-culture"
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   },
+   "broken_via": [
+    "cl1ck/Xen_Interior"
    ]
   },
   {
@@ -13702,7 +13721,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -13717,7 +13736,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "MoonsweptTeam/Moonswept",
@@ -15360,7 +15383,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -15377,7 +15400,11 @@
    "vibe": [
     "meme",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "Cantan/VoodooEnemy",
@@ -16190,10 +16217,12 @@
    ],
    "section": "interiors",
    "why_here": "",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register its interior (Xen: null DungeonFlow, the DunGen change in v80), so it never appears. Content mod: flagged."
+   ],
    "kind": [
     "content"
    ],
@@ -16206,9 +16235,15 @@
     "immersive",
     "pop-culture",
     "popular",
+    "broken",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   },
+   "broken_v81": true
   },
   {
    "id": "HardyBrosFlightSchool/MinecraftInteriors",
@@ -16228,10 +16263,12 @@
    ],
    "section": "minecraft",
    "why_here": "(would otherwise be in interiors)",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register any of its three interiors (End City, Stronghold, Woodland Mansion: null DungeonFlow, the DunGen change in v80). Content mod: flagged."
+   ],
    "kind": [
     "content"
    ],
@@ -16244,9 +16281,15 @@
     "immersive",
     "pop-culture",
     "popular",
+    "broken",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   },
+   "broken_v81": true
   },
   {
    "id": "DemonMae/Gothic_Monastery_Interior",
@@ -19120,7 +19163,7 @@
    ],
    "section": "coroner",
    "why_here": "An edited, rebuilt Coroner (an alternative to the original).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -19135,7 +19178,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "iyeq/IyeQs_Coroner_Edit",
@@ -20271,7 +20318,7 @@
    ],
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -20281,7 +20328,11 @@
    "tags": [
     "tweak",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "CTMods/KarmaForBeingAnnoying",
@@ -20763,7 +20814,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -20779,7 +20830,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-content"
+   "subsection": "gear-content",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "Jordo/BombCollar",
@@ -21207,7 +21262,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -21223,7 +21278,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-content"
+   "subsection": "gear-content",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "Terraformer9x/TerrasScrap",
@@ -24862,7 +24921,7 @@
    ],
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -24879,7 +24938,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "Generic_GMD/Generic_Scraps",
@@ -25745,7 +25808,7 @@
    ],
    "section": "hud",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -25760,7 +25823,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "DuskWise/WiseWilderness",
@@ -25887,7 +25954,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -25902,7 +25969,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "Reiko88/Observer",
@@ -26090,7 +26161,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -26108,7 +26179,11 @@
     "popular",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "Badham_Mods/SCP_Scrap_Breached",
@@ -26576,7 +26651,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -26587,7 +26662,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zehs/TwitchChatAPI_LethalCompany",
@@ -28346,7 +28425,7 @@
    ],
    "section": "cosmetics-3d",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -28361,7 +28440,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "WhiteSpike/Moon_Scrap_Limits_Patch",
@@ -32171,7 +32254,7 @@
    ],
    "section": "other",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -32188,7 +32271,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "taffyko/NiceChat",
@@ -32209,7 +32296,7 @@
    ],
    "section": "other",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -32224,7 +32311,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "RetrOxide/Cruiser_Radio_Classics",
@@ -33865,7 +33956,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest batch J 2026-12-02: one of its player patches fails to apply on v81 (KeyNotFoundException inside its IL patch). The rest loaded; the game mode itself wasn't played."
+   ],
    "kind": [
     "tweak"
    ],
@@ -33878,6 +33971,7 @@
    "tags": [
     "tweak",
     "immersive",
+    "errors",
     "needs-deprecated",
     "pre-v81"
    ]
@@ -37237,7 +37331,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -37254,7 +37348,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "Frostty/SCP173Coilhead",
@@ -37711,7 +37809,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -37728,7 +37826,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "sapphlre/SCPSecretLaboratoryEscapeMusic",
@@ -38190,10 +38292,12 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Solo test 2026-12-02: broken on v81. LethalLevelLoader rejects its moon (\"Null ExtendedContent ... Failed Validation Check\"), so it never appears. Content mod: flagged."
+   ],
    "kind": [
     "content"
    ],
@@ -38206,9 +38310,15 @@
     "immersive",
     "pop-culture",
     "popular",
+    "broken",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   },
+   "broken_v81": true
   },
   {
    "id": "itekso/SCPCB_Theme",
@@ -39190,7 +39300,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39206,7 +39316,11 @@
     "immersive",
     "pop-culture",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "YourFurnace/DclassModels",
@@ -39224,7 +39338,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39240,7 +39354,11 @@
     "immersive",
     "pop-culture",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "Fudoki/SCPSL_ESCAPE_MELTDOWN",
@@ -39869,7 +39987,7 @@
    ],
    "section": "sounds",
    "why_here": "Matched only by the author's name; meltdown music.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39883,7 +40001,11 @@
     "content",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+   }
   },
   {
    "id": "gugger/LegacyDunGenFix",
