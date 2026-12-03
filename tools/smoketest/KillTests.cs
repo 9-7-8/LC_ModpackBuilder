@@ -23,6 +23,7 @@ namespace ModpackBuilderSmokeTest
         ///   set|plugin GUID|section|key|value   change a plugin's setting while the game runs
         ///   probe|Full.Type.Name|static field   print its value after each kill
         ///   wait|seconds
+        ///   list   print every enemy type loaded, whether it can die, and its prefab's HP (to find a mod's enemy names)
         /// Then it reports where the enemy went (hidden at -10000, removed), every item that appeared while watching and where it ended up,
         /// and the ship's credits before and after. Without --mb-kill none of this runs.</summary>
         internal partial class Driver
@@ -58,6 +59,9 @@ namespace ModpackBuilderSmokeTest
                     var f = line.Split('|').Select(x => x.Trim()).ToArray();
                     switch (f[0])
                     {
+                        case "list":
+                            kills.AppendLine("ENEMIES " + string.Join(" ; ", Resources.FindObjectsOfTypeAll<EnemyType>().Select(t => $"{t.enemyName}{(t.isOutsideEnemy ? " (outside)" : "")}{(t.canDie ? "" : " [can't die]")}{(t.enemyPrefab != null && t.enemyPrefab.GetComponent<EnemyAI>() is EnemyAI ai ? $" hp={ai.enemyHP}" : "")}").Distinct().OrderBy(x => x)));
+                            break;
                         case "wait":
                             yield return new WaitForSeconds(float.Parse(f[1], System.Globalization.CultureInfo.InvariantCulture));
                             break;
