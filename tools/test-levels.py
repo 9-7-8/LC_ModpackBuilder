@@ -39,7 +39,8 @@ GROUPS = [
     ("MB-Oldest-G", "2026-12-02", {"TheWeavers/LethalBestiary", "BaronDrakula/ReservedAnimalSlot", "FlipMods/ReservedItemSlotCore"}),
     ("MB-Oldest-H", "2026-12-02", set()),
     ("MB-Oldest-I", "2026-12-02", {"Jackexe/Lethal_Prop_Hunt", "skypenguin/Alpha_Warhead_Meltdown", "FlipMods/ReservedItemSlotCore"}),
-    ("MB-Oldest-J", "2026-12-02", {"cl1ck/Xen_Interior", "HardyBrosFlightSchool/MinecraftInteriors", "MemeSCP/53_Alketras", "Kesomannen/CompetitiveCompany", "EliteMasterEric/Coroner"}),   # Emblem logs "no images" errors by default: not a fault   # 28 of 38 installed (Thunderstore 429s); credit comes from the saved mods.yml
+    ("MB-Oldest-J", "2026-12-02", {"cl1ck/Xen_Interior", "HardyBrosFlightSchool/MinecraftInteriors", "MemeSCP/53_Alketras", "Kesomannen/CompetitiveCompany", "EliteMasterEric/Coroner"}),
+    ("MB-Oldest-K", "2026-12-02", {"MrUnrealTeam/SchoolDungeon", "ProjectSCP/DevilDeal", "itekso/SCPCB_Soundpack", "mrov/LethalRichPresenceExperimental", "FlipMods/ReservedItemSlotCore"}),   # Emblem logs "no images" errors by default: not a fault   # 28 of 38 installed (Thunderstore 429s); credit comes from the saved mods.yml
 ]
 # solo runs: mod -> date (the mod + its own dependencies)
 SOLO = {
@@ -48,7 +49,7 @@ SOLO = {
     "PopleZoo/BetterItemScan": "2026-12-01", "matsuura/HealthMetrics": "2026-12-01", "299792458/ScanForEnemies": "2026-12-01",
     "Fusition/BetterSpectate": "2026-12-02", "Terraformer9x/JesterDoorSlam": "2026-12-02", "Hamunii/JetpackWarning": "2026-12-02",
     "jockie/LethalExpansionCore": "2026-12-02", "BMX/LobbyCompatibility": "2026-12-02", "WhiteSpike/Moon_Day_Speed_Multiplier_Patcher": "2026-12-02",
-    "fiufki/Orbits": "2026-12-02", "2018/LC_API": "2026-12-02", "Badham_Mods/SCPFoundationDungeon": "2026-12-02", "TheWeavers/LethalBestiary": "2026-12-02", "Jackexe/Lethal_Prop_Hunt": "2026-12-02", "cl1ck/Xen_Interior": "2026-12-02", "HardyBrosFlightSchool/MinecraftInteriors": "2026-12-02", "MemeSCP/53_Alketras": "2026-12-02", "Ozone/Runtime_Netcode_Patcher": "2026-12-02", "sfDesat/ViewExtension": "2026-12-02",
+    "fiufki/Orbits": "2026-12-02", "2018/LC_API": "2026-12-02", "Badham_Mods/SCPFoundationDungeon": "2026-12-02", "TheWeavers/LethalBestiary": "2026-12-02", "Jackexe/Lethal_Prop_Hunt": "2026-12-02", "cl1ck/Xen_Interior": "2026-12-02", "HardyBrosFlightSchool/MinecraftInteriors": "2026-12-02", "MemeSCP/53_Alketras": "2026-12-02", "MrUnrealTeam/SchoolDungeon": "2026-12-02", "ProjectSCP/DevilDeal": "2026-12-02", "Ozone/Runtime_Netcode_Patcher": "2026-12-02", "sfDesat/ViewExtension": "2026-12-02",
     "Clementinise/CustomSounds": "2026-12-01", "no00ob/LCSoundTool": "2026-12-01",
 }
 # two-copy LAN runs (tests/runs/2026-12-02-lan-*): same items, enemies and credits on host and client
@@ -67,6 +68,8 @@ LAN = {
 LE_ONLY = {"MoonriseProject/Springfield"}
 # tested and broken on v81 (errors of its own), with why
 BROKEN = {
+    "MrUnrealTeam/SchoolDungeon": "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register its interior (School: null DungeonFlow, the DunGen change in v80). Content mod: flagged.",
+    "ProjectSCP/DevilDeal": "Tested 2026-12-02: on its own it doesn't load (it needs LethalLib but doesn't list it). With LethalLib installed (oldest batch K), its save-data network message isn't registered (KeyNotFoundException in RequestLoadSaveDataServerRPC). Content mod: flagged.",
     "cl1ck/Xen_Interior": "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register its interior (Xen: null DungeonFlow, the DunGen change in v80), so it never appears. Content mod: flagged.",
     "HardyBrosFlightSchool/MinecraftInteriors": "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register any of its three interiors (End City, Stronghold, Woodland Mansion: null DungeonFlow, the DunGen change in v80). Content mod: flagged.",
     "MemeSCP/53_Alketras": "Solo test 2026-12-02: broken on v81. LethalLevelLoader rejects its moon (\"Null ExtendedContent ... Failed Validation Check\"), so it never appears. Content mod: flagged.",
@@ -83,6 +86,8 @@ FORKED = {
         "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only."),
 }
 FLAGS = {
+    "itekso/SCPCB_Soundpack": "Oldest batch K 2026-12-02: two of its sound files (Company building sounds, time-of-day sounds) point at settings that don't exist, so those two sets don't load. The rest loaded.",
+    "mrov/LethalRichPresenceExperimental": "Oldest batch K 2026-12-02: one NullReferenceException in its Discord activity update (Discord wasn't running in the test). The rest was fine.",
     "Kesomannen/CompetitiveCompany": "Oldest batch J 2026-12-02: one of its player patches fails to apply on v81 (KeyNotFoundException inside its IL patch). The rest loaded; the game mode itself wasn't played.",
     "EliteMasterEric/Coroner": "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
     "skypenguin/Alpha_Warhead_Meltdown": "Oldest batch I 2026-12-02: its sound pack's warning.json has a comment in it, which SoundAPI can't read, so the warning announcer sounds aren't replaced. The rest loaded.",
