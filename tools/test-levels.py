@@ -35,6 +35,7 @@ GROUPS = [
     ("MB-Oldest-C", "2026-12-02", set()),
     ("MB-Oldest-D", "2026-12-02", set()),
     ("MB-Oldest-E", "2026-12-02", {"Yoshify/DiscJockey"}),
+    ("MB-Oldest-F", "2026-12-02", set()),   # 28 of 38 installed (Thunderstore 429s); credit comes from the saved mods.yml
 ]
 # solo runs: mod -> date (the mod + its own dependencies)
 SOLO = {
@@ -43,7 +44,7 @@ SOLO = {
     "PopleZoo/BetterItemScan": "2026-12-01", "matsuura/HealthMetrics": "2026-12-01", "299792458/ScanForEnemies": "2026-12-01",
     "Fusition/BetterSpectate": "2026-12-02", "Terraformer9x/JesterDoorSlam": "2026-12-02", "Hamunii/JetpackWarning": "2026-12-02",
     "jockie/LethalExpansionCore": "2026-12-02", "BMX/LobbyCompatibility": "2026-12-02", "WhiteSpike/Moon_Day_Speed_Multiplier_Patcher": "2026-12-02",
-    "fiufki/Orbits": "2026-12-02", "2018/LC_API": "2026-12-02", "Ozone/Runtime_Netcode_Patcher": "2026-12-02", "sfDesat/ViewExtension": "2026-12-02",
+    "fiufki/Orbits": "2026-12-02", "2018/LC_API": "2026-12-02", "Badham_Mods/SCPFoundationDungeon": "2026-12-02", "Ozone/Runtime_Netcode_Patcher": "2026-12-02", "sfDesat/ViewExtension": "2026-12-02",
     "Clementinise/CustomSounds": "2026-12-01", "no00ob/LCSoundTool": "2026-12-01",
 }
 # two-copy LAN runs (tests/runs/2026-12-02-lan-*): same items, enemies and credits on host and client
@@ -62,6 +63,7 @@ LAN = {
 LE_ONLY = {"MoonriseProject/Springfield"}
 # tested and broken on v81 (errors of its own), with why
 BROKEN = {
+    "Badham_Mods/SCPFoundationDungeon": "Tested 2026-12-02: broken on v81. On its own it doesn't load (it needs HookGenPatcher's MMHOOK files but doesn't list HookGenPatcher). With HookGenPatcher installed (oldest batch F), its scrap-spawning hook throws a TypeLoadException, scrap never spawns and the landing never finishes; LethalLevelLoader also can't register its interior (null DungeonFlow). Content mod: flagged.",
     "2018/LC_API": "Solo test 2026-12-02: broken on v81. One of its patches fails to compile at start-up (Harmony IL compile error on PlayerControllerB), and when the player dies its Player.GetOrAdd throws (the object it copies is null), so the death never finishes. Deprecated library; every mod that needs it is red too.",
 }
 # originals that fail on v81 and that the list replaces with our fork (install_instead): the row describes the fork

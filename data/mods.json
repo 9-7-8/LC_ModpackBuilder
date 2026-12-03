@@ -19182,7 +19182,7 @@
    ],
    "section": "fired-team-wipe",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -19199,7 +19199,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "guy7cc/LCNoPropsLost",
@@ -19959,7 +19963,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -19976,7 +19980,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "ButteryStancakes/MeleeFixes",
@@ -21056,7 +21064,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -21071,7 +21079,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "Lega/CursedScraps",
@@ -21226,7 +21238,7 @@
    ],
    "section": "sounds",
    "why_here": "Boombox music.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -21242,7 +21254,11 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "Entity378/HexiBetterShotgunFixed",
@@ -22618,7 +22634,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -22628,7 +22644,11 @@
    "tags": [
     "tweak",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "RiskofThunder/FixPluginTypesSerialization",
@@ -26291,7 +26311,7 @@
    ],
    "section": "scrap",
    "why_here": "Customize item weights, values and spawns.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -26306,7 +26326,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "zMods/DynamicScrapsAmount",
@@ -27169,7 +27193,7 @@
    ],
    "section": "cosmetics-3d",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27184,7 +27208,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "GhostbustingTrio/CustomFunSuits",
@@ -27202,7 +27230,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27218,7 +27246,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh"
+   "subsection": "vanilla-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "ViViKo/MoreMaterials",
@@ -27346,7 +27378,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27362,7 +27394,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh"
+   "subsection": "vanilla-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "AtomicStudio/Atomics_Cosmetics",
@@ -27747,7 +27783,7 @@
    ],
    "section": "performance",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27758,7 +27794,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "quackandcheese/ToggleMute",
@@ -33830,7 +33870,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -33846,7 +33886,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "Luck/LuckReservedPersonalBoombox",
@@ -33866,7 +33910,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -33882,7 +33926,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "DeathWrench/ReservedBoomboxSlot",
@@ -35129,7 +35177,7 @@
    ],
    "section": "cosmetics-3d",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -35144,7 +35192,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "LRC/LRCCosmetics",
@@ -35383,7 +35435,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -35399,7 +35451,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh"
+   "subsection": "vanilla-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "actibytes/SkellyGlowSuits",
@@ -36788,7 +36844,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -36805,7 +36861,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "FEB/SCP_Suits",
@@ -37255,7 +37315,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -37272,7 +37332,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "waitstop/Scp035Mask",
@@ -37290,7 +37354,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -37307,7 +37371,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "S12Researchers/ResearchStaffSuit",
@@ -37439,7 +37507,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -37461,7 +37529,11 @@
     "popular",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "Shabubu/JesterSCP",
@@ -37750,7 +37822,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -37772,7 +37844,11 @@
     "popular",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "Inculta/SCP087B_Death_Music_Replacement",
@@ -38004,9 +38080,13 @@
     "immersive",
     "pop-culture",
     "popular",
+    "broken",
     "needs-deprecated",
     "pre-v81",
     "lll"
+   ],
+   "broken_via": [
+    "Badham_Mods/SCPFoundationDungeon"
    ]
   },
   {
@@ -39402,7 +39482,7 @@
    ],
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39421,7 +39501,11 @@
     "immersive",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
+   }
   },
   {
    "id": "lilscp/musicacancerosa",
@@ -39600,10 +39684,12 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Tested 2026-12-02: broken on v81. On its own it doesn't load (it needs HookGenPatcher's MMHOOK files but doesn't list HookGenPatcher). With HookGenPatcher installed (oldest batch F), its scrap-spawning hook throws a TypeLoadException, scrap never spawns and the landing never finishes; LethalLevelLoader also can't register its interior (null DungeonFlow). Content mod: flagged."
+   ],
    "deprecated": true,
    "kind": [
     "tweak"
@@ -39611,12 +39697,18 @@
    "tags": [
     "tweak",
     "deprecated",
+    "broken",
     "pre-v81",
     "lll"
    ],
    "needed_by": [
     "Clemonade_Stand/ClemsSCP914Patch"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   },
+   "broken_v81": true
   },
   {
    "id": "CodeEnder/Custom_Boombox_Fix",
