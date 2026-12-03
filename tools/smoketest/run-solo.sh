@@ -14,6 +14,7 @@ for MOD in "$@"; do
   echo "== $MOD"
   sh "$HERE/run.sh" "$P"
   OUT="$REPO/tests/runs/$(date +%Y-%m-%d)-$NAME"; mkdir -p "$OUT"
-  cp "$ROOT/$P/BepInEx/mb-smoke.txt" "$ROOT/$P/BepInEx/LogOutput.log" "$OUT/" 2>/dev/null
+  cp "$ROOT/$P/BepInEx/mb-smoke.txt" "$ROOT/$P/BepInEx/LogOutput.log" "$ROOT/$P/mods.yml" "$OUT/" 2>/dev/null
+  rm -rf "$ROOT/$P" "$DL"   # the laptop has little disk: never leave test profiles or downloads behind
   sleep 10
 done
