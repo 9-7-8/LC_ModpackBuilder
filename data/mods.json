@@ -3261,13 +3261,16 @@
    "status": "works",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Not seen in other runs; landing, dying and leaving were fine."
+   ],
    "sources": [
     "top100"
    ],
    "tags": [
     "tweak",
-    "popular"
+    "popular",
+    "errors"
    ],
    "kind": [
     "tweak"
@@ -3797,7 +3800,7 @@
    ],
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -3809,7 +3812,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Magic_Wesley/Infernis",
@@ -12744,7 +12751,7 @@
    ],
    "section": "interior-fixes",
    "why_here": "Like FairAI: items, monsters and players can hurt each other.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -12763,7 +12770,11 @@
    ],
    "deprecated_via": [
     "NiceHairs-NuclearLibrary"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Ccode_lang/SirenHead",
@@ -16400,7 +16411,7 @@
    ],
    "section": "interior-fixes",
    "why_here": "Changes how often each interior comes up.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -16416,7 +16427,11 @@
     "popular",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Beaniebe/Storage_Complex",
@@ -18218,7 +18233,7 @@
    ],
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -18240,7 +18255,11 @@
    "deprecated_via": [
     "Clementinise-CustomSounds",
     "no00ob-LCSoundTool"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "ZeRowe/BeyondTheQuota",
@@ -22565,7 +22584,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -22580,7 +22599,11 @@
    ],
    "needed_by": [
     "NiceHairs/Symbiosis"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Nikki/USC_Vortex",
@@ -23752,7 +23775,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -23763,7 +23786,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "qwbarch/OpusDotNet",
@@ -26331,7 +26358,7 @@
    ],
    "section": "other",
    "why_here": "Keep your items through the inverse teleporter.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -26346,7 +26373,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "WiderStein/SchalttafelMod",
@@ -27449,7 +27480,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27467,7 +27498,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh"
+   "subsection": "vanilla-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Dwarggo/Fashion_Company",
@@ -28234,7 +28269,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -28249,7 +28284,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Terraformer9x/JesterDoorSlam",
@@ -32093,7 +32132,7 @@
    ],
    "section": "other",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -32108,7 +32147,11 @@
     "meme",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "IntegrityChaos/Frailty",
@@ -33776,10 +33819,12 @@
    ],
    "section": "game-modes",
    "why_here": "",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Solo test 2026-12-02: broken on v81. Its patches call two game methods v81 removed (PlayerControllerB.GetCurrentMaterialStandingOn, every time a player lands from a jump; RoundManager.GetRandomNavMeshPositionInBoxPredictable, when locked doors are set), and its five network messages aren't registered (KeyNotFoundException), so the game mode can't start a round. Gameplay mod; Thunderstore has no other prop hunt mod, so it's a candidate for us to update."
+   ],
    "kind": [
     "tweak"
    ],
@@ -33789,8 +33834,16 @@
    "tags": [
     "tweak",
     "immersive",
+    "broken",
+    "ours",
     "pre-v81"
-   ]
+   ],
+   "update_candidate": true,
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   },
+   "broken_v81": true
   },
   {
    "id": "Kesomannen/CompetitiveCompany",
@@ -33843,7 +33896,7 @@
    ],
    "section": "game-modes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -33857,7 +33910,11 @@
     "tweak",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "FlipMods/ReservedWeaponSlot",
@@ -33876,7 +33933,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -33892,7 +33949,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "FlipMods/ReservedSprayPaintSlot",
@@ -34206,7 +34267,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34221,7 +34282,11 @@
     "immersive",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zel/ReservedFlashPlus",
@@ -34239,7 +34304,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34255,7 +34320,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Shlygly/ReservedVitaminDetectorSlot",
@@ -34274,7 +34343,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34289,7 +34358,11 @@
     "immersive",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Niro/LethalMonReservedSlot",
@@ -34308,7 +34381,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34324,7 +34397,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "IceLCMods/MoreReservedItemSlots",
@@ -34520,7 +34597,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34531,7 +34608,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Shlygly/Juices_Mod",
@@ -34547,7 +34628,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34558,7 +34639,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "SleepyMiles/ImmersiveVisorFork",
@@ -34781,7 +34866,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34796,7 +34881,11 @@
     "immersive",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh"
+   "subsection": "vanilla-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "PersonalizedDevelopmentHell/FreddyBrackenSounds",
@@ -35462,7 +35551,7 @@
    ],
    "section": "cosmetics-3d",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -35477,7 +35566,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Sluka/CosmeticMegapack",
@@ -38447,7 +38540,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38464,7 +38557,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "skypenguin/Alpha_Warhead_Meltdown",
@@ -38485,7 +38582,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest batch I 2026-12-02: its sound pack's warning.json has a comment in it, which SoundAPI can't read, so the warning announcer sounds aren't replaced. The rest loaded."
+   ],
    "kind": [
     "content"
    ],
@@ -38498,6 +38597,7 @@
     "immersive",
     "pop-culture",
     "popular",
+    "errors",
     "pre-v81"
    ]
   },
@@ -38937,7 +39037,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38953,7 +39053,11 @@
     "immersive",
     "pop-culture",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "AZoT22/Alpha_Warhead_Meltdown_Lightweight",
@@ -39266,7 +39370,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39287,7 +39391,11 @@
     "pop-culture",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Serj4458/SCP_FilesPlus",
@@ -39305,7 +39413,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39321,7 +39429,11 @@
     "immersive",
     "pop-culture",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "Nino/SCPRecolor",
@@ -39672,7 +39784,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -39693,7 +39805,11 @@
     "pop-culture",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+   }
   },
   {
    "id": "TENDO2/edited_resonance_soundoverhaul_for_friends20",
