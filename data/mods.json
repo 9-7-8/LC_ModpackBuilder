@@ -166,14 +166,17 @@
    "status": "works",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest batches F and G 2026-12-02: throws a NullReferenceException in SessionManager.OnSaveGameValues while the game saves on leaving (once in each). Landing, dying and leaving were fine."
+   ],
    "sources": [
     "top100"
    ],
    "tags": [
     "tweak",
     "immersive",
-    "popular"
+    "popular",
+    "errors"
    ],
    "kind": [
     "tweak"
@@ -475,7 +478,7 @@
    "rank": 13,
    "section": "late-game",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -497,7 +500,11 @@
     "immersive"
    ],
    "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game)."
+   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "Evaisa/HookGenPatcher",
@@ -1659,7 +1666,7 @@
    "rank": 45,
    "section": "interior-fixes",
    "why_here": "Changes the apparatus: pulling it starts a meltdown.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -1679,7 +1686,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "MegaPiggy/BuyableShotgun",
@@ -2115,7 +2126,7 @@
    "rank": 56,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -2128,7 +2139,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "mrov/MrovLib",
@@ -20621,7 +20636,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -20637,7 +20652,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "Badham_Mods/CirnoFumoScrap",
@@ -20918,7 +20937,7 @@
    ],
    "section": "gear",
    "why_here": "Shotgun tweaks.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -20934,7 +20953,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-tweaks"
+   "subsection": "gear-tweaks",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "DistinctBlaze/DistinctMoonVariety",
@@ -21357,7 +21380,7 @@
    ],
    "section": "quota",
    "why_here": "Buy an extra day before the deadline.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -21376,7 +21399,11 @@
    ],
    "deprecated_via": [
     "Ozone-Runtime_Netcode_Patcher"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "SZAKI/RemoteRemastered",
@@ -22271,7 +22298,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -22282,7 +22309,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "Lega/LegaFusionCore",
@@ -23948,7 +23979,7 @@
    ],
    "section": "random-route",
    "why_here": "The classic: 'route random' terminal commands, modded moons included, with filters (e.g. free only, by weather). Pick it if you choose when to go random. The most downloaded by far, but last updated 2024.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -23963,7 +23994,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "Index154/RouteRandomRedexed",
@@ -25191,7 +25226,7 @@
    ],
    "section": "quota",
    "why_here": "Fines and quota changes when players die.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -25206,7 +25241,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "rainbow137/MikuScrap",
@@ -25910,7 +25949,7 @@
    ],
    "section": "hud",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -25925,7 +25964,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zehs/ZombiesPlush",
@@ -27818,7 +27861,7 @@
    ],
    "section": "other",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27833,7 +27876,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "gamehog44/LethalRadiation",
@@ -27852,7 +27899,7 @@
    ],
    "section": "interior-fixes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27867,7 +27914,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "TestAccount666/NoPocketSounds",
@@ -27887,7 +27938,7 @@
    ],
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27902,7 +27953,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "SylviBlossom/TerminalConflictFix",
@@ -27921,7 +27976,7 @@
    ],
    "section": "other",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27936,7 +27991,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "CTNOriginals/CrossHair",
@@ -27955,7 +28014,7 @@
    ],
    "section": "hud",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -27970,7 +28029,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "Fusition/BetterSpectate",
@@ -33946,7 +34009,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -33962,7 +34025,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "DeathWrench/ReservedTZPSlot",
@@ -33978,7 +34045,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -33994,7 +34061,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "BaronDrakula/ReservedAnimalSlot",
@@ -34016,7 +34087,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Oldest batch G 2026-12-02: one load error of its own: its NeedyCats support patch runs even when NeedyCats isn't installed (TypeLoadException). The rest of the run was fine."
+   ],
    "kind": [
     "tweak"
    ],
@@ -34027,6 +34100,7 @@
     "tweak",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "subsection": "reserved-slots"
@@ -34218,7 +34292,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34234,7 +34308,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "SnackSBR/ReservedPeeperSlot",
@@ -34252,7 +34330,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -34267,7 +34345,11 @@
     "immersive",
     "pre-v81"
    ],
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "Azx/ReservedItemSlotCore_PlusNonScrapSlots",
@@ -35473,7 +35555,7 @@
    ],
    "section": "cosmetics-suits",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -35489,7 +35571,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh"
+   "subsection": "vanilla-mesh",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "SpookyDookies/Spooky_Dookies_Glowsuits",
@@ -38179,7 +38265,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38196,7 +38282,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "ProjectSCP/SCPequipment",
@@ -38417,8 +38507,12 @@
     "immersive",
     "pop-culture",
     "popular",
+    "broken",
     "needs-deprecated",
     "pre-v81"
+   ],
+   "broken_via": [
+    "TheWeavers/LethalBestiary"
    ]
   },
   {
@@ -38437,7 +38531,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38454,7 +38548,11 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "Clemonade_Stand/ClemsAudio",
@@ -38472,7 +38570,7 @@
    ],
    "section": "sounds",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38492,7 +38590,11 @@
     "popular",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "H3reward/Scp1471_Malo_CryptiaEdit",
@@ -38580,7 +38682,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38596,7 +38698,11 @@
     "immersive",
     "pop-culture",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "ProjectSCP/SCPWeapons",
@@ -38684,7 +38790,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38705,7 +38811,11 @@
     "pop-culture",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "FxRbit_PixelParty/Custom_Meltdown",
@@ -38976,7 +39086,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38992,7 +39102,11 @@
     "immersive",
     "pop-culture",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "CptDristyler/DontBlinkV81",
@@ -39658,7 +39772,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -39668,7 +39782,11 @@
    "tags": [
     "tweak",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
+   }
   },
   {
    "id": "Badham_Mods/SCPFoundationDungeon",
@@ -39847,10 +39965,12 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Solo test 2026-12-02: broken on v81. Its terminal hook (Method not found: CompatibleNoun constructor) and its enemy registration (Method not found: SpawnableEnemyWithRarity constructor) both fail, so enemies registered through it never get added. Library: LethalLib does the same job and works on v81; every mod that needs LethalBestiary is red too."
+   ],
    "deprecated": true,
    "kind": [
     "tweak"
@@ -39858,11 +39978,17 @@
    "tags": [
     "tweak",
     "deprecated",
+    "broken",
     "pre-v81"
    ],
    "needed_by": [
     "AboveFire/SCP3199Config"
-   ]
+   ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-02: tested on its own (with only its dependencies)"
+   },
+   "broken_v81": true
   },
   {
    "id": "femboytv/LethalPosters",
