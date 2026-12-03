@@ -21765,7 +21765,7 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Oldest batch L 2026-12-02: one ReflectionTypeLoadException while it applies its patches (DramaMask.Extensions.HarmonyExtensions.PatchExcept), so at least one of its patches is likely skipped on v81. Landing, dying and leaving were fine."
+    "Oldest batch L 2026-12-02: it needs LethalCompanyInputUtils but doesn't list it; without InputUtils its start-up stops while patching (ReflectionTypeLoadException in PatchExcept), so it likely does nothing. Install InputUtils with it."
    ],
    "kind": [
     "content",
