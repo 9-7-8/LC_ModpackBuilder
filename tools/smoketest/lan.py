@@ -126,6 +126,13 @@ def run(profile, out, extra):
         for sub in os.listdir(extra_dir):
             shutil.copytree(os.path.join(extra_dir, sub), os.path.join(client_dir, "BepInEx", "plugins", sub), dirs_exist_ok=True)
             print("client only:", sub)
+    # MB_LAN_CLIENT_REMOVE=a;b: paths under the client's BepInEx to delete (so the client lacks the host's settings or files)
+    for rel in filter(None, os.environ.get("MB_LAN_CLIENT_REMOVE", "").split(";")):
+        target = os.path.normpath(os.path.join(client_dir, "BepInEx", rel))
+        if not target.startswith(os.path.join(client_dir, "BepInEx")): sys.exit(f"MB_LAN_CLIENT_REMOVE outside BepInEx: {rel}")
+        if os.path.isdir(target): shutil.rmtree(target)
+        elif os.path.exists(target): os.remove(target)
+        print("client without:", rel)
     procs, results = [], {}
     for side, d in (("host", host_dir), ("client", client_dir)):
         pdir = os.path.join(d, "BepInEx", "plugins", "ModpackBuilderSmokeTest"); os.makedirs(pdir, exist_ok=True)
