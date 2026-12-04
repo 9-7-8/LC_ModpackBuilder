@@ -12,7 +12,7 @@ namespace ModpackBuilderSmokeTest
     public partial class SmokeTest
     {
         /// <summary>Two-client LAN run on one PC (added 2026-12-02), only with --mb-smoke plus --mb-lan-host or --mb-lan-join:
-        ///   host: LAN mode, host a lobby on 127.0.0.1:7777, wait for the client, land, move to a scrap item, pick it up, carry it to the ship,
+        ///   host: LAN mode, host a lobby on 127.0.0.1:7777, wait for the client, land, (with --mb-kill: run BepInEx/mb-kill.txt), move to a scrap item, pick it up, carry it to the ship,
         ///         drop it, pull the lever, wait in orbit for the client to leave, quit.
         ///   join: LAN mode, join 127.0.0.1:7777 (retrying while the host loads), follow along, die on the moon (unless --mb-lan-nodie),
         ///         check it is alive again in orbit, leave, quit.
@@ -156,6 +156,8 @@ namespace ModpackBuilderSmokeTest
                 yield return new WaitForSecondsRealtime(20f);
                 RecordWorld("landed", sor);
                 yield return new WaitForSecondsRealtime(20f);
+                // --mb-kill also works on the LAN host (2026-12-04): its steps run here, while the client watches
+                if (KillTestsWanted) { phase = "kill tests"; yield return KillTests(sor); }
 
                 phase = "collecting";
                 if (!company) yield return Collect(sor);
