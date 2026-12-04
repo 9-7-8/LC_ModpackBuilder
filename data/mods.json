@@ -185,7 +185,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
@@ -295,7 +294,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "suit-tools",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
@@ -337,7 +335,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "solo",
     "how": "2026-12-04: tested on its own (with only its dependencies)"
@@ -462,7 +459,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
@@ -806,7 +802,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "suit-tools",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
@@ -1428,7 +1423,7 @@
    "game_names": [
     "43 Orion"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -1511,7 +1506,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
@@ -1550,7 +1544,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
@@ -1741,7 +1734,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
@@ -1859,7 +1851,7 @@
    "game_names": [
     "112 Aquatis"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -2231,7 +2223,6 @@
    "kind": [
     "tweak"
    ],
-   "subsection": "suit-tools",
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
@@ -2273,7 +2264,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
@@ -3358,7 +3348,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "suit-tools",
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
@@ -3813,7 +3802,7 @@
    "game_names": [
     "28 Celest"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -3892,7 +3881,7 @@
    "game_names": [
     "46 Infernis"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -4005,7 +3994,7 @@
    "game_names": [
     "153 Maritopia"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -4087,7 +4076,7 @@
    "game_names": [
     "37 Zenit"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -4125,7 +4114,7 @@
    "game_names": [
     "9 Celestria"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -4310,7 +4299,7 @@
    "game_names": [
     "76 Acidir"
    ],
-   "subsection": "other",
+   "subsection": "swamp",
    "kind": [
     "content"
    ],
@@ -4545,7 +4534,7 @@
    "game_names": [
     "93 Harloth"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -4831,7 +4820,7 @@
    "game_names": [
     "44 Atlantica"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -4873,7 +4862,7 @@
    "game_names": [
     "59 Affliction"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -4910,7 +4899,7 @@
    "game_names": [
     "111 PsychSanctum"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -4949,7 +4938,7 @@
    "game_names": [
     "94 Polarus"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -4990,7 +4979,7 @@
    "game_names": [
     "15-MAOY School"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -5032,7 +5021,7 @@
    "game_names": [
     "71 Sector-0"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -5071,7 +5060,7 @@
    "game_names": [
     "134 Oldred"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -5109,7 +5098,7 @@
    "game_names": [
     "38 Crest"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -5162,7 +5151,7 @@
    "game_names": [
     "692 Seichi"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -5204,7 +5193,7 @@
    "game_names": [
     "127 Eve-M"
    ],
-   "subsection": "forest",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -5279,7 +5268,7 @@
    "game_names": [
     "33 EchoReach"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -5352,7 +5341,7 @@
    "game_names": [
     "48 Desolation"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -5471,7 +5460,7 @@
    "game_names": [
     "36 Gloom"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -5599,7 +5588,7 @@
    "game_names": [
     "35 Vacuity"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -5645,7 +5634,7 @@
     "611 Occipitas",
     "The Iris"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -5758,7 +5747,7 @@
    "game_names": [
     "34 Nyx"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -5915,7 +5904,7 @@
    "game_names": [
     "Spectralis"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -6000,7 +5989,7 @@
    "game_names": [
     "Sanguine"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -6251,7 +6240,7 @@
    "game_names": [
     "25 Fission-C"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -6288,7 +6277,7 @@
    "game_names": [
     "CaltPrime"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -6360,7 +6349,7 @@
    "game_names": [
     "32 Argent"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -6554,7 +6543,7 @@
    "game_names": [
     "607 Tunere"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -6594,7 +6583,7 @@
    "game_names": [
     "597 Siabudabu"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -6634,7 +6623,7 @@
    "game_names": [
     "64 Halation"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -6671,7 +6660,7 @@
    "game_names": [
     "57 Harbringer"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -6717,7 +6706,7 @@
    "game_names": [
     "7510 Zeranos"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -6794,7 +6783,7 @@
    "game_names": [
     "281 Tauralis"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -6950,7 +6939,7 @@
    "game_names": [
     "93 Ichor"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -6987,7 +6976,7 @@
    "game_names": [
     "61 Espira"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -7156,7 +7145,7 @@
    "game_names": [
     "235 Calist"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -7233,7 +7222,7 @@
    "game_names": [
     "240 Alcatras"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -7389,7 +7378,7 @@
    "game_names": [
     "132 Trite"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -7427,7 +7416,7 @@
    "game_names": [
     "29 Faith"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -7465,7 +7454,7 @@
    "game_names": [
     "555 Empra"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -7541,7 +7530,7 @@
    "game_names": [
     "354 Demetrica"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -7619,7 +7608,7 @@
    "game_names": [
     "35 Lecaro"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -7657,7 +7646,7 @@
    "game_names": [
     "648 Repress"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -7695,7 +7684,7 @@
    "game_names": [
     "4 Thalasso"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -7734,7 +7723,7 @@
    "game_names": [
     "98 Galetry"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -7772,7 +7761,7 @@
    "game_names": [
     "164 Dreck"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -7810,7 +7799,7 @@
    "game_names": [
     "842 Core"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -7847,7 +7836,7 @@
    "game_names": [
     "328 Crowd"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -7923,7 +7912,7 @@
    "game_names": [
     "495 Narcotic"
    ],
-   "subsection": "other",
+   "subsection": "swamp",
    "kind": [
     "content"
    ],
@@ -7961,7 +7950,7 @@
    "game_names": [
     "475 Extort"
    ],
-   "subsection": "forest",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -8378,7 +8367,7 @@
    "game_names": [
     "141-2 Centrus"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -8415,7 +8404,7 @@
    "game_names": [
     "94-2 Glace"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -8452,7 +8441,7 @@
    "game_names": [
     "733 Spine"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -8489,7 +8478,7 @@
    "game_names": [
     "397 Chasm"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -8526,7 +8515,7 @@
    "game_names": [
     "363 Dormant"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -8563,7 +8552,7 @@
    "game_names": [
     "452 Selector"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -8674,7 +8663,7 @@
    "game_names": [
     "618 Budapest"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -8750,7 +8739,7 @@
    "game_names": [
     "Nimbus"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -8826,7 +8815,7 @@
    "game_names": [
     "161 Rockwell"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -8863,7 +8852,7 @@
    "game_names": [
     "62 Lithium"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -8900,7 +8889,7 @@
    "game_names": [
     "186 Praetor"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -8937,7 +8926,7 @@
    "game_names": [
     "556 Flicker"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -8974,7 +8963,7 @@
    "game_names": [
     "276 Makron"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -9011,7 +9000,7 @@
    "game_names": [
     "96 Calypso"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -9048,7 +9037,7 @@
    "game_names": [
     "196 Baykal"
    ],
-   "subsection": "other",
+   "subsection": "swamp",
    "kind": [
     "content"
    ],
@@ -9085,7 +9074,7 @@
    "game_names": [
     "559 Pareidolia"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -9122,7 +9111,7 @@
    "game_names": [
     "646 Ultimatum"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -9195,7 +9184,7 @@
    "game_names": [
     "551 Lament"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -9270,7 +9259,7 @@
    "game_names": [
     "404 Esoterica"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -9307,7 +9296,7 @@
    "game_names": [
     "922 Trepidation"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -9344,7 +9333,7 @@
    "game_names": [
     "600 Silence"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -9418,7 +9407,7 @@
    "game_names": [
     "113 Syndication"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -9456,7 +9445,7 @@
    "game_names": [
     "432 Amantia"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -9493,7 +9482,7 @@
    "game_names": [
     "989 Scald"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -9530,7 +9519,7 @@
    "game_names": [
     "161 Abaddon"
    ],
-   "subsection": "other",
+   "subsection": "pop-culture",
    "kind": [
     "content"
    ],
@@ -9606,7 +9595,7 @@
    "game_names": [
     "808 Riptide"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -9680,7 +9669,7 @@
    "game_names": [
     "198 Cabal"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -9717,7 +9706,7 @@
    "game_names": [
     "987 Consternation"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -9753,7 +9742,7 @@
    "game_names": [
     "Kaleidos"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -9825,7 +9814,7 @@
    "game_names": [
     "556 Shutter"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -9896,7 +9885,7 @@
    "game_names": [
     "739 Zeta"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -9968,7 +9957,7 @@
    "game_names": [
     "99 Frahg"
    ],
-   "subsection": "other",
+   "subsection": "swamp",
    "kind": [
     "content"
    ],
@@ -10005,7 +9994,7 @@
    "game_names": [
     "814 Jotunn"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -10079,7 +10068,7 @@
    "game_names": [
     "137 Whisper"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -10117,7 +10106,7 @@
    "game_names": [
     "290 Summit"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -10159,7 +10148,7 @@
    "game_names": [
     "26 Feign"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -10201,7 +10190,7 @@
    "game_names": [
     "127 Eden"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -10285,7 +10274,7 @@
    "game_names": [
     "87 Haul"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -10410,7 +10399,7 @@
    "game_names": [
     "42 Kiri"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -10488,7 +10477,7 @@
    "game_names": [
     "84 Ascension"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -10527,7 +10516,7 @@
    "game_names": [
     "65 Nostalgia"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -10567,7 +10556,7 @@
    "game_names": [
     "74 Allure"
    ],
-   "subsection": "forest",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -10645,7 +10634,7 @@
    "game_names": [
     "476 Taldor"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -10684,7 +10673,7 @@
    "game_names": [
     "164 Hollowed"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -10762,7 +10751,7 @@
    "game_names": [
     "113 Kiln"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -10802,7 +10791,7 @@
    "game_names": [
     "25 Manuland"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -10841,7 +10830,7 @@
    "game_names": [
     "154 Thrive"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -10880,7 +10869,7 @@
    "game_names": [
     "37 Alacrity"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -10919,7 +10908,7 @@
    "game_names": [
     "99 Subsidence"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -10995,7 +10984,7 @@
    "game_names": [
     "159 Cordillera"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -11104,7 +11093,7 @@
    "game_names": [
     "19 Hydro"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -11141,7 +11130,7 @@
    "game_names": [
     "122 Vaporization"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -11216,7 +11205,7 @@
    "game_names": [
     "287 Deluge"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -11254,7 +11243,7 @@
    "game_names": [
     "72 Legacy"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -11292,7 +11281,7 @@
    "game_names": [
     "91 Incineration"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -11330,7 +11319,7 @@
    "game_names": [
     "82 Landslide"
    ],
-   "subsection": "other",
+   "subsection": "swamp",
    "kind": [
     "content"
    ],
@@ -11406,7 +11395,7 @@
    "game_names": [
     "69 Kanie"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -11443,7 +11432,7 @@
    "game_names": [
     "47 Chronos"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -11517,7 +11506,7 @@
    "game_names": [
     "3 Bilge"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -11554,7 +11543,7 @@
    "game_names": [
     "81 Deadlock"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -11628,7 +11617,7 @@
    "game_names": [
     "303 Acheron"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -11666,7 +11655,7 @@
    "game_names": [
     "02 Phobos / Deimos"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -11703,7 +11692,7 @@
    "game_names": [
     "874 Obscura"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "kind": [
     "content"
    ],
@@ -11778,7 +11767,7 @@
    "game_names": [
     "103 Shift"
    ],
-   "subsection": "other",
+   "subsection": "swamp",
    "kind": [
     "content"
    ],
@@ -11815,7 +11804,7 @@
    "game_names": [
     "396 Tesla"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -11854,7 +11843,7 @@
    "game_names": [
     "32 Viscera"
    ],
-   "subsection": "other",
+   "subsection": "volcanic",
    "kind": [
     "content"
    ],
@@ -11892,7 +11881,7 @@
    "game_names": [
     "23 Symbiosis"
    ],
-   "subsection": "other",
+   "subsection": "swamp",
    "kind": [
     "content"
    ],
@@ -11968,7 +11957,7 @@
    "game_names": [
     "85 Reign"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -12006,7 +11995,7 @@
    "game_names": [
     "93 Thallasic"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -12122,7 +12111,7 @@
    "game_names": [
     "5 Halcyon"
    ],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -12197,7 +12186,7 @@
    "game_names": [
     "109 Intervention"
    ],
-   "subsection": "other",
+   "subsection": "cold",
    "kind": [
     "content"
    ],
@@ -12271,7 +12260,7 @@
    "game_names": [
     "81 Atrophy"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -12306,7 +12295,7 @@
    "game_names": [
     "45 Brine"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "kind": [
     "content"
    ],
@@ -12415,7 +12404,7 @@
    "game_names": [
     "355 Victory"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -12675,7 +12664,7 @@
    "game_names": [
     "16 Attenuation"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -12749,7 +12738,7 @@
    "game_names": [
     "98 Retinue"
    ],
-   "subsection": "other",
+   "subsection": "desert",
    "kind": [
     "content"
    ],
@@ -15883,7 +15872,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "gear-content",
    "tested": {
     "level": "lan",
     "how": "2026-12-02: 0.1.1 in automated host + client runs; in-game self-tests on 0.1.0 and 0.1.1, one player. 0.1.2 is 0.1.1 without the test code and hasn't been run in the game. Nobody has played it by hand yet."
@@ -16034,7 +16022,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "suit-tools",
    "tested": {
     "level": "lan",
     "how": "2026-12-03: 0.3.0 in automated host + client runs (its own self-test, with and without MoreCompany); 0.3.1's menu checks and 0.3.2 in the friends pack run, one player. Nobody has played it with a second player yet."
@@ -18480,7 +18467,7 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "tags": [
     "content",
     "immersive",
@@ -18637,7 +18624,7 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "desert",
+   "subsection": "volcanic",
    "tags": [
     "content",
     "immersive",
@@ -20277,8 +20264,7 @@
     "tweak",
     "immersive",
     "popular"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "SimonTendo/LCGoldScrapMod",
@@ -20415,8 +20401,7 @@
     "content",
     "immersive",
     "popular"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "Kittenji/Maxwell_ScrapItem",
@@ -20520,8 +20505,7 @@
     "meme",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "Entity378/BuyableShotgunPlus",
@@ -20560,7 +20544,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
@@ -20600,8 +20583,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "Zigzag/ChillaxScraps",
@@ -20673,8 +20655,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "Flof/MemeSoundboard",
@@ -20714,7 +20695,6 @@
     "errors",
     "pre-v81"
    ],
-   "subsection": "gear-content",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
@@ -20912,7 +20892,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
@@ -20992,7 +20971,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-content",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
@@ -21031,8 +21009,7 @@
     "meme",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "ENZ/Lock_Doors_Mod",
@@ -21142,8 +21119,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "kerotein/YPlayBoombox",
@@ -21217,7 +21193,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
@@ -21442,7 +21417,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-content",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
@@ -21589,7 +21563,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
@@ -21748,8 +21721,7 @@
     "content",
     "immersive",
     "popular"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "SalakStudios/BetterShotgunShells",
@@ -21787,7 +21759,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-content",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
@@ -22148,8 +22119,7 @@
     "tweak",
     "immersive",
     "popular"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "ButteryStancakes/SpawnCycleFixes",
@@ -22245,8 +22215,7 @@
     "tweak",
     "immersive",
     "popular"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "Clementinise/CustomSounds",
@@ -22387,7 +22356,6 @@
    "needed_by": [
     "Metrollen/FNAF_Moon"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
@@ -22880,7 +22848,7 @@
     "pre-v81",
     "lll"
    ],
-   "subsection": "other",
+   "subsection": "island-ocean",
    "game_names": [
     "069 USC Vortex"
    ]
@@ -24954,8 +24922,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "MamboDancer/MobDrops",
@@ -25672,7 +25639,7 @@
     "popular",
     "lll"
    ],
-   "subsection": "other",
+   "subsection": "pop-culture",
    "game_names": [
     "2 Whomps Fortress"
    ]
@@ -26115,7 +26082,7 @@
     "pre-v81",
     "lll"
    ],
-   "subsection": "desert",
+   "subsection": "island-ocean",
    "game_names": [
     "8 Shifting Sand Land"
    ]
@@ -26710,7 +26677,7 @@
     "pre-v81",
     "lll"
    ],
-   "subsection": "other",
+   "subsection": "urban",
    "game_names": [
     "117 Schalttafel"
    ],
@@ -26957,7 +26924,6 @@
     "meme",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
@@ -26996,7 +26962,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
@@ -27034,7 +26999,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
@@ -27111,7 +27075,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
@@ -27186,7 +27149,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
@@ -27342,7 +27304,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
@@ -27382,7 +27343,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
@@ -27422,7 +27382,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
@@ -27462,7 +27421,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
@@ -27502,7 +27460,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
@@ -27542,7 +27499,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
@@ -27582,7 +27538,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
@@ -27692,7 +27647,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
@@ -27769,7 +27723,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "new-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
@@ -27810,7 +27763,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
@@ -27848,7 +27800,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
@@ -28025,7 +27976,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
@@ -28920,7 +28870,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
@@ -29034,7 +28983,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
@@ -29318,8 +29266,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "NotezyTeam/OopsAllFloodedFixed",
@@ -29387,8 +29334,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "dopadream/Motion_Tracker_V3",
@@ -29424,8 +29370,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "JacobG5/ReservedJsonSlots",
@@ -29460,7 +29405,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
@@ -29703,8 +29647,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "fiufki/fiufkis_Scrap_Beta",
@@ -30089,8 +30032,7 @@
    ],
    "needed_by": [
     "Aspect/BetterSprayPaint_v80Fix"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "rectorado/FontUpdate",
@@ -30499,8 +30441,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "reserved-slots"
+   ]
   },
   {
    "id": "Dev1A3/LobbyImprovements",
@@ -31004,8 +30945,7 @@
     "tweak",
     "immersive",
     "popular"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "Zigzag/Combined_Weathers_Toolkit",
@@ -31148,8 +31088,7 @@
     "tweak",
     "immersive",
     "popular"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "ButteryStancakes/UpturnedVariety",
@@ -31287,8 +31226,7 @@
     "tweak",
     "immersive",
     "popular"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "chuxiaaaa/LoadingInfo",
@@ -31384,8 +31322,7 @@
     "immersive",
     "deprecated"
    ],
-   "needed_by": [],
-   "subsection": "reserved-slots"
+   "needed_by": []
   },
   {
    "id": "s1ckboy/LethalHUD",
@@ -31662,8 +31599,7 @@
     "popular",
     "new",
     "needs-deprecated"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "Hamunii/JetpackWarning",
@@ -31696,7 +31632,6 @@
     "deprecated"
    ],
    "needed_by": [],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "solo",
     "how": "2026-12-02: tested on its own (with only its dependencies)"
@@ -32267,8 +32202,7 @@
     "tweak",
     "immersive",
     "popular"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "MikuOreo/LCStatsTracker",
@@ -32404,8 +32338,7 @@
     "tweak",
     "immersive",
     "popular"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "Scandal/Vandal_Electronics_Scanvan",
@@ -32442,8 +32375,7 @@
     "popular",
     "new",
     "lll"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "Scandal/ScandalLib",
@@ -33052,8 +32984,7 @@
     "popular",
     "new",
     "pre-v81"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "SimonTendo/LCLocalFixes",
@@ -33293,8 +33224,7 @@
     "immersive",
     "popular",
     "new"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "ButteryStancakes/RevisitStingers",
@@ -34371,7 +34301,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
@@ -34410,7 +34339,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
@@ -34448,7 +34376,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
@@ -34487,8 +34414,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "reserved-slots"
+   ]
   },
   {
    "id": "Luck/LuckReservedBoombox",
@@ -34524,7 +34450,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
@@ -34564,7 +34489,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
@@ -34600,7 +34524,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
@@ -34636,7 +34559,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
@@ -34677,8 +34599,7 @@
     "popular",
     "errors",
     "pre-v81"
-   ],
-   "subsection": "reserved-slots"
+   ]
   },
   {
    "id": "Enchanted_Games/ReservedSoundboardSlot",
@@ -34712,7 +34633,6 @@
     "immersive",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
@@ -34750,7 +34670,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
@@ -34788,7 +34707,6 @@
     "immersive",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
@@ -34827,7 +34745,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
@@ -34865,7 +34782,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
@@ -34903,7 +34819,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
@@ -34940,7 +34855,6 @@
     "immersive",
     "pre-v81"
    ],
-   "subsection": "reserved-slots",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
@@ -34981,8 +34895,7 @@
     "tweak",
     "immersive",
     "pre-v81"
-   ],
-   "subsection": "reserved-slots"
+   ]
   },
   {
    "id": "Vanilly/ReservedCustomScrapPosition",
@@ -35014,8 +34927,7 @@
     "tweak",
     "immersive",
     "new"
-   ],
-   "subsection": "reserved-slots"
+   ]
   },
   {
    "id": "Feiryn/LethalMon",
@@ -35319,7 +35231,6 @@
     "immersive",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
@@ -35441,8 +35352,7 @@
     "immersive",
     "popular",
     "new"
-   ],
-   "subsection": "vanilla-mesh"
+   ]
   },
   {
    "id": "jombi/SuitsAndCosmetics",
@@ -35476,8 +35386,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "vanilla-mesh"
+   ]
   },
   {
    "id": "POTATOH/MoreCompanyCosmeticSorter",
@@ -35715,7 +35624,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-tweaks",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
@@ -35789,8 +35697,7 @@
     "content",
     "immersive",
     "popular"
-   ],
-   "subsection": "vanilla-mesh"
+   ]
   },
   {
    "id": "bandaidroo/BandaidsMegaCosmetics",
@@ -36160,7 +36067,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
@@ -36198,7 +36104,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
@@ -36238,7 +36143,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
@@ -36278,7 +36182,6 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "vanilla-mesh",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
@@ -36559,8 +36462,7 @@
     "content",
     "immersive",
     "popular"
-   ],
-   "subsection": "new-mesh"
+   ]
   },
   {
    "id": "funtime_freddy488/FuntimeFoxy",
@@ -36629,8 +36531,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "new-mesh"
+   ]
   },
   {
    "id": "Yakka_Productions/LeadMeOut",
@@ -36689,7 +36590,7 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "subsection": "other",
+   "subsection": "swamp",
    "kind": [
     "content"
    ],
@@ -36738,8 +36639,7 @@
     "content",
     "immersive",
     "new"
-   ],
-   "subsection": "vanilla-mesh"
+   ]
   },
   {
    "id": "mrov/LightsOut",
@@ -36803,8 +36703,7 @@
     "tweak",
     "immersive",
     "popular"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "ZetaArcade/SpectateEnemiesFork",
@@ -37164,8 +37063,7 @@
     "content",
     "immersive",
     "popular"
-   ],
-   "subsection": "vanilla-mesh"
+   ]
   },
   {
    "id": "WolfGang/GoobasteraModel",
@@ -37198,8 +37096,7 @@
     "content",
     "immersive",
     "new"
-   ],
-   "subsection": "new-mesh"
+   ]
   },
   {
    "id": "RandowSilver/Random_Suits",
@@ -37231,8 +37128,7 @@
     "content",
     "immersive",
     "new"
-   ],
-   "subsection": "vanilla-mesh"
+   ]
   },
   {
    "id": "Wataame/EternalFlashLights",
@@ -37265,8 +37161,7 @@
     "tweak",
     "immersive",
     "new"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "Bananegame/PlayerModelsBG",
@@ -37299,8 +37194,7 @@
     "content",
     "immersive",
     "new"
-   ],
-   "subsection": "new-mesh"
+   ]
   },
   {
    "id": "nicolengo1/LegoYoda3DModel",
@@ -37332,8 +37226,7 @@
     "content",
     "immersive",
     "new"
-   ],
-   "subsection": "new-mesh"
+   ]
   },
   {
    "id": "COREsEND/A_Rather_Silly_Player_Model",
@@ -37365,8 +37258,7 @@
     "content",
     "immersive",
     "pre-v81"
-   ],
-   "subsection": "new-mesh"
+   ]
   },
   {
    "id": "ItsMazingerZ/Xenomorph_Suit",
@@ -37399,8 +37291,7 @@
     "content",
     "immersive",
     "pre-v81"
-   ],
-   "subsection": "new-mesh"
+   ]
   },
   {
    "id": "CubeMathsTeam/Masked_Model_Replacement",
@@ -37455,7 +37346,7 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "subsection": "other",
+   "subsection": "forest",
    "kind": [
     "content"
    ],
@@ -38466,7 +38357,6 @@
    "vibe": [
     "immersive"
    ],
-   "subsection": "vanilla-mesh",
    "tags": [
     "content",
     "immersive",
@@ -42062,6 +41952,11 @@
   "clown",
   "forest",
   "desert",
+  "cold",
+  "swamp",
+  "volcanic",
+  "island-ocean",
+  "urban",
   "pop-culture",
   "other"
  ],
