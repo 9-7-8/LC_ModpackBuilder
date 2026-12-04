@@ -92,6 +92,10 @@ h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02
 .mod .fork{font-size:13px;color:#7fc98f;border-left:2px solid #7fc98f;padding-left:.5rem;margin-top:4px}
 .mod .fork a{color:#7fc98f;border-color:#7fc98f}
 .mod .auto{font-size:13px;color:var(--text-dim);margin-top:4px}
+dialog{background:#000;color:var(--text);border:1px solid var(--neon);border-radius:0;max-width:46rem;width:92%;padding:1.2rem}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog textarea{width:100%;box-sizing:border-box;background:#000;color:var(--text);border:1px solid var(--line);border-radius:0;font:12px/1.4 monospace;padding:.5rem;word-break:break-all}
+dialog .row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem}
 button.big{font-size:16px;padding:.7rem 1.6rem;color:var(--neon);border-color:var(--neon)}
 .secbtns{float:right;display:flex;gap:6px;text-transform:none}
 .secbtns button{font-size:11px;padding:.15rem .5rem}
@@ -109,7 +113,8 @@ footer{margin-top:50px;color:var(--text-faint);font-size:12px}
   <h1>Modpack Builder</h1>
   <p class="sub">An honors list of Lethal Company mods for <span id="ver">v81</span>, sorted by what they do. Each mod gets tested before it goes in the pack.</p>
 
-  <div class="bar"><button id="resetpack" class="big">Reset modpack</button></div>
+  <div class="bar"><button id="resetpack" class="big">Reset modpack</button> <button id="importcode">Import pack code</button> <button id="exportcode">Copy pack code</button></div>
+  <dialog id="codedlg" aria-labelledby="codetitle"><h2 id="codetitle" style="margin-top:0;font-size:18px"></h2><p id="codemsg"></p><textarea id="codebox" rows="7" spellcheck="false"></textarea><div class="row" id="codebtns"></div></dialog>
   <div class="bar" id="hidebar" role="group" aria-label="Hide"></div>
   <div class="bar">
     <input type="search" id="q" placeholder="Search mods" aria-label="Search mods">
@@ -236,6 +241,7 @@ function zipFiles(files) {   // files: [[name, Uint8Array]]
 }
 // Originals the list replaces with our fork (install_instead): any mod that needs the original gets the fork.
 function swapKey(k) {
+  if (packx.replaces[k]) return packx.replaces[k];
   const m = data.mods.find(x => x.id.replace("/", "-") === k);
   return m?.install_instead ? m.install_instead.replace("/", "-") : k;
 }
@@ -247,16 +253,19 @@ function packPackages() {   // every package the picked mods install: their repl
   const roots = [...picked].map(id => byId[id]?.install_instead || id);
   const auto = [...picked].flatMap(id => byId[id]?.auto_add || []);
   const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...roots, ...auto].map(id => id.replace("/", "-"))];
+  stack.push(...Object.keys(packx.extras));
   while (stack.length) { const k = swapKey(stack.pop()); if (need.has(k)) continue; need.add(k); for (const d of (pkgs[k]?.deps || [])) stack.push(d); }
-  return [...need].sort();
+  const fromGithub = new Set(Object.values(packx.replaces));   // forks the pack takes from its GitHub list
+  return [...need].filter(k => !fromGithub.has(k)).sort();
 }
 function downloadPack() {
   const all = packPackages(), gh = githubOnly(all);
   const keys = all.filter(k => !gh.some(m => m.install_instead.replace("/", "-") === k));
-  if (gh.length) alert("Also import these by hand (mod manager: Settings > Import local mod), they are GitHub releases only:\n" + gh.map(m => m.install_instead + ": " + m.github_only).join("\n"));
-  let y = "profileName: Modpack Builder\nmods:\n";
+  const byHand = [...gh.map(m => m.install_instead + ": " + m.github_only), ...packx.github.map(r => r + ": https://github.com/" + r.split("@")[0] + "/releases")];
+  if (byHand.length) alert("Also import these by hand (mod manager: Settings > Import local mod), they are GitHub releases only:\n" + byHand.join("\n"));
+  let y = `profileName: ${(packx.name || "Modpack Builder").replace(/[^\w .-]/g, "")}\nmods:\n`;
   for (const k of keys) {
-    const [ma, mi, pa] = (pkgs[k]?.version || "0.0.0").split(".").map(Number);
+    const [ma, mi, pa] = (verOf(k) || "0.0.0").split(".").map(Number);
     y += `  - name: ${k}\n    version:\n      major: ${ma}\n      minor: ${mi}\n      patch: ${pa || 0}\n    enabled: true\n`;
   }
   const blob = zipFiles([["export.r2x", new TextEncoder().encode(y)]]);
@@ -265,12 +274,96 @@ function downloadPack() {
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }
 
+// ---- Pack codes (this page only): the picks as one line of text, to save, share and import again ----
+// A code is "MB1." + base64url(deflate-raw(JSON)): {v:1, name, mods:["Author-Mod-1.2.3" or "Author-Mod"], github:["owner/repo@tag"], replaces:{original: fork}}.
+// Mods on this list are ticked (a version in the code is kept as a pin); mods not on it are kept as extras with their version.
+// tools/pack-code.py reads and writes the same codes.
+let packx = Object.assign({ name: "", pins: {}, extras: {}, github: [], replaces: {} }, JSON.parse(localStorage.getItem("mb-pack") || "{}"));
+const savePackx = () => localStorage.setItem("mb-pack", JSON.stringify(packx));
+const verOf = k => packx.pins[k] || packx.extras[k] || pkgs[k]?.version || "";
+const b64uEnc = b => { let s = ""; for (const x of b) s += String.fromCharCode(x); return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); };
+const b64uDec = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+async function flate(bytes, pack) {
+  const s = new Blob([bytes]).stream().pipeThrough(pack ? new CompressionStream("deflate-raw") : new DecompressionStream("deflate-raw"));
+  return new Uint8Array(await new Response(s).arrayBuffer());
+}
+async function makeCode() {
+  const mods = [...picked].map(id => id.replace("/", "-")).map(k => verOf(k) ? `${k}-${verOf(k)}` : k);
+  const extras = Object.entries(packx.extras).map(([k, v]) => `${k}-${v}`);
+  const o = { v: 1, name: packx.name || "Modpack Builder", mods: [...mods, ...extras].sort(), github: packx.github, replaces: packx.replaces };
+  return "MB1." + b64uEnc(await flate(new TextEncoder().encode(JSON.stringify(o)), true));
+}
+async function readCode(code) {
+  code = code.replace(/\s+/g, "");
+  if (!code.startsWith("MB1.")) throw new Error("That isn't a Modpack Builder pack code: they start with MB1.");
+  let o;
+  try { o = JSON.parse(new TextDecoder().decode(await flate(b64uDec(code.slice(4)), false))); }
+  catch { throw new Error("The code is damaged or cut short. Copy all of it again."); }
+  if (o.v !== 1) throw new Error("This code was made by a newer version of this page. Reload the page and try again.");
+  const ids = new Set(data.mods.map(m => m.id));
+  const next = { name: String(o.name || ""), pins: {}, extras: {}, github: (o.github || []).map(String), replaces: o.replaces || {} };
+  const pick = new Set(), bad = [];
+  for (const s of o.mods || []) {
+    const m = /^([A-Za-z0-9_]+)-([A-Za-z0-9_]+)(?:-(\d+\.\d+\.\d+))?$/.exec(String(s));
+    if (!m) { bad.push(s); continue; }
+    const key = m[1] + "-" + m[2], id = m[1] + "/" + m[2];
+    if (ids.has(id)) { pick.add(id); if (m[3]) next.pins[key] = m[3]; }
+    else if (m[3]) next.extras[key] = m[3];
+    else bad.push(s + " (not on this list and no version given)");
+  }
+  return { next, pick, bad };
+}
+function codeDialog(title, msg, text, buttons) {
+  const dlg = document.getElementById("codedlg");
+  document.getElementById("codetitle").textContent = title;
+  document.getElementById("codemsg").textContent = msg;
+  const box = document.getElementById("codebox"); box.value = text; box.readOnly = !!text;
+  const row = document.getElementById("codebtns"); row.innerHTML = "";
+  for (const [label, fn] of [...buttons, ["Close", () => dlg.close()]]) { const b = document.createElement("button"); b.textContent = label; b.onclick = fn; row.appendChild(b); }
+  dlg.showModal(); (text ? box.select() : box.focus());
+}
+async function exportCode() {
+  if (!picked.size && !Object.keys(packx.extras).length) { codeDialog("Copy pack code", "Tick some mods first.", "", []); return; }
+  const code = await makeCode();
+  codeDialog("Copy pack code", `${picked.size + Object.keys(packx.extras).length} mods${packx.github.length ? ` and ${packx.github.length} GitHub releases` : ""}. Keep this code to get the same picks back later, or send it to a friend: they press Import pack code on this page.`, code,
+    [["Copy", async () => { try { await navigator.clipboard.writeText(code); document.getElementById("codemsg").textContent = "Copied."; } catch { document.getElementById("codebox").select(); document.getElementById("codemsg").textContent = "Select the text and copy it (Ctrl+C)."; } }]]);
+}
+function importCode() {
+  const go = async replace => {
+    try {
+      const { next, pick, bad } = await readCode(document.getElementById("codebox").value);
+      if (replace) { picked.clear(); autoPicked.clear(); localStorage.setItem("mb-autopicked", "[]"); packx = next; }
+      else { packx.name ||= next.name; Object.assign(packx.pins, next.pins); Object.assign(packx.extras, next.extras); Object.assign(packx.replaces, next.replaces); packx.github = [...new Set([...packx.github, ...next.github])]; }
+      for (const id of pick) picked.add(id);
+      savePackx(); save(); render();
+      const extra = Object.keys(next.extras).length;
+      document.getElementById("codedlg").close();
+      codeDialog("Imported", `${pick.size} mods ticked${extra ? `, ${extra} not on this list kept as they are` : ""}${next.github.length ? `, ${next.github.length} GitHub releases` : ""}.${bad.length ? " Skipped: " + bad.join(", ") : ""}`, "", []);
+    } catch (e) { document.getElementById("codemsg").textContent = e.message; }
+  };
+  codeDialog("Import pack code", "Paste a pack code (it starts with MB1.).", "", [["Replace my picks", () => go(true)], ["Add to my picks", () => go(false)]]);
+}
+// Pack Launcher pack file (our own mod manager): Thunderstore mods at these versions plus the GitHub releases
+function downloadLauncher() {
+  const all = packPackages(), gh = githubOnly(all);
+  const keys = all.filter(k => !gh.some(m => m.install_instead.replace("/", "-") === k));
+  const repos = [...packx.github, ...gh.map(m => /github\.com\/([^/]+\/[^/]+)\/releases\/tag\/(.+)$/.exec(m.github_only)).filter(Boolean).map(x => `${x[1]}@${x[2]}`)];
+  const o = { name: packx.name || "Modpack Builder pack", description: "Made with Modpack Builder", sources: [{ type: "thunderstore", mods: keys.map(k => verOf(k) ? `${k}-${verOf(k)}` : k) }] };
+  if (repos.length) o.sources.push({ type: "github", repos: [...new Set(repos)] });
+  if (Object.keys(packx.replaces).length) o.replaces = packx.replaces;
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(o, null, 2) + "\n"], { type: "application/json" }));
+  a.download = (packx.name || "modpack").replace(/[^\w-]+/g, "-").toLowerCase() + ".json"; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+const resetPack = () => { picked.clear(); autoPicked.clear(); localStorage.setItem("mb-autopicked", "[]"); packx = { name: "", pins: {}, extras: {}, github: [], replaces: {} }; savePackx(); save(); render(); };
+
 function tray() {
   const t = document.getElementById("tray");
   const byId = Object.fromEntries(data.mods.map(m => [m.id, m]));
   const roots = [...picked].map(id => byId[id]?.install_instead || id);
   const auto = [...picked].flatMap(id => byId[id]?.auto_add || []);
-  const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...roots, ...auto].map(id => id.replace("/", "-"))];
+  const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...roots, ...auto].map(id => id.replace("/", "-")), ...Object.keys(packx.extras)];
   while (stack.length) {
     const k = swapKey(stack.pop());
     if (need.has(k)) continue;
@@ -285,15 +378,17 @@ function tray() {
   for (const m of data.mods) if (picked.has(m.id) && m.patched_by) (needPatch[m.patched_by] = needPatch[m.patched_by] || []).push(m.name);
   const recs = Object.entries(needPatch).filter(([p, l]) => l.length >= 2 && !picked.has(p))
     .map(([p, l]) => `<span class="rec">You picked ${l.length} mods ${esc(p.split("/")[1].replace(/_/g, " "))} supports: add it so they work together.</span>`).join("");
-  t.innerHTML = picked.size
-    ? `<span><b>${picked.size}</b> picked + ${deps} they need</span><span>about <b>${bytes(size)}</b></span>
-       <button id="clearall">Uncheck everything</button><button id="dlpack">Download modpack file</button>${recs}${bad ? `<span style="color:#e06c6c">${bad} picked ${bad === 1 ? "is" : "are"} broken on v81</span>` : ""}
+  const nx = Object.keys(packx.extras).length, ng = packx.github.length;
+  t.innerHTML = picked.size || nx
+    ? `${packx.name ? `<span><b>${esc(packx.name)}</b></span>` : ""}<span><b>${picked.size}</b> picked + ${deps} they need</span>${nx ? `<span>${nx} not on this list (from a pack code)</span>` : ""}${ng ? `<span>${ng} from GitHub</span>` : ""}<span>about <b>${bytes(size)}</b></span>
+       <button id="clearall">Uncheck everything</button><button id="dlpack">Download modpack file</button><button id="dllauncher">Download Pack Launcher file</button>${recs}${bad ? `<span style="color:#e06c6c">${bad} picked ${bad === 1 ? "is" : "are"} broken on v81</span>` : ""}
        <span class="muted">The modpack file opens in r2modman or the Thunderstore Mod Manager: Import profile, then From file. ${""}</span>
        <span class="muted">Added up from each mod's download size, which is close to what it takes in the profile folder.${unknown ? ` ${unknown} have no size yet.` : ""}</span>`
     : `<span class="muted">Tick mods to see how big your modpack folder would be.</span>`;
   const dl = document.getElementById("dlpack"); if (dl) dl.onclick = downloadPack;
+  const dll = document.getElementById("dllauncher"); if (dll) dll.onclick = downloadLauncher;
   const c = document.getElementById("clearall");
-  if (c) c.onclick = () => { picked.clear(); autoPicked.clear(); localStorage.setItem("mb-autopicked", "[]"); save(); render(); };
+  if (c) c.onclick = resetPack;
 }
 
 function render() {
@@ -512,7 +607,9 @@ Promise.all([
   document.getElementById("foot").textContent =
     `${d.mods.length} mods listed. Download counts and dates from Thunderstore on ${d.updated}. Dates are when the mod was last updated, not proof it works on ${d.game_version}.`;
   document.getElementById("q").addEventListener("input", render);
-  document.getElementById("resetpack").onclick = () => { picked.clear(); autoPicked.clear(); localStorage.setItem("mb-autopicked", "[]"); save(); render(); };
+  document.getElementById("resetpack").onclick = resetPack;
+  document.getElementById("importcode").onclick = importCode;
+  document.getElementById("exportcode").onclick = exportCode;
   render();
 }).catch(e => { document.getElementById("list").innerHTML = `<p class="empty">Couldn't load the list: ${esc(e.message)}</p>`; });
 </script>
