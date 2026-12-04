@@ -15492,14 +15492,17 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "works",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Tested 2026-12-04 (friends pack): broken on v81. When a Voodoo spawns, every frame throws MissingMethodException: EnemyAI.TargetClosestPlayer(float, bool, float), a game method v81 changed (1,280 errors in one run), so its AI never runs. Content mod (last updated 2024-02-26): flagged."
+   ],
    "tags": [
     "content",
     "immersive",
     "popular",
+    "broken",
     "pre-v81"
    ],
    "kind": [
@@ -15508,9 +15511,10 @@
    "vibe": [
     "immersive"
    ],
+   "broken_v81": true,
    "tested": {
     "level": "group",
-    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+    "how": "Tested 2026-12-04 (friends pack): tested"
    }
   },
   {
