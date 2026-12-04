@@ -96,8 +96,14 @@ FORKED = {
 FORKED["MeatBallDemon/VileVendingMachine"] = ("9_7_8/VileVendingMachine_v81_Fork", "VileVendingMachine_v81_Fork-v81.0.0",
     "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only.",
     "2026-12-04: our v81 fork, automated one-player runs (alone and in the ~145-mod friends pack) and two game copies on one PC, host and client. Trading and the grab weren't exercised.")
+FORKED["Mikusch/SkullEnemy"] = ("9_7_8/SkullEnemy_v81_Fork", "SkullEnemy_v81_Fork-v81.0.0",
+    "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only.",
+    "2026-12-04: our v81 fork, automated one-player runs and two game copies on one PC, host and client")
 # originals that need our patch on top (auto_add): the patch comes along when the mod is picked
 PATCHED = {
+    "mattplays/HoarderBugUseItems": ("9_7_8/HoarderBugUseItems_v81_Patch",
+        "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only.",
+        "lan", "2026-12-04: with our HoarderBugUseItems v81 Patch, automated one-player runs and two game copies on one PC, host and client"),
     "Cantan/VoodooEnemy": ("9_7_8/VoodooEnemy_v81_Patch",
         "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
         "group", "2026-12-04: with our VoodooEnemy v81 Patch, automated one-player runs alone (it chased, teleported and killed a player) and in the ~145-mod friends pack"),
@@ -109,9 +115,7 @@ DEPRECATED = {
 }
 FLAGS = {
     "mrgrm7/LethalCasino": "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. That run had LethalCasino WITHOUT lethal_coder's Casino_v81_Patch (which this list adds automatically), so it says nothing about the pair; not tested with the patch yet.",
-    "Mikusch/SkullEnemy": "Blame Finder's scan (2026-12-04): SkullEnemyAI.OnCollideWithPlayer calls PlayerControllerB.KillPlayer(Vector3, bool, CauseOfDeath, int), an overload v81 changed, so the Skull can't kill a player it touches. No error until that happens.",
-    "mattplays/HoarderBugUseItems": "Blame Finder's scan (2026-12-04): its walkie-talkie use calls RoundManager.PlayRandomClip(AudioSource, AudioClip[], bool, float, int), changed in v81, so a Hoarding Bug using a walkie would throw. No error until that happens.",
-    "Caigan/Tokucade_Scrap": "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned.",
+    "Caigan/Tokucade_Scrap": "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
     "Zingar/SecretLabs": "Solo test 2026-12-04: 29 \"Agent 'Manticoil' not on nav mesh when trying to set destination\" errors on Experimentation in one run (not seen in the 90-mod friends pack run). Landing, dying and leaving were fine.",
     "Flof/MemeSoundboard": "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
     "quackandcheese/MirrorDecor": "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",

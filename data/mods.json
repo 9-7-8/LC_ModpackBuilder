@@ -1910,7 +1910,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Gives it the terminal (and delivery list) the dropship itself uses, only when its copy is missing (checked: Code only: alone it never throws (0 errors before and after; the dropship came after 10 s). Modpack Harmonizer's fasteritemdropship:  (checked: Its decompiled code and the game's ItemDropship; the smoke test buying a shovel, alone)."
   },
   {
    "id": "mrgrm7/LethalCasino",
@@ -14516,7 +14518,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Points it at the creepy-bracken-sound.mp3 next to its own DLL; if the old folder exists, nothing changes (checked: Automated: error with 0.1.2, gone with 0.1.3 (Bracken spawned near the player)). Modpack Harmonizer's creepybrackens:  (checked: Its decompiled code; the smoke test with a Bracken spawned near the player, with and)."
   },
   {
    "id": "Electric131/IsThisTheWayICame",
@@ -14759,7 +14763,8 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Blame Finder's scan (2026-12-04): SkullEnemyAI.OnCollideWithPlayer calls PlayerControllerB.KillPlayer(Vector3, bool, CauseOfDeath, int), an overload v81 changed, so the Skull can't kill a player it touches. No error until that happens."
+    "Blame Finder's scan (2026-12-04): SkullEnemyAI.OnCollideWithPlayer calls PlayerControllerB.KillPlayer(Vector3, bool, CauseOfDeath, int), an overload v81 changed, so the Skull can't kill a player it touches. No error until that happens.",
+    "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only."
    ],
    "tags": [
     "content",
@@ -14775,9 +14780,11 @@
     "immersive"
    ],
    "tested": {
-    "level": "group",
-    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+    "level": "lan",
+    "how": "2026-12-04: our v81 fork, automated one-player runs and two game copies on one PC, host and client"
+   },
+   "install_instead": "9_7_8/SkullEnemy_v81_Fork",
+   "github_only": "https://github.com/9-7-8/LC_ModForks/releases/tag/SkullEnemy_v81_Fork-v81.0.0"
   },
   {
    "id": "enmaai0737/RollerEnemy",
@@ -14911,7 +14918,8 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Blame Finder's scan (2026-12-04): its walkie-talkie use calls RoundManager.PlayRandomClip(AudioSource, AudioClip[], bool, float, int), changed in v81, so a Hoarding Bug using a walkie would throw. No error until that happens."
+    "Blame Finder's scan (2026-12-04): its walkie-talkie use calls RoundManager.PlayRandomClip(AudioSource, AudioClip[], bool, float, int), changed in v81, so a Hoarding Bug using a walkie would throw. No error until that happens.",
+    "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only."
    ],
    "tags": [
     "tweak",
@@ -14927,9 +14935,12 @@
     "immersive"
    ],
    "tested": {
-    "level": "group",
-    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+    "level": "lan",
+    "how": "2026-12-04: with our HoarderBugUseItems v81 Patch, automated one-player runs and two game copies on one PC, host and client"
+   },
+   "auto_add": [
+    "9_7_8/HoarderBugUseItems_v81_Patch"
+   ]
   },
   {
    "id": "CommanderJoJo/ThiccCoilHead",
@@ -15849,7 +15860,7 @@
    ],
    "description": "Tame a wild pegasus, keep it in a jar, and fly your scrap back to the ship. Saddlebags, hunger, a different coat for every pegasus, and a chance of being thrown off. Works with Company R&D.",
    "downloads": 45,
-   "last_updated": "2026-12-03",
+   "last_updated": "2026-12-04",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-PegasusInAJar-0.1.1.png",
    "thunderstore_tags": [
     "items",
@@ -15878,10 +15889,10 @@
     "how": "2026-12-02: 0.1.1 in automated host + client runs; in-game self-tests on 0.1.0 and 0.1.1, one player. 0.1.2 is 0.1.1 without the test code and hasn't been run in the game. Nobody has played it by hand yet."
    },
    "title": "Pegasus in a Jar",
-   "version": "0.1.2",
+   "version": "0.1.3",
    "github_repo": "9-7-8/LC_PegasusInAJar",
-   "github_tag": "v0.1.2",
-   "github_url": "https://github.com/9-7-8/LC_PegasusInAJar/releases/tag/v0.1.2",
+   "github_tag": "v0.1.3",
+   "github_url": "https://github.com/9-7-8/LC_PegasusInAJar/releases/tag/v0.1.3",
    "prerelease": true,
    "on_thunderstore": "",
    "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/PegasusInAJar/"
@@ -24345,7 +24356,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Gives those two pages an empty text (\"\"); turns itself off when a RouteRandomRedexed version gives them text (checked: Automated: Blame Finder's two \"page with no text\" lines with 0.1.2, gone with 0.1.3;). Modpack Harmonizer's routerandomredexed:  (checked: Its decompiled code; Blame Finder's terminal check and the smoke test typing route random)."
   },
   {
    "id": "Index154/RandomRouteOnly",
@@ -25045,7 +25058,8 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned."
+    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned.",
+    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part)."
    ],
    "kind": [
     "content"
@@ -25064,7 +25078,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Gives each spawned Tokucade item that has no scan node one like its siblings' (their range and layer; its own name, its (checked: Automated: error with 0.1.2, gone with 0.1.3; the spawned cheese has a scan node like the). Modpack Harmonizer's tokucade:  (checked: LethalLevelLoader 1.3.10's code; the smoke test spawning a Golden Cheese and a Bnuuy)."
   },
   {
    "id": "Dafini/Dafis_Mega_Scrap_Pack_Emporium",
@@ -41445,13 +41461,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.2",
+   "version": "0.1.3",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.2",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.2",
+   "github_tag": "v0.1.3",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.3",
    "prerelease": true,
    "last_updated": "2026-12-04",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.2/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.3/release/icon.png",
    "section": "other",
    "kind": [
     "tweak"
@@ -41529,13 +41545,13 @@
    "thunderstore_tags": [],
    "title": "Blame Finder",
    "description": "Which mod is causing the red errors? Names the most likely mod for every error, finds mods that call methods v81 removed, and writes a report to paste into bug reports. Hides nothing.",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "github_repo": "9-7-8/LC_BlameFinder",
-   "github_tag": "v0.1.0",
-   "github_url": "https://github.com/9-7-8/LC_BlameFinder/releases/tag/v0.1.0",
+   "github_tag": "v0.1.1",
+   "github_url": "https://github.com/9-7-8/LC_BlameFinder/releases/tag/v0.1.1",
    "prerelease": true,
    "last_updated": "2026-12-04",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_BlameFinder/v0.1.0/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_BlameFinder/v0.1.1/release/icon.png",
    "section": "other",
    "kind": [
     "tweak"
@@ -41852,6 +41868,84 @@
    "tested": {
     "level": "lan",
     "how": "2026-12-04: automated one-player runs alone and in the ~145-mod friends pack, and two automated host + client runs; trading and the grab weren't exercised. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/SkullEnemy_v81_Fork",
+   "namespace": "9_7_8",
+   "name": "SkullEnemy_v81_Fork",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Skull Enemy v81 Fork",
+   "description": "Mikusch's Skull Enemy, rebuilt for v81 so the floating skull can catch players again. Removed at once if the creator asks.",
+   "version": "81.0.0",
+   "github_repo": "9-7-8/LC_ModForks",
+   "github_tag": "SkullEnemy_v81_Fork-v81.0.0",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/SkullEnemy_v81_Fork-v81.0.0",
+   "prerelease": true,
+   "last_updated": "2026-12-04",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModForks/SkullEnemy_v81_Fork-v81.0.0/SkullEnemy/thunderstore/icon.png",
+   "section": "library",
+   "why_here": "Installed instead of Skull Enemy, which can't kill on v81.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-04: automated one-player runs alone and with Coroner, LethalConfig and FixPluginTypesSerialization (the Skull killed the player; Coroner named it), and a host + client run. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/HoarderBugUseItems_v81_Patch",
+   "namespace": "9_7_8",
+   "name": "HoarderBugUseItems_v81_Patch",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "HoarderBugUseItems v81 Patch",
+   "description": "Makes mattplays' HoarderBugUseItems work on v81 (a hoarding bug holding a walkie-talkie threw errors). Needs the original. Removed at once if the creator asks.",
+   "version": "81.0.0",
+   "github_repo": "9-7-8/LC_ModForks",
+   "github_tag": "HoarderBugUseItems_v81_Patch-v81.0.0",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/HoarderBugUseItems_v81_Patch-v81.0.0",
+   "prerelease": true,
+   "last_updated": "2026-12-04",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModForks/HoarderBugUseItems_v81_Patch-v81.0.0/HoarderBugUseItems/thunderstore/icon.png",
+   "section": "library",
+   "why_here": "Added automatically when you pick HoarderBugUseItems.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-04: automated one-player runs (a hoarding bug used a walkie, 0 errors; shot the player, Coroner named it) and a host + client run. Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
