@@ -74,8 +74,6 @@ LAN = {
 LE_ONLY = {"MoonriseProject/Springfield"}
 # tested and broken on v81 (errors of its own), with why
 BROKEN = {
-    "MeatBallDemon/VileVendingMachine": "Tested 2026-12-04 (friends pack, every enemy spawned): broken on v81. The Vile Vending Machine throws MissingMethodException: EnemyAI.EnableEnemyMesh(bool, bool) when it spawns (a game method v81 changed), so it never finishes setting up. Content mod (last updated 2024-09-19): flagged.",
-    "Cantan/VoodooEnemy": "Tested 2026-12-04 (friends pack): broken on v81. When a Voodoo spawns, every frame throws MissingMethodException: EnemyAI.TargetClosestPlayer(float, bool, float), a game method v81 changed (1,280 errors in one run), so its AI never runs. Content mod (last updated 2024-02-26): flagged.",
     "NeatWolf/Tranquillity": "Tested 2026-12-04 (friends pack): broken on v81. Its moon bundle carries an interior built before v80's DunGen change: 490 \"referenced script (DunGen...) is missing\" warnings and LethalLevelLoader can't register its interior (\"Cannot Network Register ExtendedDungeonFlow ... Null DungeonFlow\"). Found in a run with only Tranquillity and 290 Summit; 290 Summit alone was clean. Content mod: flagged.",
     "MrUnrealTeam/SchoolDungeon": "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register its interior (School: null DungeonFlow, the DunGen change in v80). Content mod: flagged.",
     "ProjectSCP/DevilDeal": "Tested 2026-12-02: on its own it doesn't load (it needs LethalLib but doesn't list it). With LethalLib installed (oldest batch K), its save-data network message isn't registered (KeyNotFoundException in RequestLoadSaveDataServerRPC). Content mod: flagged.",
@@ -94,8 +92,18 @@ FORKED = {
     "jockie/LethalExpansionCore": ("9_7_8/LethalExpansionCore_v81_Fork", "LethalExpansionCore_v81_Fork-v81.0.0",
         "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only."),
 }
+# 2026-12-04: our fork / patch, tested in automated runs (one player, plus a host + client run for Vile)
+FORKED["MeatBallDemon/VileVendingMachine"] = ("9_7_8/VileVendingMachine_v81_Fork", "VileVendingMachine_v81_Fork-v81.0.0",
+    "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only.",
+    "2026-12-04: our v81 fork, automated one-player runs (alone and in the ~145-mod friends pack) and two game copies on one PC, host and client. Trading and the grab weren't exercised.")
+# originals that need our patch on top (auto_add): the patch comes along when the mod is picked
+PATCHED = {
+    "Cantan/VoodooEnemy": ("9_7_8/VoodooEnemy_v81_Patch",
+        "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
+        "group", "2026-12-04: with our VoodooEnemy v81 Patch, automated one-player runs alone (it chased, teleported and killed a player) and in the ~145-mod friends pack"),
+}
 FLAGS = {
-    "mrgrm7/LethalCasino": "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. Left out of the friends pack.",
+    "mrgrm7/LethalCasino": "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. That run had LethalCasino WITHOUT lethal_coder's Casino_v81_Patch (which this list adds automatically), so it says nothing about the pair; not tested with the patch yet.",
     "Mikusch/SkullEnemy": "Blame Finder's scan (2026-12-04): SkullEnemyAI.OnCollideWithPlayer calls PlayerControllerB.KillPlayer(Vector3, bool, CauseOfDeath, int), an overload v81 changed, so the Skull can't kill a player it touches. No error until that happens.",
     "mattplays/HoarderBugUseItems": "Blame Finder's scan (2026-12-04): its walkie-talkie use calls RoundManager.PlayRandomClip(AudioSource, AudioClip[], bool, float, int), changed in v81, so a Hoarding Bug using a walkie would throw. No error until that happens.",
     "Caigan/Tokucade_Scrap": "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned.",
@@ -149,13 +157,20 @@ for mid in LE_ONLY:
     m["test_flags"] = [f for f in m.get("test_flags", []) if "LethalExpansion" not in f]
 for mid in ("YippieDev/LethalApertureDunGen",):
     give(mid, "group", "2026-12-01: tested in a group of 71 mods (see the warning)")
-for mid, (fork, tag, why) in FORKED.items():
+for mid, (fork, tag, why, *how) in FORKED.items():
     m = by[mid]; m["status"] = "works"; m.pop("broken_v81", None)
     m["install_instead"] = fork
     m["github_only"] = f"https://github.com/9-7-8/LC_ModForks/releases/tag/{tag}"
     m["test_flags"] = [f for f in m.get("test_flags", []) if not f.startswith(("Oldest-50 test", "Solo test"))]
-    m["tested"] = {"level": "lan", "how": "2026-12-02: our v81 fork, two game copies on one PC, host and client"}
+    m["tested"] = {"level": "lan", "how": how[0] if how else "2026-12-02: our v81 fork, two game copies on one PC, host and client"}
+    m["test_flags"] = [f for f in m["test_flags"] if "broken on v81" not in f]
     if why not in m["test_flags"]: m["test_flags"].append(why)
+for mid, (patch, why, lvl, how) in PATCHED.items():
+    m = by[mid]; m["status"] = "works"; m.pop("broken_v81", None)
+    m["auto_add"] = sorted(set(m.get("auto_add") or []) | {patch})
+    m["test_flags"] = [f for f in m.get("test_flags", []) if "broken on v81" not in f]
+    if why not in m["test_flags"]: m["test_flags"].append(why)
+    m["tested"] = {"level": lvl, "how": how}
 for mid, f in FLAGS.items():
     if f not in by[mid].setdefault("test_flags", []): by[mid]["test_flags"].append(f)
 # solo runs that came out clean
