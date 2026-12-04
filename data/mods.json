@@ -13786,14 +13786,17 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "works",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Tested 2026-12-04 (friends pack, every enemy spawned): broken on v81. The Vile Vending Machine throws MissingMethodException: EnemyAI.EnableEnemyMesh(bool, bool) when it spawns (a game method v81 changed), so it never finishes setting up. Content mod (last updated 2024-09-19): flagged."
+   ],
    "tags": [
     "content",
     "immersive",
     "popular",
+    "broken",
     "pre-v81"
    ],
    "kind": [
@@ -13802,9 +13805,10 @@
    "vibe": [
     "immersive"
    ],
+   "broken_v81": true,
    "tested": {
     "level": "group",
-    "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
+    "how": "Tested 2026-12-04 (friends pack, every enemy spawned): tested"
    }
   },
   {

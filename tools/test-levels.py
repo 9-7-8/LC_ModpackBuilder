@@ -74,6 +74,7 @@ LAN = {
 LE_ONLY = {"MoonriseProject/Springfield"}
 # tested and broken on v81 (errors of its own), with why
 BROKEN = {
+    "MeatBallDemon/VileVendingMachine": "Tested 2026-12-04 (friends pack, every enemy spawned): broken on v81. The Vile Vending Machine throws MissingMethodException: EnemyAI.EnableEnemyMesh(bool, bool) when it spawns (a game method v81 changed), so it never finishes setting up. Content mod (last updated 2024-09-19): flagged.",
     "Cantan/VoodooEnemy": "Tested 2026-12-04 (friends pack): broken on v81. When a Voodoo spawns, every frame throws MissingMethodException: EnemyAI.TargetClosestPlayer(float, bool, float), a game method v81 changed (1,280 errors in one run), so its AI never runs. Content mod (last updated 2024-02-26): flagged.",
     "NeatWolf/Tranquillity": "Tested 2026-12-04 (friends pack): broken on v81. Its moon bundle carries an interior built before v80's DunGen change: 490 \"referenced script (DunGen...) is missing\" warnings and LethalLevelLoader can't register its interior (\"Cannot Network Register ExtendedDungeonFlow ... Null DungeonFlow\"). Found in a run with only Tranquillity and 290 Summit; 290 Summit alone was clean. Content mod: flagged.",
     "MrUnrealTeam/SchoolDungeon": "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register its interior (School: null DungeonFlow, the DunGen change in v80). Content mod: flagged.",
