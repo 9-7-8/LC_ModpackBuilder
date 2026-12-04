@@ -18,7 +18,14 @@ MIN="${MB_MIN_FREE:-5500}"   # small one-mod profiles can use MB_MIN_FREE=4500
 HERE="$(cd "$(dirname "$0")" && pwd)"
 mkdir -p "$BASE/BepInEx/plugins/ModpackBuilderSmokeTest"
 cp "$HERE/bin/Release/netstandard2.1/ModpackBuilderSmokeTest.dll" "$BASE/BepInEx/plugins/ModpackBuilderSmokeTest/" || exit 2
-rm -f "$OUT"
+# Blame Finder in every test with more than one mod (her rule, 2026-12-04), unless the profile already has it or MB_NO_BLAME=1.
+BF="$HERE/../../../blame-finder/src/BlameFinder/bin/Release/netstandard2.1/BlameFinder.dll"
+NMODS=$(ls "$BASE/BepInEx/plugins" | grep -v -x -e ModpackBuilderSmokeTest -e BlameFinderTest | wc -l)
+rm -rf "$BASE/BepInEx/plugins/BlameFinderTest"
+if [ -z "$MB_NO_BLAME" ] && [ "$NMODS" -gt 1 ] && [ -f "$BF" ] && ! find "$BASE/BepInEx/plugins" -name BlameFinder.dll | grep -q .; then
+  mkdir -p "$BASE/BepInEx/plugins/BlameFinderTest" && cp "$BF" "$BASE/BepInEx/plugins/BlameFinderTest/" && echo "Blame Finder added for this run"
+fi
+rm -f "$OUT" "$BASE/BepInEx/BlameFinder-report.txt"
 PRELOADER="$(cygpath -w "$BASE/BepInEx/core/BepInEx.Preloader.dll")"
 echo "Starting Lethal Company ($PROFILE)..."
 "$STEAM" -applaunch 1966720 --doorstop-enabled true --doorstop-target-assembly "$PRELOADER" --mb-smoke $EXTRA >/dev/null 2>&1 </dev/null &
@@ -33,3 +40,4 @@ done
 for i in $(seq 1 30); do running || break; sleep 2; done
 running && echo "WARNING: the game is still open."
 head -12 "$OUT" 2>/dev/null || { echo "No result (the game closed early?). See $BASE/BepInEx/LogOutput.log"; exit 1; }
+[ -f "$BASE/BepInEx/BlameFinder-report.txt" ] && { echo "--- Blame Finder report: $BASE/BepInEx/BlameFinder-report.txt"; head -40 "$BASE/BepInEx/BlameFinder-report.txt"; }
