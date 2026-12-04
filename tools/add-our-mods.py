@@ -1,41 +1,159 @@
 """python -I tools/add-our-mods.py
-Adds (or refreshes) every mod published by team 9_7_8 on Thunderstore. Her rule (2026-12-01): the page always
-lists all of her mods, and every new mod she makes gets added. Run it after each new release.
-Forks that a listed original already installs (`install_instead`) aren't added as their own row."""
-import json, urllib.request
+Rebuilds the rows for our own mods and forks from their GitHub releases. Re-run it after every release.
+Rules: the page always lists all of our current mods (2026-12-01), and our mods always come from their newest GitHub
+release, pre-release or not, even when they're also on Thunderstore (2026-12-04). Packs made on the page take them from
+GitHub: the Pack Launcher file lists them as `owner/repo@tag`, and the .r2z leaves them out and says to import them by hand.
+
+For each mod in OURS it reads `gh release list` (needs the GitHub CLI, logged in), takes the newest release whose tag
+belongs to that mod (LC_ModForks holds several mods: their tags start with the mod's name), downloads its zip to read the
+manifest (description, dependencies) and writes:
+- data/mods.json: title, description, version, github_repo / github_tag / github_url, prerelease, last_updated (release
+  date), icon, status ("testing" while the release is a pre-release, else "works"), tested (TESTED below), ours_mod.
+- data/packages.json: size (the zip), version and deps from the manifest, so the page adds up sizes and dependencies.
+Rows for mods of ours that aren't in OURS any more move to `removed` (with RETIRED's reason).
+Update TESTED from each repo's README Testing section / TESTING.md when a release is tested again."""
+import json, os, re, subprocess, sys, tempfile, urllib.request, zipfile
 
 UA = {"User-Agent": "mod-list-script"}
-PLACE = {   # section and kind for each of her mods; add new ones here
-    "CompanyRnD": ("late-game", ["content", "tweak"], "Upgrade every item by researching scrap."),
-    "SuitTailor": ("cosmetics-suits", ["content"], ""),
-    "LazyMoons": ("performance", ["tweak"], "Less RAM on the first launch after adding moons."),
-    "CrewExpendable": ("fired-team-wipe", ["content", "tweak"], "Earlier crews' bodies, gear and letters turn up on moons."),
-    "PegasusInAJar": ("gear", ["content"], "A rideable pegasus kept in a jar."),
-    "ColliderFix": ("other", ["tweak"], "Fixes the cause of BoxCollider warnings."),
-    "Firing_And_Team_Wipe_Patcher": ("fired-team-wipe", ["tweak"], "Makes firing and team-wipe mods work together."),
-    "loaforcsSoundAPI_LethalCompany_v81_Fork": ("library", ["tweak"], "Our v81 fork of loaforc's SoundAPI add-on."),
+# id: (repo, tag prefix ("v" = plain v1.2.3 tags), title, section, kind, why_here, icon path in the repo for mods not on Thunderstore)
+OURS = {
+    "9_7_8/Modpack_Harmonizer": ("9-7-8/LC_ModpackHarmonizer", "v", "Modpack Harmonizer", "other", ["tweak"],
+        "Makes the mods in a pack work together; on by default here.", "release/icon.png"),
+    "9_7_8/CompanyRnD": ("9-7-8/company-rnd", "v", "Company R&D", "late-game", ["content", "tweak"], "Upgrade every item by researching scrap.", None),
+    "9_7_8/SuitTailor": ("9-7-8/LC_SuitTailor", "v", "Suit Tailor", "cosmetics-suits", ["content"], "", None),
+    "9_7_8/LazyMoons": ("9-7-8/LC_LazyMoons", "v", "LazyMoons", "performance", ["tweak"], "Less RAM on the first launch after adding moons.", None),
+    "9_7_8/CrewExpendable": ("9-7-8/LC_CrewExpendable", "v", "Crew Expendable", "fired-team-wipe", ["content", "tweak"],
+        "Earlier crews' bodies, gear and letters turn up on moons.", None),
+    "9_7_8/PegasusInAJar": ("9-7-8/LC_PegasusInAJar", "v", "Pegasus in a Jar", "gear", ["content"], "A rideable pegasus kept in a jar.", None),
+    "9_7_8/ColliderFix": ("9-7-8/LC_ColliderFix", "v", "Collider Fix", "other", ["tweak"], "Fixes the cause of BoxCollider warnings.", None),
+    "9_7_8/ShipPainter": ("9-7-8/LC_ShipPainter", "v", "Ship Painter", "cosmetics-3d", ["content"],
+        "Paint the ship inside and out: the closest cosmetics section.", "release/icon.png"),
+    "9_7_8/BlameFinder": ("9-7-8/LC_BlameFinder", "v", "Blame Finder", "other", ["tweak"],
+        "For finding which mod in a pack causes an error.", "release/icon.png"),
+    "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork": ("9-7-8/LC_ModForks", "loaforcsSoundAPI_LethalCompany_v81_Fork-v",
+        "loaforcsSoundAPI LethalCompany v81 Fork", "library", ["tweak"], "Our v81 fork of loaforc's SoundAPI add-on.", None),
+    "9_7_8/Diversity_v81_Patch": ("9-7-8/LC_ModForks", "Diversity_v81_Patch-v", "Diversity v81 Patch", "library", ["tweak"],
+        "Added automatically when you pick Diversity.", "Diversity/thunderstore/icon.png"),
+    "9_7_8/LCSoundTool_v81_Fork": ("9-7-8/LC_ModForks", "LCSoundTool_v81_Fork-v", "LCSoundTool v81 Fork", "library", ["tweak"],
+        "Our v81 fork of no00ob's LCSoundTool (deprecated); replaces the original when both are installed.", "LCSoundTool/thunderstore/icon.png"),
+    "9_7_8/CustomSounds_v81_Fork": ("9-7-8/LC_ModForks", "CustomSounds_v81_Fork-v", "CustomSounds v81 Fork", "library", ["tweak"],
+        "Our v81 fork of Clementinise's CustomSounds (deprecated); replaces the original when both are installed.", "CustomSounds/thunderstore/icon.png"),
+    "9_7_8/LethalExpansion_v81_Fork": ("9-7-8/LC_ModForks", "LethalExpansion_v81_Fork-v", "LethalExpansion v81 Fork", "library", ["tweak"],
+        "Installed instead of LethalExpansion, which fails on v81.", "LethalExpansion/thunderstore/icon.png"),
+    "9_7_8/LethalExpansionCore_v81_Fork": ("9-7-8/LC_ModForks", "LethalExpansionCore_v81_Fork-v", "LethalExpansionCore v81 Fork", "library", ["tweak"],
+        "Installed instead of LethalExpansionCore, which fails on v81.", "LethalExpansion/Core/thunderstore/icon.png"),
 }
+# Our test records (each repo's README Testing section / TESTING.md). Nothing here has been played by two people yet.
+NOBODY = " Nobody has played it with a second player yet."
+TESTED = {
+    "9_7_8/Modpack_Harmonizer": ("lan", "2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run." + NOBODY),
+    "9_7_8/CompanyRnD": ("lan", "2026-12-02: 0.5.4 in an automated host + client run (two game copies on one PC). 0.5.3 passed its full in-game self-test (160 of 160, one player). 0.5.5 is 0.5.4 without the test code and hasn't been run in the game." + NOBODY),
+    "9_7_8/SuitTailor": ("lan", "2026-12-03: 0.3.0 in automated host + client runs (its own self-test, with and without MoreCompany); 0.3.1's menu checks and 0.3.2 in the friends pack run, one player." + NOBODY),
+    "9_7_8/LazyMoons": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC) passed; 2026-11-28: memory and landing runs, one player." + NOBODY),
+    "9_7_8/CrewExpendable": ("lan", "2026-12-03: 0.1.3 in an automated host + client run with our other mods; 0.1.4's in-game self-test passed (75 of 75, one player)." + NOBODY),
+    "9_7_8/PegasusInAJar": ("lan", "2026-12-02: 0.1.1 in automated host + client runs; in-game self-tests on 0.1.0 and 0.1.1, one player. 0.1.2 is 0.1.1 without the test code and hasn't been run in the game. Nobody has played it by hand yet."),
+    "9_7_8/ColliderFix": ("lan", "2026-12-02: 0.1.1 alone in an automated host + client run (passed); measuring runs with the build that became 0.1.0, one player. 0.1.2 is 0.1.1 without the test code and hasn't been run in the game." + NOBODY),
+    "9_7_8/ShipPainter": ("lan", "2026-12-03: in-game self-tests (66 of 66, one player, also with ShipWindows, Wider Ship and 2 Story Ship) and an automated host + client run." + NOBODY),
+    "9_7_8/BlameFinder": ("group", "2026-12-04: three automated one-player runs with mod lists; it now runs in every multi-mod smoke test here." + NOBODY),
+    "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone and with LETHALRESONANCE." + NOBODY),
+    "9_7_8/Diversity_v81_Patch": ("lan", "2026-12-02: automated host + client runs (two game copies on one PC; the client saw one more Floppy Disk than the host); one-player runs alone and in a 70-mod pack." + NOBODY),
+    "9_7_8/LCSoundTool_v81_Fork": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and in a large pack." + NOBODY),
+    "9_7_8/CustomSounds_v81_Fork": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and in a large pack." + NOBODY),
+    "9_7_8/LethalExpansion_v81_Fork": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and with mods that need it." + NOBODY),
+    "9_7_8/LethalExpansionCore_v81_Fork": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and with mods that need it." + NOBODY),
+}
+# ours, but not listed any more: why, what replaces it (pack codes that name it tick that instead), its GitHub repo
+RETIRED = {
+    "9_7_8/Firing_And_Team_Wipe_Patcher": ("Deprecated 2026-12-03: merged into our Modpack Harmonizer (its firing and team wipes part); its GitHub repo is archived.",
+        "9_7_8/Modpack_Harmonizer", "9-7-8/LC_FiringAndTeamWipePatcher"),
+}
+
+def gh(*args):
+    return subprocess.run(["gh", *args], check=True, capture_output=True, text=True, encoding="utf-8").stdout
+
+def ts_json(url):
+    try: return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60))
+    except Exception: return None
+
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 d = json.load(open("data/mods.json", encoding="utf-8"))
-installed_instead = {m.get("install_instead") for m in d["mods"]}
-rows, page = [], 1
-while True:
-    url = f"https://thunderstore.io/api/cyberstorm/listing/lethal-company/?q=9_7_8&page={page}"
-    data = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA)))
-    rows += [r for r in data["results"] if r["namespace"] == "9_7_8"]
-    if not data["next"]: break
-    page += 1
+pk = json.load(open("data/packages.json", encoding="utf-8"))
 have = {m["id"]: m for m in d["mods"]}
-added, updated, unplaced = [], [], []
-for r in rows:
-    key = f'9_7_8/{r["name"]}'
-    if key in installed_instead: continue
-    if r["name"] not in PLACE: unplaced.append(r["name"]); continue
-    section, kind, why = PLACE[r["name"]]
-    m = have.get(key) or {"id": key, "namespace": "9_7_8", "name": r["name"], "status": "works", "notes": "", "test_flags": [], "sources": ["ours"]}
-    m.update({"description": r["description"], "downloads": r["download_count"], "last_updated": r["last_updated"][:10],
-              "icon": r["icon_url"], "thunderstore_tags": [c["slug"] for c in r["categories"] if c["slug"] not in ("mods", "bepinex")],
-              "section": section, "kind": kind, "why_here": why, "ours_mod": True, "pre_v81": r["last_updated"][:10] < d["v81_cutoff"]})
-    if key in have: updated.append(r["name"])
-    else: d["mods"].append(m); added.append(r["name"])
+listed, page = {}, 1   # our packages Thunderstore shows (hidden ones aren't listed)
+while True:
+    lst = ts_json(f"https://thunderstore.io/api/cyberstorm/listing/lethal-company/?q=9_7_8&page={page}") or {"results": [], "next": None}
+    listed.update({r["name"]: r for r in lst["results"] if r["namespace"] == "9_7_8"})
+    if not lst["next"]: break
+    page += 1
+releases = {}
+tmp = tempfile.mkdtemp(prefix="mb-ours-")
+added, updated = [], []
+for mid, (repo, prefix, title, section, kind, why, icon_path) in OURS.items():
+    if repo not in releases:
+        releases[repo] = json.loads(gh("release", "list", "-R", repo, "--limit", "200", "--json", "tagName,isPrerelease,isDraft,publishedAt"))
+    pat = re.compile(r"^v\d" if prefix == "v" else "^" + re.escape(prefix) + r"\d")
+    fam = sorted((r for r in releases[repo] if not r["isDraft"] and pat.match(r["tagName"])), key=lambda r: r["publishedAt"])
+    if not fam: sys.exit(f"no release for {mid} in {repo}")
+    rel = fam[-1]; tag = rel["tagName"]
+    info = json.loads(gh("release", "view", tag, "-R", repo, "--json", "assets,url"))
+    zips = [a for a in info["assets"] if a["name"].endswith(".zip")]
+    if len(zips) != 1: sys.exit(f"{mid} {tag}: expected one zip, found {[a['name'] for a in info['assets']]}")
+    z = zips[0]
+    out = os.path.join(tmp, z["name"])
+    gh("release", "download", tag, "-R", repo, "-p", z["name"], "-D", tmp, "--clobber")
+    with zipfile.ZipFile(out) as zf:
+        man = json.loads(zf.read("manifest.json").decode("utf-8-sig"))
+    os.remove(out)
+    ns, nm = mid.split("/")
+    if man["name"] != nm: sys.exit(f"{mid}: the release's manifest says {man['name']}")
+    key = f"{ns}-{nm}"
+    ts = ts_json(f"https://thunderstore.io/api/experimental/package/{ns}/{nm}/")
+    icon = ts["latest"]["icon"] if ts else f"https://raw.githubusercontent.com/{repo}/{tag}/{icon_path}"
+    lr = listed.get(nm)
+    m = have.get(mid)
+    if not m:
+        m = {"id": mid, "namespace": ns, "name": nm, "notes": "", "test_flags": [], "sources": ["ours"], "thunderstore_tags": []}
+        d["mods"].append(m); have[mid] = m; added.append(nm)
+    else:
+        updated.append(nm)
+    level, how = TESTED[mid]
+    m.update({"title": title, "description": man["description"], "version": man["version_number"],
+              "github_repo": repo, "github_tag": tag, "github_url": info["url"], "prerelease": rel["isPrerelease"],
+              "last_updated": rel["publishedAt"][:10], "icon": icon, "section": section, "why_here": why,
+              "ours_mod": True, "pre_v81": False, "status": "testing" if rel["isPrerelease"] else "works",
+              "tested": {"level": level, "how": how}, "downloads": lr["download_count"] if lr else (m.get("downloads") or 0),
+              "on_thunderstore": f"https://thunderstore.io/c/lethal-company/p/{ns}/{nm}/" if lr else ""})
+    if lr: m["thunderstore_tags"] = [c["slug"] for c in lr["categories"] if c["slug"] not in ("mods", "bepinex")]
+    m.setdefault("kind", kind)   # tools/kinds.py has the last word
+    if "ours" not in m.setdefault("sources", []): m["sources"].append("ours")
+    m.pop("thunderstore_version", None)
+    pk[key] = {"size": z["size"], "version": man["version_number"], "deps": [x.rsplit("-", 1)[0] for x in man["dependencies"]],
+               "created": fam[0]["publishedAt"][:10], "updated": rel["publishedAt"][:10], "downloads": m["downloads"],
+               "deprecated": False, "description": man["description"], "icon": icon, "github": f"{repo}@{tag}"}
+    print(f"{nm}: {tag}{' (pre-release)' if rel['isPrerelease'] else ''} {rel['publishedAt'][:10]}, {z['size']} bytes, deps {pk[key]['deps']}")
+# the Modpack Harmonizer is pinned and yellow, and the page ticks it for everyone unless they untick it
+for m in d["mods"]:
+    if m["id"] == "9_7_8/Modpack_Harmonizer": m["pinned"] = True; m["highlight"] = "yellow"
+    elif m.get("ours_mod"): m.pop("pinned", None); m.pop("highlight", None)
+# originals whose "Use instead" points at one of ours: link its GitHub release
+for m in d["mods"]:
+    f = m.get("fork")
+    if f:
+        r = re.search(r"/p/9_7_8/([^/]+)/", f.get("url", ""))
+        o = have.get(f"9_7_8/{r.group(1)}") if r else None
+        if o and o.get("github_url"): f["url"] = o["github_url"]
+    if m.get("install_instead") and m.get("github_only") and have.get(m["install_instead"], {}).get("github_url"):
+        m["github_only"] = have[m["install_instead"]]["github_url"]
+# retired mods of ours leave the list
+gone = []
+for m in [m for m in d["mods"] if m["id"].startswith("9_7_8/") and m["id"] not in OURS]:
+    if m["id"] not in RETIRED: sys.exit(f"{m['id']} is ours but not in OURS or RETIRED: add it to one of them")
+    d["mods"].remove(m); gone.append(m["id"])
+for mid, (why, by, repo) in RETIRED.items():
+    d["removed"] = [r for r in d["removed"] if r["id"] != mid] + [{"id": mid, "why": why, "replaced_by": by, "github_repo": repo}]
+for m in d["mods"]:   # nothing points at a retired mod any more
+    if m.get("patched_by") in RETIRED: m.pop("patched_by"); m.pop("patcher_note", None)
+    if m.get("auto_add"): m["auto_add"] = [x for x in m["auto_add"] if x not in RETIRED]
 json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
-print("added", added, "| updated", updated, "| NOT PLACED (add to PLACE):", unplaced)
+json.dump(pk, open("data/packages.json", "w", encoding="utf-8", newline="\n"), separators=(",", ":"), sort_keys=True)
+print("added", added, "| updated", updated, "| removed", gone)

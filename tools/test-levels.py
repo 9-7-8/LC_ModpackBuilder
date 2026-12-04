@@ -61,7 +61,7 @@ SOLO = {
 # two-copy LAN runs (tests/runs/2026-12-02-lan-*): same items, enemies and credits on host and client
 LAN = {
     "9_7_8/CompanyRnD": "", "9_7_8/CrewExpendable": "", "9_7_8/PegasusInAJar": "", "9_7_8/ColliderFix": "",
-    "9_7_8/SuitTailor": "", "9_7_8/LazyMoons": "", "9_7_8/Firing_And_Team_Wipe_Patcher": "",
+    "9_7_8/SuitTailor": "", "9_7_8/LazyMoons": "",
     "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork": "", "loaforc/loaforcsSoundAPI": "",
     "IntegrityChaos/Diversity": " (with our Diversity v81 Patch; the client saw one more Floppy Disk than the host)",
     "9_7_8/Diversity_v81_Patch": " (the client saw one more Floppy Disk than the host)",
