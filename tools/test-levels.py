@@ -95,6 +95,10 @@ FORKED = {
         "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only."),
 }
 FLAGS = {
+    "mrgrm7/LethalCasino": "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. Left out of the friends pack.",
+    "Mikusch/SkullEnemy": "Blame Finder's scan (2026-12-04): SkullEnemyAI.OnCollideWithPlayer calls PlayerControllerB.KillPlayer(Vector3, bool, CauseOfDeath, int), an overload v81 changed, so the Skull can't kill a player it touches. No error until that happens.",
+    "mattplays/HoarderBugUseItems": "Blame Finder's scan (2026-12-04): its walkie-talkie use calls RoundManager.PlayRandomClip(AudioSource, AudioClip[], bool, float, int), changed in v81, so a Hoarding Bug using a walkie would throw. No error until that happens.",
+    "Caigan/Tokucade_Scrap": "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned.",
     "Zingar/SecretLabs": "Solo test 2026-12-04: 29 \"Agent 'Manticoil' not on nav mesh when trying to set destination\" errors on Experimentation in one run (not seen in the 90-mod friends pack run). Landing, dying and leaving were fine.",
     "Flof/MemeSoundboard": "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
     "quackandcheese/MirrorDecor": "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",

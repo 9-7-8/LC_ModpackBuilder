@@ -1943,6 +1943,7 @@
     "tweak",
     "meme",
     "popular",
+    "errors",
     "needs-patch",
     "pre-v81"
    ],
@@ -1961,7 +1962,9 @@
    "patch_explain": [
     "Tests 2026-12-01 at the Company: on its own, its main-menu patch errors on v81 (a method v81 removed), but the casino building still appears. With lethal_coder/Casino_v81_Patch 1.0.0 the error is gone and the building appears. Gambling itself wasn't tried."
    ],
-   "test_flags": [],
+   "test_flags": [
+    "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. Left out of the friends pack."
+   ],
    "tested": {
     "level": "solo",
     "how": "2026-12-01: tested on its own (with only its dependencies)"
@@ -14753,11 +14756,14 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Blame Finder's scan (2026-12-04): SkullEnemyAI.OnCollideWithPlayer calls PlayerControllerB.KillPlayer(Vector3, bool, CauseOfDeath, int), an overload v81 changed, so the Skull can't kill a player it touches. No error until that happens."
+   ],
    "tags": [
     "content",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -14902,11 +14908,14 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Blame Finder's scan (2026-12-04): its walkie-talkie use calls RoundManager.PlayRandomClip(AudioSource, AudioClip[], bool, float, int), changed in v81, so a Hoarding Bug using a walkie would throw. No error until that happens."
+   ],
    "tags": [
     "tweak",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -25019,7 +25028,9 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned."
+   ],
    "kind": [
     "content"
    ],
@@ -25030,6 +25041,7 @@
     "content",
     "immersive",
     "popular",
+    "errors",
     "pre-v81",
     "lll"
    ],
