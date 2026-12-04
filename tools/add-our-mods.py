@@ -130,6 +130,13 @@ for mid, (repo, prefix, title, section, kind, why, icon_path) in OURS.items():
               "tested": {"level": level, "how": how}, "downloads": lr["download_count"] if lr else (m.get("downloads") or 0),
               "on_thunderstore": f"https://thunderstore.io/c/lethal-company/p/{ns}/{nm}/" if lr else ""})
     if lr: m["thunderstore_tags"] = [c["slug"] for c in lr["categories"] if c["slug"] not in ("mods", "bepinex")]
+    # uploaded but not listed (hidden): only the unlinked "our mods" page (mine.html) links it, marked hidden
+    m.pop("thunderstore_hidden", None)
+    if not lr:
+        try:
+            urllib.request.urlopen(urllib.request.Request(f"https://thunderstore.io/api/experimental/package/{ns}/{nm}/", headers=UA), timeout=30).read()
+            m["thunderstore_hidden"] = f"https://thunderstore.io/c/lethal-company/p/{ns}/{nm}/"
+        except Exception: pass
     m.setdefault("kind", kind)   # tools/kinds.py has the last word
     if "ours" not in m.setdefault("sources", []): m["sources"].append("ours")
     m.pop("thunderstore_version", None)

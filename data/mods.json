@@ -15791,7 +15791,8 @@
    "github_tag": "loaforcsSoundAPI_LethalCompany_v81_Fork-v81.1.0",
    "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/loaforcsSoundAPI_LethalCompany_v81_Fork-v81.1.0",
    "prerelease": false,
-   "on_thunderstore": ""
+   "on_thunderstore": "",
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork/"
   },
   {
    "id": "9_7_8/ColliderFix",
@@ -15833,7 +15834,8 @@
    "github_tag": "v0.1.2",
    "github_url": "https://github.com/9-7-8/LC_ColliderFix/releases/tag/v0.1.2",
    "prerelease": true,
-   "on_thunderstore": ""
+   "on_thunderstore": "",
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/ColliderFix/"
   },
   {
    "id": "9_7_8/PegasusInAJar",
@@ -15881,7 +15883,8 @@
    "github_tag": "v0.1.2",
    "github_url": "https://github.com/9-7-8/LC_PegasusInAJar/releases/tag/v0.1.2",
    "prerelease": true,
-   "on_thunderstore": ""
+   "on_thunderstore": "",
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/PegasusInAJar/"
   },
   {
    "id": "9_7_8/CompanyRnD",
@@ -15932,7 +15935,8 @@
    "prerelease": true,
    "on_thunderstore": "",
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: research, active gear effects, items stored at the Company, and unfinished research (checked: Partly in game)."
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: research, active gear effects, items stored at the Company, and unfinished research (checked: Partly in game).",
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/CompanyRnD/"
   },
   {
    "id": "9_7_8/CrewExpendable",
@@ -15955,12 +15959,14 @@
    ],
    "section": "fired-team-wipe",
    "kind": [
+    "content",
     "tweak"
    ],
    "why_here": "Earlier crews' bodies, gear and letters turn up on moons.",
    "ours_mod": true,
    "pre_v81": false,
    "tags": [
+    "content",
     "tweak",
     "immersive",
     "new",
@@ -15979,7 +15985,8 @@
    "github_tag": "v0.1.4",
    "github_url": "https://github.com/9-7-8/LC_CrewExpendable/releases/tag/v0.1.4",
    "prerelease": true,
-   "on_thunderstore": ""
+   "on_thunderstore": "",
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/CrewExpendable/"
   },
   {
    "id": "9_7_8/SuitTailor",
@@ -15992,7 +15999,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 322,
+   "downloads": 325,
    "last_updated": "2026-12-04",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -16040,7 +16047,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 368,
+   "downloads": 373,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -26809,7 +26816,8 @@
    "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/Diversity_v81_Patch-v81.1.1",
    "prerelease": true,
    "ours_mod": true,
-   "on_thunderstore": ""
+   "on_thunderstore": "",
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/Diversity_v81_Patch/"
   },
   {
    "id": "BMX/LobbyCompatibility",
@@ -41585,7 +41593,8 @@
     "tweak",
     "new",
     "mine"
-   ]
+   ],
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/LCSoundTool_v81_Fork/"
   },
   {
    "id": "9_7_8/CustomSounds_v81_Fork",
@@ -41624,7 +41633,8 @@
     "tweak",
     "new",
     "mine"
-   ]
+   ],
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/CustomSounds_v81_Fork/"
   },
   {
    "id": "N4ghtwolf/EnemyLoot",
@@ -41846,10 +41856,10 @@
    "downloads": 0,
    "on_thunderstore": "",
    "kind": [
-    "content"
+    "tweak"
    ],
    "tags": [
-    "content",
+    "tweak",
     "new",
     "mine"
    ]
