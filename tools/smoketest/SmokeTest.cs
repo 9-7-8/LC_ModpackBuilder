@@ -69,6 +69,9 @@ namespace ModpackBuilderSmokeTest
                 phase = "main menu";
                 PreInitSceneScript pre = null;
                 for (float t = 0; t < 300 && pre == null; t += 0.5f) { pre = FindObjectOfType<PreInitSceneScript>(); yield return new WaitForSecondsRealtime(0.5f); }
+                // IngamePlayerSettings.waitToLoadSettings needs PreInitSceneScript 0.5 s after start; choosing at once
+                // left the scene first and logged a NullReferenceException in every run (2026-12-04).
+                if (pre != null) { yield return new WaitForSecondsRealtime(2f); pre = FindObjectOfType<PreInitSceneScript>(); }
                 if (pre != null) pre.ChooseLaunchOption(false);
                 MenuManager menu = null;
                 for (float t = 0; t < 180; t += 0.5f)
