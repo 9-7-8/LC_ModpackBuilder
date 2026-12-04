@@ -113,8 +113,8 @@ footer{margin-top:50px;color:var(--text-faint);font-size:12px}
   <h1>Modpack Builder</h1>
   <p class="sub">An honors list of Lethal Company mods for <span id="ver">v81</span>, sorted by what they do. Each mod gets tested before it goes in the pack.</p>
 
-  <div class="bar"><button id="resetpack" class="big">Reset modpack</button> <button id="importcode">Import pack code</button> <button id="exportcode">Copy pack code</button></div>
-  <dialog id="codedlg" aria-labelledby="codetitle"><h2 id="codetitle" style="margin-top:0;font-size:18px"></h2><p id="codemsg"></p><textarea id="codebox" rows="7" spellcheck="false"></textarea><div class="row" id="codebtns"></div></dialog>
+  <div class="bar"><button id="resetpack" class="big">Reset modpack</button> <button id="importcode">Import pack code</button> <button id="exportcode">Save pack code</button></div>
+  <dialog id="codedlg" aria-labelledby="codetitle"><h2 id="codetitle" style="margin-top:0;font-size:18px"></h2><p id="codemsg"></p><textarea id="codebox" rows="7" spellcheck="false"></textarea><input type="file" id="codefile" accept=".txt,text/plain" hidden><div class="row" id="codebtns"></div></dialog>
   <div class="bar" id="hidebar" role="group" aria-label="Hide"></div>
   <div class="bar">
     <input type="search" id="q" placeholder="Search mods" aria-label="Search mods">
@@ -323,10 +323,12 @@ function codeDialog(title, msg, text, buttons) {
   dlg.showModal(); (text ? box.select() : box.focus());
 }
 async function exportCode() {
-  if (!picked.size && !Object.keys(packx.extras).length) { codeDialog("Copy pack code", "Tick some mods first.", "", []); return; }
+  if (!picked.size && !Object.keys(packx.extras).length) { codeDialog("Save pack code", "Tick some mods first.", "", []); return; }
   const code = await makeCode();
-  codeDialog("Copy pack code", `${picked.size + Object.keys(packx.extras).length} mods${packx.github.length ? ` and ${packx.github.length} GitHub releases` : ""}. Keep this code to get the same picks back later, or send it to a friend: they press Import pack code on this page.`, code,
-    [["Copy", async () => { try { await navigator.clipboard.writeText(code); document.getElementById("codemsg").textContent = "Copied."; } catch { document.getElementById("codebox").select(); document.getElementById("codemsg").textContent = "Select the text and copy it (Ctrl+C)."; } }]]);
+  const fname = (packx.name || "modpack").replace(/[^\w-]+/g, "-").toLowerCase() + "-code.txt";
+  const saveFile = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([code + "\n"], { type: "text/plain" })); a.download = fname; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); document.getElementById("codemsg").textContent = `Saved as ${fname} in your downloads.`; };
+  codeDialog("Save pack code", `${picked.size + Object.keys(packx.extras).length} mods${packx.github.length ? ` and ${packx.github.length} GitHub releases` : ""}. The code is long, so save it as a file. Keep it to get the same picks back later, or send the file to a friend: they press Import pack code on this page and open it.`, code,
+    [["Download as .txt file", saveFile], ["Copy", async () => { try { await navigator.clipboard.writeText(code); document.getElementById("codemsg").textContent = "Copied."; } catch { document.getElementById("codebox").select(); document.getElementById("codemsg").textContent = "Select the text and copy it (Ctrl+C)."; } }]]);
 }
 function importCode() {
   const go = async replace => {
@@ -338,10 +340,17 @@ function importCode() {
       savePackx(); save(); render();
       const extra = Object.keys(next.extras).length;
       document.getElementById("codedlg").close();
-      codeDialog("Imported", `${pick.size} mods ticked${extra ? `, ${extra} not on this list kept as they are` : ""}${next.github.length ? `, ${next.github.length} GitHub releases` : ""}.${bad.length ? " Skipped: " + bad.join(", ") : ""}`, "", []);
+      codeDialog("Imported", `${pick.size} mods ticked${extra ? `. ${extra} ${extra === 1 ? "isn't" : "aren't"} on this page's list, so ${extra === 1 ? "it can't be ticked, but it stays" : "they can't be ticked, but they stay"} in your pack at the same version: ${Object.entries(next.extras).map(([k, v]) => k.split("-")[1].replace(/_/g, " ") + " " + v).join(", ")}` : ""}${next.github.length ? `, ${next.github.length} GitHub releases` : ""}.${bad.length ? " Skipped: " + bad.join(", ") : ""}`, "", []);
     } catch (e) { document.getElementById("codemsg").textContent = e.message; }
   };
-  codeDialog("Import pack code", "Paste a pack code (it starts with MB1.).", "", [["Replace my picks", () => go(true)], ["Add to my picks", () => go(false)]]);
+  codeDialog("Import pack code", "Open a pack code file (.txt), or paste the code (it starts with MB1.). Then choose Replace or Add.", "", [["Open code file…", () => document.getElementById("codefile").click()], ["Replace my picks", () => go(true)], ["Add to my picks", () => go(false)]]);
+  const f = document.getElementById("codefile"); f.value = "";
+  f.onchange = async () => {
+    const file = f.files[0]; if (!file) return;
+    if (file.size > 1000000) { document.getElementById("codemsg").textContent = "That file is too big to be a pack code."; return; }
+    document.getElementById("codebox").value = (await file.text()).trim();
+    document.getElementById("codemsg").textContent = `Opened ${file.name}. Now choose Replace my picks or Add to my picks.`;
+  };
 }
 // Pack Launcher pack file (our own mod manager): Thunderstore mods at these versions plus the GitHub releases
 function downloadLauncher() {
