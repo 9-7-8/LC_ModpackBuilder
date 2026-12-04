@@ -167,7 +167,8 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [
-    "Oldest batches F and G 2026-12-02: throws a NullReferenceException in SessionManager.OnSaveGameValues while the game saves on leaving (once in each). Landing, dying and leaving were fine."
+    "Oldest batches F and G 2026-12-02: throws a NullReferenceException in SessionManager.OnSaveGameValues while the game saves on leaving (once in each). Landing, dying and leaving were fine.",
+    "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then."
    ],
    "sources": [
     "top100"
@@ -334,8 +335,8 @@
    ],
    "subsection": "reserved-slots",
    "tested": {
-    "level": "group",
-    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+    "level": "solo",
+    "how": "2026-12-04: tested on its own (with only its dependencies)"
    }
   },
   {
@@ -1881,7 +1882,9 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix."
+   ],
    "sources": [
     "top100"
    ],
@@ -1889,6 +1892,7 @@
     "tweak",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -2238,7 +2242,9 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 2026-12-04: logs \"Terminal Walkie: False\" as an error at start-up. ReservedWalkieSlot already gives a talk key (X), so it isn't needed with that."
+   ],
    "sources": [
     "top100"
    ],
@@ -2246,6 +2252,7 @@
     "tweak",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -2464,7 +2471,9 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Solo test 2026-12-04: 29 \"Agent 'Manticoil' not on nav mesh when trying to set destination\" errors on Experimentation in one run (not seen in the 90-mod friends pack run). Landing, dying and leaving were fine."
+   ],
    "sources": [
     "top100",
     "moons-top100",
@@ -2475,6 +2484,7 @@
     "immersive",
     "pop-culture",
     "popular",
+    "errors",
     "pre-v81",
     "lll"
    ],
@@ -2486,8 +2496,8 @@
     "pop-culture"
    ],
    "tested": {
-    "level": "group",
-    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+    "level": "solo",
+    "how": "2026-12-04: tested on its own (with only its dependencies)"
    }
   },
   {
@@ -3015,7 +3025,9 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it."
+   ],
    "sources": [
     "top100"
    ],
@@ -3023,6 +3035,7 @@
     "content",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -3032,8 +3045,8 @@
     "immersive"
    ],
    "tested": {
-    "level": "group",
-    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+    "level": "solo",
+    "how": "2026-12-04: tested on its own (with only its dependencies)"
    }
   },
   {
@@ -3273,7 +3286,8 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [
-    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Not seen in other runs; landing, dying and leaving were fine."
+    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Not seen in other runs; landing, dying and leaving were fine.",
+    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw."
    ],
    "sources": [
     "top100"
@@ -5085,8 +5099,8 @@
     "immersive"
    ],
    "tested": {
-    "level": "group",
-    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+    "level": "solo",
+    "how": "2026-12-04: tested on its own (with only its dependencies)"
    }
   },
   {
@@ -5850,8 +5864,8 @@
     "DiFFoZ-CompanyCruiserFix"
    ],
    "tested": {
-    "level": "group",
-    "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
+    "level": "solo",
+    "how": "2026-12-04: tested on its own (with only its dependencies)"
    }
   },
   {
@@ -6159,14 +6173,17 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "works",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Tested 2026-12-04 (friends pack): broken on v81. Its moon bundle carries an interior built before v80's DunGen change: 490 \"referenced script (DunGen...) is missing\" warnings and LethalLevelLoader can't register its interior (\"Cannot Network Register ExtendedDungeonFlow ... Null DungeonFlow\"). Found in a run with only Tranquillity and 290 Summit; 290 Summit alone was clean. Content mod: flagged."
+   ],
    "tags": [
     "content",
     "immersive",
     "popular",
+    "broken",
     "pre-v81",
     "lll"
    ],
@@ -6180,9 +6197,10 @@
    "vibe": [
     "immersive"
    ],
+   "broken_v81": true,
    "tested": {
     "level": "group",
-    "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
+    "how": "Tested 2026-12-04 (friends pack): tested"
    }
   },
   {
@@ -10089,8 +10107,8 @@
     "immersive"
    ],
    "tested": {
-    "level": "group",
-    "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
+    "level": "solo",
+    "how": "2026-12-04: tested on its own (with only its dependencies)"
    }
   },
   {
@@ -20612,7 +20630,9 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it."
+   ],
    "kind": [
     "content"
    ],
@@ -20623,6 +20643,7 @@
     "content",
     "meme",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "subsection": "gear-content",
@@ -24205,7 +24226,9 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 2026-12-04: breaks the terminal's Awake on v81 (MissingMethodException: CompatibleNoun constructor), which can stop store items being added. Use Index154/RouteRandomRedexed instead."
+   ],
    "kind": [
     "tweak"
    ],
@@ -24216,6 +24239,7 @@
     "tweak",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "tested": {
@@ -28128,13 +28152,16 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config."
+   ],
    "kind": [
     "tweak"
    ],
    "tags": [
     "tweak",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "tested": {
@@ -30701,8 +30728,7 @@
    "tags": [
     "tweak",
     "immersive",
-    "popular",
-    "new"
+    "popular"
    ]
   },
   {

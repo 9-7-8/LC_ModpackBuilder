@@ -19,6 +19,9 @@ def profile_mods(p):
         if os.path.exists(y):
             return [n.replace("-", "/", 1) for n in re.findall(r'^\s*name:\s*"([^"]+)"', open(y, encoding="utf-8").read(), re.M)]
     pk = json.load(open("data/packages.json", encoding="utf-8"))
+    lst = os.path.join("tools", "smoketest", p.replace("MB-Oldest-", "oldest") + ".txt")
+    if not os.path.exists(lst):   # profile deleted to save disk and no saved list: its mods keep the levels they already have
+        print(f"note: no mod list left for {p}; its mods keep their earlier test levels"); return []
     seen, st = set(), open(os.path.join("tools", "smoketest", p.replace("MB-Oldest-", "oldest") + ".txt")).read().split()
     while st:
         k = st.pop()
@@ -52,6 +55,8 @@ SOLO = {
     "jockie/LethalExpansionCore": "2026-12-02", "BMX/LobbyCompatibility": "2026-12-02", "WhiteSpike/Moon_Day_Speed_Multiplier_Patcher": "2026-12-02",
     "fiufki/Orbits": "2026-12-02", "2018/LC_API": "2026-12-02", "Badham_Mods/SCPFoundationDungeon": "2026-12-02", "TheWeavers/LethalBestiary": "2026-12-02", "Jackexe/Lethal_Prop_Hunt": "2026-12-02", "cl1ck/Xen_Interior": "2026-12-02", "HardyBrosFlightSchool/MinecraftInteriors": "2026-12-02", "MemeSCP/53_Alketras": "2026-12-02", "MrUnrealTeam/SchoolDungeon": "2026-12-02", "ProjectSCP/DevilDeal": "2026-12-02", "Ozone/Runtime_Netcode_Patcher": "2026-12-02", "sfDesat/ViewExtension": "2026-12-02",
     "Clementinise/CustomSounds": "2026-12-01", "no00ob/LCSoundTool": "2026-12-01",
+    "Metrollen/FNAF_Moon": "2026-12-04", "Zingar/SecretLabs": "2026-12-04", "Guodan/Crest": "2026-12-04", "RosiePies/290_Summit": "2026-12-04",
+    "quackandcheese/MirrorDecor": "2026-12-04", "FlipMods/ReservedFlashlightSlot": "2026-12-04",
 }
 # two-copy LAN runs (tests/runs/2026-12-02-lan-*): same items, enemies and credits on host and client
 LAN = {
@@ -69,6 +74,7 @@ LAN = {
 LE_ONLY = {"MoonriseProject/Springfield"}
 # tested and broken on v81 (errors of its own), with why
 BROKEN = {
+    "NeatWolf/Tranquillity": "Tested 2026-12-04 (friends pack): broken on v81. Its moon bundle carries an interior built before v80's DunGen change: 490 \"referenced script (DunGen...) is missing\" warnings and LethalLevelLoader can't register its interior (\"Cannot Network Register ExtendedDungeonFlow ... Null DungeonFlow\"). Found in a run with only Tranquillity and 290 Summit; 290 Summit alone was clean. Content mod: flagged.",
     "MrUnrealTeam/SchoolDungeon": "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register its interior (School: null DungeonFlow, the DunGen change in v80). Content mod: flagged.",
     "ProjectSCP/DevilDeal": "Tested 2026-12-02: on its own it doesn't load (it needs LethalLib but doesn't list it). With LethalLib installed (oldest batch K), its save-data network message isn't registered (KeyNotFoundException in RequestLoadSaveDataServerRPC). Content mod: flagged.",
     "cl1ck/Xen_Interior": "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register its interior (Xen: null DungeonFlow, the DunGen change in v80), so it never appears. Content mod: flagged.",
@@ -87,15 +93,22 @@ FORKED = {
         "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only."),
 }
 FLAGS = {
+    "Zingar/SecretLabs": "Solo test 2026-12-04: 29 \"Agent 'Manticoil' not on nav mesh when trying to set destination\" errors on Experimentation in one run (not seen in the 90-mod friends pack run). Landing, dying and leaving were fine.",
+    "Flof/MemeSoundboard": "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
+    "quackandcheese/MirrorDecor": "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",
+    "stormytuna/RouteRandom": "Friends pack 2026-12-04: breaks the terminal's Awake on v81 (MissingMethodException: CompatibleNoun constructor), which can stop store items being added. Use Index154/RouteRandomRedexed instead.",
+    "FlipMods/FasterItemDropship": "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix.",
+    "Renegades/WalkieUse": "Friends pack 2026-12-04: logs \"Terminal Walkie: False\" as an error at start-up. ReservedWalkieSlot already gives a talk key (X), so it isn't needed with that.",
+    "flerouwu/LC_FastStartup": "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config.",
     "necrowing/DramaMask": "Oldest batch L 2026-12-02: it needs LethalCompanyInputUtils but doesn't list it; without InputUtils its start-up stops while patching (ReflectionTypeLoadException in PatchExcept), so it likely does nothing. Install InputUtils with it.",
     "itekso/SCPCB_Soundpack": "Oldest batch K 2026-12-02: two of its sound files (Company building sounds, time-of-day sounds) point at settings that don't exist, so those two sets don't load. The rest loaded.",
     "mrov/LethalRichPresenceExperimental": "Oldest batch K 2026-12-02: one NullReferenceException in its Discord activity update (Discord wasn't running in the test). The rest was fine.",
     "Kesomannen/CompetitiveCompany": "Oldest batch J 2026-12-02: one of its player patches fails to apply on v81 (KeyNotFoundException inside its IL patch). The rest loaded; the game mode itself wasn't played.",
     "EliteMasterEric/Coroner": "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
     "skypenguin/Alpha_Warhead_Meltdown": "Oldest batch I 2026-12-02: its sound pack's warning.json has a comment in it, which SoundAPI can't read, so the warning announcer sounds aren't replaced. The rest loaded.",
-    "TeamXiaolan/DawnLib": "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Not seen in other runs; landing, dying and leaving were fine.",
+    "TeamXiaolan/DawnLib": "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw.",
     "BaronDrakula/ReservedAnimalSlot": "Oldest batch G 2026-12-02: one load error of its own: its NeedyCats support patch runs even when NeedyCats isn't installed (TypeLoadException). The rest of the run was fine.",
-    "FlipMods/ReservedItemSlotCore": "Oldest batches F and G 2026-12-02: throws a NullReferenceException in SessionManager.OnSaveGameValues while the game saves on leaving (once in each). Landing, dying and leaving were fine.",
+    "FlipMods/ReservedItemSlotCore": "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then.",
     "Yoshify/DiscJockey": "Oldest batch E 2026-12-02: one error of its own when leaving a game (its disconnect patch failed to destroy the NetworkManager). Everything else in the run was clean.",
     "PopleZoo/BetterItemScan": "Solo test 2026-12-01: clean apart from 2 errors in the game's own meteor shower code.",
 }
@@ -122,7 +135,9 @@ for mid, note in LAN.items():
 for mid, why in BROKEN.items():
     m = by[mid]; m["status"] = "broken"; m["broken_v81"] = True
     if why not in m.setdefault("test_flags", []): m["test_flags"].append(why)
-    give(mid, "solo" if mid in SOLO else "group", why.split(":")[0].replace("Oldest-50 test ", "").replace("Solo test ", "") + ": tested")
+    lvl = "solo" if mid in SOLO else "group"
+    if m.get("tested") and "no errors of its own" in m["tested"]["how"]: m.pop("tested")   # an older clean group run doesn't stand
+    give(mid, lvl, why.split(":")[0].replace("Oldest-50 test ", "").replace("Solo test ", "") + ": tested")
 for mid in LE_ONLY:
     m = by[mid]; m.pop("broken_v81", None); m["status"] = "works"
     m["test_flags"] = [f for f in m.get("test_flags", []) if "LethalExpansion" not in f]

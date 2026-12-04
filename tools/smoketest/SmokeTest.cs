@@ -22,7 +22,36 @@ namespace ModpackBuilderSmokeTest
             File.WriteAllText(Out, "RUNNING\n");
             var go = new GameObject("MBSmokeTest") { hideFlags = HideFlags.HideAndDontSave };
             DontDestroyOnLoad(go);
-            go.AddComponent<Driver>();
+            var driver = go.AddComponent<Driver>();
+            UnityEngine.SceneManagement.SceneManager.sceneLoaded += (s, m) => { CheckTerminal("before Terminal.Start"); driver.StartCoroutine(CheckLater()); };
+        }
+
+        /// <summary>Runs after scene Awakes, before Terminal.Start: names every terminal keyword other mods left broken
+        /// (null entry, no word, info/buy nouns with no noun or result), which crash mods that read them all (DawnLib).</summary>
+        static IEnumerator CheckLater() { yield return null; yield return null; CheckTerminal("after Terminal.Start"); }
+
+        static void CheckTerminal(string when)
+        {
+            var t = FindObjectOfType<Terminal>();
+            if (t == null || t.terminalNodes == null) return;
+            var log = BepInEx.Logging.Logger.CreateLogSource("MB terminal check");
+            var all = t.terminalNodes.allKeywords ?? new TerminalKeyword[0];
+            for (int i = 0; i < all.Length; i++)
+            {
+                var k = all[i];
+                if (k == null) { log.LogWarning($"{when}: allKeywords[{i}] is null"); continue; }
+                if (string.IsNullOrEmpty(k.word)) log.LogWarning($"{when}: allKeywords[{i}] '{k.name}' has no word");
+                if (k.compatibleNouns == null) continue;
+                for (int j = 0; j < k.compatibleNouns.Length; j++)
+                {
+                    var c = k.compatibleNouns[j];
+                    if (c != null && c.noun != null && c.result != null && c.result.displayText == null)
+                        log.LogWarning($"{when}: '{k.word}' -> '{c.noun.word}' result '{c.result.name}' has no displayText");
+                    if (c == null || c.noun == null || c.result == null)
+                        log.LogWarning($"{when}: '{k.word}' compatibleNouns[{j}]: {(c == null ? "null" : c.noun == null ? "no noun (result '" + c.result?.name + "')" : "no result (noun '" + c.noun.word + "')")}");
+                }
+            }
+            log.LogInfo($"{when}: checked {all.Length} keywords");
         }
 
         internal partial class Driver : MonoBehaviour
