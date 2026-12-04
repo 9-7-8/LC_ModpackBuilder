@@ -102,6 +102,11 @@ PATCHED = {
         "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
         "group", "2026-12-04: with our VoodooEnemy v81 Patch, automated one-player runs alone (it chased, teleported and killed a player) and in the ~145-mod friends pack"),
 }
+# marked deprecated by us (her call): broken on v81 and a newer mod does everything it does and more
+DEPRECATED = {
+    "stormytuna/RouteRandom": ("Index154/RouteRandomRedexed",
+        "Deprecated here (her call, 2026-12-04): broken on v81 (MissingMethodException: CompatibleNoun constructor in the terminal's Awake, which can stop store items being added), and RouteRandomRedexed does everything it does and more, and works on v81. Pick that instead."),
+}
 FLAGS = {
     "mrgrm7/LethalCasino": "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. That run had LethalCasino WITHOUT lethal_coder's Casino_v81_Patch (which this list adds automatically), so it says nothing about the pair; not tested with the patch yet.",
     "Mikusch/SkullEnemy": "Blame Finder's scan (2026-12-04): SkullEnemyAI.OnCollideWithPlayer calls PlayerControllerB.KillPlayer(Vector3, bool, CauseOfDeath, int), an overload v81 changed, so the Skull can't kill a player it touches. No error until that happens.",
@@ -173,6 +178,9 @@ for mid, (patch, why, lvl, how) in PATCHED.items():
     m["tested"] = {"level": lvl, "how": how}
 for mid, f in FLAGS.items():
     if f not in by[mid].setdefault("test_flags", []): by[mid]["test_flags"].append(f)
+for mid, (by_, why) in DEPRECATED.items():
+    m = by[mid]; m["status"] = "broken"; m["broken_v81"] = True; m["deprecated"] = True; m["superseded_by"] = by_
+    m["test_flags"] = [f for f in m.get("test_flags", []) if f != why and "Use Index154/RouteRandomRedexed" not in f] + [why]
 # solo runs that came out clean
 for mid in list(SOLO) + list(LAN):
     if by.get(mid, {}).get("status") == "untested": by[mid]["status"] = "works"
