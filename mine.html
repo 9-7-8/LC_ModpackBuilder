@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Our mods</title>
+<style>
+/* theme.css, from SmallPages <https://github.com/9-7-8/SmallPages>
+   Copyright (C) 2026 9-7-8. SPDX-License-Identifier: GPL-3.0-or-later */
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@200;300;400;500;600&display=swap");
+:root{
+  --sat:0;--h:288;
+  --s-accent:calc(var(--sat)*100%);--s-deep:calc(var(--sat)*85%);--s-line:calc(var(--sat)*45%);--s-ink:calc(var(--sat)*18%);
+  --l-neon:calc(68% + (1 - var(--sat))*30%);--l-hot:calc(80% + (1 - var(--sat))*20%);
+  --l-deep:calc(46% + (1 - var(--sat))*16%);--l-glow:calc(62% + (1 - var(--sat))*38%);
+  --tint:var(--h) var(--s-accent) var(--l-glow);
+  --bg:#000000;--raised:hsl(var(--h) var(--s-line) 6%);--sunken:hsl(var(--h) var(--s-line) 3%);
+  --neon:hsl(var(--h) var(--s-accent) var(--l-neon));--neon-hot:hsl(var(--h) var(--s-accent) var(--l-hot));
+  --neon-deep:hsl(var(--h) var(--s-deep) var(--l-deep));
+  --glow:0 0 14px hsl(var(--tint)/.40);--glow-soft:0 0 8px hsl(var(--tint)/.22);--text-glow:0 0 10px hsl(var(--tint)/.45);
+  --text:hsl(var(--h) var(--s-ink) 94%);--text-dim:hsl(var(--h) var(--s-ink) 58%);--text-faint:hsl(var(--h) var(--s-ink) 38%);
+  --line:hsl(var(--h) var(--s-line) 22%);--line-soft:hsl(var(--h) var(--s-line) 14%);
+  --sans:"Lexend Deca","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:dark;accent-color:var(--neon);
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;font-size:15px;line-height:1.6;letter-spacing:.005em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:hsl(var(--tint)/.28);color:#fff}
+:focus-visible{outline:1px solid var(--neon);outline-offset:2px}
+*{scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+h1{font-weight:200;font-size:1.9rem;letter-spacing:.02em;color:var(--neon);text-shadow:var(--text-glow);margin:0 0 .3rem}
+button{display:inline-block;font-family:var(--sans);font-weight:400;font-size:13px;letter-spacing:.04em;background:transparent;color:var(--text-dim);border:1px solid var(--line);border-radius:0;padding:.3rem .7rem;cursor:pointer;transition:color .15s ease,border-color .15s ease,background .15s ease,box-shadow .15s ease}
+button:hover{color:var(--neon-hot);border-color:var(--neon);background:hsl(var(--tint)/.07);box-shadow:var(--glow)}
+button[aria-pressed=true]{color:var(--neon);border-color:var(--neon);box-shadow:var(--glow-soft)}
+input[type=search]{font-family:var(--sans);font-weight:300;background:var(--sunken);color:var(--text);border:1px solid var(--line);border-radius:0;padding:.5rem .6rem;font-size:15px;width:100%;max-width:360px}
+input[type=search]:focus{border-color:var(--neon);box-shadow:var(--glow-soft);outline:none}
+a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--line)}
+a:hover{color:var(--neon-hot);border-color:var(--neon)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* page-specific */
+main{max-width:1000px;margin:0 auto;padding:28px 16px 60px}
+p.sub{color:var(--text-dim);margin:0 0 22px;max-width:62ch}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+nav.toc{display:flex;flex-wrap:wrap;gap:4px 14px;margin:14px 0 26px;font-size:13px}
+nav.toc a{border:0;color:var(--text-dim)}
+nav.toc a:hover{color:var(--neon)}
+nav.toc .n{color:var(--text-faint);margin-left:4px}
+section{margin-top:34px}
+h2{font-weight:300;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;color:var(--neon);margin:0 0 4px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3.sub{font-weight:400;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase;color:var(--text-dim);margin:18px 0 0;padding-bottom:4px;border-bottom:1px dashed var(--line)}
+h3.sub .n{color:var(--text-faint);font-size:.75rem;margin-left:6px}
+h2 .fold{cursor:pointer;user-select:none}
+h2 .fold::before{content:"▾";display:inline-block;width:1.1em;color:var(--text-faint);transition:transform .15s ease}
+section.closed h2 .fold::before{transform:rotate(-90deg)}
+section.closed > :not(h2){display:none}
+section.group{border:1px solid var(--line-soft);padding:0 14px 10px;margin-top:34px}
+section.group > h2{border-bottom:0;margin-top:10px}
+section.group section{margin-top:22px}
+section.group section h2{font-size:1rem}
+h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02em}
+.blurb{color:var(--text-faint);font-size:13px;margin:4px 0 8px}
+.mod{display:grid;grid-template-columns:48px 1fr auto;gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--line-soft)}
+.mod img{width:48px;height:48px;background:var(--sunken)}
+.mod .title{font-weight:400}
+.mod .by{color:var(--text-faint);font-size:13px;margin-left:6px}
+.mod .desc{color:var(--text-dim);font-size:14px}
+.mod .why{color:var(--text-faint);font-size:13px;font-style:italic}
+.mod .notes{font-size:14px;border-left:2px solid var(--neon);padding-left:.5rem;margin-top:4px}
+.mod .meta{text-align:right;font-size:12px;color:var(--text-faint);font-variant-numeric:tabular-nums;white-space:nowrap}
+.status{display:inline-block;border:1px solid var(--line);padding:0 7px;font-size:12px;letter-spacing:.04em;color:var(--text-dim)}
+.status.in-pack{color:var(--neon);border-color:var(--neon);text-shadow:var(--text-glow)}
+.status.partial{color:var(--text);border-color:var(--text-dim);border-style:dashed}
+.status.works{color:#7fc98f;border-color:#7fc98f}
+.status.broken{color:#e06c6c;border-color:#e06c6c}
+.level{display:inline-block;margin-top:3px;font-size:11px;color:var(--text-dim);cursor:help}
+.status.rejected{color:var(--text-faint);text-decoration:line-through}
+.mod.rejected{opacity:.55}
+.tag{display:inline-block;border:1px solid var(--c);color:var(--c);padding:0 6px;font-size:11px;letter-spacing:.04em;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.pick{grid-row:span 2;align-self:start;margin-top:14px;width:18px;height:18px;cursor:pointer}
+.mod{grid-template-columns:22px 48px 1fr auto}
+.mod.picked{background:hsl(var(--tint)/.05)}
+.mod.hl-yellow{background:rgba(255,210,63,.12);box-shadow:inset 3px 0 0 #ffd23f}
+.mod.hl-yellow .title{color:#ffd23f}
+.mod .patch{font-size:13px;color:#ffd23f;margin-top:4px}
+#tray .rec{color:#ffd23f}
+.mod.broken{background:rgba(224,108,108,.13);box-shadow:inset 3px 0 0 #e06c6c}
+.mod.broken.picked{background:rgba(224,108,108,.22)}
+.mod .via{font-size:13px;color:#e06c6c;margin-top:4px}
+.mod .fork{font-size:13px;color:#7fc98f;border-left:2px solid #7fc98f;padding-left:.5rem;margin-top:4px}
+.mod .fork a{color:#7fc98f;border-color:#7fc98f}
+.mod .auto{font-size:13px;color:var(--text-dim);margin-top:4px}
+dialog{background:#000;color:var(--text);border:1px solid var(--neon);border-radius:0;max-width:46rem;width:92%;padding:1.2rem}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog textarea{width:100%;box-sizing:border-box;background:#000;color:var(--text);border:1px solid var(--line);border-radius:0;font:12px/1.4 monospace;padding:.5rem;word-break:break-all}
+dialog .row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem}
+button.big{font-size:16px;padding:.7rem 1.6rem;color:var(--neon);border-color:var(--neon)}
+.secbtns{float:right;display:flex;gap:6px;text-transform:none}
+.secbtns button{font-size:11px;padding:.15rem .5rem}
+#tray{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0;margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
+#tray b{font-weight:500;color:var(--neon);text-shadow:var(--text-glow)}
+#tray .muted{color:var(--text-faint);font-size:12px}
+.flag{font-size:13px;color:var(--text);border-left:2px dashed var(--text-dim);padding-left:.5rem;margin-top:4px}
+.empty{color:var(--text-faint);font-size:13px;padding:10px 0}
+footer{margin-top:50px;color:var(--text-faint);font-size:12px}
+@media (max-width:560px){.mod{grid-template-columns:22px 40px 1fr}.mod img{width:40px;height:40px}.mod .meta{grid-column:3;text-align:left}}
+</style>
+<style>
+.mine{max-width:980px;margin:0 auto;padding:24px 16px 60px}
+.mine h1{margin:0 0 4px}
+.mine .sub{opacity:.7;margin:0 0 24px}
+.mine h2{margin:32px 0 12px;border-bottom:1px solid var(--neon-deep);padding-bottom:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{display:flex;gap:12px;background:var(--raised);border:1px solid var(--neon-deep);padding:12px}
+.card img{width:72px;height:72px;flex:none;object-fit:cover;background:var(--sunken)}
+.card .t{font-weight:500;margin:0 0 4px}
+.card .v{opacity:.6;font-size:.85em;font-weight:300}
+.card p{margin:0 0 8px;font-size:.92em;font-weight:300}
+.card .links a{margin-right:12px;font-size:.88em}
+.card .pre{font-size:.75em;opacity:.7;border:1px solid var(--neon-deep);padding:0 4px;margin-left:6px}
+</style>
+</head>
+<body>
+<main class="mine">
+<h1>Our mods</h1>
+<p class="sub">Every mod and fork of ours, from their newest GitHub releases. Not linked from the list.</p>
+<div id="out">Loading…</div>
+</main>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// the first sentence, or the first two when the first is only a few words ("EXPERIMENTAL.")
+const firstSentence = s => { const parts = String(s || "").trim().match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) || [""];
+  return (parts[0].length < 40 && parts[1] ? parts[0] + parts[1] : parts[0]).trim(); };
+const isFork = m => /_v81_(Fork|Patch)$/.test(m.id);
+// LC_ModForks keeps each fork in its own folder (LethalExpansionCore lives under LethalExpansion/Core)
+const forkFolder = m => { const n = m.id.split("/")[1].replace(/_v81_(Fork|Patch)$/, "");
+  return n === "LethalExpansionCore" ? "LethalExpansion/Core" : n === "loaforcsSoundAPI_LethalCompany" ? n : n; };
+function repoLink(m) {
+  const repo = "https://github.com/" + m.github_repo;
+  return isFork(m) && m.github_repo === "9-7-8/LC_ModForks" ? repo + "/tree/main/" + forkFolder(m) : repo;
+}
+function card(m) {
+  const links = [`<a href="${esc(repoLink(m))}" target="_blank" rel="noopener">GitHub</a>`];
+  if (m.github_url) links.push(`<a href="${esc(m.github_url)}" target="_blank" rel="noopener">Release</a>`);
+  if (m.on_thunderstore) links.push(`<a href="${esc(m.on_thunderstore)}" target="_blank" rel="noopener">Thunderstore</a>`);
+  else if (m.thunderstore_hidden) links.push(`<a href="${esc(m.thunderstore_hidden)}" target="_blank" rel="noopener">Thunderstore (hidden)</a>`);
+  return `<div class="card"><img src="${esc(m.icon)}" alt="" loading="lazy">
+    <div><div class="t">${esc(m.title || m.id.split("/")[1])} <span class="v">${esc(m.version || "")}</span>${m.prerelease ? '<span class="pre">pre-release</span>' : ""}</div>
+    <p>${esc(firstSentence(m.description))}</p><div class="links">${links.join("")}</div></div></div>`;
+}
+fetch("data/mods.json").then(r => r.json()).then(d => {
+  const ours = d.mods.filter(m => m.ours_mod);
+  const kinds = m => m.kind || [];
+  const groups = [
+    ["Content", ours.filter(m => !isFork(m) && kinds(m).includes("content"))],
+    ["Tweaks", ours.filter(m => !isFork(m) && !kinds(m).includes("content"))],
+    ["Forks", ours.filter(isFork)],
+  ];
+  document.getElementById("out").innerHTML = groups.map(([name, list]) =>
+    `<h2>${name} (${list.length})</h2><div class="cards">${list.sort((a, b) => (a.title || a.id).localeCompare(b.title || b.id)).map(card).join("")}</div>`).join("");
+}).catch(e => { document.getElementById("out").textContent = "Couldn't load the list: " + e; });
+</script>
+</body>
+</html>

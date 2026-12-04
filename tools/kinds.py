@@ -17,7 +17,7 @@ BOTH, TWEAK, CONTENT = ["content", "tweak"], ["tweak"], ["content"]
 EXCEPT = {
     # both: they add things and change how the game plays
     "malco/Lategame_Upgrades": BOTH, "mrgrm7/LethalCasino": BOTH, "loaforc/FacilityMeltdown": BOTH,
-    "doggosuki/Huntdown": BOTH, "Zehs/ToilHead": BOTH, "IntegrityChaos/Diversity": BOTH,
+    "9_7_8/CrewExpendable": BOTH, "doggosuki/Huntdown": BOTH, "Zehs/ToilHead": BOTH, "IntegrityChaos/Diversity": BOTH,
     "notnotnotswipez/MoreCompany": BOTH, "slayer6409/Emergency_Dice_Updated": BOTH, "DrinkableWater/Brutal_Company_Minus": BOTH,
     "Skeleton_Studios/Welcome_To_Ooblterra": CONTENT, "NiceHairs/Symbiosis": TWEAK, "slayer6409/NightOfTheLivingMimic": BOTH,
     # tweak-only in content sections
