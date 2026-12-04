@@ -25,6 +25,11 @@ namespace ModpackBuilderSmokeTest
         ///   probe|Full.Type.Name|static field   print its value after each kill
         ///   wait|seconds
         ///   list   print every enemy type loaded, whether it can die, and its prefab's HP (to find a mod's enemy names)
+        ///   player|near|on or off   (added 2026-12-04) on: each following kill step also puts the local player inside, at the AI node
+        ///        nearest the enemy's spawn point that's 3 to 20 m away, right after the enemy spawns (so enemies that only act on a
+        ///        player nearby, chase, touch or attack, get to do it)
+        ///   player|health|n   set the local player's health to n (e.g. low, to see if an enemy's attack can kill)
+        ///   player|report   print the local player's state: where, inside or not, health, dead, the game's cause of death and Coroner's
         /// Then it reports where the enemy went (hidden at -10000, removed), every item that appeared while watching and where it ended up,
         /// and the ship's credits before and after. Without --mb-kill none of this runs.</summary>
         internal partial class Driver
@@ -83,6 +88,10 @@ namespace ModpackBuilderSmokeTest
                                 if (!ok) failed++;
                                 break;
                             }
+                        case "player":
+                            kills.AppendLine(PlayerStep(sor, f));
+                            yield return new WaitForSeconds(0.5f);
+                            break;
                         case "targets":
                             {
                                 var t = FindType(f[1]);
@@ -106,6 +115,51 @@ namespace ModpackBuilderSmokeTest
                 Step(failed == 0, $"kill tests: {run} kills, {failed} didn't die");
             }
 
+            bool playerNear;
+
+            string PlayerStep(StartOfRound sor, string[] f)
+            {
+                var p = sor.localPlayerController;
+                switch (f.Length > 1 ? f[1] : "")
+                {
+                    case "near":
+                        playerNear = f.Length > 2 && f[2] == "on";
+                        return $"PLAYER near: {(playerNear ? "on" : "off")}";
+                    case "health":
+                        p.health = int.Parse(f[2], System.Globalization.CultureInfo.InvariantCulture);
+                        HUDManager.Instance?.UpdateHealthUI(p.health, false);
+                        return $"PLAYER health set to {p.health}";
+                    case "report":
+                        string coroner = "(Coroner not installed)";
+                        var api = FindType("Coroner.API");
+                        var get = api?.GetMethods(BindingFlags.Public | BindingFlags.Static).FirstOrDefault(m => m.Name == "GetCauseOfDeath" && m.GetParameters().Length >= 1 && m.GetParameters()[0].ParameterType.Name == "PlayerControllerB");
+                        if (get != null)
+                        {
+                            try { var args = get.GetParameters().Select((x, i) => i == 0 ? (object)p : (x.HasDefaultValue ? x.DefaultValue : null)).ToArray(); coroner = get.Invoke(null, args)?.ToString() ?? "none"; }
+                            catch (Exception e) { coroner = "error: " + (e.InnerException ?? e).Message; }
+                        }
+                        return $"PLAYER at {P(p.transform.position)}, inside: {p.isInsideFactory}, health: {p.health}, dead: {p.isPlayerDead}, cause of death: {p.causeOfDeath}, Coroner: {coroner}";
+                    default:
+                        return "UNKNOWN PLAYER STEP: " + string.Join("|", f);
+                }
+            }
+
+            /// <summary>For "player|near|on": the local player goes inside, to the AI node nearest <paramref name="at"/> that's 3 to 20 m away.</summary>
+            void PutPlayerNear(StartOfRound sor, Vector3 at)
+            {
+                var p = sor.localPlayerController;
+                // same floor (within 2 m of height) and in plain sight of the spawn point first, so the enemy can see the player
+                var near = RoundManager.Instance.insideAINodes.Where(n => n != null).Select(n => n.transform.position)
+                    .Where(v => { float d = Vector3.Distance(v, at); return d >= 3f && d <= 20f; })
+                    .OrderBy(v => Vector3.Distance(v, at)).ToList();
+                bool InSight(Vector3 v) => Mathf.Abs(v.y - at.y) < 2f && !Physics.Linecast(at + Vector3.up, v + Vector3.up, sor.collidersAndRoomMaskAndDefault, QueryTriggerInteraction.Ignore);
+                var spot = near.Where(InSight).Cast<Vector3?>().FirstOrDefault() ?? near.Cast<Vector3?>().FirstOrDefault();
+                if (spot == null) { kills.AppendLine($"PLAYER near: no inside AI node 3 to 20 m from {P(at)}"); return; }
+                p.TeleportPlayer(spot.Value);
+                p.isInsideFactory = true;
+                kills.AppendLine($"PLAYER put inside at {P(spot.Value)}, {Vector3.Distance(spot.Value, at):0.0} m from the enemy, {(InSight(spot.Value) ? "in sight of it" : "out of its sight (no node in sight 3 to 20 m away)")}");
+            }
+
             static string Set(string guid, string section, string key, string value)
             {
                 if (!Chainloader.PluginInfos.TryGetValue(guid, out var info) || info.Instance is null) return $"SET {guid}: not installed";
@@ -126,6 +180,7 @@ namespace ModpackBuilderSmokeTest
                 var at = nodes[(node++ * 7) % nodes.Length].transform.position;
                 var made = rm.SpawnEnemyGameObject(at, 0f, -1, type);
                 if (!made.TryGet(out NetworkObject no)) { kills.AppendLine($"KILL {label}: couldn't spawn {name}"); done(false); yield break; }
+                if (playerNear) PutPlayerNear(sor, at);
                 if (alive <= 2f) yield return new WaitForSeconds(2f);
                 else
                 {
@@ -157,10 +212,17 @@ namespace ModpackBuilderSmokeTest
                 for (int i = 0; i < 12 && e != null && !e.isEnemyDead; i++)
                 {
                     where = e.transform.position;
-                    if (how == "player") e.HitEnemyOnLocalClient(20, Vector3.forward, sor.localPlayerController, true, -1);
-                    else if (how == "none") e.HitEnemyOnLocalClient(20, Vector3.forward, null, true, -1);
-                    else if (how == "destroy") e.KillEnemyOnOwnerClient(true);
-                    else e.KillEnemyOnOwnerClient(false);
+                    // An enemy whose own setup failed can throw here; report it and go on, so one broken enemy doesn't stop the whole run (2026-12-04).
+                    string threw = null;
+                    try
+                    {
+                        if (how == "player") e.HitEnemyOnLocalClient(20, Vector3.forward, sor.localPlayerController, true, -1);
+                        else if (how == "none") e.HitEnemyOnLocalClient(20, Vector3.forward, null, true, -1);
+                        else if (how == "destroy") e.KillEnemyOnOwnerClient(true);
+                        else e.KillEnemyOnOwnerClient(false);
+                    }
+                    catch (Exception ex) { threw = ex.GetType().Name + ": " + ex.Message; }
+                    if (threw != null) { kills.AppendLine($"KILL {label}: the kill call threw {threw}"); break; }
                     yield return new WaitForSeconds(0.3f);
                 }
                 bool dead = e == null || e.isEnemyDead;
