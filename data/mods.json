@@ -24279,11 +24279,11 @@
    ],
    "section": "random-route",
    "why_here": "The classic: 'route random' terminal commands, modded moons included, with filters (e.g. free only, by weather). Pick it if you choose when to go random. The most downloaded by far, but last updated 2024.",
-   "status": "works",
+   "status": "broken",
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Friends pack 2026-12-04: breaks the terminal's Awake on v81 (MissingMethodException: CompatibleNoun constructor), which can stop store items being added. Use Index154/RouteRandomRedexed instead."
+    "Deprecated here (her call, 2026-12-04): broken on v81 (MissingMethodException: CompatibleNoun constructor in the terminal's Awake, which can stop store items being added), and RouteRandomRedexed does everything it does and more, and works on v81. Pick that instead."
    ],
    "kind": [
     "tweak"
@@ -24295,13 +24295,18 @@
     "tweak",
     "immersive",
     "popular",
-    "errors",
+    "deprecated",
+    "broken",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "broken_v81": true,
+   "deprecated": true,
+   "superseded_by": "Index154/RouteRandomRedexed",
+   "needed_by": []
   },
   {
    "id": "Index154/RouteRandomRedexed",
