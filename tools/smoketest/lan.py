@@ -19,6 +19,7 @@ REPO = os.path.dirname(os.path.dirname(HERE))
 ROOT = os.path.join(os.environ["APPDATA"], "Thunderstore Mod Manager", "DataFolder", "LethalCompany", "profiles")
 GAME = r"C:\Program Files (x86)\Steam\steamapps\common\Lethal Company\Lethal Company.exe"
 DLL = os.path.join(HERE, "bin", "Release", "netstandard2.1", "ModpackBuilderSmokeTest.dll")
+BF_DLL = os.path.normpath(os.path.join(HERE, "..", "..", "..", "blame-finder", "src", "BlameFinder", "bin", "Release", "netstandard2.1", "BlameFinder.dll"))
 MIN_FREE_MB = int(os.environ.get("MB_MIN_FREE", "6000"))
 
 
@@ -137,6 +138,15 @@ def run(profile, out, extra):
     for side, d in (("host", host_dir), ("client", client_dir)):
         pdir = os.path.join(d, "BepInEx", "plugins", "ModpackBuilderSmokeTest"); os.makedirs(pdir, exist_ok=True)
         shutil.copy2(DLL, pdir)
+        # Blame Finder in every test with more than one mod (her rule, 2026-12-04), unless already there or MB_NO_BLAME=1
+        plug = os.path.join(d, "BepInEx", "plugins"); bdir = os.path.join(plug, "BlameFinderTest")
+        if os.path.isdir(bdir): shutil.rmtree(bdir)
+        has_bf = any("BlameFinder.dll" in fs for _, _, fs in os.walk(plug))
+        nmods = len([n for n in os.listdir(plug) if n not in ("ModpackBuilderSmokeTest", "BlameFinderTest")])
+        if not os.environ.get("MB_NO_BLAME") and nmods > 1 and os.path.isfile(BF_DLL) and not has_bf:
+            os.makedirs(bdir); shutil.copy2(BF_DLL, bdir); print(side, "+ Blame Finder")
+        bf_rep = os.path.join(d, "BepInEx", "BlameFinder-report.txt")
+        if os.path.exists(bf_rep): os.remove(bf_rep)
         res = os.path.join(d, "BepInEx", "mb-smoke.txt")
         if os.path.exists(res): os.remove(res)
         results[side] = res
@@ -165,7 +175,7 @@ def run(profile, out, extra):
             subprocess.run(["taskkill", "/PID", str(p.pid), "/T", "/F"], capture_output=True)
     time.sleep(3)
     for side, d in (("host", host_dir), ("client", client_dir)):
-        for f, name in (("LogOutput.log", "LogOutput.log"), ("mb-smoke.txt", "mb-smoke.txt")):
+        for f, name in (("LogOutput.log", "LogOutput.log"), ("mb-smoke.txt", "mb-smoke.txt"), ("BlameFinder-report.txt", "BlameFinder-report.txt")):
             src = os.path.join(d, "BepInEx", f)
             if os.path.exists(src): shutil.copy2(src, os.path.join(out, f"{side}-{name}"))
         try: print(f"--- {side}:", "".join(open(results[side], encoding="utf-8", errors="replace").readlines()[:2]).strip().replace("\n", " / "))
