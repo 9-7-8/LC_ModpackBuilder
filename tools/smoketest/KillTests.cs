@@ -115,7 +115,7 @@ namespace ModpackBuilderSmokeTest
                 Step(failed == 0, $"kill tests: {run} kills, {failed} didn't die");
             }
 
-            bool playerNear;
+            bool playerNear, playerTouch;
 
             string PlayerStep(StartOfRound sor, string[] f)
             {
@@ -123,12 +123,17 @@ namespace ModpackBuilderSmokeTest
                 switch (f.Length > 1 ? f[1] : "")
                 {
                     case "near":
-                        playerNear = f.Length > 2 && f[2] == "on";
-                        return $"PLAYER near: {(playerNear ? "on" : "off")}";
+                        // on: 3 to 20 m away, in its sight if possible; touch: right where it spawns (to test what its touch does)
+                        playerTouch = f.Length > 2 && f[2] == "touch";
+                        playerNear = playerTouch || (f.Length > 2 && f[2] == "on");
+                        return $"PLAYER near: {(playerTouch ? "touch" : playerNear ? "on" : "off")}";
                     case "health":
                         p.health = int.Parse(f[2], System.Globalization.CultureInfo.InvariantCulture);
+                        // as the game does when a hit leaves a player under 10: critically injured, so the next hit can kill
+                        // (above that, DamagePlayer leaves a player with 5 health instead of killing them)
+                        if (p.health < 10) p.MakeCriticallyInjured(true);
                         HUDManager.Instance?.UpdateHealthUI(p.health, false);
-                        return $"PLAYER health set to {p.health}";
+                        return $"PLAYER health set to {p.health} (critically injured: {p.criticallyInjured})";
                     case "report":
                         string coroner = "(Coroner not installed)";
                         var api = FindType("Coroner.API");
@@ -144,10 +149,18 @@ namespace ModpackBuilderSmokeTest
                 }
             }
 
-            /// <summary>For "player|near|on": the local player goes inside, to the AI node nearest <paramref name="at"/> that's 3 to 20 m away.</summary>
+            /// <summary>For "player|near|on": the local player goes inside, to the AI node nearest <paramref name="at"/> that's 3 to 20 m away;
+            /// for "player|near|touch": onto <paramref name="at"/> itself.</summary>
             void PutPlayerNear(StartOfRound sor, Vector3 at)
             {
                 var p = sor.localPlayerController;
+                if (playerTouch)
+                {
+                    p.TeleportPlayer(at);
+                    p.isInsideFactory = true;
+                    kills.AppendLine($"PLAYER put inside at {P(at)}, where the enemy spawned");
+                    return;
+                }
                 // same floor (within 2 m of height) and in plain sight of the spawn point first, so the enemy can see the player
                 var near = RoundManager.Instance.insideAINodes.Where(n => n != null).Select(n => n.transform.position)
                     .Where(v => { float d = Vector3.Distance(v, at); return d >= 3f && d <= 20f; })
@@ -196,6 +209,8 @@ namespace ModpackBuilderSmokeTest
                     }
                     kills.AppendLine($"ALIVE {label}: {name} for {alive:0} s: moved {moved:0.0} m, from {P(from)} to {P(last)}; behaviour states {string.Join(",", states)}; targeted a player: {targeted}");
                 }
+                // the enemy may already be gone (it killed the player, the ship left and the round despawned it)
+                if (no == null) { kills.AppendLine($"KILL {label}: {name} was gone before the kill (round over: {sor.inShipPhase || sor.shipIsLeaving})"); done(false); yield break; }
                 yield return Watch(sor, no.GetComponent<EnemyAI>(), how, watch, label, done);
             }
 
