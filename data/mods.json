@@ -189,7 +189,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: stops its error when you quit the game from a lobby (checked: Automated (0.1.1, one player, quitting from a lobby))."
   },
   {
    "id": "Rune580/LethalCompany_InputUtils",
@@ -297,7 +299,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's suits part: every player gets the host's suit IDs, so everyone sees the same suits, and the host can order the rack (checked: Our automated two-copy LAN run (2026-12-03), and its code)."
   },
   {
    "id": "FlipMods/ReservedFlashlightSlot",
@@ -500,12 +504,12 @@
    "vibe": [
     "immersive"
    ],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: whether its upgrades are kept. Team wipe: Scrap Keeper (checked: Partly in game). Modpack Harmonizer's kill enemies part: Its Hunter sample can be stopped by the menu (checked: Our game check)."
   },
   {
    "id": "Evaisa/HookGenPatcher",
@@ -613,7 +617,7 @@
    "update_candidate": false,
    "fork": {
     "label": "loaforcsSoundAPI_LethalCompany v81 Fork (ours)",
-    "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork/",
+    "url": "https://github.com/9-7-8/LC_ModForks/releases/tag/loaforcsSoundAPI_LethalCompany_v81_Fork-v81.1.0",
     "note": "For its Lethal Company add-on: rebuilt for v81, so the landing-time TypeLoadException and the no-LethalLevelLoader warning are gone. Tested 2026-12-01 alone and with LETHALRESONANCE.",
     "github": "https://github.com/9-7-8/LC_ModForks/tree/main/loaforcsSoundAPI_LethalCompany"
    },
@@ -806,7 +810,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's suits part: every player gets the host's suit IDs, so everyone sees the same suits, and the host can order the rack (checked: In the same run (it pages the rack by ID, so it follows the new order), and its code)."
   },
   {
    "id": "Gemumoddo/LethalEmotesAPI",
@@ -2536,7 +2542,9 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Its trap kills count as kills without a player (checked: Code only)."
   },
   {
    "id": "ShaosilGaming/GeneralImprovements",
@@ -2573,8 +2581,8 @@
    "vibe": [
     "immersive"
    ],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game)."
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: which furniture stays where it was, and remembering suits. Team wipe: extra quota money (checked: Partly in game). Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "Bobbie/NAudio",
@@ -2802,7 +2810,9 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Removers wait for its body. Its body (and its mask and corpse-hiding for that kill) can be stopped by the menu (checked: Our game check)."
   },
   {
    "id": "xilophor/StaticNetcodeLib",
@@ -2885,7 +2895,7 @@
    ],
    "fork": {
     "label": "Diversity v81 Patch (ours)",
-    "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/Diversity_v81_Patch/",
+    "url": "https://github.com/9-7-8/LC_ModForks/releases/tag/Diversity_v81_Patch-v81.1.1",
     "github": "https://github.com/9-7-8/LC_ModForks/tree/main/Diversity",
     "note": "A small patch on top of the original; picking Diversity adds it."
    },
@@ -3047,7 +3057,9 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-04: tested on its own (with only its dependencies)"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: stops its render texture error (with MoreCompany cosmetics) (checked: Automated: error without it (run E), gone with it (runs B, C))."
   },
   {
    "id": "ButteryStancakes/MaskFixes",
@@ -13540,7 +13552,9 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Its mission reward lands where the last target died, not under the map. Not changed by the menu (checked: Our game check)."
   },
   {
    "id": "Wexop/TheThing",
@@ -14576,7 +14590,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Its loot drop can be stopped by the menu (checked: Our game check)."
   },
   {
    "id": "Fandovec03/Natural_selection",
@@ -14610,7 +14626,9 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Enemies killing enemies count as kills without a player (checked: Code only)."
   },
   {
    "id": "BaronDrakula/MoreCounterplay",
@@ -15349,7 +15367,9 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Items other mods spawn at its hidden corpses land where the enemy died. Its sellable corpse can be stopped by the menu (checked: Our game check)."
   },
   {
    "id": "Astanpaeus/CreepyGirl",
@@ -15728,7 +15748,7 @@
    "description": "loaforc's Lethal Company bindings for SoundAPI, rebuilt for v81. Removed at once if the creator asks.",
    "downloads": 2,
    "last_updated": "2026-12-02",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-loaforcsSoundAPI_LethalCompany_v81_Fork-81.0.0.png",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-loaforcsSoundAPI_LethalCompany_v81_Fork-81.1.0.png",
    "thunderstore_tags": [
     "tools",
     "libraries",
@@ -15750,52 +15770,21 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-02: two game copies on one PC, host and client"
-   }
-  },
-  {
-   "id": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "namespace": "9_7_8",
-   "name": "Firing_And_Team_Wipe_Patcher",
-   "status": "works",
-   "notes": "",
-   "test_flags": [],
-   "sources": [
-    "ours"
-   ],
-   "description": "For modpacks: gets firing and team wipe mods working together, and lets you choose what's kept or lost at the terminal. Does nothing on its own. Only tested with one player.",
-   "downloads": 6,
-   "last_updated": "2026-12-01",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-Firing_And_Team_Wipe_Patcher-0.1.0.png",
-   "thunderstore_tags": [
-    "bug-fixes",
-    "tweaks-and-quality-of-life",
-    "ai-generated"
-   ],
-   "section": "fired-team-wipe",
-   "kind": [
-    "tweak"
-   ],
-   "why_here": "Makes firing and team-wipe mods work together.",
-   "ours_mod": true,
-   "pre_v81": false,
-   "tags": [
-    "tweak",
-    "new",
-    "mine"
-   ],
-   "pinned": true,
-   "highlight": "yellow",
-   "tested": {
-    "level": "lan",
-    "how": "2026-12-02: two game copies on one PC, host and client"
-   }
+    "how": "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone and with LETHALRESONANCE. Nobody has played it with a second player yet."
+   },
+   "title": "loaforcsSoundAPI LethalCompany v81 Fork",
+   "version": "81.1.0",
+   "github_repo": "9-7-8/LC_ModForks",
+   "github_tag": "loaforcsSoundAPI_LethalCompany_v81_Fork-v81.1.0",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/loaforcsSoundAPI_LethalCompany_v81_Fork-v81.1.0",
+   "prerelease": false,
+   "on_thunderstore": ""
   },
   {
    "id": "9_7_8/ColliderFix",
    "namespace": "9_7_8",
    "name": "ColliderFix",
-   "status": "works",
+   "status": "testing",
    "notes": "",
    "test_flags": [],
    "sources": [
@@ -15803,8 +15792,8 @@
    ],
    "description": "EXPERIMENTAL. Tries to fix the cause of some \"BoxCollider does not support negative scale or size\" warnings, and never hides them. One early test result is unexplained. Read the page first.",
    "downloads": 18,
-   "last_updated": "2026-11-30",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-ColliderFix-0.1.0.png",
+   "last_updated": "2026-12-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-ColliderFix-0.1.1.png",
    "thunderstore_tags": [
     "bug-fixes",
     "ai-generated"
@@ -15823,14 +15812,21 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-02: two game copies on one PC, host and client"
-   }
+    "how": "2026-12-02: 0.1.1 alone in an automated host + client run (passed); measuring runs with the build that became 0.1.0, one player. 0.1.2 is 0.1.1 without the test code and hasn't been run in the game. Nobody has played it with a second player yet."
+   },
+   "title": "Collider Fix",
+   "version": "0.1.2",
+   "github_repo": "9-7-8/LC_ColliderFix",
+   "github_tag": "v0.1.2",
+   "github_url": "https://github.com/9-7-8/LC_ColliderFix/releases/tag/v0.1.2",
+   "prerelease": true,
+   "on_thunderstore": ""
   },
   {
    "id": "9_7_8/PegasusInAJar",
    "namespace": "9_7_8",
    "name": "PegasusInAJar",
-   "status": "works",
+   "status": "testing",
    "notes": "",
    "test_flags": [],
    "sources": [
@@ -15838,8 +15834,8 @@
    ],
    "description": "Tame a wild pegasus, keep it in a jar, and fly your scrap back to the ship. Saddlebags, hunger, a different coat for every pegasus, and a chance of being thrown off. Works with Company R&D.",
    "downloads": 45,
-   "last_updated": "2026-11-30",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-PegasusInAJar-0.1.0.png",
+   "last_updated": "2026-12-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-PegasusInAJar-0.1.1.png",
    "thunderstore_tags": [
     "items",
     "vehicles",
@@ -15864,14 +15860,21 @@
    "subsection": "gear-content",
    "tested": {
     "level": "lan",
-    "how": "2026-12-02: two game copies on one PC, host and client"
-   }
+    "how": "2026-12-02: 0.1.1 in automated host + client runs; in-game self-tests on 0.1.0 and 0.1.1, one player. 0.1.2 is 0.1.1 without the test code and hasn't been run in the game. Nobody has played it by hand yet."
+   },
+   "title": "Pegasus in a Jar",
+   "version": "0.1.2",
+   "github_repo": "9-7-8/LC_PegasusInAJar",
+   "github_tag": "v0.1.2",
+   "github_url": "https://github.com/9-7-8/LC_PegasusInAJar/releases/tag/v0.1.2",
+   "prerelease": true,
+   "on_thunderstore": ""
   },
   {
    "id": "9_7_8/CompanyRnD",
    "namespace": "9_7_8",
    "name": "CompanyRnD",
-   "status": "works",
+   "status": "testing",
    "notes": "",
    "test_flags": [],
    "sources": [
@@ -15879,8 +15882,8 @@
    ],
    "description": "Late-game progression: upgrade every item in the game by hunting the right scrap. Research robots at the Company turn it into upgrades, new gear and weapons. Works with modded scrap and moons.",
    "downloads": 461,
-   "last_updated": "2026-11-30",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-CompanyRnD-0.5.3.png",
+   "last_updated": "2026-12-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-CompanyRnD-0.5.4.png",
    "thunderstore_tags": [
     "equipment",
     "items",
@@ -15906,14 +15909,23 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-02: two game copies on one PC, host and client"
-   }
+    "how": "2026-12-02: 0.5.4 in an automated host + client run (two game copies on one PC). 0.5.3 passed its full in-game self-test (160 of 160, one player). 0.5.5 is 0.5.4 without the test code and hasn't been run in the game. Nobody has played it with a second player yet."
+   },
+   "title": "Company R&D",
+   "version": "0.5.5",
+   "github_repo": "9-7-8/company-rnd",
+   "github_tag": "v0.5.5",
+   "github_url": "https://github.com/9-7-8/company-rnd/releases/tag/v0.5.5",
+   "prerelease": true,
+   "on_thunderstore": "",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: research, active gear effects, items stored at the Company, and unfinished research (checked: Partly in game)."
   },
   {
    "id": "9_7_8/CrewExpendable",
    "namespace": "9_7_8",
    "name": "CrewExpendable",
-   "status": "works",
+   "status": "testing",
    "notes": "",
    "test_flags": [],
    "sources": [
@@ -15921,8 +15933,8 @@
    ],
    "description": "Find the dead bodies of earlier crews, with their gear, letters and lore. Sell them and their families write to you, unless a mimic raises them first. Supports modded moons, suits, MoreCompany cosmetics, Mirage and Remnants. Very configurable.",
    "downloads": 286,
-   "last_updated": "2026-11-30",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-CrewExpendable-0.1.1.png",
+   "last_updated": "2026-12-03",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-CrewExpendable-0.1.2.png",
    "thunderstore_tags": [
     "items",
     "monsters",
@@ -15946,22 +15958,29 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-02: two game copies on one PC, host and client"
-   }
+    "how": "2026-12-03: 0.1.3 in an automated host + client run with our other mods; 0.1.4's in-game self-test passed (75 of 75, one player). Nobody has played it with a second player yet."
+   },
+   "title": "Crew Expendable",
+   "version": "0.1.4",
+   "github_repo": "9-7-8/LC_CrewExpendable",
+   "github_tag": "v0.1.4",
+   "github_url": "https://github.com/9-7-8/LC_CrewExpendable/releases/tag/v0.1.4",
+   "prerelease": true,
+   "on_thunderstore": ""
   },
   {
    "id": "9_7_8/SuitTailor",
    "namespace": "9_7_8",
    "name": "SuitTailor",
-   "status": "works",
+   "status": "testing",
    "notes": "",
    "test_flags": [],
    "sources": [
     "ours"
    ],
-   "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 preset suits, saved designs and share codes. A Suits tab in MoreCompany cosmetics; works in multiplayer.",
-   "downloads": 222,
-   "last_updated": "2026-11-29",
+   "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
+   "downloads": 322,
+   "last_updated": "2026-12-04",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
     "suits",
@@ -15987,8 +16006,15 @@
    "subsection": "suit-tools",
    "tested": {
     "level": "lan",
-    "how": "2026-12-02: two game copies on one PC, host and client"
-   }
+    "how": "2026-12-03: 0.3.0 in automated host + client runs (its own self-test, with and without MoreCompany); 0.3.1's menu checks and 0.3.2 in the friends pack run, one player. Nobody has played it with a second player yet."
+   },
+   "title": "Suit Tailor",
+   "version": "0.3.2",
+   "github_repo": "9-7-8/LC_SuitTailor",
+   "github_tag": "v0.3.2",
+   "github_url": "https://github.com/9-7-8/LC_SuitTailor/releases/tag/v0.3.2",
+   "prerelease": true,
+   "on_thunderstore": "https://thunderstore.io/c/lethal-company/p/9_7_8/SuitTailor/"
   },
   {
    "id": "9_7_8/LazyMoons",
@@ -16001,7 +16027,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 245,
+   "downloads": 366,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -16025,8 +16051,15 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-02: two game copies on one PC, host and client"
-   }
+    "how": "2026-12-02: an automated host + client run (two game copies on one PC) passed; 2026-11-28: memory and landing runs, one player. Nobody has played it with a second player yet."
+   },
+   "title": "LazyMoons",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_LazyMoons",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_LazyMoons/releases/tag/v0.1.0",
+   "prerelease": false,
+   "on_thunderstore": "https://thunderstore.io/c/lethal-company/p/9_7_8/LazyMoons/"
   },
   {
    "id": "Magic_Wesley/Wesleys_Moons",
@@ -19332,8 +19365,6 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
    "kind": [
     "tweak"
    ],
@@ -19349,7 +19380,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: after a team wipe, the host can pick this mod's way at the terminal: All scrap is saved (checked: In game)."
   },
   {
    "id": "Dammsugare/KeepScrap",
@@ -19372,8 +19405,6 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
    "kind": [
     "tweak"
    ],
@@ -19389,7 +19420,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: after a team wipe, the host can pick this mod's way at the terminal: All scrap is saved (checked: In game)."
   },
   {
    "id": "guy7cc/LCNoPropsLost",
@@ -19412,8 +19445,6 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
    "kind": [
     "tweak"
    ],
@@ -19429,7 +19460,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: after a team wipe, the host can pick this mod's way at the terminal: All scrap is saved (checked: In game)."
   },
   {
    "id": "MrHydralisk/SaveOurLoot",
@@ -19453,8 +19486,6 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
    "kind": [
     "tweak"
    ],
@@ -19465,7 +19496,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: after a team wipe, the host can pick this mod's way at the terminal: Scrap: all, none, a chance for each piece, or only the cheapest (checked: In game)."
   },
   {
    "id": "ascendtv/ScrapLossBalancer",
@@ -19488,8 +19521,6 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
    "kind": [
     "tweak"
    ],
@@ -19505,7 +19536,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: after a team wipe, the host can pick this mod's way at the terminal: Some of the scrap's value is lost, in total or for each player (checked: Partly in game)."
   },
   {
    "id": "ButteryStancakes/SafeSoloScrap",
@@ -19526,8 +19559,6 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
    "kind": [
     "tweak"
    ],
@@ -19538,7 +19569,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: after a team wipe, the host can pick this mod's way at the terminal: Only scrap from earlier rounds is saved, in small lobbies (solo by default) (checked: In game)."
   },
   {
    "id": "neahyu_friends/PreventLoosingScrap",
@@ -19560,8 +19593,6 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
    "kind": [
     "tweak"
    ],
@@ -19576,7 +19607,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: after a team wipe, the host can pick this mod's way at the terminal: Nothing. Its settings can't be read, but it can be switched off so it doesn't conflict (checked: Partly in game)."
   },
   {
    "id": "PixL/KeepFurniture",
@@ -19600,8 +19633,6 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
    "kind": [
     "tweak"
    ],
@@ -19617,7 +19648,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: when you're fired, the host can pick this mod's way at the terminal: Furniture, suits, ship upgrades, scrap and gear are kept (see Separate choices) (checked: In game)."
   },
   {
    "id": "ButteryStancakes/KeepUnlocks",
@@ -19641,8 +19674,6 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: In game).",
    "kind": [
     "tweak"
    ],
@@ -19654,7 +19685,9 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: when you're fired, the host can pick this mod's way at the terminal: Furniture, suits and ship upgrades, each kept or lost. By default, kept furniture goes in storage (checked: In game)."
   },
   {
    "id": "ScienceBird/ScienceBird_Tweaks",
@@ -19676,8 +19709,6 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
    "kind": [
     "content",
     "tweak"
@@ -19690,7 +19721,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: the starting moon (the menu shows it, but can't change it yet) (checked: Partly in game). Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "Snowlance/LethalWashing",
@@ -19713,13 +19746,11 @@
     "scrap-top100"
    ],
    "section": "fired-team-wipe",
-   "why_here": "Protects gear from being lost (our firing patcher supports it).",
+   "why_here": "Protects gear from being lost (our Modpack Harmonizer supports it).",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
    "kind": [
     "tweak"
    ],
@@ -19730,7 +19761,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Team wipe: scrap worth nothing (checked: Partly in game)."
   },
   {
    "id": "WhiteSpike/Scrap_Insurance",
@@ -19755,8 +19788,6 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Partly in game).",
    "kind": [
     "tweak"
    ],
@@ -19768,7 +19799,9 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Team wipe: its price. If the crew has bought it, it still works (checked: Partly in game)."
   },
   {
    "id": "Zigzag/SelfSortingStorage",
@@ -19793,8 +19826,6 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Not tested).",
    "kind": [
     "tweak"
    ],
@@ -19805,7 +19836,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Team wipe: whether its smart cupboard keeps its list of items (checked: Installed only)."
   },
   {
    "id": "LethalCompanyModding/ShipInventoryUpdated",
@@ -19829,8 +19862,6 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Code and scan).",
    "kind": [
     "tweak"
    ],
@@ -19841,7 +19872,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: What's kept in its storage after a team wipe. It always loses everything in it when you're fired (checked: Code and scan)."
   },
   {
    "id": "KawaiiBone/Remnants",
@@ -19865,8 +19898,6 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Code and scan).",
    "kind": [
     "content",
     "tweak"
@@ -19879,7 +19910,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Team wipe: whether the items it adds are lost (checked: Code and scan)."
   },
   {
    "id": "AlexTheDragonnn/NoQuota",
@@ -19902,8 +19935,6 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Installed in the tests, but missing a quota wasn't tested).",
    "kind": [
     "tweak"
    ],
@@ -19919,7 +19950,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Says that missing the quota doesn't get you fired. It has no settings (checked: Installed only)."
   },
   {
    "id": "TheWilczur/CupboardWipeProtection",
@@ -19943,8 +19976,6 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Code and scan).",
    "kind": [
     "tweak"
    ],
@@ -19978,8 +20009,6 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
-   "patched_by": "9_7_8/Firing_And_Team_Wipe_Patcher",
-   "patcher_note": "Supported by our Firing & Team Wipe Patcher (checked there: Code only).",
    "kind": [
     "tweak"
    ],
@@ -20658,7 +20687,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: fills in its empty terminal page, which made DawnLib throw an error on every host (checked: Automated: error without it (run E), gone with it (runs B, C))."
   },
   {
    "id": "FlipMods/TooManyEmotesScrap",
@@ -21159,7 +21190,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "DistinctBlaze/DistinctMoonVariety",
@@ -22052,7 +22085,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "ButteryStancakes/JetpackFixes",
@@ -22242,7 +22277,7 @@
    ],
    "fork": {
     "label": "CustomSounds v81 Fork (ours)",
-    "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/CustomSounds_v81_Fork/",
+    "url": "https://github.com/9-7-8/LC_ModForks/releases/tag/CustomSounds_v81_Fork-v81.1.0",
     "github": "https://github.com/9-7-8/LC_ModForks/tree/main/CustomSounds",
     "note": "The original still works on v81 (tested 2026-12-01 with DIO_Thumper, AAAAAGHH and JesterFree: 13 sounds replaced, no errors) but is deprecated. Our maintained fork replaces it when both are installed."
    },
@@ -23820,7 +23855,7 @@
    ],
    "fork": {
     "label": "LCSoundTool v81 Fork (ours)",
-    "url": "https://thunderstore.io/c/lethal-company/p/9_7_8/LCSoundTool_v81_Fork/",
+    "url": "https://github.com/9-7-8/LC_ModForks/releases/tag/LCSoundTool_v81_Fork-v81.1.0",
     "github": "https://github.com/9-7-8/LC_ModForks/tree/main/LCSoundTool",
     "note": "The original still works on v81 (tested 2026-12-01 with DIO_Thumper, AAAAAGHH and JesterFree: 13 sounds replaced, no errors) but is deprecated. Our maintained fork replaces it when both are installed."
    },
@@ -24921,7 +24956,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Its drops land where the enemy died, not under the map. Its drop can be stopped by the menu (checked: Our game check)."
   },
   {
    "id": "ohotdog/LootableMusicTapes",
@@ -25508,7 +25545,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "rainbow137/MikuScrap",
@@ -26506,7 +26545,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "DullHorses/MithzanScrap",
@@ -26716,14 +26757,15 @@
    "description": "Makes IntegrityChaos's Diversity 3.1.0 work on v81. A small patch on top of the original; needs Diversity installed.",
    "downloads": 1,
    "last_updated": "2026-12-02",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-Diversity_v81_Patch-81.0.0.png",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-Diversity_v81_Patch-81.1.0.png",
    "thunderstore_tags": [],
    "sources": [
-    "dependency"
+    "dependency",
+    "ours"
    ],
    "section": "library",
-   "why_here": "Needed by mods on this list.",
-   "status": "works",
+   "why_here": "Added automatically when you pick Diversity.",
+   "status": "testing",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -26732,12 +26774,21 @@
    ],
    "tags": [
     "tweak",
-    "new"
+    "new",
+    "mine"
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-02: two game copies on one PC, host and client (the client saw one more Floppy Disk than the host)"
-   }
+    "how": "2026-12-02: automated host + client runs (two game copies on one PC; the client saw one more Floppy Disk than the host); one-player runs alone and in a 70-mod pack. Nobody has played it with a second player yet."
+   },
+   "title": "Diversity v81 Patch",
+   "version": "81.1.1",
+   "github_repo": "9-7-8/LC_ModForks",
+   "github_tag": "Diversity_v81_Patch-v81.1.1",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/Diversity_v81_Patch-v81.1.1",
+   "prerelease": true,
+   "ours_mod": true,
+   "on_thunderstore": ""
   },
   {
    "id": "BMX/LobbyCompatibility",
@@ -28175,7 +28226,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: its splash-screen skip no longer gives up in big modpacks (checked: Automated: error with 0.1.1 in a ~125-mod pack (run A), gone with 0.1.2 (run D))."
   },
   {
    "id": "quackandcheese/ToggleMute",
@@ -30365,7 +30418,9 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Its animations play to the end before a corpse is removed or hidden (checked: Our game check)."
   },
   {
    "id": "Moroxide/ReservedCustomPosition",
@@ -30705,7 +30760,9 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "Tomatobird/MineshaftRescaler",
@@ -31318,7 +31375,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "mrov/WeatherTweaks",
@@ -31383,7 +31442,9 @@
    "tags": [
     "tweak",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Its clean-up of stuck enemies counts as a kill without a player (checked: Code only)."
   },
   {
    "id": "Swaggies/BetterEXP",
@@ -31755,7 +31816,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "PowerFull/PowerSounds",
@@ -32028,7 +32091,9 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "Lutschlon/EverythingCanDieAlternative",
@@ -32063,7 +32128,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Waits for SellBodies' bodies (any Body Spawn Delay) and DeathAnimations' animations, then removes as usual (checked: Our game check)."
   },
   {
    "id": "MikuOreo/Fairer_Fire_Exits",
@@ -32227,7 +32294,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "chuxiaaaa/LethalError",
@@ -32974,7 +33043,9 @@
     "deprecated",
     "pre-v81"
    ],
-   "needed_by": []
+   "needed_by": [],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "zealsprince/Malfunctions",
@@ -33516,7 +33587,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only)."
   },
   {
    "id": "AuroraBytes/The_Fiend",
@@ -41255,51 +41328,430 @@
    "id": "9_7_8/LethalExpansionCore_v81_Fork",
    "namespace": "9_7_8",
    "name": "LethalExpansionCore_v81_Fork",
-   "description": "",
+   "description": "jockie's LethalExpansionCore, rebuilt for v81. Scrap and moons made with LethalSDK load again, without the rest of LethalExpansion. Removed at once if the creator asks.",
    "downloads": 0,
-   "last_updated": "",
-   "icon": "",
+   "last_updated": "2026-12-02",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModForks/LethalExpansionCore_v81_Fork-v81.0.0/LethalExpansion/Core/thunderstore/icon.png",
    "thunderstore_tags": [],
    "sources": [
-    "dependency"
+    "dependency",
+    "ours"
    ],
    "section": "library",
-   "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "why_here": "Installed instead of LethalExpansionCore, which fails on v81.",
+   "status": "testing",
    "notes": "",
-   "pre_v81": true,
+   "pre_v81": false,
    "test_flags": [],
    "kind": [
     "tweak"
    ],
    "tags": [
     "tweak",
-    "pre-v81"
-   ]
+    "new",
+    "mine"
+   ],
+   "title": "LethalExpansionCore v81 Fork",
+   "version": "81.0.0",
+   "github_repo": "9-7-8/LC_ModForks",
+   "github_tag": "LethalExpansionCore_v81_Fork-v81.0.0",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/LethalExpansionCore_v81_Fork-v81.0.0",
+   "prerelease": true,
+   "ours_mod": true,
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and with mods that need it. Nobody has played it with a second player yet."
+   },
+   "on_thunderstore": ""
   },
   {
    "id": "9_7_8/LethalExpansion_v81_Fork",
    "namespace": "9_7_8",
    "name": "LethalExpansion_v81_Fork",
-   "description": "",
+   "description": "HolographicWings' LethalExpansion, rebuilt for v81. Moons and scrap made with LethalSDK load again. Removed at once if the creator asks.",
    "downloads": 0,
-   "last_updated": "",
-   "icon": "",
+   "last_updated": "2026-12-02",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModForks/LethalExpansion_v81_Fork-v81.0.0/LethalExpansion/thunderstore/icon.png",
    "thunderstore_tags": [],
    "sources": [
-    "dependency"
+    "dependency",
+    "ours"
    ],
    "section": "library",
-   "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "why_here": "Installed instead of LethalExpansion, which fails on v81.",
+   "status": "testing",
    "notes": "",
-   "pre_v81": true,
+   "pre_v81": false,
    "test_flags": [],
    "kind": [
     "tweak"
    ],
    "tags": [
     "tweak",
+    "new",
+    "mine"
+   ],
+   "title": "LethalExpansion v81 Fork",
+   "version": "81.0.0",
+   "github_repo": "9-7-8/LC_ModForks",
+   "github_tag": "LethalExpansion_v81_Fork-v81.0.0",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/LethalExpansion_v81_Fork-v81.0.0",
+   "prerelease": true,
+   "ours_mod": true,
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and with mods that need it. Nobody has played it with a second player yet."
+   },
+   "on_thunderstore": ""
+  },
+  {
+   "id": "9_7_8/Modpack_Harmonizer",
+   "namespace": "9_7_8",
+   "name": "Modpack_Harmonizer",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Modpack Harmonizer",
+   "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
+   "version": "0.1.2",
+   "github_repo": "9-7-8/LC_ModpackHarmonizer",
+   "github_tag": "v0.1.2",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.2",
+   "prerelease": true,
+   "last_updated": "2026-12-04",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.2/release/icon.png",
+   "section": "other",
+   "kind": [
+    "tweak"
+   ],
+   "why_here": "Makes the mods in a pack work together; on by default here.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "pinned": true,
+   "highlight": "yellow",
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/ShipPainter",
+   "namespace": "9_7_8",
+   "name": "ShipPainter",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Ship Painter",
+   "description": "Paint the ship inside and out: colours for walls, floor, ceiling, hull, lights and parts; patterns and your own pictures as wallpaper. The host's paint job shows for everyone. Share codes. Works with ShipWindows.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_ShipPainter",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_ShipPainter/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-04",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ShipPainter/v0.1.0/release/icon.png",
+   "section": "cosmetics-3d",
+   "kind": [
+    "content"
+   ],
+   "why_here": "Paint the ship inside and out: the closest cosmetics section.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-03: in-game self-tests (66 of 66, one player, also with ShipWindows, Wider Ship and 2 Story Ship) and an automated host + client run. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/BlameFinder",
+   "namespace": "9_7_8",
+   "name": "BlameFinder",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Blame Finder",
+   "description": "Which mod is causing the red errors? Names the most likely mod for every error, finds mods that call methods v81 removed, and writes a report to paste into bug reports. Hides nothing.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_BlameFinder",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_BlameFinder/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-04",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_BlameFinder/v0.1.0/release/icon.png",
+   "section": "other",
+   "kind": [
+    "tweak"
+   ],
+   "why_here": "For finding which mod in a pack causes an error.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: three automated one-player runs with mod lists; it now runs in every multi-mod smoke test here. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/LCSoundTool_v81_Fork",
+   "namespace": "9_7_8",
+   "name": "LCSoundTool_v81_Fork",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "LCSoundTool v81 Fork",
+   "description": "no00ob's LCSoundTool, rebuilt for v81. Sound mods that need LCSoundTool keep working. Removed at once if the creator asks.",
+   "version": "81.1.0",
+   "github_repo": "9-7-8/LC_ModForks",
+   "github_tag": "LCSoundTool_v81_Fork-v81.1.0",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/LCSoundTool_v81_Fork-v81.1.0",
+   "prerelease": false,
+   "last_updated": "2026-12-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LCSoundTool_v81_Fork-81.1.0.png",
+   "section": "library",
+   "kind": [
+    "tweak"
+   ],
+   "why_here": "Our v81 fork of no00ob's LCSoundTool (deprecated); replaces the original when both are installed.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "works",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and in a large pack. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/CustomSounds_v81_Fork",
+   "namespace": "9_7_8",
+   "name": "CustomSounds_v81_Fork",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "CustomSounds v81 Fork",
+   "description": "Clementinise's CustomSounds 2.3.2, rebuilt for v81. Sound packs made for CustomSounds keep working. Removed at once if the creator asks.",
+   "version": "81.1.0",
+   "github_repo": "9-7-8/LC_ModForks",
+   "github_tag": "CustomSounds_v81_Fork-v81.1.0",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/CustomSounds_v81_Fork-v81.1.0",
+   "prerelease": false,
+   "last_updated": "2026-12-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-CustomSounds_v81_Fork-81.1.0.png",
+   "section": "library",
+   "kind": [
+    "tweak"
+   ],
+   "why_here": "Our v81 fork of Clementinise's CustomSounds (deprecated); replaces the original when both are installed.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "works",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and in a large pack. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "N4ghtwolf/EnemyLoot",
+   "namespace": "N4ghtwolf",
+   "name": "EnemyLoot",
+   "description": "Killed enemies drop loot",
+   "downloads": 45654,
+   "last_updated": "2025-07-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/N4ghtwolf-EnemyLoot-0.3.4.png",
+   "thunderstore_tags": [
+    "items"
+   ],
+   "sources": [
+    "harmonizer"
+   ],
+   "section": "kill-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Its items land where the enemy died, not under the map. Its item can be stopped by the menu (checked: Our game check).",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Pandemonius/BodyRemover",
+   "namespace": "Pandemonius",
+   "name": "BodyRemover",
+   "description": "host mod to despawn dead enemies",
+   "downloads": 20926,
+   "last_updated": "2024-09-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Pandemonius-BodyRemover-1.0.1.png",
+   "thunderstore_tags": [
+    "serverside",
+    "performance",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "harmonizer"
+   ],
+   "section": "kill-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Waits for SellBodies' bodies and DeathAnimations' animations, then removes as usual (checked: Our game check).",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Plotection/MoneyForKills",
+   "namespace": "Plotection",
+   "name": "MoneyForKills",
+   "description": "Allows you to gain credits by killing monsters (v80+ support)",
+   "downloads": 110335,
+   "last_updated": "2026-05-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Plotection-MoneyForKills-1.4.4.png",
+   "thunderstore_tags": [
+    "misc",
+    "monsters",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "harmonizer"
+   ],
+   "section": "kill-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "test_flags": [],
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Its credits can be stopped for kills without a player (checked: Our game check).",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "TheFluff/EverythingCanDie",
+   "namespace": "TheFluff",
+   "name": "EverythingCanDie",
+   "description": "Everything go boom. Mod to make things equal... in death! Configuration for health and everything else included!",
+   "downloads": 160639,
+   "last_updated": "2025-02-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheFluff-EverythingCanDie-1.3.1.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside",
+    "serverside",
+    "equipment",
+    "items",
+    "monsters",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "harmonizer"
+   ],
+   "section": "kill-monsters",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "test_flags": [],
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Waits for DeathAnimations' animations before hiding the corpse, and for SellBodies' Hygrodere body before removing a Blob (checked: Our game check).",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
     "pre-v81"
    ]
   }
@@ -41562,6 +42014,12 @@
   {
    "id": "ViViKo/NoSellLimit",
    "why": "Deprecated; only GrabToSell needed it, and that's swapped for the version without it."
+  },
+  {
+   "id": "9_7_8/Firing_And_Team_Wipe_Patcher",
+   "why": "Deprecated 2026-12-03: merged into our Modpack Harmonizer (its firing and team wipes part); its GitHub repo is archived.",
+   "replaced_by": "9_7_8/Modpack_Harmonizer",
+   "github_repo": "9-7-8/LC_FiringAndTeamWipePatcher"
   }
  ],
  "section_rules": {
@@ -41684,9 +42142,7 @@
   "pokefranzi/Catnap_Adult_AU",
   "pokefranzi/Catnap",
   "Nuclear_Fox/CatNap_Plushie",
-  "GooberTeam/PoppyPlaytimeSound",
-  "9_7_8/LethalExpansionCore_v81_Fork",
-  "9_7_8/LethalExpansion_v81_Fork"
+  "GooberTeam/PoppyPlaytimeSound"
  ],
  "subsections": {
   "cosmetics-suits": [

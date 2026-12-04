@@ -1,55 +1,134 @@
-"""python -I tools/add-patcher-mods.py <Firing & Team Wipe Patcher README.md>
-Her ask (2026-12-01): every mod the Firing & Team Wipe Patcher patches goes on the list unless it's deprecated or
-doesn't work on v81 (the patcher's own "Mods that can't be used" table). Each gets `patched_by`, which the page uses to
-recommend the patcher when you pick two or more. How the patcher checked each mod is copied into its note."""
+"""python -I tools/add-patcher-mods.py <Modpack Harmonizer README.md>
+Every mod our Modpack Harmonizer supports or fixes gets `patched_by` = the harmonizer and a short `patcher_note` (which
+part, what it does for that mod, how it was checked there). The page ticks the harmonizer by default, and recommends it
+to anyone who unticked it once they pick a mod it supports. Re-run after each harmonizer release (it reads the README's
+current tables), then add-our-mods.py has already refreshed the harmonizer's own row.
+
+Where it looks: the "Mods it makes work on v81" table (up to "Not fixed here"), and the tables inside each part
+(<!-- part: x --> ... <!-- /part: x -->). Skipped: the "Mods that can't be used", "Other mods in the tests", "Not fixed" and
+"Planned" sub-sections, rows marked "Not supported yet", and our own mods (they're tagged but never added).
+Supported mods not on the list yet are added (her ask, 2026-12-01), unless deprecated on Thunderstore, on the `removed`
+list, or missing there. Mods already listed are never dropped; a listed mod the harmonizer no longer supports loses its tag."""
 import json, re, sys, urllib.request
 UA = {"User-Agent": "mod-list-script"}
-PATCHER = "9_7_8/Firing_And_Team_Wipe_Patcher"
-readme = open(sys.argv[1], encoding="utf-8").read()
-cant = readme[readme.index("## Mods that can't be used"):readme.index("## Other mods in the tests")]
-blocked = set(re.findall(r"thunderstore\.io/c/lethal-company/p/([^/)]+/[^/)]+)", cant))
-body = readme[:readme.index("## Mods that can't be used")]
-rows = {}
-for line in body.split("\n"):
-    if line.startswith("|"):
-        for key in re.findall(r"thunderstore\.io/c/lethal-company/p/([^/)]+/[^/)]+)", line):
-            cells = [c.strip() for c in line.strip("|").split("|")]
-            rows.setdefault(key, cells)
+HARMONIZER = "9_7_8/Modpack_Harmonizer"
+LINK = re.compile(r"thunderstore\.io/c/lethal-company/p/([^/)\s]+/[^/)\s]+)")
+SKIP_SUB = re.compile(r"can't be used|Other mods in the tests|Not fixed|Planned", re.I)
+PART = {"firing": "firing and team wipes part", "kills": "kill enemies part", "tweaks": "tweaks part", "suits": "suits part",
+        "saving": "saving part", "startup": "startup part", "memesoundboard": "MemeSoundboard part", "mirrordecor": "MirrorDecor part"}
+# what each part does for a mod, when its table has no "what" column
+DOES = {"tweaks": "one setting for each tweak that several of your mods can do, so it doesn't happen twice",
+        "suits": "every player gets the host's suit IDs, so everyone sees the same suits, and the host can order the rack",
+        "saving": "stops its error when you quit the game from a lobby",
+        "startup": "its splash-screen skip no longer gives up in big modpacks",
+        "memesoundboard": "fills in its empty terminal page, which made DawnLib throw an error on every host",
+        "mirrordecor": "stops its render texture error (with MoreCompany cosmetics)"}
+# where new rows go
+SECTION = {"firing": "fired-team-wipe", "kills": "kill-monsters", "tweaks": "broad", "suits": "cosmetics-suits"}
 PLACE = {"AlexTheDragonnn/NoQuota": "quota", "ScienceBird/ScienceBird_Tweaks": "broad", "Mom_Llama/Lethal_Company_Enhancer": "broad",
          "WarperSan/ShipInventory": "other", "LethalCompanyModding/ShipInventoryUpdated": "other", "Zigzag/SelfSortingStorage": "other",
          "Snowlance/LethalWashing": "scrap"}
+
+def clean(s):
+    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
+    return re.sub(r"\*\*|`", "", s).strip()
+
+def short(s, n=150):
+    s = clean(s)
+    if len(s) <= n: return s
+    cut = s[:n].rsplit(". ", 1)[0] if ". " in s[:n] else s[:n].rsplit(" ", 1)[0] + "..."
+    return cut.rstrip(".")
+
+def tables(block):
+    """(sub-heading, header cells, row cells) for every table row, skipping the sub-sections in SKIP_SUB."""
+    sub, header, skip = "", None, False
+    for line in block.split("\n"):
+        if line.startswith("#"):
+            sub = line.lstrip("#").strip(); skip = bool(SKIP_SUB.search(sub)); header = None; continue
+        if not line.startswith("|"): header = None; continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if header is None: header = cells; continue
+        if set(line.replace("|", "").strip()) <= set("-: "): continue
+        if not skip: yield sub, header, cells
+
+def col(header, cells, pat):
+    for h, c in zip(header, cells):
+        if re.search(pat, h, re.I): return c
+    return ""
+
+readme = open(sys.argv[1], encoding="utf-8").read()
+blocks = []
+top = readme[readme.index("## Mods it makes work on v81"):]
+blocks.append(("v81", top[:top.index("**Not fixed here:**")]))
+for part, body in re.findall(r"<!-- part: (\w+) -->(.*?)<!-- /part: \1 -->", readme, re.S):
+    blocks.append((part, body))
+
+support = {}   # key -> {part: (what, how)}
+for part, block in blocks:
+    for sub, header, cells in tables(block):
+        if not re.match(r"Mods?\b", header[0]): continue
+        if any("not supported yet" in c.lower() for c in cells): continue
+        keys = LINK.findall(cells[0])
+        if not keys: continue
+        how = short(col(header, cells, r"check|tested"), 90)
+        what = col(header, cells, r"What Modpack Harmonizer does|What we do|What you can choose|What's in the menu|^Settings$|The fix")
+        for key in keys:
+            if part == "v81":
+                support.setdefault(key, {})["v81"] = (short(what, 120), how)
+            else:
+                if part == "firing":
+                    when = {"When you team wipe": "after a team wipe", "When you're fired": "when you're fired"}.get(sub, "")
+                    w = f"{when}, the host can pick this mod's way at the terminal: {short(what, 110)}" if what and sub.startswith("When") \
+                        else (short(what, 110) if what else "works with the other firing and team wipe mods")
+                elif part == "kills": w = short(what, 140)
+                else: w = DOES.get(part) or short(what, 120)
+                support.setdefault(key, {}).setdefault(part, (w, how))
+
+# the v81 fixes table and the startup/saving/MemeSoundboard/MirrorDecor parts describe the same fix once
+for key, parts in support.items():
+    if "v81" in parts and any(p in parts for p in ("startup", "memesoundboard", "mirrordecor", "saving")):
+        p = next(p for p in ("startup", "memesoundboard", "mirrordecor", "saving") if p in parts)
+        parts["v81"] = (DOES[p], parts["v81"][1]); del parts[p]
+
+def note(parts):
+    bits = []
+    for p, (what, how) in parts.items():
+        label = "Modpack Harmonizer fixes it on v81" if p == "v81" else f"Modpack Harmonizer's {PART.get(p, p)}"
+        bits.append(f"{label}: {what.rstrip('.')}" + (f" (checked: {how})" if how else ""))
+    return ". ".join(bits) + "."
+
 d = json.load(open("data/mods.json", encoding="utf-8"))
 have = {m["id"]: m for m in d["mods"]}
+removed = {r["id"] for r in d.get("removed", [])}
 added, tagged, skipped = [], [], []
-for key, cells in rows.items():
-    if key in blocked or key.startswith("9_7_8/"): continue
-    how = next((c for c in cells if re.search(r"in game|code|scan|test", c, re.I)), "")
-    how = re.sub(r"\*\*|\[|\]\([^)]*\)", "", how)[:120]
-    note = "Supported by our Firing & Team Wipe Patcher" + (f" (checked there: {how})." if how else ".")
+for key, parts in sorted(support.items()):
+    n = note(parts)
     if key in have:
-        have[key]["patched_by"] = PATCHER
-        have[key]["patcher_note"] = note
-        tagged.append(key); continue
+        have[key]["patched_by"] = HARMONIZER; have[key]["patcher_note"] = n; tagged.append(key); continue
+    if key.startswith("9_7_8/") or key in removed:
+        skipped.append((key, "ours" if key.startswith("9_7_8/") else "on the removed list")); continue
     ns, nm = key.split("/")
     try:
-        p = json.load(urllib.request.urlopen(urllib.request.Request(f"https://thunderstore.io/api/experimental/package/{ns}/{nm}/", headers=UA)))
+        p = json.load(urllib.request.urlopen(urllib.request.Request(f"https://thunderstore.io/api/experimental/package/{ns}/{nm}/", headers=UA), timeout=60))
     except Exception as e:
         skipped.append((key, str(e))); continue
     if p.get("is_deprecated"):
         skipped.append((key, "deprecated")); continue
     v = p["latest"]
     lst = json.load(urllib.request.urlopen(urllib.request.Request(
-        f"https://thunderstore.io/api/cyberstorm/listing/lethal-company/?q={nm}&page=1", headers=UA)))["results"]
+        f"https://thunderstore.io/api/cyberstorm/listing/lethal-company/?q={nm}&page=1", headers=UA), timeout=60))["results"]
     r = next((x for x in lst if x["namespace"] == ns and x["name"] == nm), None)
+    upd = (r["last_updated"] if r else v["date_created"])[:10]
+    first = next(iter(parts))
     d["mods"].append({"id": key, "namespace": ns, "name": nm, "description": v["description"],
-        "downloads": r["download_count"] if r else sum(x.get("downloads", 0) for x in p.get("versions", [])) if "versions" in p else 0,
-        "last_updated": (r["last_updated"] if r else v["date_created"])[:10], "icon": v["icon"],
+        "downloads": r["download_count"] if r else p.get("total_downloads", 0), "last_updated": upd, "icon": v["icon"],
         "thunderstore_tags": [c["slug"] for c in r["categories"] if c["slug"] not in ("mods", "bepinex")] if r else [],
-        "sources": ["firing-patcher"], "section": PLACE.get(key, "fired-team-wipe"), "why_here": "", "status": "untested",
-        "notes": "", "pre_v81": (r["last_updated"] if r else v["date_created"])[:10] < d["v81_cutoff"], "test_flags": [], "patcher_note": note,
-        "patched_by": PATCHER})
-    added.append(nm)
+        "sources": ["harmonizer"], "section": PLACE.get(key, SECTION.get(first, "other")), "why_here": "", "status": "untested",
+        "notes": "", "pre_v81": upd < d["v81_cutoff"], "test_flags": [], "patcher_note": n, "patched_by": HARMONIZER})
+    added.append(key)
+untagged = []
 for m in d["mods"]:
-    if m["id"] == PATCHER: m["pinned"] = True; m["highlight"] = "yellow"
+    if m.get("patched_by") == HARMONIZER and m["id"] not in support:
+        m.pop("patched_by"); m.pop("patcher_note", None); untagged.append(m["id"])
 json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
-print("added", added); print("already listed, tagged", tagged); print("skipped", skipped)
+print("added", added); print("already listed, tagged", len(tagged), tagged); print("skipped", skipped); print("no longer supported, tag removed", untagged)

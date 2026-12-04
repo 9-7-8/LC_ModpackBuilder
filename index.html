@@ -245,24 +245,42 @@ function swapKey(k) {
   const m = data.mods.find(x => x.id.replace("/", "-") === k);
   return m?.install_instead ? m.install_instead.replace("/", "-") : k;
 }
-function githubOnly(keys) {   // forks that aren't on Thunderstore: the mod manager can't fetch them from a pack file
-  return data.mods.filter(m => m.github_only && keys.includes(m.install_instead.replace("/", "-")));
+// Our own mods and forks always come from their newest GitHub release, even when they're also on Thunderstore (her rule,
+// 2026-12-04): rows with github_repo / github_tag (tools/add-our-mods.py). Exports never list them as Thunderstore packages.
+const ghRef = m => `${m.github_repo}@${m.github_tag}`;
+// "owner/repo@Name-v1.2.3" -> "owner/repo@Name": the same mod at any version (LC_ModForks holds several mods, told apart by tag)
+const ghFamily = ref => { const [repo, tag = ""] = String(ref).split("@"); return repo.toLowerCase() + "@" + tag.replace(/-?v?\d+(\.\d+)*$/, ""); };
+let ghCache = null, ghCacheFor = null;
+function ghIndex() {   // package key -> our row, and GitHub family -> our row
+  if (ghCacheFor !== data) {
+    ghCacheFor = data; ghCache = { byKey: {}, byFamily: {} };
+    for (const m of data.mods) if (m.github_repo) { ghCache.byKey[m.id.replace("/", "-")] = m; ghCache.byFamily[ghFamily(ghRef(m))] = m; }
+  }
+  return ghCache;
 }
-function packPackages() {   // every package the picked mods install: their replacements, patches and dependencies
+const ghRowOf = k => ghIndex().byKey[k];
+const ghLink = ref => ghIndex().byFamily[ghFamily(ref)]?.github_url || `https://github.com/${ref.split("@")[0]}/releases${ref.includes("@") ? "/tag/" + ref.split("@")[1] : ""}`;
+function packNeed() {   // every package the picked mods install: their replacements, patches and dependencies
   const byId = Object.fromEntries(data.mods.map(m => [m.id, m]));
   const roots = [...picked].map(id => byId[id]?.install_instead || id);
   const auto = [...picked].flatMap(id => byId[id]?.auto_add || []);
   const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...roots, ...auto].map(id => id.replace("/", "-"))];
   stack.push(...Object.keys(packx.extras));
   while (stack.length) { const k = swapKey(stack.pop()); if (need.has(k)) continue; need.add(k); for (const d of (pkgs[k]?.deps || [])) stack.push(d); }
+  return need;
+}
+function packPackages() {   // the Thunderstore part of the pack: everything that doesn't come from a GitHub release
   const fromGithub = new Set(Object.values(packx.replaces));   // forks the pack takes from its GitHub list
-  return [...need].filter(k => !fromGithub.has(k)).sort();
+  return [...packNeed()].filter(k => !fromGithub.has(k) && !ghRowOf(k)).sort();
+}
+function packGithub() {   // "owner/repo@tag": our mods the pack needs (newest release), then the pack code's other GitHub releases
+  const refs = [...packNeed()].map(ghRowOf).filter(Boolean).map(ghRef), fams = new Set(refs.map(ghFamily));
+  for (const r of packx.github) if (!fams.has(ghFamily(r))) { refs.push(r); fams.add(ghFamily(r)); }
+  return refs.sort();
 }
 function downloadPack() {
-  const all = packPackages(), gh = githubOnly(all);
-  const keys = all.filter(k => !gh.some(m => m.install_instead.replace("/", "-") === k));
-  const byHand = [...gh.map(m => m.install_instead + ": " + m.github_only), ...packx.github.map(r => r + ": https://github.com/" + r.split("@")[0] + "/releases")];
-  if (byHand.length) alert("Also import these by hand (mod manager: Settings > Import local mod), they are GitHub releases only:\n" + byHand.join("\n"));
+  const keys = packPackages(), refs = packGithub();
+  if (refs.length) alert("Also import these by hand (mod manager: Settings > Import local mod). They come from GitHub releases, so the modpack file can't fetch them:\n" + refs.map(r => r + ": " + ghLink(r)).join("\n"));
   let y = `profileName: ${(packx.name || "Modpack Builder").replace(/[^\w .-]/g, "")}\nmods:\n`;
   for (const k of keys) {
     const [ma, mi, pa] = (verOf(k) || "0.0.0").split(".").map(Number);
@@ -288,9 +306,12 @@ async function flate(bytes, pack) {
   return new Uint8Array(await new Response(s).arrayBuffer());
 }
 async function makeCode() {
-  const mods = [...picked].map(id => id.replace("/", "-")).map(k => verOf(k) ? `${k}-${verOf(k)}` : k);
+  const keys = [...picked].map(id => id.replace("/", "-"));
+  const mods = keys.filter(k => !ghRowOf(k)).map(k => verOf(k) ? `${k}-${verOf(k)}` : k);
+  const github = keys.map(ghRowOf).filter(Boolean).map(ghRef), fams = new Set(github.map(ghFamily));   // our mods go in as GitHub releases
+  for (const r of packx.github) if (!fams.has(ghFamily(r))) { github.push(r); fams.add(ghFamily(r)); }
   const extras = Object.entries(packx.extras).map(([k, v]) => `${k}-${v}`);
-  const o = { v: 1, name: packx.name || "Modpack Builder", mods: [...mods, ...extras].sort(), github: packx.github, replaces: packx.replaces };
+  const o = { v: 1, name: packx.name || "Modpack Builder", mods: [...mods, ...extras].sort(), github: github.sort(), replaces: packx.replaces };
   return "MB1." + b64uEnc(await flate(new TextEncoder().encode(JSON.stringify(o)), true));
 }
 async function readCode(code) {
@@ -301,13 +322,21 @@ async function readCode(code) {
   catch { throw new Error("The code is damaged or cut short. Copy all of it again."); }
   if (o.v !== 1) throw new Error("This code was made by a newer version of this page. Reload the page and try again.");
   const ids = new Set(data.mods.map(m => m.id));
-  const next = { name: String(o.name || ""), pins: {}, extras: {}, github: (o.github || []).map(String), replaces: o.replaces || {} };
+  const retired = Object.fromEntries((data.removed || []).filter(r => r.replaced_by).flatMap(r => [[r.id, r.replaced_by], ...(r.github_repo ? [[r.github_repo.toLowerCase(), r.replaced_by]] : [])]));
   const pick = new Set(), bad = [];
+  // GitHub releases of our mods tick their rows (at the row's newest release); retired ones tick what replaced them
+  const github = [];
+  for (const r of (o.github || []).map(String)) {
+    const row = ghIndex().byFamily[ghFamily(r)], by = retired[r.split("@")[0].toLowerCase()];
+    if (row) pick.add(row.id); else if (by && ids.has(by)) pick.add(by); else github.push(r);
+  }
+  const next = { name: String(o.name || ""), pins: {}, extras: {}, github, replaces: o.replaces || {} };
   for (const s of o.mods || []) {
     const m = /^([A-Za-z0-9_]+)-([A-Za-z0-9_]+)(?:-(\d+\.\d+\.\d+))?$/.exec(String(s));
     if (!m) { bad.push(s); continue; }
     const key = m[1] + "-" + m[2], id = m[1] + "/" + m[2];
-    if (ids.has(id)) { pick.add(id); if (m[3]) next.pins[key] = m[3]; }
+    if (retired[id] && ids.has(retired[id])) { pick.add(retired[id]); continue; }
+    if (ids.has(id)) { pick.add(id); if (m[3] && !ghRowOf(key)) next.pins[key] = m[3]; }
     else if (m[3]) next.extras[key] = m[3];
     else bad.push(s + " (not on this list and no version given)");
   }
@@ -337,6 +366,7 @@ function importCode() {
       if (replace) { picked.clear(); autoPicked.clear(); localStorage.setItem("mb-autopicked", "[]"); packx = next; }
       else { packx.name ||= next.name; Object.assign(packx.pins, next.pins); Object.assign(packx.extras, next.extras); Object.assign(packx.replaces, next.replaces); packx.github = [...new Set([...packx.github, ...next.github])]; }
       for (const id of pick) picked.add(id);
+      ensureHarmonizer();
       savePackx(); save(); render();
       const extra = Object.keys(next.extras).length;
       document.getElementById("codedlg").close();
@@ -353,45 +383,49 @@ function importCode() {
   };
 }
 // Pack Launcher pack file (our own mod manager): Thunderstore mods at these versions plus the GitHub releases
-function downloadLauncher() {
-  const all = packPackages(), gh = githubOnly(all);
-  const keys = all.filter(k => !gh.some(m => m.install_instead.replace("/", "-") === k));
-  const repos = [...packx.github, ...gh.map(m => /github\.com\/([^/]+\/[^/]+)\/releases\/tag\/(.+)$/.exec(m.github_only)).filter(Boolean).map(x => `${x[1]}@${x[2]}`)];
+function launcherPack() {
+  const keys = packPackages(), repos = packGithub();
   const o = { name: packx.name || "Modpack Builder pack", description: "Made with Modpack Builder", sources: [{ type: "thunderstore", mods: keys.map(k => verOf(k) ? `${k}-${verOf(k)}` : k) }] };
-  if (repos.length) o.sources.push({ type: "github", repos: [...new Set(repos)] });
+  if (repos.length) o.sources.push({ type: "github", repos });
   if (Object.keys(packx.replaces).length) o.replaces = packx.replaces;
+  return o;
+}
+function downloadLauncher() {
+  const o = launcherPack();
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([JSON.stringify(o, null, 2) + "\n"], { type: "application/json" }));
   a.download = (packx.name || "modpack").replace(/[^\w-]+/g, "-").toLowerCase() + ".json"; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }
-const resetPack = () => { picked.clear(); autoPicked.clear(); localStorage.setItem("mb-autopicked", "[]"); packx = { name: "", pins: {}, extras: {}, github: [], replaces: {} }; savePackx(); save(); render(); };
+// Modpack Harmonizer is ticked for everyone (first visit, after Reset modpack, after importing a code) unless they untick it
+// (her rule, 2026-12-04). Unticking it is remembered in "mb-harmonizer-off" until they tick it again.
+const HARMONIZER = "9_7_8/Modpack_Harmonizer";
+const harmonizerOff = () => localStorage.getItem("mb-harmonizer-off") === "1";
+function setHarmonizerOff(off) { off ? localStorage.setItem("mb-harmonizer-off", "1") : localStorage.removeItem("mb-harmonizer-off"); }
+function ensureHarmonizer() {
+  if (harmonizerOff() || !data.mods.some(m => m.id === HARMONIZER)) return;
+  addWithDeps(HARMONIZER); autoPicked.delete(HARMONIZER);   // picked in its own right, so dropOrphans() never takes it out
+  localStorage.setItem("mb-autopicked", JSON.stringify([...autoPicked])); save();
+}
+const resetPack = () => { picked.clear(); autoPicked.clear(); localStorage.setItem("mb-autopicked", "[]"); packx = { name: "", pins: {}, extras: {}, github: [], replaces: {} }; ensureHarmonizer(); savePackx(); save(); render(); };
 
 function tray() {
   const t = document.getElementById("tray");
-  const byId = Object.fromEntries(data.mods.map(m => [m.id, m]));
-  const roots = [...picked].map(id => byId[id]?.install_instead || id);
-  const auto = [...picked].flatMap(id => byId[id]?.auto_add || []);
-  const need = new Set(), stack = ["BepInEx-BepInExPack", ...[...roots, ...auto].map(id => id.replace("/", "-")), ...Object.keys(packx.extras)];
-  while (stack.length) {
-    const k = swapKey(stack.pop());
-    if (need.has(k)) continue;
-    need.add(k);
-    for (const d of (pkgs[k]?.deps || [])) if (!need.has(d)) stack.push(d);
-  }
+  const need = packNeed();
   let size = 0, unknown = 0;
   for (const k of need) { const s = pkgs[k]?.size; if (s) size += s; else unknown++; }
   const deps = need.size - picked.size;
   const bad = data.mods.filter(m => picked.has(m.id) && (m.broken_v81 || m.broken_via)).length;
   const needPatch = {};
-  for (const m of data.mods) if (picked.has(m.id) && m.patched_by) (needPatch[m.patched_by] = needPatch[m.patched_by] || []).push(m.name);
-  const recs = Object.entries(needPatch).filter(([p, l]) => l.length >= 2 && !picked.has(p))
-    .map(([p, l]) => `<span class="rec">You picked ${l.length} mods ${esc(p.split("/")[1].replace(/_/g, " "))} supports: add it so they work together.</span>`).join("");
-  const nx = Object.keys(packx.extras).length, ng = packx.github.length;
+  for (const m of data.mods) if (picked.has(m.id) && m.patched_by) (needPatch[m.patched_by] = needPatch[m.patched_by] || []).push(m.title || m.name);
+  // only shows when someone unticked the harmonizer
+  const recs = Object.entries(needPatch).filter(([p, l]) => !picked.has(p) && data.mods.some(m => m.id === p))
+    .map(([p, l]) => `<span class="rec">You picked ${l.length} mod${l.length > 1 ? "s" : ""} ${esc(p.split("/")[1].replace(/_/g, " "))} supports: add it so ${l.length > 1 ? "they work together" : "it works with the rest of your pack"}.</span>`).join("");
+  const nx = Object.keys(packx.extras).length, ng = packGithub().length;
   t.innerHTML = picked.size || nx
     ? `${packx.name ? `<span><b>${esc(packx.name)}</b></span>` : ""}<span><b>${picked.size}</b> picked + ${deps} they need</span>${nx ? `<span>${nx} not on this list (from a pack code)</span>` : ""}${ng ? `<span>${ng} from GitHub</span>` : ""}<span>about <b>${bytes(size)}</b></span>
        <button id="clearall">Uncheck everything</button><button id="dlpack">Download modpack file</button><button id="dllauncher">Download Pack Launcher file</button>${recs}${bad ? `<span style="color:#e06c6c">${bad} picked ${bad === 1 ? "is" : "are"} broken on v81</span>` : ""}
-       <span class="muted">The modpack file opens in r2modman or the Thunderstore Mod Manager: Import profile, then From file. ${""}</span>
+       <span class="muted">The modpack file opens in r2modman or the Thunderstore Mod Manager: Import profile, then From file.${ng ? " It can't fetch GitHub releases (our own mods), so it tells you which to import by hand; the Pack Launcher file installs them too." : ""}</span>
        <span class="muted">Added up from each mod's download size, which is close to what it takes in the profile folder.${unknown ? ` ${unknown} have no size yet.` : ""}</span>`
     : `<span class="muted">Tick mods to see how big your modpack folder would be.</span>`;
   const dl = document.getElementById("dlpack"); if (dl) dl.onclick = downloadPack;
@@ -410,7 +444,7 @@ function render() {
     let html = "";
     const [label, blurb] = SECTION_INFO[key] || [key, ""];
     const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(m.tags || []).some(t => hiddenTags.has(t)) && !(hideBroken && isBroken(m)) && !(hideDeprecated && (m.tags || []).includes("deprecated")) &&
-      (!q || [m.name, m.namespace, m.description, m.notes, ...(m.game_names || [])].join(" ").toLowerCase().includes(q)))
+      (!q || [m.name, m.title || "", m.namespace, m.description, m.notes, ...(m.game_names || [])].join(" ").toLowerCase().includes(q)))
       .sort(key === "moons" ? (a, b) => sortName(a).localeCompare(sortName(b)) : (a, b) => b.downloads - a.downloads)
       .sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0));
     visible[key] = mods.map(m => m.id);
@@ -429,9 +463,9 @@ function render() {
       html += `<h3 class="sub">${esc(SUB_INFO[sk] || sk)}<span class="n">${list.length}</span><span class="secbtns"><button data-all="${key}/${sk}">Check all</button><button data-none="${key}/${sk}">Uncheck all</button></span></h3>`;
     }
     for (const m of list) {
-      const url = `https://thunderstore.io/c/lethal-company/p/${encodeURIComponent(m.namespace)}/${encodeURIComponent(m.name)}/`;
+      const url = m.github_url || `https://thunderstore.io/c/lethal-company/p/${encodeURIComponent(m.namespace)}/${encodeURIComponent(m.name)}/`;
       const mt = key === "moons" ? moonTitle(m) : null;
-      const pretty = m.name.replace(/_/g, " ");
+      const pretty = m.title || m.name.replace(/_/g, " ");
       const tags = (m.tags || []).filter(t => TAGS[t]).map(t =>
         `<span class="tag" style="--c:${TAGS[t].color}" title="${esc(TAGS[t].title)}">${esc(TAGS[t].label)}</span>`).join("");
       const sz = pkgs[pkgKey(m)]?.size;
@@ -441,6 +475,7 @@ function render() {
         <div>
           <a class="title" href="${url}" target="_blank" rel="noopener">${esc(mt || pretty)}</a><span class="by">${mt ? esc(pretty) + " " : ""}by ${esc(m.namespace)}</span>${tags}
           <div class="desc">${esc(m.description)}</div>
+          ${m.github_repo ? `<div class="auto">Ours. Packs made here take it from <a href="${esc(m.github_url)}" target="_blank" rel="noopener">its GitHub release ${esc(m.github_tag)}</a>${m.prerelease ? " (a pre-release: not played by two people yet)" : ""}${m.on_thunderstore ? `, not from <a href="${esc(m.on_thunderstore)}" target="_blank" rel="noopener">Thunderstore</a>, which may have an older version` : ""}.</div>` : ""}
           ${m.why_here ? `<div class="why">${esc(m.why_here)}</div>` : ""}
           ${(m.test_flags || []).map(t => `<div class="flag">⚠ ${esc(t)}</div>`).join("")}
           ${m.broken_via ? `<div class="via">Needs ${m.broken_via.map(esc).join(", ")}, which ${m.broken_via.length > 1 ? "are" : "is"} broken on v81.</div>` : ""}
@@ -451,11 +486,11 @@ function render() {
           ${(m.deprecated_via || []).length ? `<div class="flag">Needs deprecated: ${m.deprecated_via.map(esc).join(", ")}.</div>` : ""}
           ${(m.patch_explain || []).map(t => `<div class="patch">${esc(t)}</div>`).join("")}
           ${m.patcher_note ? `<div class="patch">${esc(m.patcher_note)}</div>` : ""}
-          ${m.highlight === "yellow" && m.id.endsWith("Firing_And_Team_Wipe_Patcher") ? `<div class="patch">Picking two or more mods it supports? Add this to make them work together.</div>` : ""}
+          ${m.id === HARMONIZER ? `<div class="patch">Ticked for everyone by default: it only acts on the mods it supports (marked in yellow) and does nothing on its own. Untick it to leave it out; the page remembers that.</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
         </div>
         <div class="meta"><span class="status ${esc(m.status)}">${esc(STATUS[m.status] || m.status)}</span>${levelHtml(m)}<br>
-          ${fmt(m.downloads)} downloads<br>updated ${esc(m.last_updated)}${sz ? `<br>${bytes(sz)}` : ""}</div>
+          ${m.github_repo ? `GitHub ${esc(m.version)}${m.prerelease ? " pre-release" : ""}<br>released` : `${fmt(m.downloads)} downloads<br>updated`} ${esc(m.last_updated)}${sz ? `<br>${bytes(sz)}` : ""}</div>
       </div>`;
     }
     }
@@ -527,6 +562,7 @@ function dropOrphans() {
 document.addEventListener("change", e => {
   if (!e.target.classList.contains("pick")) return;
   const id = e.target.dataset.id;
+  if (id === HARMONIZER) setHarmonizerOff(!e.target.checked);
   if (e.target.checked) { const before = picked.size; addWithDeps(id); save(); if (picked.size > before + 1) { render(); return; } }
   else { picked.delete(id); if (dropOrphans()) { save(); render(); return; } }
   e.target.closest(".mod").classList.toggle("picked", e.target.checked);
@@ -545,6 +581,7 @@ document.addEventListener("click", e => {
   const all = e.target.dataset && e.target.dataset.all, none = e.target.dataset && e.target.dataset.none;
   if (!all && !none) return;
   for (const id of visible[all || none] || []) all ? addWithDeps(id) : picked.delete(id);
+  if ((visible[all || none] || []).includes(HARMONIZER)) setHarmonizerOff(!all);
   if (none) dropOrphans();
   localStorage.setItem("mb-autopicked", JSON.stringify([...autoPicked]));
   save(); render();
@@ -619,6 +656,7 @@ Promise.all([
   document.getElementById("resetpack").onclick = resetPack;
   document.getElementById("importcode").onclick = importCode;
   document.getElementById("exportcode").onclick = exportCode;
+  ensureHarmonizer();
   render();
 }).catch(e => { document.getElementById("list").innerHTML = `<p class="empty">Couldn't load the list: ${esc(e.message)}</p>`; });
 </script>
