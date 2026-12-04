@@ -30,6 +30,9 @@ namespace ModpackBuilderSmokeTest
         ///        player nearby, chase, touch or attack, get to do it)
         ///   player|health|n   set the local player's health to n (e.g. low, to see if an enemy's attack can kill)
         ///   player|report   print the local player's state: where, inside or not, health, dead, the game's cause of death and Coroner's
+        ///   hold|enemy name|item name|seconds|label   (added 2026-12-04, for mods that make enemies use items) spawn the enemy inside,
+        ///        spawn the item at it and, for a hoarding bug, make it grab the item (host only, its own GrabItem); watch for that many
+        ///        seconds (honours player|near), report what it holds, then remove the enemy
         /// Then it reports where the enemy went (hidden at -10000, removed), every item that appeared while watching and where it ended up,
         /// and the ship's credits before and after. Without --mb-kill none of this runs.</summary>
         internal partial class Driver
@@ -88,6 +91,18 @@ namespace ModpackBuilderSmokeTest
                                 if (!ok) failed++;
                                 break;
                             }
+                        case "hold":
+                            yield return HoldOne(sor, f[1], f[2], float.Parse(f[3], System.Globalization.CultureInfo.InvariantCulture), f.Length > 4 ? f[4] : f[1] + " + " + f[2]);
+                            break;
+                        case "item":   // ItemSteps.cs
+                            yield return ItemStep(sor, f);
+                            break;
+                        case "buy":   // ItemSteps.cs
+                            yield return BuyStep(sor, f);
+                            break;
+                        case "terminal":   // ItemSteps.cs
+                            yield return TerminalStep(sor, f);
+                            break;
                         case "player":
                             kills.AppendLine(PlayerStep(sor, f));
                             yield return new WaitForSeconds(0.5f);
@@ -171,6 +186,39 @@ namespace ModpackBuilderSmokeTest
                 p.TeleportPlayer(spot.Value);
                 p.isInsideFactory = true;
                 kills.AppendLine($"PLAYER put inside at {P(spot.Value)}, {Vector3.Distance(spot.Value, at):0.0} m from the enemy, {(InSight(spot.Value) ? "in sight of it" : "out of its sight (no node in sight 3 to 20 m away)")}");
+            }
+
+            IEnumerator HoldOne(StartOfRound sor, string name, string itemName, float watch, string label)
+            {
+                var type = Resources.FindObjectsOfTypeAll<EnemyType>().FirstOrDefault(t => t.enemyName == name);
+                var item = sor.allItemsList.itemsList.FirstOrDefault(i => i != null && i.itemName == itemName);
+                if (type == null || item == null) { kills.AppendLine($"HOLD {label}: no enemy called {name} or no item called {itemName}"); yield break; }
+                var rm = RoundManager.Instance;
+                var nodes = rm.insideAINodes;
+                if (nodes == null || nodes.Length == 0) { kills.AppendLine($"HOLD {label}: no AI nodes"); yield break; }
+                var at = nodes[(node++ * 7) % nodes.Length].transform.position;
+                var made = rm.SpawnEnemyGameObject(at, 0f, -1, type);
+                if (!made.TryGet(out NetworkObject no)) { kills.AppendLine($"HOLD {label}: couldn't spawn {name}"); yield break; }
+                var ai = no.GetComponent<EnemyAI>();
+                var go = Instantiate(item.spawnPrefab, at + Vector3.up, Quaternion.identity, rm.spawnedScrapContainer);
+                var g = go.GetComponent<GrabbableObject>();
+                g.fallTime = 0f;
+                go.GetComponent<NetworkObject>().Spawn();
+                yield return new WaitForSeconds(0.5f);
+                string grabbed = "not a hoarding bug: item left at its feet";
+                if (ai is HoarderBugAI bug)
+                {
+                    try { bug.GrabItem(go.GetComponent<NetworkObject>()); grabbed = bug.heldItem?.itemGrabbableObject == g ? "grabbed it" : "DIDN'T grab it"; }
+                    catch (Exception ex) { grabbed = "GrabItem threw " + ex.GetType().Name + ": " + ex.Message; }
+                }
+                kills.AppendLine($"HOLD {label}: {name} spawned at {P(at)} with {itemName}: {grabbed}");
+                if (playerNear) PutPlayerNear(sor, at);
+                for (float t = 0f; t < watch && ai != null && !sor.shipIsLeaving; t += 0.5f) yield return new WaitForSeconds(0.5f);
+                var p = sor.localPlayerController;
+                string holds = ai is HoarderBugAI b2 ? (b2.heldItem?.itemGrabbableObject?.itemProperties?.itemName ?? "nothing") : "n/a";
+                kills.AppendLine($"    after {watch:0} s: {name} {(ai == null ? "gone" : ai.isEnemyDead ? "dead" : "alive")}, holds {holds}; player health {p.health}, dead: {p.isPlayerDead}");
+                if (ai != null && !ai.isEnemyDead) { try { ai.KillEnemyOnOwnerClient(true); } catch (Exception ex) { kills.AppendLine("    removing it threw " + ex.Message); } }
+                yield return new WaitForSeconds(1f);
             }
 
             static string Set(string guid, string section, string key, string value)
