@@ -17,7 +17,8 @@ namespace ModpackBuilderSmokeTest
     {
         /// <summary>Kill tests, only with --mb-kill on the command line (added 2026-12-02 for the Kill Enemies Harmonizer). After landing, the host
         /// runs the steps in BepInEx/mb-kill.txt, one per line, fields separated by "|":
-        ///   kill|enemy name|player, none, destroy or direct|seconds to watch|label   spawn the enemy inside (or outside, for outside enemies) and kill it:
+        ///   kill|enemy name|player, none, destroy or direct|seconds to watch|label[|seconds alive]   spawn the enemy inside (or outside, for outside enemies) and kill it
+        ///        (seconds alive: how long it lives first, 2 by default; with more, it reports how far it moved and its state, to show its AI runs):
         ///        player = hits from the local player, none = hits from nobody (a trap), destroy = KillEnemyOnOwnerClient(true) (a clean-up), direct = KillEnemyOnOwnerClient(false)
         ///   targets|Full.Type.Name|static field or property holding a list of enemies|player or none|seconds   kill every enemy in it (e.g. Huntdown's targets)
         ///   set|plugin GUID|section|key|value   change a plugin's setting while the game runs
@@ -78,7 +79,7 @@ namespace ModpackBuilderSmokeTest
                             {
                                 run++;
                                 bool ok = false;
-                                yield return KillOne(sor, f[1], f[2], float.Parse(f[3], System.Globalization.CultureInfo.InvariantCulture), f.Length > 4 ? f[4] : f[1], r => ok = r);
+                                yield return KillOne(sor, f[1], f[2], float.Parse(f[3], System.Globalization.CultureInfo.InvariantCulture), f.Length > 4 ? f[4] : f[1], r => ok = r, f.Length > 5 ? float.Parse(f[5], System.Globalization.CultureInfo.InvariantCulture) : 2f);
                                 if (!ok) failed++;
                                 break;
                             }
@@ -115,7 +116,7 @@ namespace ModpackBuilderSmokeTest
                 return $"SET {info.Metadata.Name} [{section}] {key} = {entry.GetSerializedValue()}";
             }
 
-            IEnumerator KillOne(StartOfRound sor, string name, string how, float watch, string label, Action<bool> done)
+            IEnumerator KillOne(StartOfRound sor, string name, string how, float watch, string label, Action<bool> done, float alive = 2f)
             {
                 var type = Resources.FindObjectsOfTypeAll<EnemyType>().FirstOrDefault(t => t.enemyName == name);
                 if (type == null) { kills.AppendLine($"KILL {label}: no enemy called {name}"); done(false); yield break; }
@@ -125,7 +126,21 @@ namespace ModpackBuilderSmokeTest
                 var at = nodes[(node++ * 7) % nodes.Length].transform.position;
                 var made = rm.SpawnEnemyGameObject(at, 0f, -1, type);
                 if (!made.TryGet(out NetworkObject no)) { kills.AppendLine($"KILL {label}: couldn't spawn {name}"); done(false); yield break; }
-                yield return new WaitForSeconds(2f);
+                if (alive <= 2f) yield return new WaitForSeconds(2f);
+                else
+                {
+                    var ai = no.GetComponent<EnemyAI>();
+                    var from = ai != null ? ai.transform.position : at;
+                    float moved = 0f; var last = from; var states = new HashSet<int>(); bool targeted = false;
+                    for (float t = 0f; t < alive && ai != null; t += 0.5f)
+                    {
+                        yield return new WaitForSeconds(0.5f);
+                        if (ai == null) break;
+                        moved += Vector3.Distance(last, ai.transform.position); last = ai.transform.position;
+                        states.Add(ai.currentBehaviourStateIndex); targeted |= ai.targetPlayer != null || ai.movingTowardsTargetPlayer;
+                    }
+                    kills.AppendLine($"ALIVE {label}: {name} for {alive:0} s: moved {moved:0.0} m, from {P(from)} to {P(last)}; behaviour states {string.Join(",", states)}; targeted a player: {targeted}");
+                }
                 yield return Watch(sor, no.GetComponent<EnemyAI>(), how, watch, label, done);
             }
 
