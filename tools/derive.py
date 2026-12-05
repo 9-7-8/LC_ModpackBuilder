@@ -31,7 +31,7 @@ for m in d["mods"]:
     via = sorted(broken[k] for k in closure(key) - {key} if k in broken)
     if via: m["broken_via"] = via
     else: m.pop("broken_via", None)
-    flags = m.get("test_flags", []) + m.get("test_flags_old", [])
+    flags = list(dict.fromkeys(m.get("test_flags", []) + m.get("test_flags_old", [])))   # test-levels.py re-adds flags each run: no duplicates
     cur = [f for f in flags if not is_old(m, f)]
     old = [f for f in flags if is_old(m, f)]
     if cur: m["test_flags"] = cur
