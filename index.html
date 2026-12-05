@@ -582,7 +582,9 @@ function render() {
   const entries = [];
   for (const key of data.sections) if (!inGroup[key]) entries.push([(SECTION_INFO[key] || [key])[0], key, null]);
   for (const [gk, g] of Object.entries(data.section_groups || {})) entries.push([g.label, null, gk]);
-  entries.sort((a, b) => (b[1] === "core") - (a[1] === "core") || a[0].localeCompare(b[0]));  // Core essentials always on top (her ask, 2026-12-05)
+  // Core essentials always on top, Library always last (her asks, 2026-12-05)
+  const rank = e => e[1] === "core" ? 0 : e[1] === "library" ? 2 : 1;
+  entries.sort((a, b) => rank(a) - rank(b) || a[0].localeCompare(b[0]));
   for (const [label, key, gk] of entries) {
     if (key) {
       if (!keep(key)) continue;
