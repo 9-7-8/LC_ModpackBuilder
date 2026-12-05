@@ -26,6 +26,7 @@ MINOR = {
     "slayer6409/NightOfTheLivingMimic": "its start-up banner logged at Fatal level",
     "bcs4313/Soul_Devourer_Enemy": "one audio seek error on the moon",
     "Ccode_lang/The_Rolling_Chair": "the log flood was the vanilla game's own line, not the chair",
+    "Bob123/Haunted_Harpist": "the note says it needs V0id's HauntedHarpistFix, which is added automatically; with it, no errors (2026-12-05)",
     "skypenguin/Alpha_Warhead_Meltdown": "the warning announcer sounds aren't replaced; the rest work",
 }
 
