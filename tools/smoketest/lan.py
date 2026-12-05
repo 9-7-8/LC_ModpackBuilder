@@ -114,13 +114,21 @@ def compare(out):
 def run(profile, out, extra):
     check_name(profile)
     host_dir, client = os.path.join(ROOT, profile), profile + "-Client"
+    # MB_LAN_CLIENT_PROFILE=MP-<other>: the client runs that profile as it is, instead of a copy of the host's
+    # (a big pack on the client only, with a light host, when two big instances don't fit in memory; 2026-12-04)
+    own_client = os.environ.get("MB_LAN_CLIENT_PROFILE")
+    if own_client: check_name(own_client); client = own_client
     client_dir = os.path.join(ROOT, client)
     if not os.path.isdir(host_dir): sys.exit(f"No {profile} profile")
     if lc_pids(): sys.exit("Lethal Company is already running: not starting.")
     free = free_mb(); print("Memory available:", free, "MB")
     if free < MIN_FREE_MB: sys.exit(f"Not enough memory ({MIN_FREE_MB} MB needed): not starting.")
-    shutil.rmtree(client_dir, ignore_errors=True)
-    shutil.copytree(host_dir, client_dir, ignore=shutil.ignore_patterns("LogOutput.log*", "mb-smoke.txt"))
+    if own_client:
+        if not os.path.isdir(client_dir): sys.exit(f"No {client} profile")
+        print("client profile:", client)
+    else:
+        shutil.rmtree(client_dir, ignore_errors=True)
+        shutil.copytree(host_dir, client_dir, ignore=shutil.ignore_patterns("LogOutput.log*", "mb-smoke.txt"))
     # MB_LAN_CLIENT_EXTRA=<folder>: its subfolders go into the client's plugins only (to give the two sides different mods)
     extra_dir = os.environ.get("MB_LAN_CLIENT_EXTRA")
     if extra_dir:
@@ -149,6 +157,8 @@ def run(profile, out, extra):
         if os.path.exists(bf_rep): os.remove(bf_rep)
         res = os.path.join(d, "BepInEx", "mb-smoke.txt")
         if os.path.exists(res): os.remove(res)
+        hb = os.path.join(d, "BepInEx", "mb-heartbeat.txt")
+        if os.path.exists(hb): os.remove(hb)
         results[side] = res
     os.makedirs(out, exist_ok=True)
     for side, d in (("host", host_dir), ("client", client_dir)):
@@ -162,8 +172,23 @@ def run(profile, out, extra):
     def done(side):
         try: return not open(results[side], encoding="utf-8", errors="replace").read().startswith("RUNNING")
         except FileNotFoundError: return False
+    # FROZE: a running side whose heartbeat (written every 2 s from the test plugin's Update) is older than MB_FROZE_AFTER seconds
+    # has a stuck main thread: record it and close only that PID (2026-12-04, storage closet freeze)
+    froze_after = int(os.environ.get("MB_FROZE_AFTER", "60"))
+    frozen = {}
+    def heartbeat(side):
+        f = os.path.join(host_dir if side == "host" else client_dir, "BepInEx", "mb-heartbeat.txt")
+        try: return time.time() - os.path.getmtime(f), open(f, encoding="utf-8", errors="replace").read().strip()
+        except (FileNotFoundError, OSError): return None, ""
     t0, host_end = time.time(), None
     while time.time() - t0 < 1500:
+        for side, p in procs:
+            if side in frozen or p.poll() is not None or done(side): continue
+            age, last = heartbeat(side)
+            if age is not None and age > froze_after:
+                frozen[side] = last
+                print(f"FROZE: {side} (PID {p.pid}) has not ticked for {age:.0f} s; last heartbeat: {last}; closing PID {p.pid}")
+                subprocess.run(["taskkill", "/PID", str(p.pid), "/T", "/F"], capture_output=True)
         if all(done(s) or p.poll() is not None for s, p in procs): break
         if host_end is None and (done("host") or procs[0][1].poll() is not None): host_end = time.time()
         if host_end and time.time() - host_end > 120: print("the host finished 2 minutes ago: stopping the wait"); break
@@ -180,6 +205,9 @@ def run(profile, out, extra):
             if os.path.exists(src): shutil.copy2(src, os.path.join(out, f"{side}-{name}"))
         try: print(f"--- {side}:", "".join(open(results[side], encoding="utf-8", errors="replace").readlines()[:2]).strip().replace("\n", " / "))
         except FileNotFoundError: print(f"--- {side}: no result")
+    with open(os.path.join(out, "frozen.txt"), "w", encoding="utf-8") as f:
+        for side, last in frozen.items(): f.write(f"FROZE {side}: last heartbeat {last}\n")
+    print("FROZEN:", ", ".join(f"{k} ({v})" for k, v in frozen.items()) if frozen else "none")
     compare(out)
 
 
