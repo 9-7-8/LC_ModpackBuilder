@@ -70,8 +70,24 @@ FORK_WHY = {
     "9_7_8/LethalExpansion_v81_Fork": "Needed by: Springfield, AllTheScrap, Druggie and Trophy (on the list). On v81 the original fails (about 17,600 errors a session).",
     "9_7_8/LethalExpansionCore_v81_Fork": "Needed by: PlushiesPlus, AlltheScrapsMod and MikuScrap (on the list). On v81 the original fails (about 6,800 errors a session).",
 }
+# the original each fork comes from (her ask, 2026-12-04: show when the original was last updated; the page
+# reads that original row's last_updated / deprecated, which fetch-sizes.py keeps current)
+FORK_ORIGINAL = {
+    "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork": "loaforc/loaforcsSoundAPI_LethalCompany",
+    "9_7_8/Diversity_v81_Patch": "IntegrityChaos/Diversity",
+    "9_7_8/LethalExpansionCore_v81_Fork": "jockie/LethalExpansionCore",
+    "9_7_8/LethalExpansion_v81_Fork": "HolographicWings/LethalExpansion",
+    "9_7_8/LCSoundTool_v81_Fork": "no00ob/LCSoundTool",
+    "9_7_8/CustomSounds_v81_Fork": "Clementinise/CustomSounds",
+    "9_7_8/VoodooEnemy_v81_Patch": "Cantan/VoodooEnemy",
+    "9_7_8/VileVendingMachine_v81_Fork": "MeatBallDemon/VileVendingMachine",
+    "9_7_8/SkullEnemy_v81_Fork": "Mikusch/SkullEnemy",
+    "9_7_8/HoarderBugUseItems_v81_Patch": "mattplays/HoarderBugUseItems",
+    "9_7_8/SellBodiesFixed_v81_Fork": "Entity378/SellBodiesFixed",
+}
 for _mid in OURS:
     if re.search(r"_v81_(Fork|Patch)$", _mid) and _mid not in FORK_WHY: sys.exit(f"{_mid} is a fork but has no FORK_WHY line")
+    if re.search(r"_v81_(Fork|Patch)$", _mid) and _mid not in FORK_ORIGINAL: sys.exit(f"{_mid} is a fork but has no FORK_ORIGINAL entry")
 # Our test records (each repo's README Testing section / TESTING.md). Nothing here has been played by two people yet.
 NOBODY = " Nobody has played it with a second player yet."
 TESTED = {
@@ -162,6 +178,8 @@ for mid, (repo, prefix, title, section, kind, why, icon_path) in OURS.items():
               "on_thunderstore": f"https://thunderstore.io/c/lethal-company/p/{ns}/{nm}/" if lr else ""})
     if mid in FORK_WHY: m["fork_why"] = FORK_WHY[mid]
     else: m.pop("fork_why", None)
+    if mid in FORK_ORIGINAL: m["fork_original"] = FORK_ORIGINAL[mid]
+    else: m.pop("fork_original", None)
     if lr: m["thunderstore_tags"] = [c["slug"] for c in lr["categories"] if c["slug"] not in ("mods", "bepinex")]
     # uploaded but not listed (hidden): only the unlinked "our mods" page (mine.html) links it, marked hidden
     m.pop("thunderstore_hidden", None)

@@ -123,6 +123,9 @@ footer{margin-top:50px;color:var(--text-faint);font-size:12px}
 .card .pre{font-size:.75em;opacity:.7;border:1px solid var(--neon-deep);padding:0 4px;margin-left:6px}
 .card .forkwhy{margin:0 0 8px;font-size:.88em;font-weight:300;color:#7fc98f;border-left:2px solid #7fc98f;padding-left:.5rem;overflow-wrap:anywhere}
 .card .forkwhy b{font-weight:400}
+.card .orig{margin:0 0 8px;font-size:.85em;font-weight:300;color:#b9b9b9;overflow-wrap:anywhere}
+.card .orig b{font-weight:400}
+.card .orig a{color:inherit}
 </style>
 </head>
 <body>
@@ -151,6 +154,16 @@ function whyLine(m) {
   const k = m.fork_why.match(/^(Needed by|Kept for):\s*/);
   return `<p class="forkwhy">${k ? `<b>${esc(k[1])}:</b> ${esc(m.fork_why.slice(k[0].length))}` : esc(m.fork_why)}</p>`;
 }
+// the original it was forked from and when that was last updated (fork_original, her ask 2026-12-04)
+let byId = {};
+function originalLine(m) {
+  const o = isFork(m) && m.fork_original && byId[m.fork_original];
+  if (!o) return "";
+  const [author, name] = o.id.split("/");
+  const date = o.last_updated || "unknown";
+  const notes = [o.deprecated || (o.tags || []).includes("deprecated") ? "deprecated" : "", date < "2026-04-08" ? "before v81" : ""].filter(Boolean);
+  return `<p class="orig"><b>Original:</b> <a href="https://thunderstore.io/c/lethal-company/p/${esc(author)}/${esc(name)}/" target="_blank" rel="noopener">${esc(name)}</a> by ${esc(author)}, last updated ${esc(date)}${notes.length ? ` (${notes.join(", ")})` : ""}</p>`;
+}
 function card(m) {
   const links = [`<a href="${esc(repoLink(m))}" target="_blank" rel="noopener">GitHub</a>`];
   if (m.github_url) links.push(`<a href="${esc(m.github_url)}" target="_blank" rel="noopener">Release</a>`);
@@ -158,9 +171,10 @@ function card(m) {
   else if (m.thunderstore_hidden) links.push(`<a href="${esc(m.thunderstore_hidden)}" target="_blank" rel="noopener">Thunderstore (hidden)</a>`);
   return `<div class="card"><img src="${esc(m.icon)}" alt="" loading="lazy">
     <div><div class="t">${esc(m.title || m.id.split("/")[1])} <span class="v">${esc(m.version || "")}</span>${m.prerelease ? '<span class="pre">pre-release</span>' : ""}</div>
-    <p>${esc(firstSentence(m.description))}</p>${whyLine(m)}<div class="links">${links.join("")}</div></div></div>`;
+    <p>${esc(firstSentence(m.description))}</p>${whyLine(m)}${originalLine(m)}<div class="links">${links.join("")}</div></div></div>`;
 }
 fetch("data/mods.json").then(r => r.json()).then(d => {
+  byId = Object.fromEntries(d.mods.map(m => [m.id, m]));
   const ours = d.mods.filter(m => m.ours_mod);
   const kinds = m => m.kind || [];
   const groups = [

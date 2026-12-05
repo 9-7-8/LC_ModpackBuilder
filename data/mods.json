@@ -16885,7 +16885,8 @@
    "prerelease": false,
    "on_thunderstore": "",
    "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork/",
-   "fork_why": "Needed by: LETHALRESONANCE, Ardie's Ambient Music and PowerSounds (on the list); the add-on was in our 2026.11.27.01 pack. The original threw an error at every landing on v81."
+   "fork_why": "Needed by: LETHALRESONANCE, Ardie's Ambient Music and PowerSounds (on the list); the add-on was in our 2026.11.27.01 pack. The original threw an error at every landing on v81.",
+   "fork_original": "loaforc/loaforcsSoundAPI_LethalCompany"
   },
   {
    "id": "9_7_8/ColliderFix",
@@ -29727,7 +29728,8 @@
    "ours_mod": true,
    "on_thunderstore": "",
    "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/Diversity_v81_Patch/",
-   "fork_why": "Kept for: Diversity: Remastered's monsters and reworks (Walker, Watcher, the Void, revamped Bracken and more), one of the most downloaded mods. On v81 the original does nothing at all."
+   "fork_why": "Kept for: Diversity: Remastered's monsters and reworks (Walker, Watcher, the Void, revamped Bracken and more), one of the most downloaded mods. On v81 the original does nothing at all.",
+   "fork_original": "IntegrityChaos/Diversity"
   },
   {
    "id": "BMX/LobbyCompatibility",
@@ -45065,7 +45067,8 @@
     "how": "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and with mods that need it. Nobody has played it with a second player yet."
    },
    "on_thunderstore": "",
-   "fork_why": "Needed by: PlushiesPlus, AlltheScrapsMod and MikuScrap (on the list). On v81 the original fails (about 6,800 errors a session)."
+   "fork_why": "Needed by: PlushiesPlus, AlltheScrapsMod and MikuScrap (on the list). On v81 the original fails (about 6,800 errors a session).",
+   "fork_original": "jockie/LethalExpansionCore"
   },
   {
    "id": "9_7_8/LethalExpansion_v81_Fork",
@@ -45106,7 +45109,8 @@
     "how": "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and with mods that need it. Nobody has played it with a second player yet."
    },
    "on_thunderstore": "",
-   "fork_why": "Needed by: Springfield, AllTheScrap, Druggie and Trophy (on the list). On v81 the original fails (about 17,600 errors a session)."
+   "fork_why": "Needed by: Springfield, AllTheScrap, Druggie and Trophy (on the list). On v81 the original fails (about 17,600 errors a session).",
+   "fork_original": "HolographicWings/LethalExpansion"
   },
   {
    "id": "9_7_8/Modpack_Harmonizer",
@@ -45270,7 +45274,8 @@
     "mine"
    ],
    "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/LCSoundTool_v81_Fork/",
-   "fork_why": "Needed by: Creepy Girl and Freddy Bracken Sounds (in the friends pack), CustomSounds and 24 more sound mods on the list. The original still works on v81 but is deprecated."
+   "fork_why": "Needed by: Creepy Girl and Freddy Bracken Sounds (in the friends pack), CustomSounds and 24 more sound mods on the list. The original still works on v81 but is deprecated.",
+   "fork_original": "no00ob/LCSoundTool"
   },
   {
    "id": "9_7_8/CustomSounds_v81_Fork",
@@ -45311,7 +45316,8 @@
     "mine"
    ],
    "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/CustomSounds_v81_Fork/",
-   "fork_why": "Needed by: Creepy Girl and Freddy Bracken Sounds (in the friends pack) and 23 more sound packs on the list. The original still works on v81 but is deprecated; ours also wins over old copies bundled inside sound packs."
+   "fork_why": "Needed by: Creepy Girl and Freddy Bracken Sounds (in the friends pack) and 23 more sound packs on the list. The original still works on v81 but is deprecated; ours also wins over old copies bundled inside sound packs.",
+   "fork_original": "Clementinise/CustomSounds"
   },
   {
    "id": "N4ghtwolf/EnemyLoot",
@@ -45909,7 +45915,8 @@
     "new",
     "mine"
    ],
-   "fork_why": "Kept for: the Voodoo Enemy monster (in the friends pack). On v81 the original's AI never ran."
+   "fork_why": "Kept for: the Voodoo Enemy monster (in the friends pack). On v81 the original's AI never ran.",
+   "fork_original": "Cantan/VoodooEnemy"
   },
   {
    "id": "9_7_8/VileVendingMachine_v81_Fork",
@@ -45949,7 +45956,8 @@
     "new",
     "mine"
    ],
-   "fork_why": "Kept for: the Vile Vending Machine monster (in the friends pack). On v81 the original never finished setting up."
+   "fork_why": "Kept for: the Vile Vending Machine monster (in the friends pack). On v81 the original never finished setting up.",
+   "fork_original": "MeatBallDemon/VileVendingMachine"
   },
   {
    "id": "9_7_8/SkullEnemy_v81_Fork",
@@ -45989,7 +45997,8 @@
     "new",
     "mine"
    ],
-   "fork_why": "Kept for: the Skull Enemy monster (in the friends pack). On v81 the original threw an error every frame it touched a player and never killed anyone."
+   "fork_why": "Kept for: the Skull Enemy monster (in the friends pack). On v81 the original threw an error every frame it touched a player and never killed anyone.",
+   "fork_original": "Mikusch/SkullEnemy"
   },
   {
    "id": "9_7_8/HoarderBugUseItems_v81_Patch",
@@ -46029,7 +46038,8 @@
     "new",
     "mine"
    ],
-   "fork_why": "Kept for: hoarding bugs that use the items they pick up (in the friends pack). On v81 a bug holding a walkie-talkie threw an error every frame and its AI stopped."
+   "fork_why": "Kept for: hoarding bugs that use the items they pick up (in the friends pack). On v81 a bug holding a walkie-talkie threw an error every frame and its AI stopped.",
+   "fork_original": "mattplays/HoarderBugUseItems"
   },
   {
    "id": "9_7_8/SellBodiesFixed_v81_Fork",
@@ -46071,7 +46081,8 @@
     "new",
     "mine"
    ],
-   "fork_why": "Kept for: selling the bodies of monsters you kill (in the friends pack). Not broken on v81: made as a lighter build (about 100 MB less texture data, no 200 MB unpack at startup)."
+   "fork_why": "Kept for: selling the bodies of monsters you kill (in the friends pack). Not broken on v81: made as a lighter build (about 100 MB less texture data, no 200 MB unpack at startup).",
+   "fork_original": "Entity378/SellBodiesFixed"
   },
   {
    "id": "9_7_8/No_Unfair_Traps",
