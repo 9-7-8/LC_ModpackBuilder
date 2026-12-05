@@ -13752,7 +13752,9 @@
       "game": []
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "The original-line mod: 40+ random events per landing, highly configurable, with events for other mods; kept up by new maintainers."
   },
   {
    "id": "Magic_Wesley/Wesleys_Ememy_Variants",
@@ -46763,7 +46765,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "The biggest event set (200+), many mod integrations, a website/API, and the most add-ons."
   },
   {
    "id": "Sculas/BrutalCompanyAdditions",
@@ -46802,7 +46806,9 @@
     "popular",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "Extra events for Brutal Company Plus, which its author deprecated."
   },
   {
    "id": "DerplingDevelopments/SavageCompany",
@@ -46839,7 +46845,9 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "The only one with moon heat, a points system and its own on-screen UI."
   },
   {
    "id": "funO/Chaotic_Company",
@@ -46874,7 +46882,9 @@
     "tweak",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "Brutal Company Minus reworked for big modpacks: no monster hordes, monster types hidden (WIP, no event config)."
   },
   {
    "id": "Tomatobird/BCMHQModule",
@@ -46906,7 +46916,9 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "Add-on for Brutal Company Minus: tunes it for High Quota runs."
   },
   {
    "id": "Bknibb/BrutalCompanyMinusCurrentEventsCommand",
@@ -46935,7 +46947,9 @@
     "tweak",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "Add-on for Brutal Company Minus: an 'events' terminal command listing today's events."
   },
   {
    "id": "Bknibb/BrutalCompanyMinusExtraRebornCurrentEventsCommand",
@@ -46964,7 +46978,9 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "The same 'events' command, for Extra Reborn."
   },
   {
    "id": "mr_hat/BCMERMoreEvents",
@@ -46998,7 +47014,9 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "Add-on for Extra Reborn: more events (Nutcrackers shooting eggs, time loops, healing mines...)."
   },
   {
    "id": "SoftDiamond/BCMERDice",
@@ -47034,7 +47052,9 @@
     "immersive",
     "new",
     "lll"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "Add-on for Extra Reborn: a die that forces good or bad events for the next day."
   },
   {
    "id": "SoftDiamond/BCMERTwitch",
@@ -47067,7 +47087,9 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "Add-on for Extra Reborn: Twitch chat can trigger events (host only)."
   },
   {
    "id": "PikaTeam/WeightedCategoryPatch",
@@ -47100,7 +47122,9 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "Add-on for Extra Reborn: keeps event categories when custom weights are on."
   },
   {
    "id": "erockuli/BCMERMoreExitsLadderPatch",
@@ -47132,7 +47156,9 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "Add-on for Extra Reborn: fits its More Exits ladders to the floor."
   },
   {
    "id": "Nips/Brutal_Company_Plus",
@@ -47166,7 +47192,9 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
+   "unique": "The older Brutal Company Plus; deprecated by its author."
   }
  ],
  "v81_cutoff": "2026-04-08",
