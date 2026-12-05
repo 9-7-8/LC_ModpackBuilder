@@ -16045,7 +16045,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 374,
+   "downloads": 375,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -41843,6 +41843,47 @@
     "tweak"
    ],
    "tags": [
+    "tweak",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/SellBodiesFixed_v81_Fork",
+   "namespace": "9_7_8",
+   "name": "SellBodiesFixed_v81_Fork",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Sell Bodies v81 Fork",
+   "description": "Entity378's Sell Bodies, with a much lighter asset bundle: less memory and a faster start, same gameplay. Removed at once if the creator asks.",
+   "version": "81.0.0",
+   "github_repo": "9-7-8/LC_ModForks",
+   "github_tag": "SellBodiesFixed_v81_Fork-v81.0.0",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/SellBodiesFixed_v81_Fork-v81.0.0",
+   "prerelease": true,
+   "last_updated": "2026-12-05",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModForks/SellBodiesFixed_v81_Fork-v81.0.0/SellBodiesFixed/thunderstore/icon.png",
+   "section": "kill-monsters",
+   "why_here": "A lighter Sell Bodies (same gameplay): about 100 MB less texture data and no 200 MB unpack at startup. Use it instead of the original, not with it.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-04: an automated one-player run (4 kills gave 4 bodies with prices, no mod errors); memory not measured yet. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "tags": [
+    "content",
     "tweak",
     "new",
     "mine"
