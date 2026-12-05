@@ -57,7 +57,7 @@ POP = {
     "DemonMae/Skaarj_Outpost_Interior", "DemonMae/Nali_Haven_Interior", "DemonMae/Abandoned_Foundry_Interior",
     "DemonMae/Red_Apartments_Interior", "DemonMae/Green_Ruins_Interior", "DemonMae/Blue_Mines_Interior",
     "DemonMae/Gray_Apartments_Interior", "DemonMae/Darkworld_Interior", "DemonMae/Cyberworld_Interior", "DemonMae/TV_World_Interior",
-    "mr_hat/TemporalStorm",
+    "mr_hat/TemporalStorm", "Orion/DontBlink", "CptDristyler/DontBlinkV81",
 }
 d = json.load(open("data/mods.json", encoding="utf-8"))
 counts = {"immersive": 0, "meme": 0, "pop-culture": 0, "none": 0}

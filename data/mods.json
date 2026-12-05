@@ -40558,8 +40558,8 @@
    "sources": [
     "scp-search"
    ],
-   "section": "scp",
-   "why_here": "",
+   "section": "monster-fixes",
+   "why_here": "A blinking mechanic: Coilheads move while your eyes are shut (out of SCP, her call, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -40567,14 +40567,14 @@
     "Friends pack 5d, 2026-12-04 (with Blame Finder): calls the pre-v81 HasLineOfSightToPosition. CptDristyler/DontBlinkV81 is its v81 rebuild."
    ],
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive",
     "pop-culture"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "pop-culture",
     "popular",
@@ -42876,20 +42876,20 @@
    "sources": [
     "scp-search"
    ],
-   "section": "scp",
-   "why_here": "",
+   "section": "monster-fixes",
+   "why_here": "A blinking mechanic: Coilheads move while your eyes are shut (out of SCP, her call, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": false,
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive",
     "pop-culture"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "pop-culture",
     "new"
