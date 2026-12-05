@@ -121,6 +121,8 @@ footer{margin-top:50px;color:var(--text-faint);font-size:12px}
 .card p{margin:0 0 8px;font-size:.92em;font-weight:300}
 .card .links a{margin-right:12px;font-size:.88em}
 .card .pre{font-size:.75em;opacity:.7;border:1px solid var(--neon-deep);padding:0 4px;margin-left:6px}
+.card .forkwhy{margin:0 0 8px;font-size:.88em;font-weight:300;color:#7fc98f;border-left:2px solid #7fc98f;padding-left:.5rem;overflow-wrap:anywhere}
+.card .forkwhy b{font-weight:400}
 </style>
 </head>
 <body>
@@ -132,8 +134,9 @@ footer{margin-top:50px;color:var(--text-faint);font-size:12px}
 <script>
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 // the first sentence, or the first two when the first is only a few words ("EXPERIMENTAL.")
-const firstSentence = s => { const parts = String(s || "").trim().match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) || [""];
-  return (parts[0].length < 40 && parts[1] ? parts[0] + parts[1] : parts[0]).trim(); };
+// (split only where a space follows the stop, so "2.3.2" or "3.1.0" isn't cut in the middle)
+const firstSentence = s => { const parts = String(s || "").trim().split(/(?<=[.!?])\s+/);
+  return (parts[0].length < 40 && parts[1] ? parts[0] + " " + parts[1] : parts[0]).trim(); };
 const isFork = m => /_v81_(Fork|Patch)$/.test(m.id);
 // LC_ModForks keeps each fork in its own folder (LethalExpansionCore lives under LethalExpansion/Core)
 const forkFolder = m => { const n = m.id.split("/")[1].replace(/_v81_(Fork|Patch)$/, "");
@@ -142,6 +145,12 @@ function repoLink(m) {
   const repo = "https://github.com/" + m.github_repo;
   return isFork(m) && m.github_repo === "9-7-8/LC_ModForks" ? repo + "/tree/main/" + forkFolder(m) : repo;
 }
+// why we forked it (fork_why from tools/add-our-mods.py): "Needed by: ..." / "Kept for: ..." with the label in bold
+function whyLine(m) {
+  if (!isFork(m) || !m.fork_why) return "";
+  const k = m.fork_why.match(/^(Needed by|Kept for):\s*/);
+  return `<p class="forkwhy">${k ? `<b>${esc(k[1])}:</b> ${esc(m.fork_why.slice(k[0].length))}` : esc(m.fork_why)}</p>`;
+}
 function card(m) {
   const links = [`<a href="${esc(repoLink(m))}" target="_blank" rel="noopener">GitHub</a>`];
   if (m.github_url) links.push(`<a href="${esc(m.github_url)}" target="_blank" rel="noopener">Release</a>`);
@@ -149,7 +158,7 @@ function card(m) {
   else if (m.thunderstore_hidden) links.push(`<a href="${esc(m.thunderstore_hidden)}" target="_blank" rel="noopener">Thunderstore (hidden)</a>`);
   return `<div class="card"><img src="${esc(m.icon)}" alt="" loading="lazy">
     <div><div class="t">${esc(m.title || m.id.split("/")[1])} <span class="v">${esc(m.version || "")}</span>${m.prerelease ? '<span class="pre">pre-release</span>' : ""}</div>
-    <p>${esc(firstSentence(m.description))}</p><div class="links">${links.join("")}</div></div></div>`;
+    <p>${esc(firstSentence(m.description))}</p>${whyLine(m)}<div class="links">${links.join("")}</div></div></div>`;
 }
 fetch("data/mods.json").then(r => r.json()).then(d => {
   const ours = d.mods.filter(m => m.ours_mod);

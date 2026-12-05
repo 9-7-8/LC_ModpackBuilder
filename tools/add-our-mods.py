@@ -55,6 +55,23 @@ OURS = {
     "9_7_8/LethalExpansionCore_v81_Fork": ("9-7-8/LC_ModForks", "LethalExpansionCore_v81_Fork-v", "LethalExpansionCore v81 Fork", "library", ["tweak"],
         "Installed instead of LethalExpansionCore, which fails on v81.", "LethalExpansion/Core/thunderstore/icon.png"),
 }
+# Why we made each fork (her ask, 2026-12-04): the mods that need it, or the feature we like, plus what v81 broke.
+# Shown under each fork on mine.html. Every fork in OURS (id ending _v81_Fork / _v81_Patch) needs a line here.
+FORK_WHY = {
+    "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork": "Needed by: LETHALRESONANCE, Ardie's Ambient Music and PowerSounds (on the list); the add-on was in our 2026.11.27.01 pack. The original threw an error at every landing on v81.",
+    "9_7_8/VoodooEnemy_v81_Patch": "Kept for: the Voodoo Enemy monster (in the friends pack). On v81 the original's AI never ran.",
+    "9_7_8/VileVendingMachine_v81_Fork": "Kept for: the Vile Vending Machine monster (in the friends pack). On v81 the original never finished setting up.",
+    "9_7_8/SkullEnemy_v81_Fork": "Kept for: the Skull Enemy monster (in the friends pack). On v81 the original threw an error every frame it touched a player and never killed anyone.",
+    "9_7_8/HoarderBugUseItems_v81_Patch": "Kept for: hoarding bugs that use the items they pick up (in the friends pack). On v81 a bug holding a walkie-talkie threw an error every frame and its AI stopped.",
+    "9_7_8/SellBodiesFixed_v81_Fork": "Kept for: selling the bodies of monsters you kill (in the friends pack). Not broken on v81: made as a lighter build (about 100 MB less texture data, no 200 MB unpack at startup).",
+    "9_7_8/Diversity_v81_Patch": "Kept for: Diversity: Remastered's monsters and reworks (Walker, Watcher, the Void, revamped Bracken and more), one of the most downloaded mods. On v81 the original does nothing at all.",
+    "9_7_8/LCSoundTool_v81_Fork": "Needed by: Creepy Girl and Freddy Bracken Sounds (in the friends pack), CustomSounds and 24 more sound mods on the list. The original still works on v81 but is deprecated.",
+    "9_7_8/CustomSounds_v81_Fork": "Needed by: Creepy Girl and Freddy Bracken Sounds (in the friends pack) and 23 more sound packs on the list. The original still works on v81 but is deprecated; ours also wins over old copies bundled inside sound packs.",
+    "9_7_8/LethalExpansion_v81_Fork": "Needed by: Springfield, AllTheScrap, Druggie and Trophy (on the list). On v81 the original fails (about 17,600 errors a session).",
+    "9_7_8/LethalExpansionCore_v81_Fork": "Needed by: PlushiesPlus, AlltheScrapsMod and MikuScrap (on the list). On v81 the original fails (about 6,800 errors a session).",
+}
+for _mid in OURS:
+    if re.search(r"_v81_(Fork|Patch)$", _mid) and _mid not in FORK_WHY: sys.exit(f"{_mid} is a fork but has no FORK_WHY line")
 # Our test records (each repo's README Testing section / TESTING.md). Nothing here has been played by two people yet.
 NOBODY = " Nobody has played it with a second player yet."
 TESTED = {
@@ -143,6 +160,8 @@ for mid, (repo, prefix, title, section, kind, why, icon_path) in OURS.items():
               "ours_mod": True, "pre_v81": False, "status": "testing" if rel["isPrerelease"] else "works",
               "tested": {"level": level, "how": how}, "downloads": lr["download_count"] if lr else (m.get("downloads") or 0),
               "on_thunderstore": f"https://thunderstore.io/c/lethal-company/p/{ns}/{nm}/" if lr else ""})
+    if mid in FORK_WHY: m["fork_why"] = FORK_WHY[mid]
+    else: m.pop("fork_why", None)
     if lr: m["thunderstore_tags"] = [c["slug"] for c in lr["categories"] if c["slug"] not in ("mods", "bepinex")]
     # uploaded but not listed (hidden): only the unlinked "our mods" page (mine.html) links it, marked hidden
     m.pop("thunderstore_hidden", None)
