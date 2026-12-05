@@ -260,9 +260,10 @@ namespace ModpackBuilderSmokeTest
                 if (KillTestsWanted) { phase = "kill tests"; yield return KillTests(sor); }
                 phase = "dying";
                 sor.allowLocalPlayerDeath = true;
-                sor.localPlayerController.KillPlayer(Vector3.zero);
+                // (the kill tests may have ended the round already: an enemy killed the player; then there's nothing to kill)
+                if (!sor.localPlayerController.isPlayerDead && !sor.inShipPhase) sor.localPlayerController.KillPlayer(Vector3.zero);
                 yield return new WaitForSecondsRealtime(3f);
-                Step(sor.localPlayerController.isPlayerDead, "died");
+                Step(sor.localPlayerController.isPlayerDead || sor.inShipPhase, "died");
 
                 phase = "ship leaving";
                 for (float t = 0; t < 180 && !sor.inShipPhase; t += 1f) yield return new WaitForSecondsRealtime(1f);

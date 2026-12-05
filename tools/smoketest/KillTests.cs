@@ -66,6 +66,14 @@ namespace ModpackBuilderSmokeTest
                     string line = raw.Trim();
                     if (line == "" || line.StartsWith("#")) continue;
                     var f = line.Split('|').Select(x => x.Trim()).ToArray();
+                    // The round can end in the middle (an enemy killed the player and the ship left, 2026-12-05 MB-5mTest): the moon's
+                    // AI nodes are gone then, so stop here and let the run finish normally instead of throwing in the next step.
+                    if (f[0] != "list" && f[0] != "probe" && RoundOver(sor) is string over)
+                    {
+                        kills.AppendLine($"STOPPED before \"{line}\": {over}");
+                        failed++;
+                        break;
+                    }
                     switch (f[0])
                     {
                         case "list":
@@ -127,7 +135,19 @@ namespace ModpackBuilderSmokeTest
                             break;
                     }
                 }
-                Step(failed == 0, $"kill tests: {run} kills, {failed} didn't die");
+                Step(failed == 0, $"kill tests: {run} kills, {failed} didn't die or were stopped");
+            }
+
+            /// <summary>Why the kill steps can't go on (the round is over or ending), or null while they can.</summary>
+            static string RoundOver(StartOfRound sor)
+            {
+                if (sor == null || RoundManager.Instance == null) return "no round";
+                if (sor.inShipPhase) return "the ship is back in orbit";
+                if (sor.shipIsLeaving) return "the ship is leaving";
+                var p = sor.localPlayerController;
+                if (p == null) return "no local player";
+                if (p.isPlayerDead) return "the local player is dead" + (p.causeOfDeath != CauseOfDeath.Unknown ? $" ({p.causeOfDeath})" : "");
+                return null;
             }
 
             bool playerNear, playerTouch;
@@ -236,7 +256,7 @@ namespace ModpackBuilderSmokeTest
                 var type = Resources.FindObjectsOfTypeAll<EnemyType>().FirstOrDefault(t => t.enemyName == name);
                 if (type == null) { kills.AppendLine($"KILL {label}: no enemy called {name}"); done(false); yield break; }
                 var rm = RoundManager.Instance;
-                var nodes = type.isOutsideEnemy ? rm.outsideAINodes : rm.insideAINodes;
+                var nodes = (type.isOutsideEnemy ? rm.outsideAINodes : rm.insideAINodes)?.Where(n => n != null).ToArray();
                 if (nodes == null || nodes.Length == 0) { kills.AppendLine($"KILL {label}: no AI nodes"); done(false); yield break; }
                 var at = nodes[(node++ * 7) % nodes.Length].transform.position;
                 var made = rm.SpawnEnemyGameObject(at, 0f, -1, type);
