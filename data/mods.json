@@ -237,12 +237,12 @@
      ],
      "checked": "Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is)",
      "clashes_with": [
+      "Brutal Company Minus",
       "Company R&D",
       "Pegasus in a Jar",
       "Lategame Upgrades",
       "Interactive Terminal API",
       "LethalCompany InputUtils",
-      "Brutal Company Minus",
       "ReservedFlashlightSlot",
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
@@ -479,13 +479,13 @@
      ],
      "checked": "Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is)",
      "clashes_with": [
+      "Brutal Company Minus",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
       "Lategame Upgrades",
       "Interactive Terminal API",
       "LethalCompany InputUtils",
-      "Brutal Company Minus",
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
       "ReservedWeaponSlot",
@@ -652,13 +652,13 @@
      ],
      "checked": "Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is)",
      "clashes_with": [
+      "Brutal Company Minus",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
       "Lategame Upgrades",
       "Interactive Terminal API",
       "LethalCompany InputUtils",
-      "Brutal Company Minus",
       "ReservedFlashlightSlot",
       "LethalEmotesAPI",
       "ReservedWeaponSlot",
@@ -924,12 +924,12 @@
      ],
      "checked": "Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer)",
      "clashes_with": [
+      "Brutal Company Minus",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
       "Interactive Terminal API",
       "LethalCompany InputUtils",
-      "Brutal Company Minus",
       "ReservedFlashlightSlot",
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
@@ -1342,14 +1342,14 @@
      ],
      "checked": "Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only",
      "clashes_with": [
+      "Brutal Company Minus",
+      "Emergency Dice Updated",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
       "Lategame Upgrades",
       "Interactive Terminal API",
       "LethalCompany InputUtils",
-      "Emergency Dice Updated",
-      "Brutal Company Minus",
       "ReservedFlashlightSlot",
       "ReservedWalkieSlot",
       "ReservedWeaponSlot",
@@ -13863,7 +13863,7 @@
     "meme"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice (checked: Its decompiled code; the simulation. Not in game).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Runs the reset first, then clears Instance (checked: one-player game run 2026-12-05 with all five mods (before, with the parts): 1 error while...).",
    "harmonizer_parts": [
     {
      "part": "Quota",
@@ -13872,6 +13872,8 @@
       "MoneyForKills 1.4.4 (Plotection) has a prefix on `TimeOfDay.SetNewProfitQuota`, `MoneyPatch.ResetQuota`, that returns false (skips the game's method) while `timeUntilDeadline > 0`. That's on purpose: it keeps the quota until the deadline, instead of the game's early new quota (on v81, `StartOfRound.EndOfGame` calls `SetNewProfitQuota` at the end of every day on which `quotaFulfilled >= profitQuota`). But HarmonyX still runs every other prefix and every postfix on that call, so mods that act on \"a new quota started\" act although none did, every day the quota is met:",
       "Emergency Dice Updated 1.14.2 (slayer6409): its postfix `TimeOfDayPatch.OnNewProfitQuota` ends the \"Increased Rate\" dice effect (described as \"Increased company buying rate for this quota\") while the quota goes on."
      ],
+     "broken": "Not a v81 break: leaving a game, `Networker.OnNetworkDespawn` clears its `Instance` before its reset uses it: a `NullReferenceException`, and the rest of the reset (flying, meteors, lever shake, ...) never runs",
+     "does": "Runs the reset first, then clears `Instance`",
      "fix": [
       "Only when MoneyForKills and at least one of the three are installed; each mod found by its plugin GUID:",
       "A prefix on ProgressiveDeadline's `ProgressiveDeadline` and on Emergency Dice's `OnNewProfitQuota` returns false (skips them for this call) when `timesFulfilledQuota` hasn't changed, i.e. no new quota started. When the deadline comes, MoneyForKills lets the game's method run, the count goes up, and both run as before: ProgressiveDeadline sets the new deadline, the dice effect ends.",
@@ -13904,6 +13906,31 @@
         "Notes `timesFulfilledQuota` on the host (and clears the note). Changes nothing (when: MoneyForKills + ProgressiveDeadline, Lategame Upgrades or Emergency Dice)"
        ]
       ]
+     }
+    },
+    {
+     "part": "Emergency Dice",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#emergency-dice",
+     "problem": [
+      "`Networker.OnNetworkDespawn` sets `Networker.Instance = null` and then calls `StartOfRoundPatch.ResetSettingsShared`, which uses `Networker.Instance` part-way through. So leaving a game throws a `NullReferenceException` there, and the resets after that line (flying, meteors, the ship-lever shake, the select menu, neck effects, the networker's coroutines) never run.",
+      "What this part does. A prefix on `Networker.OnNetworkDespawn` does the same two steps in the order the mod needs (reset while the networker is still there, then clear `Instance`) and skips the original. The base `NetworkBehaviour.OnNetworkDespawn` it called last is empty. An error from the reset itself is still logged as before.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Emergency Dice Updated | 1.14.2 | `Theronguard.EmergencyDice` | one-player game run 2026-12-05 with all five mods (before, with the parts): 1 error while quitting before, 0 with the part |",
+      "Setting Emergency Dice - General / Enabled. Files: `src/ModpackHarmonizer/ModFixes/QuitFixes.cs`."
+     ],
+     "broken": "Not a v81 break: leaving a game, `Networker.OnNetworkDespawn` clears its `Instance` before its reset uses it: a `NullReferenceException`, and the rest of the reset (flying, meteors, lever shake, ...) never runs",
+     "does": "Runs the reset first, then clears `Instance`",
+     "checked": "one-player game run 2026-12-05 with all five mods (before, with the parts): 1 error while quitting before, 0 with the part",
+     "clashes_with": [],
+     "methods": {
+      "own": [
+       [
+        "`MysteryDice.Networker.OnNetworkDespawn` (Emergency Dice Updated)",
+        "Prefix (replaces it)",
+        "Reset before clearing `Instance`"
+       ]
+      ],
+      "clashing": [],
+      "game": []
      }
     }
    ],
@@ -13948,7 +13975,7 @@
     "immersive"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's Moon page part: Brutal Company Minus' numbers on the moons page with one line saying what they mean (checked: Its code (and LethalLevelLoader's, TerminalConflictFix's)).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Swaps each old name for the current one when only the current one is loaded (details) (checked: Automated one-player run 2026-12-05: all five names found, the events' items and enemies...).",
    "harmonizer_parts": [
     {
      "part": "Moon page",
@@ -13956,16 +13983,78 @@
      "problem": [
       "Brutal Company Minus 0.13.22 prints its weather multipliers next to each moon on the terminal's `moons` page as `(x1.20, x0.90)`, explained only by `Format: (xScrapValue, xScrapAmount)`. Her ask: \"Keep them, but use our modpack harmonizer to add a single line to the top of the moon page explaining them\"."
      ],
+     "broken": "Not a v81 break: with Emergency Dice Updated 1.14.2 and Moonswept 1.4.0, its Bad Dice, Cleaners, Moving Turrets and No turrets events look for those mods' assets by old names (`GetItem(MysteryDiceItem) failed` and four more) and get blank items and enemies",
+     "does": "Swaps each old name for the current one when only the current one is loaded (details)",
      "fix": [
       "Only with Brutal Company Minus, plugin `Drinkable.BrutalCompanyMinus`, and its \"Enable terminal text?\" and weather multipliers on; setting Moon page - General / Enabled: a postfix (`Priority.Last`) on `Terminal.TextPostProcess` puts one line above the moons page's header and takes out Brutal Company Minus' `Format:` line: `(xA, xB) by a moon: its weather today makes scrap worth A times as much, and B times as many pieces.` It works with LethalLevelLoader's moons page (Brutal Company Minus then uses its `ModifyTextNonVanilla`); TerminalConflictFix only hooks the terminal's word parsing, so it doesn't meet this.",
       "| Mod | Version | How it was checked | |---|---|---| | Brutal Company Minus | 0.13.22 | Its code (and LethalLevelLoader's, TerminalConflictFix's). The 2026-12-05 game run (log) found the part turned itself off: Brutal Company Minus binds its two settings after its Awake, so they were still null at our start-up; now read when the page is drawn. Rerun 2026-12-05 (log): the line is on the moons page |"
      ],
      "checked": "Its code (and LethalLevelLoader's, TerminalConflictFix's). The 2026-12-05 game run (log) found the part turned itself off: Brutal Company Minus binds its two settings after its Awake, so they were still null at our start-up; now read when the page is drawn. Rerun 2026-12-05 (log): the line is on the moons page",
      "clashes_with": [
+      "Emergency Dice Updated",
+      "Moonswept",
       "LethalLevelLoader"
      ],
      "methods": {
       "own": [],
+      "clashing": [],
+      "game": []
+     }
+    },
+    {
+     "part": "Brutal Company Minus",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#brutal-company-minus",
+     "problem": [
+      "`DDay.DestroyInstance` despawns the Warzone event's `DDay` object inside a try/catch that logs `Failed to destroy network objects.` on any failure. It runs at every ship leave (`Warzone.OnShipLeave` runs for every event, picked or not, from `EventManager.ExecuteOnShipLeave`) and from its own `StartOfRound.EndGameServerRpc` prefix. With no Warzone this round `DDay.instance` is null, so each landing logs the error (4 times in the friends pack, where No Unfair Traps keeps Warzone out).",
+      "What this part does. A prefix on `DDay.DestroyInstance`: when a spawned `DDay` exists and this is the server, the original runs as before. Otherwise it does only the original's first step (`Warzone.Active = false`) and skips the despawn, since there's nothing to despawn. Warzone itself is unchanged.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Brutal Company Minus | 0.13.22 | `Drinkable.BrutalCompanyMinus` | one-player game run 2026-12-05 with all five mods (before, with the parts): 4 errors before, 0 with the part |",
+      "Setting Brutal Company Minus - General / Enabled. Files: `src/ModpackHarmonizer/ModFixes/BrutalWarzone.cs`."
+     ],
+     "broken": "Not a v81 break: with Emergency Dice Updated 1.14.2 and Moonswept 1.4.0, its Bad Dice, Cleaners, Moving Turrets and No turrets events look for those mods' assets by old names (`GetItem(MysteryDiceItem) failed` and four more) and get blank items and enemies",
+     "does": "Swaps each old name for the current one when only the current one is loaded (details)",
+     "checked": "one-player game run 2026-12-05 with all five mods (before, with the parts): 4 errors before, 0 with the part",
+     "clashes_with": [
+      "Emergency Dice Updated",
+      "Moonswept"
+     ],
+     "methods": {
+      "own": [
+       [
+        "`BrutalCompanyMinus.Minus.MonoBehaviours.DDay.DestroyInstance` (Brutal Company Minus)",
+        "Prefix",
+        "Despawns only a spawned Warzone object, on the server"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    },
+    {
+     "part": "Brutal Company Minus names",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#brutal-company-minus-names",
+     "problem": [
+      "Some of Brutal Company Minus' events find other mods' items and enemies by asset name: `Assets.GetItem(string)` and `Assets.GetEnemy(string)` look the name up in its `Assets.ItemList` / `EnemyList` (every loaded `Item` and `EnemyType`, by name), and `Manager.RemoveSpawn(string)` removes an enemy by name. Those mods have renamed the assets since:",
+      "| Brutal Company Minus asks for | Used by | Current name | |---|---|---| | `MysteryDiceItem` | Bad Dice event (scrap turns into dice) | `Emergency Dice Script` (Emergency Dice Updated's `LoadAsset<Item>(\"Emergency Dice Script\")`) | | `Sacrificer` | Bad Dice event | `SacrificerItem` | | `Rusty` | a dice event | `RustyItem` | | `Cleaner` | Cleaners event | `EnemyCleaningDrone` | | `WalkerTurret` | Moving Turrets event; its No turrets event's `RemoveSpawn` | `EnemyMovingTurret` |",
+      "A failed lookup logs `GetItem(...) failed` / `GetEnemy(...) failed` and returns a blank `Item` or `EnemyType` with no prefab, so the Bad Dice event turned scrap into blank items, the Cleaners and Moving Turrets events had no monster, and the No turrets event left the moving turrets in.",
+      "What this part does. Prefixes on `Assets.GetItem(string)`, `Assets.GetEnemy(string)` and `Manager.RemoveSpawn(string)` swap an old name in the table above for the current one, only when the old name isn't in Brutal Company Minus' list and the current one is (so a Brutal Company Minus update that fixes the names, or a pack without those mods, runs as before). Each swap is logged once.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Brutal Company Minus | 0.13.22 | `Drinkable.BrutalCompanyMinus` | one-player game run 2026-12-05 with Emergency Dice Updated 1.14.2 and Moonswept 1.4.0 (log): all five names swapped, no \"failed\" lines; the Bad Dice event's items and the Cleaners and Moving Turrets events' enemies have their prefabs; 0 errors. The events themselves weren't picked in the run |",
+      "Setting Brutal Company Minus names - General / Enabled. Files: `src/ModpackHarmonizer/ModFixes/BrutalNames.cs`."
+     ],
+     "broken": "Not a v81 break: with Emergency Dice Updated 1.14.2 and Moonswept 1.4.0, its Bad Dice, Cleaners, Moving Turrets and No turrets events look for those mods' assets by old names (`GetItem(MysteryDiceItem) failed` and four more) and get blank items and enemies",
+     "does": "Swaps each old name for the current one when only the current one is loaded (details)",
+     "checked": "one-player game run 2026-12-05 with Emergency Dice Updated 1.14.2 and Moonswept 1.4.0 (log): all five names swapped, no \"failed\" lines; the Bad Dice event's items and the Cleaners and Moving Turrets events' enemies have their prefabs; 0 errors. The events themselves weren't picked in the run",
+     "clashes_with": [
+      "Emergency Dice Updated",
+      "Moonswept"
+     ],
+     "methods": {
+      "own": [
+       [
+        "`BrutalCompanyMinus.Assets.GetItem(string)`, `Assets.GetEnemy(string)`, `BrutalCompanyMinus.Minus.Manager.RemoveSpawn(string)` (Brutal Company Minus)",
+        "Prefix",
+        "Old item and enemy names to the current ones"
+       ]
+      ],
       "clashing": [],
       "game": []
      }
@@ -14395,7 +14484,7 @@
     "immersive"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's kill enemies part: Its mission reward lands where the last target died, not under the map. Not changed by the menu (checked: Our game check).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Finds those items again (name ignoring case, spaces and a trailing \"Item\"); drops any still missing from the pool (checked: one-player game run 2026-12-05 with all five mods (before, with the parts): Thumper...).",
    "harmonizer_parts": [
     {
      "part": "Kill enemies",
@@ -14403,6 +14492,8 @@
      "problem": [
       "Drops lost under the map. Enhanced Monsters hides a dead enemy far below the map the moment it dies, so it can be picked up as scrap. MobDrops, EnemyLoot and Huntdown's mission reward then spawn their items where the enemy *is*, and they end up down there too. They now land where the enemy died."
      ],
+     "broken": "Not a v81 break: it finds reward items by exact asset name, and Emergency Dice Updated names its dice differently (`SacrificerItem`, ...), so picking one throws `NullReferenceException` and the reward comes late or never",
+     "does": "Finds those items again (name ignoring case, spaces and a trailing \"Item\"); drops any still missing from the pool",
      "rows": [
       [
        "Supported mods",
@@ -14411,6 +14502,7 @@
      ],
      "checked": "Our game check",
      "clashes_with": [
+      "Emergency Dice Updated",
       "Enhanced Monsters",
       "MobDrops",
       "EnemyLoot"
@@ -14457,6 +14549,33 @@
         "Moves an item spawning at a hidden corpse to where the enemy died (when: Enhanced Monsters + an item-dropping mod)"
        ]
       ]
+     }
+    },
+    {
+     "part": "Huntdown",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#huntdown",
+     "problem": [
+      "Each reward pool entry finds its game item once, at `StartOfRound.Start`, by the item asset's exact name (\"Sacrificer (Item)\"). Emergency Dice Updated 1.14.2 names its dice `SacrificerItem`, `RustyItem` and `surfaceddieitem`, so those entries keep no item. When one is picked, `RoundManagerPatch.SpawnMissionReward` throws a `NullReferenceException` before anything spawns; the mission isn't ended, so it picks again next frame (a late reward), and a pool with no item found would never pay out and throw every frame (friends pack 5d test, Thumper mission).",
+      "What this part does. A prefix on `SpawnMissionReward` looks each missing entry up again in the game's item list (the same name ignoring case, spaces, \"(Clone)\" and a trailing \"Item\") and drops from the pool any still not there (one warning naming them). If nothing is left, the reward is skipped with a warning and the mission still ends.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Huntdown | 1.6.5 | `doggosuki.Huntdown` | one-player game run 2026-12-05 with all five mods (before, with the parts): only the Thumper mission on (its pool has the Sacrificer die); the part found \"Sacrificer (Item)\" as `SacrificerItem`, the reward spawned, 0 errors. The before run drew a pool with no missing item. |",
+      "Setting Huntdown - General / Enabled. Files: `src/ModpackHarmonizer/ModFixes/HuntdownRewards.cs`."
+     ],
+     "broken": "Not a v81 break: it finds reward items by exact asset name, and Emergency Dice Updated names its dice differently (`SacrificerItem`, ...), so picking one throws `NullReferenceException` and the reward comes late or never",
+     "does": "Finds those items again (name ignoring case, spaces and a trailing \"Item\"); drops any still missing from the pool",
+     "checked": "one-player game run 2026-12-05 with all five mods (before, with the parts): only the Thumper mission on (its pool has the Sacrificer die); the part found \"Sacrificer (Item)\" as `SacrificerItem`, the reward spawned, 0 errors. The before run drew a pool with no missing item.",
+     "clashes_with": [
+      "Emergency Dice Updated"
+     ],
+     "methods": {
+      "own": [
+       [
+        "`Huntdown.Patches.RoundManagerPatch.SpawnMissionReward` (Huntdown)",
+        "Prefix",
+        "Finds or drops reward items that weren't found"
+       ]
+      ],
+      "clashing": [],
+      "game": []
      }
     }
    ],
@@ -16280,6 +16399,35 @@
    ],
    "test_flags": [
     "Friends pack runs 2026-12-04/05 (with Blame Finder): a NullReferenceException in GrabbableObject.OnDestroy, twice, only while the game quits."
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: No network = not the host, so those items are skipped (checked: one-player game run 2026-12-05 with all five mods (before, with the parts): 2 errors...).",
+   "harmonizer_parts": [
+    {
+     "part": "Rats",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#rats",
+     "problem": [
+      "Its `GrabbableObject.OnDestroy` postfix asks `Plugin.IsServerOrHost`, which reads `NetworkManager.Singleton.IsServer` and `.IsHost` with no null check. Items destroyed while the game closes, after Netcode's `NetworkManager` is gone, throw a `NullReferenceException` each.",
+      "What this part does. A transpiler on `Plugin.IsServerOrHost` swaps both reads for the same reads with a null check (no network: not the server or host). With a network it answers as before.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Rats | 1.4.2 | `Snowlance.Rats` | one-player game run 2026-12-05 with all five mods (before, with the parts): 2 errors while quitting before, 0 with the part |",
+      "Setting Rats - General / Enabled. Files: `src/ModpackHarmonizer/ModFixes/QuitFixes.cs`."
+     ],
+     "broken": "Not a v81 break: closing the game, each item destroyed after the network is gone throws `NullReferenceException` in its `GrabbableObject.OnDestroy` postfix (`Plugin.IsServerOrHost` has no null check)",
+     "does": "No network = not the host, so those items are skipped",
+     "checked": "one-player game run 2026-12-05 with all five mods (before, with the parts): 2 errors while quitting before, 0 with the part",
+     "clashes_with": [],
+     "methods": {
+      "own": [
+       [
+        "`Rats.Plugin.IsServerOrHost` (Rats)",
+        "Transpiler",
+        "Null check on `NetworkManager.Singleton`"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    }
    ]
   },
   {
@@ -16533,9 +16681,9 @@
      ],
      "checked": "Our game check",
      "clashes_with": [
+      "Huntdown",
       "MobDrops",
       "EnemyLoot",
-      "Huntdown",
       "Lategame Upgrades",
       "SellBodiesFixed",
       "GetLootForKills",
@@ -17129,13 +17277,13 @@
      ],
      "checked": "Bag key B (build mode) -> 6, in its config (her answer); unload U kept",
      "clashes_with": [
+      "Brutal Company Minus",
+      "Emergency Dice Updated",
       "ReservedItemSlotCore",
       "Company R&D",
       "Lategame Upgrades",
       "Interactive Terminal API",
       "LethalCompany InputUtils",
-      "Emergency Dice Updated",
-      "Brutal Company Minus",
       "ReservedFlashlightSlot",
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
@@ -17290,13 +17438,13 @@
      ],
      "checked": "Effects key J -> Y (text setting); headlamp H kept",
      "clashes_with": [
+      "Brutal Company Minus",
+      "Emergency Dice Updated",
       "ReservedItemSlotCore",
       "Pegasus in a Jar",
       "Lategame Upgrades",
       "Interactive Terminal API",
       "LethalCompany InputUtils",
-      "Emergency Dice Updated",
-      "Brutal Company Minus",
       "ReservedFlashlightSlot",
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
@@ -17438,7 +17586,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 408,
+   "downloads": 410,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -27930,9 +28078,9 @@
      ],
      "checked": "Our game check",
      "clashes_with": [
+      "Huntdown",
       "Enhanced Monsters",
       "EnemyLoot",
-      "Huntdown",
       "Lategame Upgrades",
       "SellBodiesFixed",
       "GetLootForKills",
@@ -37281,6 +37429,35 @@
    ],
    "test_flags": [
     "Friends pack runs 2026-12-04/05 (with Blame Finder): a NullReferenceException in GameNetworkManager.StartDisconnect, once, only while the game quits."
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: No network = not the host (no giants to reset); its settings are restored as before (checked: one-player game run 2026-12-05 with all five mods (before, with the parts): 1 error while...).",
+   "harmonizer_parts": [
+    {
+     "part": "Rolling Giant",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#rolling-giant",
+     "problem": [
+      "Its `GameNetworkManager.StartDisconnect` postfix (`NetworkPatches.PlayerLeave`) reverts the synced settings and calls `CustomConfig.SetCurrentAi`, which then reads `NetworkManager.Singleton.IsHost` / `.IsServer` with no null check before resetting live giants. When the game is closed the network is already gone: \"Error while disconnecting\" (`NullReferenceException`).",
+      "What this part does. A transpiler on `CustomConfig.SetCurrentAi` swaps those two reads for the same reads with a null check (no network: not the host, so no giants to reset). Its settings are set as before.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Rolling Giant | 2.6.3 | `nomnomab.rollinggiant` | one-player game run 2026-12-05 with all five mods (before, with the parts): 1 error while quitting before, 0 with the part |",
+      "Setting Rolling Giant - General / Enabled. Files: `src/ModpackHarmonizer/ModFixes/QuitFixes.cs`."
+     ],
+     "broken": "Not a v81 break: closing the game logs \"Error while disconnecting\" (`NullReferenceException` in `CustomConfig.SetCurrentAi`, no null check on `NetworkManager.Singleton`)",
+     "does": "No network = not the host (no giants to reset); its settings are restored as before",
+     "checked": "one-player game run 2026-12-05 with all five mods (before, with the parts): 1 error while quitting before, 0 with the part",
+     "clashes_with": [],
+     "methods": {
+      "own": [
+       [
+        "`RollingGiant.Settings.CustomConfig.SetCurrentAi` (Rolling Giant)",
+        "Transpiler",
+        "Null check on `NetworkManager.Singleton`"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    }
    ]
   },
   {
@@ -38258,14 +38435,14 @@
      ],
      "checked": "Toggle T (push-to-talk) -> ` (her answer: not core)",
      "clashes_with": [
+      "Brutal Company Minus",
+      "Emergency Dice Updated",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
       "Lategame Upgrades",
       "Interactive Terminal API",
       "LethalCompany InputUtils",
-      "Emergency Dice Updated",
-      "Brutal Company Minus",
       "ReservedFlashlightSlot",
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
@@ -39194,8 +39371,8 @@
      ],
      "checked": "Its decompiled code; a player's log from the session where the deadline never came; the simulation. Not in game",
      "clashes_with": [
-      "MoneyForKills",
-      "Emergency Dice Updated"
+      "Emergency Dice Updated",
+      "MoneyForKills"
      ],
      "methods": {
       "own": [
@@ -40803,14 +40980,14 @@
      ],
      "checked": "DinguPet keeps J (seen first); LethalHands' square up J -> 7",
      "clashes_with": [
+      "Brutal Company Minus",
+      "Emergency Dice Updated",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
       "Lategame Upgrades",
       "Interactive Terminal API",
       "LethalCompany InputUtils",
-      "Emergency Dice Updated",
-      "Brutal Company Minus",
       "ReservedFlashlightSlot",
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
@@ -43984,14 +44161,14 @@
      ],
      "checked": "Manual blink C -> N, in its config",
      "clashes_with": [
+      "Brutal Company Minus",
+      "Emergency Dice Updated",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
       "Lategame Upgrades",
       "Interactive Terminal API",
       "LethalCompany InputUtils",
-      "Emergency Dice Updated",
-      "Brutal Company Minus",
       "ReservedFlashlightSlot",
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
@@ -45658,13 +45835,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.10",
+   "version": "0.1.11",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.10",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.10",
+   "github_tag": "v0.1.11",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.11",
    "prerelease": true,
    "last_updated": "2026-12-05",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.10/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.11/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -45918,9 +46095,9 @@
      ],
      "checked": "Our game check",
      "clashes_with": [
+      "Huntdown",
       "Enhanced Monsters",
       "MobDrops",
-      "Huntdown",
       "Lategame Upgrades",
       "SellBodiesFixed",
       "GetLootForKills",
@@ -46223,9 +46400,9 @@
      ],
      "checked": "Its decompiled code; the simulation below. Not in game",
      "clashes_with": [
+      "Emergency Dice Updated",
       "Lategame Upgrades",
-      "ProgressiveDeadline",
-      "Emergency Dice Updated"
+      "ProgressiveDeadline"
      ],
      "methods": {
       "own": [],
@@ -47905,14 +48082,14 @@
      ],
      "checked": "DinguPet keeps J (seen first); LethalHands' square up J -> 7",
      "clashes_with": [
+      "Brutal Company Minus",
+      "Emergency Dice Updated",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
       "Lategame Upgrades",
       "Interactive Terminal API",
       "LethalCompany InputUtils",
-      "Emergency Dice Updated",
-      "Brutal Company Minus",
       "ReservedFlashlightSlot",
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
