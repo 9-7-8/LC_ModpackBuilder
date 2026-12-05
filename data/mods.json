@@ -568,7 +568,7 @@
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: whether its upgrades are kept. Team wipe: Scrap Keeper (checked: Partly in game). Modpack Harmonizer's kill enemies part: Its Hunter sample can be stopped by the menu (checked: Our game check). Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice (checked: Its decompiled code; the simulation. Not in game). Modpack Harmonizer's Death fines part: CustomDeathPenalty's fines with Lategame Upgrades' Life Insurance: its fine until Life Insurance is bought, then Life Insurance on top (checked: Its decompiled code; the simulation below. Not in game).",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: whether its upgrades are kept. Team wipe: Scrap Keeper (checked: Partly in game). Modpack Harmonizer's kill enemies part: Its Hunter sample can be stopped by the menu (checked: Our game check). Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice (checked: Its decompiled code; the simulation. Not in game). Modpack Harmonizer's Death fines part: CustomDeathPenalty's fines with Lategame Upgrades' Life Insurance: its fine until Life Insurance is bought, then Life Insurance on top (checked: Its decompiled code; the simulation below; one-player automated game run 2026-12-05 (log)...).",
    "harmonizer_parts": [
     {
      "part": "Firing and team wipes",
@@ -740,7 +740,7 @@
       "with it, the lower of the two ways it can stack (our reading of \"most generous\"): the fine cut by Life Insurance's percentage (fine x (1 - cut), Lategame Upgrades' own rule), or the fine minus the saving Life Insurance gives in the vanilla game (fine - 20% x cut). Never below 0.",
       "Recovered bodies still pay CustomDeathPenalty's share of that fine, and the end-of-day text shows the fine used, as before. Nothing is sent: `ApplyPenalty` runs on every player's game with the same synced settings (CSync) and upgrade level (Lategame Upgrades' own sync). If ours goes wrong, CustomDeathPenalty's fine is used as it is. With this part on, the Tweaks part no longer reports the `life-insurance` clash."
      ],
-     "checked": "Its decompiled code; the simulation below. Not in game",
+     "checked": "Its decompiled code; the simulation below; one-player automated game run 2026-12-05 (log) with CustomDeathPenalty at a 10% fine: on 1000 credits with 2 dead (1 recovered), 860 left without Life Insurance, 930 at a 25% cut, 1000 at 50% and 100% (Life Insurance's level faked by a test plugin; buying it wasn't played); no Lategame Upgrades error",
      "clashes_with": [
       "CSync",
       "CustomDeathPenalty"
@@ -13630,9 +13630,9 @@
      ],
      "fix": [
       "Only with Brutal Company Minus, plugin `Drinkable.BrutalCompanyMinus`, and its \"Enable terminal text?\" and weather multipliers on; setting Moon page - General / Enabled: a postfix (`Priority.Last`) on `Terminal.TextPostProcess` puts one line above the moons page's header and takes out Brutal Company Minus' `Format:` line: `(xA, xB) by a moon: its weather today makes scrap worth A times as much, and B times as many pieces.` It works with LethalLevelLoader's moons page (Brutal Company Minus then uses its `ModifyTextNonVanilla`); TerminalConflictFix only hooks the terminal's word parsing, so it doesn't meet this.",
-      "| Mod | Version | How it was checked | |---|---|---| | Brutal Company Minus | 0.13.22 | Its code (and LethalLevelLoader's, TerminalConflictFix's). The 2026-12-05 game run (log) found the part turned itself off: Brutal Company Minus binds its two settings after its Awake, so they were still null at our start-up; now read when the page is drawn. Not run in the game again yet |"
+      "| Mod | Version | How it was checked | |---|---|---| | Brutal Company Minus | 0.13.22 | Its code (and LethalLevelLoader's, TerminalConflictFix's). The 2026-12-05 game run (log) found the part turned itself off: Brutal Company Minus binds its two settings after its Awake, so they were still null at our start-up; now read when the page is drawn. Rerun 2026-12-05 (log): the line is on the moons page |"
      ],
-     "checked": "Its code (and LethalLevelLoader's, TerminalConflictFix's). The 2026-12-05 game run (log) found the part turned itself off: Brutal Company Minus binds its two settings after its Awake, so they were still null at our start-up; now read when the page is drawn. Not run in the game again yet",
+     "checked": "Its code (and LethalLevelLoader's, TerminalConflictFix's). The 2026-12-05 game run (log) found the part turned itself off: Brutal Company Minus binds its two settings after its Awake, so they were still null at our start-up; now read when the page is drawn. Rerun 2026-12-05 (log): the line is on the moons page",
      "clashes_with": [
       "LethalLevelLoader"
      ],
@@ -27979,7 +27979,7 @@
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only). Modpack Harmonizer's Death fines part: CustomDeathPenalty's fines with Lategame Upgrades' Life Insurance: its fine until Life Insurance is bought, then Life Insurance on top (checked: Its decompiled code; the simulation below. Not in game).",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only). Modpack Harmonizer's Death fines part: CustomDeathPenalty's fines with Lategame Upgrades' Life Insurance: its fine until Life Insurance is bought, then Life Insurance on top (checked: Its decompiled code; the simulation below; one-player automated game run 2026-12-05 (log)...).",
    "harmonizer_parts": [
     {
      "part": "Tweaks",
@@ -28040,7 +28040,7 @@
       "no Life Insurance: CustomDeathPenalty's fine, unchanged;",
       "Recovered bodies still pay CustomDeathPenalty's share of that fine, and the end-of-day text shows the fine used, as before. Nothing is sent: `ApplyPenalty` runs on every player's game with the same synced settings (CSync) and upgrade level (Lategame Upgrades' own sync). If ours goes wrong, CustomDeathPenalty's fine is used as it is. With this part on, the Tweaks part no longer reports the `life-insurance` clash."
      ],
-     "checked": "Its decompiled code; the simulation below. Not in game",
+     "checked": "Its decompiled code; the simulation below; one-player automated game run 2026-12-05 (log) with CustomDeathPenalty at a 10% fine: on 1000 credits with 2 dead (1 recovered), 860 left without Life Insurance, 930 at a 25% cut, 1000 at 50% and 100% (Life Insurance's level faked by a test plugin; buying it wasn't played); no Lategame Upgrades error",
      "clashes_with": [
       "Lategame Upgrades",
       "CSync"
