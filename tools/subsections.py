@@ -9,10 +9,14 @@ Sub-sections outside moons (moons: tools/moon-themes.py), her asks of 2026-12-02
 import json, re
 d = json.load(open("data/mods.json", encoding="utf-8"))
 P = json.load(open("data/packages.json", encoding="utf-8"))
+# her ask, 2026-12-05: "create a sub category under ship looks for furniture, and move all the furniture there."
+FURNITURE = {"quackandcheese/MirrorDecor", "Beaniebe/Beanies_Furniture", "Ratijas/HookahPlace", "ScienceBird/MoreCupboards",
+             "MelanieMelicious/MelanieMelicious_Utility_Furniture_Pack", "mattymatty/FurnitureLock", "mr_hat/BasedDecorPlacement"}
 SUIT_TOOLS = {"x753/More_Suits", "Verity/TooManySuits", "Hexnet111/SuitSaver", "BatTeam/LethalFashion", "9_7_8/SuitTailor"}
 d["subsections"] = {
     "cosmetics-suits": ["vanilla-mesh", "new-mesh", "suit-tools"],
     "gear": ["gear-content", "gear-tweaks", "shotgun", "flashlight", "reserved-slots"],
+    "ship-looks": ["ship-looks-main", "furniture"],
 }
 def deps(i):
     return " ".join(P.get(i.replace("/", "-"), {}).get("deps") or [])
@@ -27,6 +31,8 @@ for m in d["mods"]:
                            "shotgun" if re.search(r"shotgun|\bshells\b", text) else
                            "flashlight" if re.search(r"flash ?lights?", text) else
                            "gear-content" if "content" in m.get("kind", []) else "gear-tweaks")
+    elif s == "ship-looks":
+        m["subsection"] = "furniture" if i in FURNITURE else "ship-looks-main"
     elif s != "moons":
         m.pop("subsection", None)
 json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)

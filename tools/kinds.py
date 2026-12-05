@@ -39,7 +39,7 @@ EXCEPT = {
     "XuXiaolan/CodeRebirth": BOTH, "HQ_Team/LethalThingsReloaded": CONTENT, "zealsprince/Malfunctions": BOTH,
     "coderCleric/Poltergeist": BOTH, "Tubbbe/Mystery_Button": CONTENT, "IntegrityChaos/Frailty": BOTH,
     "FlipMods/MoreBlood": CONTENT, "Snowlance/LethalWashing": TWEAK, "KawaiiBone/Remnants": BOTH, "Zaggy1024/OpenBodyCams": BOTH, "quackandcheese/MirrorDecor": CONTENT,
-    "mr_hat/BasedDecorPlacement": TWEAK, "SlapItNow/LethalHands": TWEAK, "Wataame/EternalFlashLights": TWEAK,
+    "mr_hat/BasedDecorPlacement": TWEAK, "mattymatty/FurnitureLock": TWEAK, "SlapItNow/LethalHands": TWEAK, "Wataame/EternalFlashLights": TWEAK,
     "POTATOH/MoreCompanyCosmeticSorter": TWEAK, "CptDristyler/InsanityModV81": TWEAK, "LTGVE/VeryLateCompany": TWEAK,
     # gear is tweaks by default (2026-12-02); these add new gear
     "9_7_8/PegasusInAJar": CONTENT, "Scoops/LethalPhones": CONTENT, "Flof/MemeSoundboard": CONTENT, "WhiteSpike/Shopping_Cart": CONTENT,

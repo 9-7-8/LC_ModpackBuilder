@@ -125,8 +125,8 @@
     "libraries"
    ],
    "rank": 4,
-   "section": "library",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials: 10M+ downloads (her rule, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -160,8 +160,8 @@
     "serverside"
    ],
    "rank": 5,
-   "section": "gear",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials: 10M+ downloads (her rule, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": false,
@@ -215,8 +215,7 @@
    "test_flags_old": [
     "Oldest batches F and G 2026-12-02: throws a NullReferenceException in SessionManager.OnSaveGameValues while the game saves on leaving (once in each). Landing, dying and leaving were fine.",
     "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then."
-   ],
-   "subsection": "reserved-slots"
+   ]
   },
   {
    "id": "Rune580/LethalCompany_InputUtils",
@@ -230,8 +229,8 @@
     "libraries"
    ],
    "rank": 6,
-   "section": "library",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials: 10M+ downloads (her rule, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": false,
@@ -465,8 +464,8 @@
     "interiors"
    ],
    "rank": 11,
-   "section": "library",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials: 10M+ downloads (her rule, 2026-12-05).",
    "status": "works",
    "notes": "Friends pack, 2026-12-04: 1.7.13 logs \"Foggy ... Resetting For Safety!\" when a moon's fog settings are out of order (seen landing on Atlas Abyss). It fixes the values itself; the moon's data is the cause.",
    "pre_v81": false,
@@ -773,8 +772,8 @@
     "misc"
    ],
    "rank": 14,
-   "section": "library",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials: LethalLib (10M+ downloads, core) needs it (her rule, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -1141,8 +1140,8 @@
     "misc"
    ],
    "rank": 23,
-   "section": "library",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials: LethalLevelLoader (10M+ downloads, core) needs it (her rule, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -1246,8 +1245,8 @@
     "libraries"
    ],
    "rank": 26,
-   "section": "library",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials: LethalLib (10M+ downloads, core) needs it (her rule, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": false,
@@ -1840,8 +1839,8 @@
     "misc"
    ],
    "rank": 42,
-   "section": "library",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials: Lategame_Upgrades (10M+ downloads, core) needs it (her rule, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -2440,8 +2439,8 @@
     "libraries"
    ],
    "rank": 56,
-   "section": "library",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials: Lategame_Upgrades (10M+ downloads, core) needs it (her rule, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": false,
@@ -3664,7 +3663,8 @@
    ],
    "test_flags_old": [
     "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it."
-   ]
+   ],
+   "subsection": "furniture"
   },
   {
    "id": "ButteryStancakes/MaskFixes",
@@ -31591,7 +31591,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
-   }
+   },
+   "subsection": "ship-looks-main"
   },
   {
    "id": "JacuJ/YippeeTwo",
@@ -32038,7 +32039,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "furniture"
   },
   {
    "id": "super_fucking_cool_and_badass_team/MPLCPP",
@@ -32356,23 +32358,24 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "cosmetics-3d",
-   "why_here": "",
+   "section": "ship-looks",
+   "why_here": "Ship furniture placement.",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "furniture"
   },
   {
    "id": "DiFFoZ/DiFFoZTweaks",
@@ -33158,7 +33161,8 @@
     "immersive",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "furniture"
   },
   {
    "id": "TestAccount666/ShipWindows",
@@ -33191,7 +33195,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "ship-looks-main"
   },
   {
    "id": "mattymatty/EntranceTeleportOptimizations",
@@ -33639,7 +33644,8 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "subsection": "furniture"
   },
   {
    "id": "consequential/Oxygen",
@@ -34187,8 +34193,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "cosmetics-3d",
-   "why_here": "",
+   "section": "ship-looks",
+   "why_here": "Ship furniture placement.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -34203,7 +34209,8 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "subsection": "furniture"
   },
   {
    "id": "ButteryStancakes/LethalCompletionist",
@@ -34630,7 +34637,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "ship-looks-main"
   },
   {
    "id": "rectorado/Kenjis_Weathers",
@@ -43728,11 +43736,7 @@
    "needed_by": [
     "quackinggander/SCPPosters",
     "itekso/SCP_Posters",
-    "ZordAndCo/FunPosters",
-    "femboytv/FemboysAndFirearms",
-    "femboytv/LethalReynolds",
-    "femboytv/BoykisserPosters",
-    "femboytv/DeepRockPosters"
+    "ZordAndCo/FunPosters"
    ],
    "tested": {
     "level": "group",
@@ -44510,7 +44514,8 @@
    "live_tested": {
     "versions": "0.1.0",
     "date": "2026-12-04"
-   }
+   },
+   "subsection": "ship-looks-main"
   },
   {
    "id": "9_7_8/BlameFinder",
@@ -45500,7 +45505,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "ship-looks-main"
   },
   {
    "id": "mborsh/Wider_Ship_Mod",
@@ -45532,7 +45538,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "ship-looks-main"
   },
   {
    "id": "MelanieMelicious/MelanieMelicious_Utility_Furniture_Pack",
@@ -45565,7 +45572,8 @@
     "immersive",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "furniture"
   },
   {
    "id": "ZordAndCo/FunPosters",
@@ -45605,194 +45613,8 @@
     "popular",
     "needs-deprecated",
     "pre-v81"
-   ]
-  },
-  {
-   "id": "femboytv/FemboysAndFirearms",
-   "namespace": "femboytv",
-   "name": "FemboysAndFirearms",
-   "description": "COMPATIBLE WITH v45. Adds 32 randomly changing Femboys & Firearms posters and paintings",
-   "downloads": 409132,
-   "last_updated": "2024-04-27",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/femboytv-FemboysAndFirearms-1.2.3.png",
-   "thunderstore_tags": [
-    "clientside",
-    "asset-replacements",
-    "poster"
    ],
-   "sources": [
-    "ship-looks-2026-12-05"
-   ],
-   "section": "ship-looks",
-   "why_here": "The ship's posters and paintings.",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": true,
-   "kind": [
-    "content"
-   ],
-   "vibe": [
-    "meme"
-   ],
-   "deprecated_via": [
-    "femboytv-LethalPosters"
-   ],
-   "tags": [
-    "content",
-    "meme",
-    "popular",
-    "needs-deprecated",
-    "pre-v81"
-   ]
-  },
-  {
-   "id": "femboytv/LethalReynolds",
-   "namespace": "femboytv",
-   "name": "LethalReynolds",
-   "description": "COMPATIBLE WITH v45. Adds 7 randomly changing Ryan Reynolds posters and paintings",
-   "downloads": 341542,
-   "last_updated": "2024-04-27",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/femboytv-LethalReynolds-1.2.3.png",
-   "thunderstore_tags": [
-    "clientside",
-    "cosmetics",
-    "asset-replacements",
-    "poster"
-   ],
-   "sources": [
-    "ship-looks-2026-12-05"
-   ],
-   "section": "ship-looks",
-   "why_here": "The ship's posters and paintings.",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": true,
-   "kind": [
-    "content"
-   ],
-   "vibe": [
-    "meme",
-    "pop-culture"
-   ],
-   "deprecated_via": [
-    "femboytv-LethalPosters"
-   ],
-   "tags": [
-    "content",
-    "meme",
-    "pop-culture",
-    "popular",
-    "needs-deprecated",
-    "pre-v81"
-   ]
-  },
-  {
-   "id": "femboytv/BoykisserPosters",
-   "namespace": "femboytv",
-   "name": "BoykisserPosters",
-   "description": "COMPATIBLE WITH v45. Adds 6 randomly changing Boykisser posters and paintings",
-   "downloads": 278229,
-   "last_updated": "2024-04-27",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/femboytv-BoykisserPosters-1.2.3.png",
-   "thunderstore_tags": [
-    "clientside",
-    "cosmetics",
-    "asset-replacements",
-    "poster"
-   ],
-   "sources": [
-    "ship-looks-2026-12-05"
-   ],
-   "section": "ship-looks",
-   "why_here": "The ship's posters and paintings.",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": true,
-   "kind": [
-    "content"
-   ],
-   "vibe": [
-    "meme",
-    "pop-culture"
-   ],
-   "deprecated_via": [
-    "femboytv-LethalPosters"
-   ],
-   "tags": [
-    "content",
-    "meme",
-    "pop-culture",
-    "popular",
-    "needs-deprecated",
-    "pre-v81"
-   ]
-  },
-  {
-   "id": "femboytv/DeepRockPosters",
-   "namespace": "femboytv",
-   "name": "DeepRockPosters",
-   "description": "COMPATIBLE WITH v45. Adds 16 randomly changing Deep Rock Galactic posters and paintings",
-   "downloads": 205353,
-   "last_updated": "2024-04-27",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/femboytv-DeepRockPosters-1.2.3.png",
-   "thunderstore_tags": [
-    "clientside",
-    "cosmetics",
-    "asset-replacements",
-    "poster"
-   ],
-   "sources": [
-    "ship-looks-2026-12-05"
-   ],
-   "section": "ship-looks",
-   "why_here": "The ship's posters and paintings.",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": true,
-   "kind": [
-    "content"
-   ],
-   "vibe": [
-    "immersive",
-    "pop-culture"
-   ],
-   "deprecated_via": [
-    "femboytv-LethalPosters"
-   ],
-   "tags": [
-    "content",
-    "immersive",
-    "pop-culture",
-    "popular",
-    "needs-deprecated",
-    "pre-v81"
-   ]
-  },
-  {
-   "id": "femboytv/LethalPaintings",
-   "namespace": "femboytv",
-   "name": "LethalPaintings",
-   "description": "COMPATIBLE WITH v45. Allows for editing of paintings",
-   "downloads": 1541000,
-   "last_updated": "2024-04-27",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/femboytv-LethalPaintings-1.2.3.png",
-   "thunderstore_tags": [],
-   "sources": [
-    "dependency"
-   ],
-   "section": "library",
-   "why_here": "Needed by mods on this list.",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": true,
-   "kind": [
-    "tweak"
-   ],
-   "tags": [
-    "tweak",
-    "popular",
-    "pre-v81"
-   ]
+   "subsection": "ship-looks-main"
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -46083,6 +45905,26 @@
    "why": "Deprecated 2026-12-03: merged into our Modpack Harmonizer (its firing and team wipes part); its GitHub repo is archived.",
    "replaced_by": "9_7_8/Modpack_Harmonizer",
    "github_repo": "9-7-8/LC_FiringAndTeamWipePatcher"
+  },
+  {
+   "id": "femboytv/FemboysAndFirearms",
+   "why": "Removed 2026-12-05, her call: \"remove femboytv (nsfw, we don't need nsfw)\"."
+  },
+  {
+   "id": "femboytv/LethalReynolds",
+   "why": "Removed 2026-12-05, her call: \"remove femboytv (nsfw, we don't need nsfw)\"."
+  },
+  {
+   "id": "femboytv/BoykisserPosters",
+   "why": "Removed 2026-12-05, her call: \"remove femboytv (nsfw, we don't need nsfw)\"."
+  },
+  {
+   "id": "femboytv/DeepRockPosters",
+   "why": "Removed 2026-12-05, her call: \"remove femboytv (nsfw, we don't need nsfw)\"."
+  },
+  {
+   "id": "femboytv/LethalPaintings",
+   "why": "Removed 2026-12-05, her call: \"remove femboytv (nsfw, we don't need nsfw)\" (LethalPaintings: only those packs needed it)."
   }
  ],
  "section_rules": {
@@ -46219,6 +46061,10 @@
    "shotgun",
    "flashlight",
    "reserved-slots"
+  ],
+  "ship-looks": [
+   "ship-looks-main",
+   "furniture"
   ]
  }
 }
