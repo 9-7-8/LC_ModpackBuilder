@@ -552,6 +552,7 @@ function render() {
           <div class="desc">${esc(m.description)}</div>
           ${m.github_repo ? `<div class="auto">Ours. Packs made here take it from <a href="${esc(m.github_url)}" target="_blank" rel="noopener">its GitHub release ${esc(m.github_tag)}</a>${m.prerelease ? " (a pre-release: not played by two people yet)" : ""}${m.on_thunderstore ? `, not from <a href="${esc(m.on_thunderstore)}" target="_blank" rel="noopener">Thunderstore</a>, which may have an older version` : ""}.</div>` : ""}
           ${m.why_here ? `<div class="why">${esc(m.why_here)}</div>` : ""}
+          ${m.unique ? `<div class="why uniq" title="${esc("Audited " + (m.audited || ""))}">Audited. Unique here: ${esc(m.unique)}</div>` : ""}
           ${(m.test_flags || []).map(t => `<div class="flag">⚠ ${esc(t)}</div>`).join("")}
           ${m.broken_via ? `<div class="via">Needs ${m.broken_via.map(esc).join(", ")}, which ${m.broken_via.length > 1 ? "are" : "is"} broken on v81.</div>` : ""}
           ${m.fork ? `<div class="fork">Use instead: <a href="${esc(m.fork.url)}" target="_blank" rel="noopener">${esc(m.fork.label)}</a>${m.fork.github ? ` (<a href="${esc(m.fork.github)}" target="_blank" rel="noopener">source</a>)` : ""}. ${esc(m.fork.note)}</div>` : ""}

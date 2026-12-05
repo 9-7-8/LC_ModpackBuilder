@@ -50,6 +50,20 @@ GROUPS = [
                              "Snowlance/Rats", "slayer6409/Emergency_Dice_Updated", "SoftDiamond/RollingGiant", "bcs4313/Soul_Devourer_Enemy",
                              "slayer6409/NightOfTheLivingMimic", "flerouwu/LC_FastStartup", "doggosuki/Huntdown"}),   # credit comes from tests/runs/2026-12-04-MB-5d/mods.yml
 ]
+# 5bs audit (2026-12-05): runs whose profiles were deleted but whose Blame Finder report is kept. Credit comes from the
+# report's plugin list ("... from Namespace-Name version"); mods it names under errors of their own get none.
+# Paths are relative to the Claude folder. NOT_CREDITED: known problems Blame Finder doesn't count (mod-decisions.md).
+BLAME_RUNS = [
+    ("friends-pack/group-logs/5d-run3-blame.txt", "2026-12-04", "friends pack 5d, run 3"),
+    ("friends-pack/group-logs/5d-run4-blame.txt", "2026-12-04", "friends pack 5d, run 4"),
+    ("friends-pack/group-logs/5d-final-blame.txt", "2026-12-04", "friends pack 5d, final"),
+    ("friends-pack/group-logs/next-2026-12-05-blame.txt", "2026-12-05", "friends pack update"),
+    ("friends-pack/group-logs/hands-2026-12-05-blame.txt", "2026-12-05", "friends pack update with Lethal Hands"),
+    ("friends-pack/group-logs/ffe-2026-12-05-blame.txt", "2026-12-05", "friends pack update with Fairer Fire Exits"),
+    ("modpack-harmonizer/test-logs/2026-12-05-MB-MHCasino2/BlameFinder-report.txt", "2026-12-05", "Modpack Harmonizer's Lethal Casino run"),
+    ("modpack-harmonizer/test-logs/2026-12-05-MB-MHSymb-fix1/BlameFinder-report.txt", "2026-12-05", "Modpack Harmonizer's Symbiosis run"),
+]
+NOT_CREDITED = {"AntlerShed/EnemySkinRegistry", "Lega/TheDoctor", "x753/Peepers"}
 # solo runs: mod -> date (the mod + its own dependencies)
 SOLO = {
     "Pooble/LCBetterSaves": "2026-12-01", "FlipMods/HotbarPlus": "2026-12-01", "Yorimor/CustomStoryLogs": "2026-12-01",
@@ -158,7 +172,14 @@ FLAGS.update({
     "elmish/LCJailbird": _5D + "same asset bundle as ProjectSCP/SCPequipment's jailbird: \"another AssetBundle with the same files is already loaded\" and \"JAILBIRD BUNDLE IS NULL\". Don't use both.",
     "Inculta/SCP087B_Death_Music_Replacement": _5D + "ships its own CustomSounds.dll, which loads instead of the CustomSounds you installed (e.g. our v81 fork).",
     "mrgrm7/LethalCasino": "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
-    "Ccode_lang/The_Rolling_Chair": _5D + "after it died (killed by another enemy, EverythingCanDieAlternative + SellBodies installed) the log filled with \"Start coroutine B!!!\" without end (4,164 lines). Left out.",
+    "Ccode_lang/The_Rolling_Chair": _5D + "after it died the log filled with \"Start coroutine B!!!\" (4,164 lines). That line is the vanilla game's own log (an enemy's search ending), and showed in a 5d run without the chair too, so the chair was wrongly blamed (broken-mods-plan.md #15). No errors of its own in run 3; a re-test on its own is still to do.",
+    "Snowlance/Rats": "Friends pack runs 2026-12-04/05 (with Blame Finder): a NullReferenceException in GrabbableObject.OnDestroy, twice, only while the game quits.",
+    "slayer6409/Emergency_Dice_Updated": "Friends pack runs 2026-12-04/05 (with Blame Finder): a NullReferenceException in NetworkManager.ShutdownInternal, once, only while the game quits.",
+    "SoftDiamond/RollingGiant": "Friends pack runs 2026-12-04/05 (with Blame Finder): a NullReferenceException in GameNetworkManager.StartDisconnect, once, only while the game quits.",
+    "MikuOreo/Fairer_Fire_Exits": "Friends pack run 2026-12-05 (with Blame Finder): a NullReferenceException in its GameNetworkManager.Disconnect prefix, once, when the game is closed while hosting (it skips that call's other patches).",
+    "slayer6409/NightOfTheLivingMimic": "Friends pack 5d, 2026-12-04 (with Blame Finder): logs its ASCII-art banner as a Fatal line at load; nothing fails.",
+    "doggosuki/Huntdown": "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Failed to get networkobject reference for scrap\" 5 times on landing (RoundManager.SyncScrapValuesClientRpc), so some scrap values may not reach other players.",
+    "bcs4313/Soul_Devourer_Enemy": "Friends pack 5d, 2026-12-04 (with Blame Finder): one Unity audio error (invalid seek position) on the moon.",
     "Reiko88/Observer": _5D + "a NullReferenceException in ObserversAI.PlayAtmosphereClientRpc (4 times). Left out.",
     "ProjectSCP/SCP966": _5D + "after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out.",
     "DrinkableWater/Brutal_Company_Minus": _5D + "(1) NullReferenceException at start-up: it reads Mimics' spawn-weight NetworkVariables as static fields (Mimics 2.7.4 has them per instance), so its compatibility events after Mimics are never added; (2) \"Failed to destroy network objects.\" twice per ship leave; (3) when it restores a moon's enemy list as the ship leaves, a vent already set to spawn an enemy it had added throws ArgumentOutOfRangeException every frame until the moon unloads (193 in one run). It still runs.",
@@ -170,7 +191,8 @@ def give(mid, level, how):
     m = by.get(mid)
     if not m: return
     cur = m.get("tested")
-    if cur and RANK[cur["level"]] >= RANK[level]: return
+    if m.get("ours_mod"): return   # our own mods get their levels from add-our-mods.py (their Testing sections)
+    if cur and RANK.get(cur["level"], 0) >= RANK[level]: return
     m["tested"] = {"level": level, "how": how}
 
 for prof, date, bad in GROUPS:
@@ -178,6 +200,15 @@ for prof, date, bad in GROUPS:
     for mid in mods:
         if mid in bad: continue
         give(mid, "group", f"{date}: loaded in a group of {len(mods)} mods, with no errors of its own")
+        if by.get(mid, {}).get("status") == "untested": by[mid]["status"] = "works"
+_reports = [(open(os.path.join("..", p), encoding="utf-8", errors="replace").read(), date, label) for p, date, label in BLAME_RUNS]
+own = set()   # errors of its own in ANY of these runs: no credit from any of them
+for s, _, _ in _reports:
+    own |= {f"{a}/{b}" for a, b in re.findall(r"^=== .*?\(([\w.]+?)-([\w.]+?) [\d.]+\):", s, re.M)}
+for s, date, label in _reports:
+    loaded = {f"{a}/{b}" for a, b in re.findall(r" from ([\w.]+?)-([\w.]+?) [\d.]+$", s, re.M)}
+    for mid in loaded - own - NOT_CREDITED:
+        give(mid, "group", f"{date}: loaded in a group of {len(loaded)} mods ({label}), with no errors of its own")
         if by.get(mid, {}).get("status") == "untested": by[mid]["status"] = "works"
 for mid, date in SOLO.items():
     give(mid, "solo", f"{date}: tested on its own (with only its dependencies)")
@@ -209,6 +240,8 @@ for mid, (patch, why, lvl, how) in PATCHED.items():
     if why not in m["test_flags"]: m["test_flags"].append(why)
     m["tested"] = {"level": lvl, "how": how}
 for mid, f in FLAGS.items():
+    if mid == "Ccode_lang/The_Rolling_Chair":
+        by[mid]["test_flags"] = [x for x in by[mid].get("test_flags", []) if "Start coroutine B" not in x or x == f]
     if f not in by[mid].setdefault("test_flags", []): by[mid]["test_flags"].append(f)
 for mid, (by_, why) in DEPRECATED.items():
     m = by[mid]; m["status"] = "broken"; m["broken_v81"] = True; m["deprecated"] = True; m["superseded_by"] = by_

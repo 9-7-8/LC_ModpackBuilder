@@ -17,6 +17,13 @@ MINOR = {
     "mrov/LethalRichPresenceExperimental": "one error because Discord wasn't running",
     "BaronDrakula/ReservedAnimalSlot": "one load error for its NeedyCats support when NeedyCats isn't installed",
     "itekso/SCPCB_Soundpack": "two of its sound sets don't load; the rest work",
+    "Snowlance/Rats": "an error only while the game quits",
+    "slayer6409/Emergency_Dice_Updated": "an error only while the game quits",
+    "SoftDiamond/RollingGiant": "an error only while the game quits",
+    "MikuOreo/Fairer_Fire_Exits": "an error only when the game is closed while hosting",
+    "slayer6409/NightOfTheLivingMimic": "its start-up banner logged at Fatal level",
+    "bcs4313/Soul_Devourer_Enemy": "one audio seek error on the moon",
+    "Ccode_lang/The_Rolling_Chair": "the log flood was the vanilla game's own line, not the chair",
     "skypenguin/Alpha_Warhead_Meltdown": "the warning announcer sounds aren't replaced; the rest work",
 }
 
