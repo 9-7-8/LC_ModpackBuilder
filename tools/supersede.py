@@ -6,6 +6,7 @@ deprecated ones. Three ways a pair gets marked, each with a one-line reason:
 - "works" (DECISIONS with rule "works"): "Works on v81 should always supercede doesn't work, but this requires them both
   to be tested": same job, both tested by us (status works/broken or `tested` set), the old one broken on v81 and
   the new one works, whatever the dates and downloads. Untested mods are never superseded this way.
+- "her" (DECISIONS with rule "her"): her explicit call after a code check; dates and downloads aren't checked.
 - "variant" (VARIANTS): "Yes, all variants": content variants of the same thing (reskins, model swaps, sound packs
   of the same enemy/item/sound), grouped by what they change. Inside a group the strict rule applies pairwise; each
   beaten mod points at the most downloaded group member that beats it and isn't beaten itself.
@@ -42,19 +43,31 @@ DECISIONS = [
      "JetpackFixes removes the random jetpack explosions this one only warns about; newer and more downloaded."),   # her yes, 2026-12-04
     ("Yorimor/CustomStoryLogs", "Magic_Wesley/CustomStoryLogsFixed",
      "Same library; ours tests: the original crashes on v81 (solo run), the fixed one works.", "works"),
+    # her calls after the 2026-12-04 code check (rule "her": her explicit pick, so dates/downloads aren't checked)
+    ("taffyko/BetterSprayPaint", "MINE9289/BetterSprayPaintForkColors",
+     "Same mod plus 7 colours, the belt-slot fix and the v81 tank fix built in", "her"),
+    ("Aspect/BetterSprayPaint_v80Fix", "MINE9289/BetterSprayPaintForkColors",
+     "Same mod plus 7 colours, the belt-slot fix and the v81 tank fix built in", "her"),
+    ("Renegades/FlashlightToggle", "FlipMods/ReservedFlashlightSlot",
+     "Its F key works without the reserved slot; both on F would toggle twice", "her"),
+    ("PixL/KeepFurniture", "ButteryStancakes/KeepUnlocks",
+     "Covers it with KeepFurniture and KeepUpgrades on; lets the game's fired reset run (safer)", "her"),
 ]
 
 # Pairs that pass the rule but aren't clear enough to mark: for her to decide (not applied).
-BORDERLINE = [
-    ("PixL/KeepFurniture", "ButteryStancakes/KeepUnlocks", "Same job, but KeepFurniture is in the friends pack and Modpack Harmonizer offers both as choices."),
-    ("taffyko/BetterSprayPaint", "MINE9289/BetterSprayPaintForkColors", "Original is deprecated; two routes to v81 (this fork, or Aspect's v80Fix that needs the original)."),
-    ("dopadream/BarberMaterialTweaks", "ButteryStancakes/BarberFixes", "Overlap on Barber fixes, not clear BarberFixes covers the materials."),
-    ("SalakStudios/BetterShotgunShells", "MegaPiggy/BuyableShotgunShells", "Both sell shells; BetterShotgunShells also spawns them on T3 moons."),
-    ("Renegades/WalkieUse", "FlipMods/ReservedWalkieSlot", "The slot also gives a talk key, but WalkieUse works without the reserved slots."),
-    ("Renegades/FlashlightToggle", "FlipMods/ReservedFlashlightSlot", "The slot also gives a toggle key, but FlashlightToggle works without the reserved slots."),
-    ("iyeq/IyeQs_Coroner_Edit", "EliteMasterEric/Coroner", "An edit of Coroner with modded-monster messages; Coroner now has an API and integration mods."),
-    ("DiFFoZ/CompanyCruiserFix", "DiggC/CruiserImproved", "Not checked that CruiserImproved fixes the dropship error on custom moons."),
-    ("Fudoki/SCPSL_ESCAPE_MELTDOWN", "sapphlre/SCPSecretLaboratoryEscapeMusic", "Same idea (SCP:SL escape music), different takes: taste."),
+BORDERLINE = [   # verdicts from the 2026-12-04 code check (decompiled DLLs vs v81); her call: leave unmarked
+    ("dopadream/BarberMaterialTweaks", "ButteryStancakes/BarberFixes",
+     "NO: BarberFixes only fixes AI and sound; it never touches the Barber's material, which is all BarberMaterialTweaks changes. Use both."),
+    ("SalakStudios/BetterShotgunShells", "MegaPiggy/BuyableShotgunShells",
+     "PARTLY: MegaPiggy covers (and does better) the store part; BetterShotgunShells also adds shells as rare scrap on Rend, Dine and Titan."),
+    ("Renegades/WalkieUse", "FlipMods/ReservedWalkieSlot",
+     "PARTLY: the slot's X key only uses the walkie in your hand or in the bought slot; WalkieUse talks through any walkie in the normal inventory."),
+    ("iyeq/IyeQs_Coroner_Edit", "EliteMasterEric/Coroner",
+     "NO: a repack of Coroner 2.2.0 with ~30 extra English lines Coroner lacks; but it clashes with Coroner 2.4.2's text files (safer: Coroner + an add-on messages mod)."),
+    ("DiFFoZ/CompanyCruiserFix", "DiggC/CruiserImproved",
+     "NO: CompanyCruiserFix fixes the drop ship on pre-v56 custom moons; CruiserImproved never patches the drop ship. Different fixes."),
+    ("Fudoki/SCPSL_ESCAPE_MELTDOWN", "sapphlre/SCPSecretLaboratoryEscapeMusic",
+     "NO: two different PizzaTowerEscapeMusic packs that conflict (Fudoki's overwrites PTEM and FacilityMeltdown configs, has per-place alarms); pick one."),
 ]
 
 # Content variants of the same thing, by what they change (her rule: "Yes, all variants"). Reviewed by hand, 2026-12-04.
@@ -68,8 +81,10 @@ VARIANTS = {
     "Thumper swaps": ["swaptzy/SonicThumper", "Juustiiin/DIO_Thumper"],
     "Apparatus / meltdown music": ["sapphlre/SCPSecretLaboratoryEscapeMusic", "Juustiiin/Alpha_Warhead_Meltdown_UPDATED",
                                    "skypenguin/Alpha_Warhead_Meltdown", "FxRbit_PixelParty/Custom_Meltdown", "AZoT22/Alpha_Warhead_Meltdown_Lightweight",
-                                   "Lucah08/SCPSecretLaboratoryEscapeMusic", "Fudoki/SCPSL_ESCAPE_MELTDOWN", "novanator/CASSIEAparatusDetonationSequence",
+                                   "Lucah08/SCPSecretLaboratoryEscapeMusic", "novanator/CASSIEAparatusDetonationSequence",
                                    "BTW/SCPMeltdown1000QuotaStareEscapeMusic", "lilscp/musicacancerosa"],
+    # Fudoki/SCPSL_ESCAPE_MELTDOWN left out (her call, 2026-12-04): not a variant; a different PTEM pack that
+    # overwrites PTEM/FacilityMeltdown configs and conflicts with sapphlre's (see BORDERLINE).
     "SCP: Secret Laboratory sound packs": ["Ezio_Bugmaker/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
                                            "Razz/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music"],
     "Catnap player models": ["Shadowie/Catnap", "pokefranzi/Catnap", "pokefranzi/Catnap_Adult_AU"],
@@ -116,6 +131,7 @@ def blocked(old, new, rule="strict"):
     if old["status"] in HERS: return f"status {old['status']} (hers)"
     b = bad_target(new)
     if b: return f"the replacement is {b}"
+    if rule == "her": return None   # her explicit call: dates and downloads not checked
     if rule == "works":
         if not (tested(old) and tested(new)): return "not both tested by us"
         if not (old["status"] == "broken" or old.get("broken_v81")): return "the old one isn't tested broken on v81"
