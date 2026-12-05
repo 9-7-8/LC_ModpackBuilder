@@ -59,6 +59,9 @@ DECISIONS = [
      "Same patch; KeepScrap also fixes the end-of-round stats and the game-over text", "her"),   # her call, 2026-12-05
     ("neahyu_friends/PreventLoosingScrap", "MrHydralisk/SaveOurLoot",
      "Same per-item chance to keep each ship item after a wipe (SaveEachChance); SaveOurLoot is newer, more downloaded, needs no ConfigurableCompany, and adds save-all chance, value-based saving and belt bag/cruiser handling."),
+    # shotgun audit 2026-12-05 (QUEUE 5bn, READMEs): BetterShotgun sells shells at the terminal AND spawns them as scrap on moons (all moons, rarity set in its config); BetterShotgunShells does only that (Rend, Dine, Titan)
+    ("SalakStudios/BetterShotgunShells", "Hypick/BetterShotgun",
+     "Same job (shells in the store and as scrap on moons); BetterShotgun is newer, more downloaded, works on any moon, and also improves the shotgun itself (no misfire, ammo count, reload options)."),
 ]
 
 # Pairs that pass the rule but aren't clear enough to mark: for her to decide (not applied).
@@ -72,8 +75,11 @@ BORDERLINE = [   # verdicts from the 2026-12-04 code check (decompiled DLLs vs v
      "KEEP BOTH (her call, 2026-12-05; both in Interior fixes > Apparatus with their differences). PARTLY: both punish pulling the apparatus (QUEUE 5bl: \"may be redundant\"), differently: FacilityMeltdown = 2-minute meltdown, explosion, Geiger counter; LethalRadiation = hourly damage and blur inside, apparatus value. FacilityMeltdown is in the friends pack."),
     ("dopadream/BarberMaterialTweaks", "ButteryStancakes/BarberFixes",
      "NO: BarberFixes only fixes AI and sound; it never touches the Barber's material, which is all BarberMaterialTweaks changes. Use both."),
-    ("SalakStudios/BetterShotgunShells", "MegaPiggy/BuyableShotgunShells",
-     "PARTLY: MegaPiggy covers (and does better) the store part; BetterShotgunShells also adds shells as rare scrap on Rend, Dine and Titan."),
+    # shotgun audit 2026-12-05 (QUEUE 5bn), from each README/changelog
+    ("Entity378/BuyableShotgunPlus", "MegaPiggy/BuyableShotgun",
+     "PARTLY: both sell a shotgun at the terminal; Plus also sells ammo (MegaPiggy needs its BuyableShotgunShells for that) and its shotgun is a different item (own name and texture, fires twice as fast, never misfires). Plus is newer but far fewer downloads, so the rule fails."),
+    ("MegaPiggy/BuyableShotgun", "Hypick/BetterShotgun",
+     "PARTLY: Hypick's BetterShotgun also sells the shotgun and shells (plus shells as scrap on moons, no misfire, ammo count, reload options), so it covers both MegaPiggy mods and more, but it is older and less downloaded, so the rule fails. The friends pack uses the two MegaPiggy mods."),
     ("Renegades/WalkieUse", "FlipMods/ReservedWalkieSlot",
      "PARTLY: the slot's X key only uses the walkie in your hand or in the bought slot; WalkieUse talks through any walkie in the normal inventory."),
     ("iyeq/IyeQs_Coroner_Edit", "EliteMasterEric/Coroner",

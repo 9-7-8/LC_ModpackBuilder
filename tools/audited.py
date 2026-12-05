@@ -8,6 +8,7 @@ import json
 
 AUDITS = {   # key: (date, what was audited, where the notes are)
     "firing": ("2026-12-05", "Fired / team wipe section (QUEUE 5bh)", "../modpack-builder-firing-audit-2026-12-05.md (local)"),
+    "shotgun": ("2026-12-05", "Gear > Shotgun (QUEUE 5bn)", "tools/supersede.py DECISIONS/BORDERLINE, shotgun audit comments"),
     "apparatus": ("2026-12-05", "Facility Meltdown vs Lethal Radiation (QUEUE 5bl)", "../modpack-builder-firing-audit-2026-12-05.md (local)"),
 }
 
@@ -31,6 +32,16 @@ AUDITED = {   # id: (audit key, unique line)
     "loaforc/FacilityMeltdown": ("apparatus", "A 2-minute meltdown and explosion after the apparatus is pulled, with a Geiger counter."),
     "gamehog44/LethalRadiation": ("apparatus", "Damage every hour and screen blur inside after the apparatus is pulled, and it sets the apparatus value."),
     "lethal_coder/PizzaProbabilityUpdated": ("apparatus", "An add-on for Facility Meltdown: a per-moon chance of the meltdown."),
+    # shotgun (gear > shotgun)
+    "MegaPiggy/BuyableShotgun": ("shotgun", "The vanilla shotgun in the store, nothing else (pair it with Buyable Shotgun Shells)."),
+    "MegaPiggy/BuyableShotgunShells": ("shotgun", "Vanilla shells in the store, nothing else."),
+    "Entity378/BuyableShotgunPlus": ("shotgun", "Its own store shotgun (new name and texture, fires twice as fast, never misfires) and its ammo; saves both properly."),
+    "Hypick/BetterShotgun": ("shotgun", "The most complete: store shotgun and shells, shells as scrap on moons, no misfire, ammo count, infinite ammo/reload and friendly-fire options."),
+    "Entity378/HexiBetterShotgunFixed": ("shotgun", "The only one that changes how it hits: 10 pellets with tracers instead of vanilla's odd hit area, Nutcrackers included."),
+    "SalakStudios/BetterShotgunShells": ("shotgun", "Nothing beyond Better Shotgun: shells in the store and on Rend, Dine and Titan."),
+    "dopadream/HexiShotgunTweaks": ("shotgun", "An add-on for Hexi Better Shotgun: tracer colours, or no tracers."),
+    "itekso/SlipperyShotgun": ("shotgun", "The only joke one: a chance to drop the gun after a shot, with silly extras (confetti, explosion)."),
+    "DuskWise/DeadlyShotgun": ("shotgun", "Sound only: a deeper, heavier blast."),
 }
 
 if __name__ == "__main__":

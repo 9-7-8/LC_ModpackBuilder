@@ -1794,7 +1794,9 @@
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
    },
-   "subsection": "shotgun"
+   "subsection": "shotgun",
+   "audited": "2026-12-05: Gear > Shotgun (QUEUE 5bn)",
+   "unique": "Vanilla shells in the store, nothing else."
   },
   {
    "id": "Renegades/FlashlightToggle",
@@ -2025,7 +2027,9 @@
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
    },
-   "subsection": "shotgun"
+   "subsection": "shotgun",
+   "audited": "2026-12-05: Gear > Shotgun (QUEUE 5bn)",
+   "unique": "The vanilla shotgun in the store, nothing else (pair it with Buyable Shotgun Shells)."
   },
   {
    "id": "KoderTeh/Boombox_Controller",
@@ -22824,7 +22828,9 @@
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
    },
-   "subsection": "shotgun"
+   "subsection": "shotgun",
+   "audited": "2026-12-05: Gear > Shotgun (QUEUE 5bn)",
+   "unique": "Its own store shotgun (new name and texture, fires twice as fast, never misfires) and its ammo; saves both properly."
   },
   {
    "id": "4902/Cruiser_Additions",
@@ -23562,7 +23568,9 @@
      }
     }
    ],
-   "subsection": "shotgun"
+   "subsection": "shotgun",
+   "audited": "2026-12-05: Gear > Shotgun (QUEUE 5bn)",
+   "unique": "The most complete: store shotgun and shells, shells as scrap on moons, no misfire, ammo count, infinite ammo/reload and friendly-fire options."
   },
   {
    "id": "DistinctBlaze/DistinctMoonVariety",
@@ -23928,7 +23936,9 @@
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
    },
-   "subsection": "shotgun"
+   "subsection": "shotgun",
+   "audited": "2026-12-05: Gear > Shotgun (QUEUE 5bn)",
+   "unique": "The only one that changes how it hits: 10 pellets with tracers instead of vanilla's odd hit area, Nutcrackers included."
   },
   {
    "id": "Nases/Quick_Drop",
@@ -24121,13 +24131,19 @@
     "tweak",
     "immersive",
     "popular",
+    "superseded",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
    },
-   "subsection": "shotgun"
+   "subsection": "shotgun",
+   "superseded_by": "Hypick/BetterShotgun",
+   "superseded_why": "Same job (shells in the store and as scrap on moons); BetterShotgun is newer, more downloaded, works on any moon, and also improves the shotgun itself (no misfire, ammo count, reload options).",
+   "audited": "2026-12-05: Gear > Shotgun (QUEUE 5bn)",
+   "unique": "Nothing beyond Better Shotgun: shells in the store and on Rend, Dine and Titan.",
+   "needed_by": []
   },
   {
    "id": "goblinfiend/Druggie",
@@ -31561,7 +31577,9 @@
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
    },
-   "subsection": "shotgun"
+   "subsection": "shotgun",
+   "audited": "2026-12-05: Gear > Shotgun (QUEUE 5bn)",
+   "unique": "An add-on for Hexi Better Shotgun: tracer colours, or no tracers."
   },
   {
    "id": "TheNameIsTyler/TurretSettings",
@@ -31674,7 +31692,9 @@
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
    },
-   "subsection": "shotgun"
+   "subsection": "shotgun",
+   "audited": "2026-12-05: Gear > Shotgun (QUEUE 5bn)",
+   "unique": "The only joke one: a chance to drop the gun after a shot, with silly extras (confetti, explosion)."
   },
   {
    "id": "Toshizuno/HideNotifications",
@@ -31855,7 +31875,9 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "shotgun"
+   "subsection": "shotgun",
+   "audited": "2026-12-05: Gear > Shotgun (QUEUE 5bn)",
+   "unique": "Sound only: a deeper, heavier blast."
   },
   {
    "id": "DaXcess/NoJumpDelay",
