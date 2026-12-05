@@ -13319,7 +13319,42 @@
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
    },
-   "subsection": "interior-fixes-main"
+   "subsection": "interior-fixes-main",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Sends both calls through a helper that calls the same game method, so Symbiosis works as written (checked: one-player game run with FairAI 2026-12-05 (before: a landmine killed a bug carrying a...).",
+   "harmonizer_parts": [
+    {
+     "part": "Symbiosis",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#symbiosis",
+     "problem": [
+      "Two Symbiosis methods call `HoarderBugAI` methods that are private in v81 (Symbiosis was built against a copy of the game with everything public), so the game refuses them with `MethodAccessException`:",
+      "`Mod_HoarderBug.PostKillEnemy` (its \"Item Death Drop\" setting, on by default) runs inside `EnemyAI.KillEnemy` whenever a hoarding bug holding an item dies, and calls `DropItemAndCallDropRPC`. The exception also stops the rest of `HoarderBugAI.KillEnemy`, whose own drop never runs: the dead bug keeps the item in its mandibles, where nobody can take it.",
+      "`Mod_ExtensionLadder.PreItemActivate` (a bug \"using\" an extension ladder it carries drops it) calls `DropItem`, and throws the same way.",
+      "It happens with Symbiosis alone, whenever a bug carrying something dies. FairAI makes it common: its turrets and landmines kill hoarding bugs (in the test before the fix, a landmine killed a bug carrying a spray can: one error, and the can stayed on the dead bug).",
+      "What this part does. A transpiler on each of those two Symbiosis methods sends the call through a small helper that calls the same game method by reflection. What Symbiosis does is unchanged. If either call isn't found (another Symbiosis version), the part turns itself off. Once a bug has dropped a ladder that way, the game's `ExtensionLadderItem.ItemActivate` goes on to set it up and then calls `playerHeldBy.DiscardHeldObject()` with no player holding it: a `NullReferenceException` every time (Symbiosis' own logic, seen in the rerun). A third transpiler, on `ExtensionLadderItem.ItemActivate`, skips only that call when no player holds the ladder; with a player holding it (the only way the game itself gets there) nothing changes. It is only added when Symbiosis is installed.",
+      "Symbiosis and FairAI otherwise. Their code was read side by side (decompiled, 2026-12-05): they patch different methods (FairAI replaces `HoarderBugAI.HitEnemy` and adds turret, landmine and quicksand patches; Symbiosis/NuclearLibrary patch `EnemyAI.DoAIInterval`, `EnemyAI.KillEnemy`, `HoarderBugAI.DropItem`, `GrabbableObject.ItemActivate` and the `Start` methods), and a bug FairAI kills still goes through `KillEnemy`, where Symbiosis' drop runs. Nothing else clashes. FairAI 1.6.1 was in all three runs; this part doesn't change it.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Symbiosis | 1.0.8 | `niceh.Symbiosis` | one-player game run with FairAI 2026-12-05 (before: a landmine killed a bug carrying a spray can, `MethodAccessException`, the can stayed on the dead bug; ladder error found; with the part): a bug killed holding a spray can dropped it, a bug used an extension ladder (dropped and set up, no error), FairAI's turret killed a bug holding a can and the can dropped; Symbiosis' item use ran; 0 errors |",
+      "Setting Symbiosis - General / Enabled. Files: `src/ModpackHarmonizer/ModFixes/Symbiosis.cs`."
+     ],
+     "broken": "Two of its calls go to `HoarderBugAI` methods v81 made private (`DropItemAndCallDropRPC`, `DropItem`): `MethodAccessException` whenever a hoarding bug dies holding an item (its \"Item Death Drop\", on by default), which also stops the rest of the bug's `KillEnemy`, so the dead bug keeps the item where nobody can take it; and when a bug uses an extension ladder",
+     "does": "Sends both calls through a helper that calls the same game method, so Symbiosis works as written",
+     "checked": "one-player game run with FairAI 2026-12-05 (before: a landmine killed a bug carrying a spray can, `MethodAccessException`, the can stayed on the dead bug; ladder error found; with the part): a bug killed holding a spray can dropped it, a bug used an extension ladder (dropped and set up, no error), FairAI's turret killed a bug holding a can and the can dropped; Symbiosis' item use ran; 0 errors",
+     "clashes_with": [
+      "FairAI"
+     ],
+     "methods": {
+      "own": [
+       [
+        "`Symbiosis.ModBehaviours.Mod_HoarderBug.PostKillEnemy`, `Symbiosis.ModBehaviours.Mod_ExtensionLadder.PreItemActivate` (Symbiosis)",
+        "Transpiler",
+        "Their calls to `HoarderBugAI.DropItemAndCallDropRPC` and `DropItem` (private in v81) go through a helper that calls the same method"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    }
+   ]
   },
   {
    "id": "Ccode_lang/SirenHead",
@@ -31133,7 +31168,33 @@
    },
    "subsection": "apparatus",
    "audited": "2026-12-05: Facility Meltdown vs Lethal Radiation (QUEUE 5bl)",
-   "unique": "Damage every hour and screen blur inside after the apparatus is pulled, and it sets the apparatus value."
+   "unique": "Damage every hour and screen blur inside after the apparatus is pulled, and it sets the apparatus value.",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Takes that postfix out and adds one that does what it means: the radiation text while the apparatus is out and no enemy... (checked: one-player game run with Facility Meltdown 2026-12-05 (before: a monster at the door, the...).",
+   "harmonizer_parts": [
+    {
+     "part": "Lethal Radiation",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#lethal-radiation",
+     "problem": [
+      "Its postfix on `EntranceTeleport.Update` (`EntranceTeleportPatch.UpdatePatch`) writes the entrance's hover tip on every frame: \"[Radiation detected!]\" once the apparatus is out, otherwise \"Enter: [LMB]\". The game sets \"[Near activity detected!]\" when a monster is within 7.7 m of the inside of the door (checked once a second), so the postfix wipes that warning out on the next frame, with or without the apparatus pulled (seen in the game run before the fix: a monster at the door, the tip stayed \"Enter: [LMB]\"). And its on/off flag is one value shared by all outside entrances, so once the apparatus is out they take turns: with a main entrance and one fire exit, one always says radiation and the other \"Enter: [LMB]\"; with an odd number, each flips every frame. This happens with Lethal Radiation alone.",
+      "What this part does. It takes that postfix out of `EntranceTeleport.Update` and adds its own, which does what it means to: while the apparatus is out and no monster is near the door, every outside entrance says \"[Radiation detected!]\"; otherwise the game's own tip stands (the monster warning, or \"Enter: [LMB]\"). Its damage, blur and apparatus value are unchanged.",
+      "With Facility Meltdown. Facility Meltdown 2.7.5 and Lethal Radiation were read side by side (decompiled, 2026-12-05). They don't patch the same methods in a way that breaks either: both add to `LungProp.EquipItem` (Facility Meltdown starts the meltdown, Lethal Radiation marks the apparatus as pulled), and both run. Pulling the apparatus starts both: the meltdown countdown and explosion, and radiation damage and blur, which add up (each mod's own effect, kept as they are). One overlap is left as it is: both can set the apparatus' value. Facility Meltdown sets it by default (240, times its weather multiplier); Lethal Radiation only when its \"override apparatus value\" setting is turned on (default off), and then its value is the one that counts, because it runs later.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Lethal Radiation | 1.2.2 | `LethalRadiation` | one-player game run with Facility Meltdown 2026-12-05 (before: a monster at the door, the tip stayed \"Enter: [LMB]\"; with the part): apparatus pulled (Facility Meltdown's meltdown started), \"[Radiation detected!]\" steady at both outside entrances, and with a monster at the door the game's \"[Near activity detected!]\" warning shows; 0 errors |",
+      "Setting Lethal Radiation - General / Enabled. Files: `src/ModpackHarmonizer/ModFixes/Radiation.cs`."
+     ],
+     "broken": "Not a v81 break: its `EntranceTeleport.Update` postfix writes the entrance's hover tip every frame, so the game's \"[Near activity detected!]\" warning never shows, and once the apparatus is pulled its one shared on/off flag makes the outside entrances take turns (some say \"[Radiation detected!]\", others \"Enter: [LMB]\", or it flickers)",
+     "does": "Takes that postfix out and adds one that does what it means: the radiation text while the apparatus is out and no enemy is near the door, otherwise the game's own tip",
+     "checked": "one-player game run with Facility Meltdown 2026-12-05 (before: a monster at the door, the tip stayed \"Enter: [LMB]\"; with the part): apparatus pulled (Facility Meltdown's meltdown started), \"[Radiation detected!]\" steady at both outside entrances, and with a monster at the door the game's \"[Near activity detected!]\" warning shows; 0 errors",
+     "clashes_with": [
+      "Facility Meltdown"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": []
+     }
+    }
+   ]
   },
   {
    "id": "TestAccount666/NoPocketSounds",
