@@ -62,6 +62,10 @@ namespace ModpackBuilderSmokeTest
             string phase = "loading";
             int errorCount, exceptionCount;
             bool quitting;
+            // --mb-stop-on-error: end the run at the first error or exception (2026-12-04, her ask: don't sit through a whole
+            // run once a pack is known to be broken). Waits 3 s so Blame Finder can name the mod, then writes and quits.
+            static readonly bool StopOnError = Environment.GetCommandLineArgs().Contains("--mb-stop-on-error");
+            volatile string firstError; float firstErrorAt = -1f;
 
             void Awake() => Application.logMessageReceivedThreaded += OnLog;
 
@@ -71,6 +75,8 @@ namespace ModpackBuilderSmokeTest
                 lock (errors)
                 {
                     if (type == LogType.Exception) exceptionCount++; else errorCount++;
+                    if (firstError == null) firstError = $"[{phase}] {type}: {(msg ?? "").Split('
+')[0]}";
                     if (errors.Length < 400000)
                         errors.AppendLine($"[{phase}] {type}: {msg}\n    {string.Join("\n    ", (stack ?? "").Split('\n').Where(l => l.Trim().Length > 0).Take(6))}");
                 }
@@ -85,6 +91,11 @@ namespace ModpackBuilderSmokeTest
             void Update()
             {
                 if (!quitting && Time.realtimeSinceStartup > GiveUpAfter) Finish($"GAVE UP after {GiveUpAfter:0} s during '{phase}'");
+                if (StopOnError && !quitting && firstError != null)
+                {
+                    if (firstErrorAt < 0f) firstErrorAt = Time.realtimeSinceStartup;
+                    else if (Time.realtimeSinceStartup - firstErrorAt > 3f) Finish($"STOPPED AT FIRST ERROR ({firstError})");
+                }
             }
 
             static void DeleteSave()
