@@ -22,12 +22,35 @@ APPARATUS = {"loaforc/FacilityMeltdown", "gamehog44/LethalRadiation", "lethal_co
 DISPLAY = {"LethalCompanyModding/LCUltrawide_Community", "DaXcess/LethalCompanyVR", "Rozebud/FOV_Adjust",
            "Rumi/FixCameraResolution", "nodelll/kruumys_FixResolution"}
 LOADING = {"Bertogim/LoadingScreen", "chuxiaaaa/LoadingInfo", "Darkbrewery/Emblem", "Enova/LoadingTips", "ZaboomafooW/BetterLoadingScreen"}
+# her words, 2026-12-05: "each section of the Pop Culture section should be split into Moons/Interiors, Monsters, Cosmetics,
+# Scrap, Other. That is the hierarchy, so something that adds both a monster and scrap goes into monsters."
+FRANCHISE = ("scp", "mascot-horror", "unreal", "oneshot-deltarune", "minecraft")
+FR_SUBS = ["fr-moons", "fr-monsters", "fr-cosmetics", "fr-scrap", "fr-other"]
+FR_OVERRIDE = {   # checked by hand 2026-12-05 where the keyword rules below guess wrong
+    "AuroraBytes/Scopophobia": "fr-monsters", "ProjectSCP/SCP939": "fr-monsters", "TomatoRob/SCP999": "fr-monsters",
+    "The_Autumn_Reign/SCP_Videos_Redone_The_2nd_Time": "fr-other", "MemeSCP/MrKiplingSounds": "fr-other",
+    "Juustiiin/Alpha_Warhead_Meltdown_UPDATED": "fr-other", "gerpy/Gerpys_Ambience_and_Escape_Music": "fr-other",
+    "novanator/CASSIEAparatusDetonationSequence": "fr-other", "J_Mods/CreepyBrackens": "fr-other",
+    "pineapple3333/Bracken_Neck_UwU": "fr-other",
+    "Badham_Mods/SCP_Scrap_Breached": "fr-scrap",
+    "JoshPack/SCP096": "fr-cosmetics", "H3reward/Scp1471_Malo_CryptiaEdit": "fr-cosmetics", "TeamClark/SCP_Foundation_Suit": "fr-cosmetics",
+}
+def fr_sub(m):
+    if m["id"] in FR_OVERRIDE: return FR_OVERRIDE[m["id"]]
+    t = (m["name"].replace("_", " ") + " " + (m.get("description") or "")).lower()
+    tags = set(m.get("thunderstore_tags") or [])
+    if re.search(r"\bmoons?\b|\binteriors?\b|dungeon", t) or tags & {"moons", "interiors"}: return "fr-moons"
+    if re.search(r"monster|enemy|enemies|entity|creature|replaces? the (bracken|coil)", t) or "monsters" in tags: return "fr-monsters"
+    if re.search(r"suits?\b|cosmetic|skin|player ?model|hats?\b", t) or tags & {"suits", "cosmetics"}: return "fr-cosmetics"
+    if re.search(r"scrap|items?\b|weapon", t) or tags & {"items", "equipment"}: return "fr-scrap"
+    return "fr-other"
 SUIT_TOOLS = {"x753/More_Suits", "Verity/TooManySuits", "Hexnet111/SuitSaver", "BatTeam/LethalFashion", "9_7_8/SuitTailor"}
 d["subsections"] = {
     "cosmetics-suits": ["vanilla-mesh", "new-mesh", "suit-tools"],
     "gear": ["gear-content", "gear-tweaks", "cruiser", "vehicles", "shotgun", "flashlight", "reserved-slots"],
     "interior-fixes": ["interior-fixes-main", "apparatus"],
     "hud": ["hud-main", "display", "loading-screen"],
+    **{f: FR_SUBS for f in FRANCHISE},
     "ship-looks": ["ship-looks-main", "furniture"],
 }
 def deps(i):
@@ -45,6 +68,8 @@ for m in d["mods"]:
                            "flashlight" if re.search(r"flash ?lights?", text) else
                            "cruiser" if re.search(r"cruiser", text) else
                            "gear-content" if "content" in m.get("kind", []) else "gear-tweaks")
+    elif s in FRANCHISE:
+        m["subsection"] = fr_sub(m)
     elif s == "hud":
         m["subsection"] = "display" if i in DISPLAY else "loading-screen" if i in LOADING else "hud-main"
     elif s == "interior-fixes":
