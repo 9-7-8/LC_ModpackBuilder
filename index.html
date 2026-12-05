@@ -502,10 +502,14 @@ function tray() {
   // only shows when someone unticked the harmonizer
   const recs = Object.entries(needPatch).filter(([p, l]) => !picked.has(p) && data.mods.some(m => m.id === p))
     .map(([p, l]) => `<span class="rec">You picked ${l.length} mod${l.length > 1 ? "s" : ""} ${esc(p.split("/")[1].replace(/_/g, " "))} supports: add it so ${l.length > 1 ? "they work together" : "it works with the rest of your pack"}.</span>`).join("");
+  // mods that can't share a pack, counting the ones picked add-ons pull in (her call, 2026-12-05)
+  const clash = data.mods.filter(m => (m.not_together || []).length && need.has(m.id.replace("/", "-"))
+    && m.not_together.some(o => need.has(o.replace("/", "-"))));
+  const clashMsg = clash.length ? `<span class="rec" style="color:#e06c6c">${clash.map(m => esc(m.name.replace(/_/g, " "))).join(", ")} can't be in the same pack: ${esc(clash[0].not_together_why)}.</span>` : "";
   const nx = Object.keys(packx.extras).length, ng = packGithub().length;
   t.innerHTML = picked.size || nx
     ? `${packx.name ? `<span class="keep"><b>${esc(packx.name)}</b></span>` : ""}<span class="keep"><b>${picked.size}</b> picked + ${deps} they need</span>${nx ? `<span>${nx} not on this list (from a pack code)</span>` : ""}${ng ? `<span>${ng} from GitHub</span>` : ""}<span class="keep">about <b>${bytes(size)}</b></span><button id="traymore" class="keep" aria-expanded="${trayOpen}">${trayOpen ? "Less" : "More"}</button>
-       <button id="clearall">Uncheck everything</button><button id="dlpack">Download modpack file</button><button id="dllauncher">Download Pack Launcher file</button>${recs}${bad ? `<span style="color:#e06c6c">${bad} picked ${bad === 1 ? "is" : "are"} broken on v81</span>` : ""}
+       <button id="clearall">Uncheck everything</button><button id="dlpack">Download modpack file</button><button id="dllauncher">Download Pack Launcher file</button>${recs}${clashMsg}${bad ? `<span style="color:#e06c6c">${bad} picked ${bad === 1 ? "is" : "are"} broken on v81</span>` : ""}
        <span class="muted">The modpack file opens in r2modman or the Thunderstore Mod Manager: Import profile, then From file.${ng ? " It can't fetch GitHub releases (our own mods), so it tells you which to import by hand; the Pack Launcher file installs them too." : ""}</span>
        <span class="muted">Added up from each mod's download size, which is close to what it takes in the profile folder.${unknown ? ` ${unknown} have no size yet.` : ""}</span>`
     : `<span class="muted">Tick mods to see how big your modpack folder would be.</span>`;
@@ -563,6 +567,7 @@ function render() {
           ${m.github_repo ? `<div class="auto">Ours. Packs made here take it from <a href="${esc(m.github_url)}" target="_blank" rel="noopener">its GitHub release ${esc(m.github_tag)}</a>${m.prerelease ? " (a pre-release: not played by two people yet)" : ""}${m.on_thunderstore ? `, not from <a href="${esc(m.on_thunderstore)}" target="_blank" rel="noopener">Thunderstore</a>, which may have an older version` : ""}.</div>` : ""}
           ${m.why_here ? `<div class="why">${esc(m.why_here)}</div>` : ""}
           ${m.paid_why ? `<div class="why">Needs a paid service: ${esc(m.paid_why)}.</div>` : ""}
+          ${(m.not_together || []).length ? `<div class="why">Can't be in the same pack as ${m.not_together.map(i => esc(i.split("/")[1].replace(/_/g, " "))).join(" or ")}: ${esc(m.not_together_why)}.</div>` : ""}
           ${m.unique ? `<div class="why uniq" title="${esc("Audited " + (m.audited || ""))}">Audited. Unique here: ${esc(m.unique)}</div>` : ""}
           ${(m.test_flags || []).map(t => `<div class="flag">⚠ ${esc(t)}</div>`).join("")}
           ${m.broken_via ? `<div class="via">Needs ${m.broken_via.map(esc).join(", ")}, which ${m.broken_via.length > 1 ? "are" : "is"} broken on v81.</div>` : ""}
