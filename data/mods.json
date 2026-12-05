@@ -14236,15 +14236,11 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out."
-   ],
    "tags": [
     "content",
     "immersive",
     "pop-culture",
-    "popular",
-    "errors"
+    "popular"
    ],
    "kind": [
     "content"
@@ -14254,7 +14250,10 @@
     "pop-culture"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer fixes it on v81: Goes back to roaming, as when it loses a player (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...)."
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Goes back to roaming, as when it loses a player (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...).",
+   "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out."
+   ]
   },
   {
    "id": "AriDev/JesterFree",
@@ -14675,15 +14674,11 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out."
-   ],
    "tags": [
     "content",
     "immersive",
     "pop-culture",
-    "popular",
-    "errors"
+    "popular"
    ],
    "kind": [
     "content"
@@ -14693,7 +14688,10 @@
     "pop-culture"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer fixes it on v81: Skips the undefined tag (nothing used it) (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...)."
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Skips the undefined tag (nothing used it) (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...).",
+   "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out."
+   ]
   },
   {
    "id": "Wexop/BigMouth",
@@ -15929,14 +15927,10 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out."
-   ],
    "tags": [
     "tweak",
     "immersive",
     "popular",
-    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -15987,6 +15981,9 @@
       "game": []
      }
     }
+   ],
+   "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out."
    ]
   },
   {
@@ -24001,8 +23998,7 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Oldest batch L 2026-12-02: it needs LethalCompanyInputUtils but doesn't list it; without InputUtils its start-up stops while patching (ReflectionTypeLoadException in PatchExcept), so it likely does nothing. Install InputUtils with it.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out."
+    "Oldest batch L 2026-12-02: it needs LethalCompanyInputUtils but doesn't list it; without InputUtils its start-up stops while patching (ReflectionTypeLoadException in PatchExcept), so it likely does nothing. Install InputUtils with it."
    ],
    "kind": [
     "content",
@@ -24055,6 +24051,9 @@
       "game": []
      }
     }
+   ],
+   "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out."
    ]
   },
   {
@@ -40703,9 +40702,6 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out."
-   ],
    "kind": [
     "content"
    ],
@@ -40718,7 +40714,6 @@
     "immersive",
     "pop-culture",
     "popular",
-    "errors",
     "pre-v81"
    ],
    "tested": {
@@ -40758,6 +40753,9 @@
       "game": []
      }
     }
+   ],
+   "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out."
    ]
   },
   {
@@ -40782,9 +40780,6 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out."
-   ],
    "kind": [
     "content"
    ],
@@ -40796,11 +40791,13 @@
     "content",
     "immersive",
     "pop-culture",
-    "popular",
-    "errors"
+    "popular"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer fixes it on v81: Makes that call the new way (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...)."
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Makes that call the new way (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...).",
+   "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out."
+   ]
   },
   {
    "id": "BrotherPig/Dclass_Suits",
