@@ -16121,7 +16121,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 325,
+   "downloads": 333,
    "last_updated": "2026-12-04",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -16168,7 +16168,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 375,
+   "downloads": 378,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -42208,6 +42208,40 @@
     "tweak",
     "new",
     "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/No_Turrets",
+   "namespace": "9_7_8",
+   "name": "No_Turrets",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "No Turrets",
+   "description": "Turrets are gone. Stops the game's turrets from spawning and removes ones other mods spawn, or swaps them for another trap (landmine, spike trap, random, or a modded one). Host only.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_NoTurrets",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_NoTurrets/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-05",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_NoTurrets/v0.1.0/release/icon.png",
+   "section": "interior-fixes",
+   "why_here": "Removes turrets, or swaps them for another trap; host only.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "none",
+    "how": "2026-12-04: built and checked against the v81 game code only; not run in the game yet. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "tweak"
    ]
   }
  ],
