@@ -46330,8 +46330,8 @@
    "sources": [
     "weather-2026-12-05"
    ],
-   "section": "weather",
-   "why_here": "The eclipse ambience sound (her rule: eclipse counts as weather).",
+   "section": "sounds",
+   "why_here": "Sound swap only: the eclipse ambience and the Ghost Girl's cry, as The Boiled One (Doctor Nowhere).",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -46339,7 +46339,8 @@
     "content"
    ],
    "vibe": [
-    "immersive"
+    "immersive",
+    "pop-culture"
    ],
    "deprecated_via": [
     "Clementinise-CustomSounds",
@@ -46348,6 +46349,7 @@
    "tags": [
     "content",
     "immersive",
+    "pop-culture",
     "popular",
     "needs-deprecated",
     "pre-v81"

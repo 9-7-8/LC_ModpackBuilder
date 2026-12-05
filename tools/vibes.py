@@ -38,6 +38,7 @@ MEME = {
 # her third tag (2026-12-01): anything that references another property (games, films, comics, SCP, internet memes),
 # on top of immersive or meme. Moons in the pop-culture sub-section get it automatically.
 POP = {
+    "RoidVoid335/The_Boiled_Ambience",   # The Boiled One, Doctor Nowhere's analog horror (2026-12-05)
     "JoshPack/Kratos", "My_Little_Team/Arctic_Survival_Suit", "Pee_John_Labs/Fortnite_Fishstick", "Pee_John_Labs/LethalIsaac", "Pee_John_Labs/Lethal_Master_Chief", "Pee_John_Labs/Lethal_Ugandan", "doppelwrangler/Gabriel_Suit", "doppelwrangler/V1_and_V2_Suits", "happyfrosty/FrostySuits", "MordenX/KanamiReplacementMod",
     "Spantle/BidenSoda", "TestAccount666/VoidLeak", "lvnqa/GojoScrap", "rainbow137/MikuScrap", "BoboBoba/XIVItems",
     "Pikmanfan2002/PikminScrap", "RealeStudios/SM64Scrap", "Canigou_Sudio/Sonic_Scraps", "RealeStudios/WhompsFortress",
