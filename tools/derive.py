@@ -8,7 +8,9 @@ import json, os, sys, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from old_flags import is_old   # old, no longer relevant error flags (her ask, 2026-12-05)
 from minor_flags import is_minor
-from paid_service import PAID   # harmless error flags: no ERRORS tag (her rule, 2026-12-05)
+from paid_service import PAID
+from not_together import pairs as nt_pairs   # can't share a pack (her call, 2026-12-05)
+NT = nt_pairs()   # harmless error flags: no ERRORS tag (her rule, 2026-12-05)
 NEW_SINCE = (datetime.date.today() - datetime.timedelta(days=365)).isoformat()
 
 d = json.load(open("data/mods.json", encoding="utf-8"))
@@ -54,6 +56,8 @@ for m in d["mods"]:
     if str(m.get("notes", "")).startswith("Leave it out"): tags.append("leave-out")   # hidden by default (her ask, 2026-12-05)
     if m["id"] in PAID: tags.append("paid-api"); m["paid_why"] = PAID[m["id"]]   # hidden by default (her rule, 2026-12-05)
     else: m.pop("paid_why", None)
+    if m["id"] in NT: m["not_together"], m["not_together_why"] = NT[m["id"]]
+    else: m.pop("not_together", None); m.pop("not_together_why", None)
     if m.get("pre_v81"): tags.append("pre-v81")
     if key != "IAmBatby-LethalLevelLoader" and "IAmBatby-LethalLevelLoader" in closure(key): tags.append("lll")
     m["tags"] = tags

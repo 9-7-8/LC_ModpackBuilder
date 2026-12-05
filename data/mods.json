@@ -13754,7 +13754,12 @@
     }
    ],
    "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
-   "unique": "The original-line mod: 40+ random events per landing, highly configurable, with events for other mods; kept up by new maintainers."
+   "unique": "The original-line mod: 40+ random events per landing, highly configurable, with events for other mods; kept up by new maintainers.",
+   "not_together": [
+    "SoftDiamond/BrutalCompanyMinusExtraReborn",
+    "funO/Chaotic_Company"
+   ],
+   "not_together_why": "all three ship their own BrutalCompanyMinus.dll (Extra Reborn and Chaotic Company are forks of Minus), so only one copy loads and the others' add-ons break (2026-12-05 smoke test: landing never finished). Pick one, with its own add-ons"
   },
   {
    "id": "Magic_Wesley/Wesleys_Ememy_Variants",
@@ -46767,7 +46772,12 @@
     "popular"
    ],
    "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
-   "unique": "The biggest event set (200+), many mod integrations, a website/API, and the most add-ons."
+   "unique": "The biggest event set (200+), many mod integrations, a website/API, and the most add-ons.",
+   "not_together": [
+    "DrinkableWater/Brutal_Company_Minus",
+    "funO/Chaotic_Company"
+   ],
+   "not_together_why": "all three ship their own BrutalCompanyMinus.dll (Extra Reborn and Chaotic Company are forks of Minus), so only one copy loads and the others' add-ons break (2026-12-05 smoke test: landing never finished). Pick one, with its own add-ons"
   },
   {
    "id": "Sculas/BrutalCompanyAdditions",
@@ -46884,7 +46894,12 @@
     "pre-v81"
    ],
    "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
-   "unique": "Brutal Company Minus reworked for big modpacks: no monster hordes, monster types hidden (WIP, no event config)."
+   "unique": "Brutal Company Minus reworked for big modpacks: no monster hordes, monster types hidden (WIP, no event config).",
+   "not_together": [
+    "DrinkableWater/Brutal_Company_Minus",
+    "SoftDiamond/BrutalCompanyMinusExtraReborn"
+   ],
+   "not_together_why": "all three ship their own BrutalCompanyMinus.dll (Extra Reborn and Chaotic Company are forks of Minus), so only one copy loads and the others' add-ons break (2026-12-05 smoke test: landing never finished). Pick one, with its own add-ons"
   },
   {
    "id": "Tomatobird/BCMHQModule",
@@ -46980,7 +46995,12 @@
     "new"
    ],
    "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
-   "unique": "The same 'events' command, for Extra Reborn."
+   "unique": "The same 'events' command, for Extra Reborn.",
+   "auto_add": [
+    "BMX/LobbyCompatibility",
+    "NotAtomicBomb/TerminalApi",
+    "xilophor/StaticNetcodeLib"
+   ]
   },
   {
    "id": "mr_hat/BCMERMoreEvents",
