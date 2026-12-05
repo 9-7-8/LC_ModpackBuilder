@@ -17078,7 +17078,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 349,
+   "downloads": 352,
    "last_updated": "2026-12-04",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -31178,7 +31178,7 @@
      "problem": [
       "Its postfix on `EntranceTeleport.Update` (`EntranceTeleportPatch.UpdatePatch`) writes the entrance's hover tip on every frame: \"[Radiation detected!]\" once the apparatus is out, otherwise \"Enter: [LMB]\". The game sets \"[Near activity detected!]\" when a monster is within 7.7 m of the inside of the door (checked once a second), so the postfix wipes that warning out on the next frame, with or without the apparatus pulled (seen in the game run before the fix: a monster at the door, the tip stayed \"Enter: [LMB]\"). And its on/off flag is one value shared by all outside entrances, so once the apparatus is out they take turns: with a main entrance and one fire exit, one always says radiation and the other \"Enter: [LMB]\"; with an odd number, each flips every frame. This happens with Lethal Radiation alone.",
       "What this part does. It takes that postfix out of `EntranceTeleport.Update` and adds its own, which does what it means to: while the apparatus is out and no monster is near the door, every outside entrance says \"[Radiation detected!]\"; otherwise the game's own tip stands (the monster warning, or \"Enter: [LMB]\"). Its damage, blur and apparatus value are unchanged.",
-      "With Facility Meltdown. Facility Meltdown 2.7.5 and Lethal Radiation were read side by side (decompiled, 2026-12-05). They don't patch the same methods in a way that breaks either: both add to `LungProp.EquipItem` (Facility Meltdown starts the meltdown, Lethal Radiation marks the apparatus as pulled), and both run. Pulling the apparatus starts both: the meltdown countdown and explosion, and radiation damage and blur, which add up (each mod's own effect, kept as they are). One overlap is left as it is: both can set the apparatus' value. Facility Meltdown sets it by default (240, times its weather multiplier); Lethal Radiation only when its \"override apparatus value\" setting is turned on (default off), and then its value is the one that counts, because it runs later.",
+      "With Facility Meltdown. Facility Meltdown 2.7.5 and Lethal Radiation were read side by side (decompiled, 2026-12-05). They don't patch the same methods in a way that breaks either: both add to `LungProp.EquipItem` (Facility Meltdown starts the meltdown, Lethal Radiation marks the apparatus as pulled), and both run. Pulling the apparatus starts both: the meltdown countdown and explosion, and radiation damage and blur, which add up (each mod's own effect, kept as they are). Both can set the apparatus' value: Facility Meltdown by default (240, times WeatherRegistry's multiplier, in a `LungProp.Start` prefix); Lethal Radiation only when its \"override apparatus value\" setting is turned on (default off, 80), in a `LungProp.Start` postfix that always won. Her rule (2026-12-05): \"The higher value wins\". This part takes Lethal Radiation's `LungProp.Start` postfix out and adds its own: with Facility Meltdown's override on, the higher of the two values stays; without Facility Meltdown (or with its override off), Lethal Radiation's value is set as before. Checked: one-player game run 2026-12-05 (log): with Lethal Radiation's override on at 80, a spawned apparatus kept Facility Meltdown's 240; the case where Lethal Radiation's value is higher wasn't seen in the game (no apparatus on that map).",
       "| Mod | Version | Plugin | Checked | |---|---|---|---| | Lethal Radiation | 1.2.2 | `LethalRadiation` | one-player game run with Facility Meltdown 2026-12-05 (before: a monster at the door, the tip stayed \"Enter: [LMB]\"; with the part): apparatus pulled (Facility Meltdown's meltdown started), \"[Radiation detected!]\" steady at both outside entrances, and with a monster at the door the game's \"[Near activity detected!]\" warning shows; 0 errors |",
       "Setting Lethal Radiation - General / Enabled. Files: `src/ModpackHarmonizer/ModFixes/Radiation.cs`."
      ],
@@ -35447,7 +35447,36 @@
     "popular"
    ],
    "subsection": "interior-fixes-main",
-   "test_flags": [
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Skips that step when there's no network left (checked: one-player game run 2026-12-05 (log): the game was closed while hosting, the part skipped...).",
+   "harmonizer_parts": [
+    {
+     "part": "Fairer Fire Exits",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#fairer-fire-exits",
+     "problem": [
+      "Its prefix on `GameNetworkManager.Disconnect` calls `FFENetworkManager.DespawnNetworkHandler`, which reads `NetworkManager.Singleton.IsServer`. When the game is closed while hosting, `Disconnect` runs from `GameNetworkManager.OnApplicationQuit` after Netcode's `NetworkManager` is already gone: a `NullReferenceException` (\"Error while disconnecting\"). The game catches it, so it's one error in the log on the way out.",
+      "What this part does. A prefix on `DespawnNetworkHandler` skips it when there's no `NetworkManager` (or no handler to despawn); then there's nothing spawned to take down. Otherwise it runs as before. Nothing else in Fairer Fire Exits changes.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Fairer Fire Exits | 2.0.2 | `OreoM.FairerFireExits` | one-player game run 2026-12-05 (log): the game was closed while hosting, the part skipped the step, no error (before: the friends pack test of 2026-12-05 logged \"Error while disconnecting\" from `FFENetworkManager.DespawnNetworkHandler`) |",
+      "Setting Fairer Fire Exits - General / Enabled. Files: `src/ModpackHarmonizer/ModFixes/FireExits.cs`."
+     ],
+     "broken": "Not a v81 break: closing the game while hosting logs `NullReferenceException` (\"Error while disconnecting\"): its `Disconnect` prefix looks for Netcode's `NetworkManager` after it's gone",
+     "does": "Skips that step when there's no network left",
+     "checked": "one-player game run 2026-12-05 (log): the game was closed while hosting, the part skipped the step, no error (before: the friends pack test of 2026-12-05 logged \"Error while disconnecting\" from `FFENetworkManager.DespawnNetworkHandler`)",
+     "clashes_with": [],
+     "methods": {
+      "own": [
+       [
+        "`FairerFireExits.Networking.FFENetworkManager.DespawnNetworkHandler` (Fairer Fire Exits)",
+        "Prefix",
+        "Skipped when Netcode's `NetworkManager` is gone (game closing)"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    }
+   ],
+   "test_flags_old": [
     "Friends pack run 2026-12-05 (with Blame Finder): a NullReferenceException in its GameNetworkManager.Disconnect prefix, once, when the game is closed while hosting (it skips that call's other patches)."
    ]
   },
@@ -45019,13 +45048,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.6",
+   "version": "0.1.7",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.6",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.6",
+   "github_tag": "v0.1.7",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.7",
    "prerelease": true,
    "last_updated": "2026-12-05",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.6/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.7/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
