@@ -85,6 +85,15 @@ h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02
 .mod.hl-yellow{background:rgba(255,210,63,.12);box-shadow:inset 3px 0 0 #ffd23f}
 .mod.hl-yellow .title{color:#ffd23f}
 .mod .patch{font-size:13px;color:#ffd23f;margin-top:4px}
+.hz{font-size:13px;color:var(--text-dim);margin-top:4px;overflow-wrap:anywhere}
+.hz summary{cursor:pointer;color:#ffd23f;padding:2px 0}
+.hz .hzp{border-left:2px solid #ffd23f;padding-left:.5rem;margin:8px 0}
+.hz .hzp > a{color:#ffd23f;border-color:#ffd23f}
+.hz p{margin:4px 0}
+.hz b{font-weight:500;color:var(--text)}
+.hz ul{margin:2px 0 4px;padding-left:1.1rem}
+.hz li{margin:2px 0}
+.hz code{font-size:12px;color:var(--text);overflow-wrap:anywhere}
 #tray .rec{color:#ffd23f}
 .mod.broken{background:rgba(224,108,108,.13);box-shadow:inset 3px 0 0 #e06c6c}
 .mod.broken.picked{background:rgba(224,108,108,.22)}
@@ -400,6 +409,30 @@ function downloadLauncher() {
 // Modpack Harmonizer is ticked for everyone (first visit, after Reset modpack, after importing a code) unless they untick it
 // (her rule, 2026-12-04). Unticking it is remembered in "mb-harmonizer-off" until they tick it again.
 const HARMONIZER = "9_7_8/Modpack_Harmonizer";
+// What Modpack Harmonizer changes in a mod, part by part (harmonizer_parts, from its README by tools/add-patcher-mods.py)
+const openHz = new Set();
+const md = t => esc(t).replace(/`([^`]+)`/g, "<code>$1</code>");
+function hzHtml(m) {
+  const parts = m.harmonizer_parts || [];
+  if (!parts.length) return "";
+  const p = (label, t) => t ? `<p><b>${esc(label)}:</b> ${md(t)}</p>` : "";
+  const ps = (label, list) => (list || []).map((t, i) => p(i ? "" : label, t).replace("<b>:</b> ", "")).join("");
+  const meths = (label, list) => list && list.length ? `<p><b>${esc(label)}:</b></p><ul>${list.map(([w, k, y]) =>
+    `<li>${md(w)}${k ? ` <i>(${esc(k)})</i>` : ""}${y ? `: ${md(y)}` : ""}</li>`).join("")}</ul>` : "";
+  return `<details class="hz" data-hz="${esc(m.id)}"${openHz.has(m.id) ? " open" : ""}><summary>Exactly what Modpack Harmonizer changes${parts.length > 1 ? ` (${parts.length} parts)` : ""}</summary>` +
+    parts.map(e => `<div class="hzp"><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.part)} part</a>` +
+      (e.clashes_with && e.clashes_with.length ? p("Other mods involved", e.clashes_with.join(", ")) : "") +
+      (e.broken ? p("In short", `${e.broken} Fix: ${e.does}`) : "") +
+      ps("The problem", e.problem) + ps("What the part does", e.fix) +
+      (e.rows || []).map(([sub, t, items]) => items ? `<p><b>${esc(sub)}:</b></p><ul>${items.map(i => `<li>${md(i)}</li>`).join("")}</ul>` : p(sub, t)).join("") +
+      ps("Other mods' settings", e.settings) +
+      meths("Its own methods it patches or switches", e.methods?.own) +
+      meths("Methods of the mods it clashes with", e.methods?.clashing) +
+      meths("Game methods this part patches", e.methods?.game) +
+      p("How it was checked", e.checked) + `</div>`).join("") +
+    `</details>`;
+}
+document.addEventListener("toggle", e => { const d = e.target; if (d.dataset && d.dataset.hz) d.open ? openHz.add(d.dataset.hz) : openHz.delete(d.dataset.hz); }, true);
 const harmonizerOff = () => localStorage.getItem("mb-harmonizer-off") === "1";
 function setHarmonizerOff(off) { off ? localStorage.setItem("mb-harmonizer-off", "1") : localStorage.removeItem("mb-harmonizer-off"); }
 function ensureHarmonizer() {
@@ -486,6 +519,7 @@ function render() {
           ${(m.deprecated_via || []).length ? `<div class="flag">Needs deprecated: ${m.deprecated_via.map(esc).join(", ")}.</div>` : ""}
           ${(m.patch_explain || []).map(t => `<div class="patch">${esc(t)}</div>`).join("")}
           ${m.patcher_note ? `<div class="patch">${esc(m.patcher_note)}</div>` : ""}
+          ${hzHtml(m)}
           ${m.id === HARMONIZER ? `<div class="patch">Ticked for everyone by default: it only acts on the mods it supports (marked in yellow) and does nothing on its own. Untick it to leave it out; the page remembers that.</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
         </div>
