@@ -4845,7 +4845,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-05: loaded in a group of 173 mods (friends pack update), with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Cheaper Fuel Company vs Free Moons (QUEUE 5cm)",
+   "unique": "Every moon route costs 0, and the confirm page says so."
   },
   {
    "id": "Magic_Wesley/Etern",
@@ -7408,6 +7410,7 @@
     "tweak",
     "meme",
     "popular",
+    "superseded",
     "pre-v81"
    ],
    "kind": [
@@ -7419,7 +7422,12 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "SlushyRH/FreeeeeeMoooooons",
+   "superseded_why": "Same job (every moon route costs 0, checked in code); Free Moons is newer, far more downloaded, and also shows 0 on the confirm page, where Cheaper Fuel still shows the old price.",
+   "audited": "2026-12-05: Cheaper Fuel Company vs Free Moons (QUEUE 5cm)",
+   "unique": "Nothing beyond Free Moons: routes cost 0, but the confirm page still shows the old price.",
+   "needed_by": []
   },
   {
    "id": "Nikki/130_Gorgonzola",

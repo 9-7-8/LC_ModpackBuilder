@@ -12,6 +12,7 @@ AUDITS = {   # key: (date, what was audited, where the notes are)
     "kill": ("2026-12-05", "Kill monsters section (QUEUE 5bp)", "tools/supersede.py DECISIONS/BORDERLINE, kill monsters audit comments"),
     "scan": ("2026-12-05", "Scan section (QUEUE 5ce)", "tools/supersede.py BORDERLINE, scan audit comments"),
     "quota": ("2026-12-05", "Quota section (QUEUE 5cb part 1)", "tools/supersede.py BORDERLINE, quota audit comments"),
+    "free-moons": ("2026-12-05", "Cheaper Fuel Company vs Free Moons (QUEUE 5cm)", "tools/supersede.py DECISIONS comment"),
     "apparatus": ("2026-12-05", "Facility Meltdown vs Lethal Radiation (QUEUE 5bl)", "../modpack-builder-firing-audit-2026-12-05.md (local)"),
 }
 
@@ -85,6 +86,9 @@ AUDITED = {   # id: (audit key, unique line)
     "Zehs/SellMyScrap": ("quota", "Terminal commands to sell scrap from the ship or the cruiser without carrying it."),
     "Six_The_Dollar/GrabToSell_Without_NoSellLimit_Dependency": ("quota", "Grab To Sell (pick scrap to sell by grabbing it) without its NoSellLimit dependency."),
     "blink9803/AutoFlyToCompany": ("quota", "The only one that flies the ship to the Company by itself on the last day."),
+    # free moons (moon-fixes)
+    "SlushyRH/FreeeeeeMoooooons": ("free-moons", "Every moon route costs 0, and the confirm page says so."),
+    "TimeMonkey/Cheaper_Fuel_Company": ("free-moons", "Nothing beyond Free Moons: routes cost 0, but the confirm page still shows the old price."),
 }
 
 if __name__ == "__main__":
