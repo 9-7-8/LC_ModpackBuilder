@@ -12,7 +12,7 @@ OLD = {
     "FlipMods/ReservedItemSlotCore": [("SessionManager.OnSaveGameValues", "Modpack Harmonizer's saving part fixes it")],
     "EliteMasterEric/Coroner": [("Coroner 2.0.0 logs", "seen on Coroner 2.0.0; the list has 2.4.2, which works in the friends pack")],
     "FlipMods/FasterItemDropship": [("DropshipUpdatePrefix", "Modpack Harmonizer's FasterItemDropship part fixes it")],
-    "mrgrm7/LethalCasino": [("Tested 2026-12-04 (friends pack, with Blame Finder)", "repeated by the later 5d line")],
+    "mrgrm7/LethalCasino": [("Tested 2026-12-04 (friends pack, with Blame Finder)", "repeated by the later 5d line"), ("loadingDarkenScreen", "Modpack Harmonizer's Lethal Casino part fixes it (game run 2026-12-05, MB-MHCasino2: a roulette bet, 0 errors)")],
     "quackandcheese/MirrorDecor": [("Releasing render texture", "Modpack Harmonizer's MirrorDecor part fixes it")],
     "TeamXiaolan/DawnLib": [("ordering terminal commands", "caused by MemeSoundboard's empty page, which Modpack Harmonizer fills in")],
     "Flof/MemeSoundboard": [("null displayText", "Modpack Harmonizer's MemeSoundboard part fixes it")],
