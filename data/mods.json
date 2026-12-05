@@ -403,7 +403,7 @@
    "section": "library",
    "why_here": "",
    "status": "works",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.7.13 logs \"Foggy ... Resetting For Safety!\" when a moon's fog settings are out of order (seen landing on Atlas Abyss). It fixes the values itself; the moon's data is the cause.",
    "pre_v81": false,
    "test_flags": [],
    "sources": [
@@ -896,7 +896,7 @@
    "section": "coroner",
    "why_here": "",
    "status": "works",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 2.4.2: its stun grenade patch threw a NullReferenceException once (caught, logged as an error), and one death by a moon's kill trigger couldn't be named. Harmless.",
    "pre_v81": false,
    "test_flags": [
     "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause."
@@ -1762,7 +1762,7 @@
    "section": "sounds",
    "why_here": "",
    "status": "works",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.2.7: an IndexOutOfRangeException in its hover-tip patch (FirstEmptyItemSlot), 217 times in one session. No visible effect reported.",
    "pre_v81": true,
    "test_flags": [],
    "sources": [
@@ -2639,7 +2639,7 @@
    "section": "moons",
    "why_here": "",
    "status": "works",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.2.6: landing in Foggy weather logged a LethalLevelLoader weather reset error. Suspected (not confirmed) of leaving black chunks on screen (trees, sky) that lasted after leaving the moon. Taken out of the friends pack.",
    "pre_v81": true,
    "test_flags": [],
    "sources": [
@@ -3308,7 +3308,7 @@
    "section": "library",
    "why_here": "",
    "status": "works",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 0.9.27: an ArgumentOutOfRangeException in its enemy pathfinding (ClearProximityNodes) and one \"Parent object is null\" for a ship object's placement collider. Harmless so far.",
    "pre_v81": false,
    "test_flags": [
     "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Not seen in other runs; landing, dying and leaving were fine.",
@@ -13163,7 +13163,7 @@
    "section": "broad",
    "why_here": "A dice scrap item that sets off random events.",
    "status": "untested",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.14.2 throws a NullReferenceException when leaving a lobby or quitting (ResetSettingsShared in its network despawn). Harmless.",
    "pre_v81": false,
    "test_flags": [],
    "tags": [
@@ -13198,7 +13198,7 @@
    "section": "broad",
    "why_here": "40+ random events each day.",
    "status": "untested",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 0.13.22 logs harmless errors (see the warning above), plus \"Enemy prefab is null\" when an event adds an enemy, and on a client in someone else's lobby one \"Write permissions (Server) for this client instance is not allowed\" from its event text. It still runs; a Modpack Harmonizer fix is planned.",
    "pre_v81": false,
    "test_flags": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): (1) NullReferenceException at start-up: it reads Mimics' spawn-weight NetworkVariables as static fields (Mimics 2.7.4 has them per instance), so its compatibility events after Mimics are never added; (2) \"Failed to destroy network objects.\" twice per ship leave; (3) when it restores a moon's enemy list as the ship leaves, a vent already set to spawn an enemy it had added throws ArgumentOutOfRangeException every frame until the moon unloads (193 in one run). It still runs."
@@ -13472,7 +13472,7 @@
    "section": "new-monsters",
    "why_here": "",
    "status": "works",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.7.1: the clownfish's speed boost can stay for good (a player who got it and then died stayed fast; from reading its code, the boost is only undone in some cases and never on death). Also logs Nemo navmesh errors while the ship leaves (54 each in one session).",
    "pre_v81": false,
    "test_flags": [],
    "tags": [
@@ -13590,7 +13590,7 @@
    "section": "kill-monsters",
    "why_here": "A daily monster to hunt for a scrap reward.",
    "status": "untested",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.6.5 spawns its hunt target the moment the ship lands. Once a finished hunt gave no reward (NullReferenceException in SpawnMissionReward: it looks items up by name, so one a mod renamed isn't found); the next hunt paid out.",
    "pre_v81": true,
    "test_flags": [],
    "tags": [
@@ -14333,7 +14333,7 @@
    "section": "scp",
    "why_here": "SCP items that come with a monster.",
    "status": "works",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 2.0.0: the Wendigo (SCP-323-1) spawns outside too early in the day, and so does a hunchback flesh monster we take to be its SCP-427-1. Both follow the moon's normal outside spawn times. Not fixed.",
    "pre_v81": false,
    "test_flags": [],
    "tags": [
@@ -15177,7 +15177,7 @@
    "section": "new-monsters",
    "why_here": "",
    "status": "untested",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.3.5: its sound throws \"An invalid seek position\" audio errors (3 in one session), and the game once complained its prefab has the wrong enemy type when spawning it outside. It still spawned.",
    "pre_v81": true,
    "test_flags": [],
    "tags": [
@@ -15287,7 +15287,7 @@
    "section": "new-monsters",
    "why_here": "",
    "status": "untested",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.4.2 throws a NullReferenceException twice while quitting (its GrabbableObject.OnDestroy patch runs after the network is gone). Harmless; one quit froze in a run, but that run had other causes, so it isn't pinned on Rats.",
    "pre_v81": false,
    "test_flags": [],
    "tags": [
@@ -15815,7 +15815,7 @@
    "section": "masked",
    "why_here": "Dead bodies and mimics come back to life.",
    "status": "untested",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.2.1 logs an empty Fatal line at start-up (no text, so what failed is unknown). Taken out of the friends pack.",
    "pre_v81": false,
    "test_flags": [],
    "tags": [
@@ -22773,7 +22773,7 @@
    "section": "library",
    "why_here": "Needed by mods on this list.",
    "status": "works",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: Its code uses the game's animated door trigger, so it was the main suspect (unconfirmed) when a client froze opening the ship's storage cabinet. Taken out of the friends pack with The Doctor.",
    "pre_v81": false,
    "test_flags": [],
    "kind": [
@@ -31894,7 +31894,7 @@
    "section": "new-monsters",
    "why_here": "",
    "status": "untested",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.0.6 ships a second DLL (TheDoctorAddon.dll) that needs Lega's AddonFusion, which isn't a dependency, so BepInEx skips the add-on at start-up; The Doctor itself loads. Taken out of the friends pack with LegaFusionCore (a suspect, unconfirmed, in a cabinet freeze).",
    "pre_v81": false,
    "test_flags": [],
    "kind": [
@@ -33623,7 +33623,7 @@
    "section": "new-monsters",
    "why_here": "",
    "status": "untested",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 2.6.3 throws \"Error while disconnecting: NullReferenceException\" from its StartDisconnect patch when leaving or quitting. Harmless.",
    "pre_v81": false,
    "test_flags": [],
    "kind": [
@@ -35434,7 +35434,7 @@
    "section": "quota",
    "why_here": "",
    "status": "works",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 2.0.0 with Money For Kills 1.4.4: the deadline never comes (\"1 day left\" three days running). Fixed in Modpack Harmonizer 0.1.4 (pre-release; checked in a simulation, not yet in game).",
    "pre_v81": true,
    "test_flags": [],
    "kind": [
@@ -36602,7 +36602,7 @@
    "section": "scp",
    "why_here": "",
    "status": "works",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.0.4: when SCP-939 bumps into a Bunker Spider, the spider throws a NullReferenceException in TriggerChaseWithPlayer (it chases with no player). Harmless so far.",
    "pre_v81": false,
    "test_flags": [],
    "kind": [
@@ -41950,7 +41950,7 @@
    "section": "kill-monsters",
    "why_here": "",
    "status": "works",
-   "notes": "",
+   "notes": "Friends pack, 2026-12-04: 1.4.4 with Progressive Deadline 2.0.0: the deadline never comes (\"1 day left\" three days running). Fixed in Modpack Harmonizer 0.1.4 (pre-release; checked in a simulation, not yet in game).",
    "pre_v81": false,
    "test_flags": [],
    "patcher_note": "Modpack Harmonizer's kill enemies part: Its credits can be stopped for kills without a player (checked: Our game check).",
@@ -42242,6 +42242,11 @@
    "on_thunderstore": "",
    "kind": [
     "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
    ]
   }
  ],
