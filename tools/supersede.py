@@ -66,6 +66,11 @@ DECISIONS = [
     # GetLootForKills patches EnemyAI.KillEnemyOnOwnerClient (every enemy, modded too) with per-enemy item, amount, value and chance settings
     ("MamboDancer/MobDrops", "TheFluff/GetLootForKills",
      "Same job (scrap drops when you kill an enemy); GetLootForKills is newer, more downloaded, covers modded enemies too (MobDrops only 11 vanilla ones, despite its page) and sets the item, amount, value and chance per enemy."),
+    # her words, 2026-12-05: "cheaper fuel company and freeeeeeemoooooons likely do the same thing" (QUEUE 5cm). Decompiled: Cheaper Fuel 1.0.1 = a transpiler on
+    # Terminal.LoadNewNodeIfAffordable that sets the route's cost to 0 (the confirm page still shows the old price); FreeMoons 1.2.0 = prefixes on the same method
+    # (node.itemCost = 0 for moon routes) plus LoadNewNode (the confirm page shows 0)
+    ("TimeMonkey/Cheaper_Fuel_Company", "SlushyRH/FreeeeeeMoooooons",
+     "Same job (every moon route costs 0, checked in code); Free Moons is newer, far more downloaded, and also shows 0 on the confirm page, where Cheaper Fuel still shows the old price."),
 ]
 
 # Pairs that pass the rule but aren't clear enough to mark: for her to decide (not applied).
