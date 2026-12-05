@@ -5,7 +5,7 @@ derive.py turns `kind` into the first tags. Libraries count as tweaks: they add 
 import json
 
 DEFAULT = {
-    "core": ["tweak"],
+    "core": ["tweak"], "weather": ["content"],
     "moons": ["content"], "interiors": ["content"], "new-monsters": ["content"], "scp": ["content"], "mascot-horror": ["content"], "unreal": ["content"], "oneshot-deltarune": ["content"], "minecraft": ["content"],
     "model-replacers": ["content"], "enemy-reskins": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "ship-looks": ["content"], "scrap": ["content"],
     "gear": ["tweak"], "sounds": ["content"], "emotes": ["content"],
@@ -41,6 +41,12 @@ EXCEPT = {
     "FlipMods/MoreBlood": CONTENT, "Snowlance/LethalWashing": TWEAK, "KawaiiBone/Remnants": BOTH, "Zaggy1024/OpenBodyCams": BOTH, "quackandcheese/MirrorDecor": CONTENT,
     "mr_hat/BasedDecorPlacement": TWEAK, "mattymatty/FurnitureLock": TWEAK, "SlapItNow/LethalHands": TWEAK, "Wataame/EternalFlashLights": TWEAK,
     "POTATOH/MoreCompanyCosmeticSorter": TWEAK, "CptDristyler/InsanityModV81": TWEAK, "LTGVE/VeryLateCompany": TWEAK,
+    # weather is content by default (new weathers, 2026-12-05); these change how weather works
+    "mrov/WeatherRegistry": TWEAK, "mrov/WeatherTweaks": TWEAK, "ironthumb/BetterFog": TWEAK, "Zigzag/Combined_Weathers_Toolkit": BOTH,
+    "ZetaArcade/WeatherInjector": TWEAK, "MillieTheSilly/SuperEclipse": TWEAK, "stormytuna/EclipseOnly": TWEAK,
+    "ironbean/MeteorShowerChance": TWEAK, "WhiteSpike/Weather_Probe": TWEAK, "RobuxTRex/Weather_Gains": TWEAK,
+    "Ozzymods/DisableStormyWeather": TWEAK,
+    "RetrOxide/Cruiser_Radio_Classics": CONTENT, "WhiteSpike/Lategame_Company_Cruiser_Upgrades": BOTH,
     # gear is tweaks by default (2026-12-02); these add new gear
     "9_7_8/PegasusInAJar": CONTENT, "Scoops/LethalPhones": CONTENT, "Flof/MemeSoundboard": CONTENT, "WhiteSpike/Shopping_Cart": CONTENT,
     "Jordo/BombCollar": CONTENT, "eXish/Batteries": CONTENT, "WhiteSpike/Wheelbarrow": CONTENT, "DuskWise/WiseWeapons": CONTENT,

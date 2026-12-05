@@ -10,7 +10,7 @@ PLACE = {
     "AuroraBytes-Scopophobia": ("scp", "Adds Shy Guy (SCP-096)."),
     "Nikki-USC_Vortex": ("moons", ""),
     "Magic_Wesley-Decrepit_Store": ("interiors", ""),
-    "Magic_Wesley-Wesleys_Weathers": ("moon-fixes", "Five new weathers."),
+    "Magic_Wesley-Wesleys_Weathers": ("weather", "Five new weathers."),
     "ButteryStancakes-ButteryFixes": ("broad", "Many fixes for the base game."),
     "ButteryStancakes-ButteRyBalance": ("broad", "Balance changes across the game."),
     "ButteryStancakes-JetpackFixes": ("gear", "Jetpack fixes."),
