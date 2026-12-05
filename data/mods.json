@@ -16516,6 +16516,7 @@
     "meme",
     "pop-culture",
     "popular",
+    "superseded",
     "needs-deprecated",
     "pre-v81"
    ],
@@ -16533,7 +16534,10 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "AriDev/JesterFree",
+   "superseded_why": "Both turn the Jester's music into Free Bird with the guitar solo when it pops; JesterFree is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "MadCows/LinkStatue",
@@ -24786,11 +24790,14 @@
     "tweak",
     "immersive",
     "deprecated",
+    "superseded",
     "pre-v81"
    ],
    "needed_by": [
     "dopadream/ClaySurgeonOverhaul"
-   ]
+   ],
+   "superseded_by": "ButteryStancakes/SpawnCycleFixes",
+   "superseded_why": "Its author merged all of it into SpawnCycleFixes and says to use that instead (the two conflict)."
   },
   {
    "id": "ButteryStancakes/WeedKillerFixes",
@@ -26533,6 +26540,7 @@
    "tags": [
     "tweak",
     "deprecated",
+    "superseded",
     "pre-v81",
     "lll"
    ],
@@ -26541,7 +26549,9 @@
     "s1ckboy/Seichi",
     "dopadream/RebalancedMoonsBeta",
     "LethalMatt/PlayZone"
-   ]
+   ],
+   "superseded_by": "IAmBatby/LethalLevelLoader",
+   "superseded_why": "Deprecated stop-gap LethalLevelLoader build; the original is updated for v81."
   },
   {
    "id": "pacoito/itolib",
@@ -26931,6 +26941,7 @@
     "immersive",
     "popular",
     "deprecated",
+    "superseded",
     "broken",
     "pre-v81"
    ],
@@ -40343,8 +40354,12 @@
     "tweak",
     "immersive",
     "popular",
-    "new"
-   ]
+    "new",
+    "superseded"
+   ],
+   "superseded_by": "AllToasters/SpectateEnemies",
+   "superseded_why": "A v81 fork of SpectateEnemies; the original has since been updated for v81 (same version, 2.9.1) and is newer.",
+   "needed_by": []
   },
   {
    "id": "Wexop/RandomEnemiesSize",
@@ -41239,13 +41254,17 @@
     "immersive",
     "pop-culture",
     "popular",
+    "superseded",
     "broken",
     "needs-deprecated",
     "pre-v81"
    ],
    "broken_via": [
     "2018/LC_API"
-   ]
+   ],
+   "superseded_by": "raydenoir/SCP173CoilheadSFX",
+   "superseded_why": "Both replace the Coilhead with SCP-173; this one needs LC_API and is broken on v81, raydenoir's works and includes sounds.",
+   "needed_by": []
   },
   {
    "id": "TomatoRob/SCP999",
@@ -43191,13 +43210,17 @@
     "content",
     "immersive",
     "pop-culture",
+    "superseded",
     "needs-deprecated",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "Razz/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+   "superseded_why": "Same SCP: Secret Laboratory sound pack (same description and dependencies); Razz's is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "Lucah08/SCPSecretLaboratoryEscapeMusic",
@@ -44104,6 +44127,7 @@
    "tags": [
     "tweak",
     "deprecated",
+    "superseded",
     "broken",
     "pre-v81",
     "lll"
@@ -44115,7 +44139,9 @@
     "level": "solo",
     "how": "2026-12-02: tested on its own (with only its dependencies)"
    },
-   "broken_v81": true
+   "broken_v81": true,
+   "superseded_by": "TamTeam/SCPFoundationDungeonFork",
+   "superseded_why": "Same SCP Foundation dungeon; the original is broken on v81, TamTeam's fork works on v81 and is newer."
   },
   {
    "id": "CodeEnder/Custom_Boombox_Fix",
