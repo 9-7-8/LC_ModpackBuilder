@@ -20,6 +20,7 @@
   "enemy-reskins",
   "cosmetics-3d",
   "cosmetics-suits",
+  "ship-looks",
   "game-modes",
   "fired-team-wipe",
   "after-death",
@@ -213,7 +214,8 @@
    "test_flags_old": [
     "Oldest batches F and G 2026-12-02: throws a NullReferenceException in SessionManager.OnSaveGameValues while the game saves on leaving (once in each). Landing, dying and leaving were fine.",
     "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then."
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Rune580/LethalCompany_InputUtils",
@@ -361,7 +363,8 @@
       ]
      }
     }
-   ]
+   ],
+   "subsection": "suit-tools"
   },
   {
    "id": "FlipMods/ReservedFlashlightSlot",
@@ -399,7 +402,8 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-04: tested on its own (with only its dependencies)"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "x753/Mimics",
@@ -520,7 +524,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "malco/Lategame_Upgrades",
@@ -1084,7 +1089,8 @@
       ]
      }
     }
-   ]
+   ],
+   "subsection": "suit-tools"
   },
   {
    "id": "Gemumoddo/LethalEmotesAPI",
@@ -1776,7 +1782,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "subsection": "shotgun"
   },
   {
    "id": "Renegades/FlashlightToggle",
@@ -1817,7 +1824,8 @@
    },
    "superseded_by": "FlipMods/ReservedFlashlightSlot",
    "superseded_why": "Its F key works without the reserved slot; both on F would toggle twice",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "flashlight"
   },
   {
    "id": "Sigurd/CSync",
@@ -2003,7 +2011,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "subsection": "shotgun"
   },
   {
    "id": "KoderTeh/Boombox_Controller",
@@ -2514,7 +2523,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "subsection": "suit-tools"
   },
   {
    "id": "Renegades/WalkieUse",
@@ -2555,7 +2565,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Zaggy1024/OpenBodyCams",
@@ -3587,8 +3598,8 @@
     "cosmetics"
    ],
    "rank": 81,
-   "section": "cosmetics-3d",
-   "why_here": "Ship decoration.",
+   "section": "ship-looks",
+   "why_here": "Ship decor (a mirror).",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -3948,7 +3959,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "subsection": "suit-tools"
   },
   {
    "id": "zealsprince/Locker",
@@ -9974,6 +9986,7 @@
    "tags": [
     "content",
     "immersive",
+    "pop-culture",
     "popular",
     "lll"
    ],
@@ -9985,7 +9998,8 @@
     "content"
    ],
    "vibe": [
-    "immersive"
+    "immersive",
+    "pop-culture"
    ]
   },
   {
@@ -16720,7 +16734,8 @@
    "live_tested": {
     "versions": "0.1.3",
     "date": "2026-12-04"
-   }
+   },
+   "subsection": "gear-content"
   },
   {
    "id": "9_7_8/CompanyRnD",
@@ -16941,7 +16956,8 @@
    "live_tested": {
     "versions": "0.3.2",
     "date": "2026-12-04"
-   }
+   },
+   "subsection": "suit-tools"
   },
   {
    "id": "9_7_8/LazyMoons",
@@ -22373,7 +22389,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "SimonTendo/LCGoldScrapMod",
@@ -22506,7 +22523,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "Kittenji/Maxwell_ScrapItem",
@@ -22607,7 +22625,8 @@
     "meme",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Entity378/BuyableShotgunPlus",
@@ -22648,7 +22667,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
-   }
+   },
+   "subsection": "shotgun"
   },
   {
    "id": "4902/Cruiser_Additions",
@@ -22683,7 +22703,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Zigzag/ChillaxScraps",
@@ -22753,7 +22774,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "Flof/MemeSoundboard",
@@ -22827,7 +22849,8 @@
    ],
    "test_flags_old": [
     "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it."
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "FlipMods/TooManyEmotesScrap",
@@ -23018,7 +23041,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "Badham_Mods/CirnoFumoScrap",
@@ -23095,7 +23119,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
-   }
+   },
+   "subsection": "gear-content"
   },
   {
    "id": "Jordo/BombCollar",
@@ -23129,7 +23154,8 @@
     "meme",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "ENZ/Lock_Doors_Mod",
@@ -23236,7 +23262,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "kerotein/YPlayBoombox",
@@ -23376,7 +23403,8 @@
       ]
      }
     }
-   ]
+   ],
+   "subsection": "shotgun"
   },
   {
    "id": "DistinctBlaze/DistinctMoonVariety",
@@ -23592,7 +23620,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
-   }
+   },
+   "subsection": "gear-content"
   },
   {
    "id": "Terraformer9x/TerrasScrap",
@@ -23738,7 +23767,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "shotgun"
   },
   {
    "id": "Nases/Quick_Drop",
@@ -23893,7 +23923,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "gear-content"
   },
   {
    "id": "SalakStudios/BetterShotgunShells",
@@ -23933,7 +23964,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "shotgun"
   },
   {
    "id": "goblinfiend/Druggie",
@@ -24393,7 +24425,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "ButteryStancakes/SpawnCycleFixes",
@@ -24493,7 +24526,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Clementinise/CustomSounds",
@@ -24634,7 +24668,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Generic_GMD/Generic_Doorscript",
@@ -27199,7 +27234,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "MamboDancer/MobDrops",
@@ -29392,7 +29428,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Crab_imitation/Reptilian_Suit",
@@ -29429,7 +29466,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Kats/Some_Suits",
@@ -29465,7 +29503,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "fonnymunkey/SimpleHats",
@@ -29539,7 +29578,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Sai/SaiCosmetics",
@@ -29611,7 +29651,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "JoshPack/SCP096",
@@ -29762,7 +29803,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "new-mesh"
   },
   {
    "id": "Pee_John_Labs/Lethal_Ugandan",
@@ -29800,7 +29842,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "new-mesh"
   },
   {
    "id": "Pee_John_Labs/Lethal_Master_Chief",
@@ -29838,7 +29881,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "new-mesh"
   },
   {
    "id": "Pee_John_Labs/Fortnite_Fishstick",
@@ -29876,7 +29920,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "new-mesh"
   },
   {
    "id": "My_Little_Team/Arctic_Survival_Suit",
@@ -29914,7 +29959,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "new-mesh"
   },
   {
    "id": "doppelwrangler/V1_and_V2_Suits",
@@ -29952,7 +29998,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "new-mesh"
   },
   {
    "id": "doppelwrangler/Gabriel_Suit",
@@ -29990,7 +30037,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "new-mesh"
   },
   {
    "id": "PizzaTissa/Gen2Replacement",
@@ -30096,7 +30144,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "ViViKo/MoreMaterials",
@@ -30170,7 +30219,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "new-mesh"
   },
   {
    "id": "happyfrosty/FrostySuits",
@@ -30209,7 +30259,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Dwarggo/Fashion_Company",
@@ -30245,7 +30296,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "AtomicStudio/Atomics_Cosmetics",
@@ -30416,7 +30468,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "gear-tweaks"
   },
   {
    "id": "XuXiaolan/ReXuvination",
@@ -31316,7 +31369,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "shotgun"
   },
   {
    "id": "TheNameIsTyler/TurretSettings",
@@ -31426,7 +31480,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
-   }
+   },
+   "subsection": "shotgun"
   },
   {
    "id": "Toshizuno/HideNotifications",
@@ -31515,7 +31570,7 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "cosmetics-3d",
+   "section": "ship-looks",
    "why_here": "",
    "status": "works",
    "notes": "",
@@ -31588,8 +31643,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "sounds",
-   "why_here": "",
+   "section": "gear",
+   "why_here": "A shotgun sound; in gear with every shotgun mod (her ask, 2026-12-05).",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -31604,7 +31659,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "shotgun"
   },
   {
    "id": "DaXcess/NoJumpDelay",
@@ -31702,7 +31758,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "NotezyTeam/OopsAllFloodedFixed",
@@ -31772,7 +31829,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "flashlight"
   },
   {
    "id": "dopadream/Motion_Tracker_V3",
@@ -31807,7 +31865,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "JacobG5/ReservedJsonSlots",
@@ -31844,7 +31903,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "vy/JesterFearEffects",
@@ -31961,8 +32021,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "cosmetics-3d",
-   "why_here": "",
+   "section": "ship-looks",
+   "why_here": "More cupboards in the ship.",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -32076,7 +32136,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "flashlight"
   },
   {
    "id": "fiufki/fiufkis_Scrap_Beta",
@@ -32453,7 +32514,8 @@
     "Aspect/BetterSprayPaint_v80Fix"
    ],
    "superseded_by": "MINE9289/BetterSprayPaintForkColors",
-   "superseded_why": "Same mod plus 7 colours, the belt-slot fix and the v81 tank fix built in"
+   "superseded_why": "Same mod plus 7 colours, the belt-slot fix and the v81 tank fix built in",
+   "subsection": "gear-tweaks"
   },
   {
    "id": "rectorado/FontUpdate",
@@ -32927,7 +32989,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Dev1A3/LobbyImprovements",
@@ -33078,8 +33141,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "cosmetics-3d",
-   "why_here": "",
+   "section": "ship-looks",
+   "why_here": "Ship furniture.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -33112,7 +33175,7 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "cosmetics-3d",
+   "section": "ship-looks",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -33470,7 +33533,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Zigzag/Combined_Weathers_Toolkit",
@@ -33558,8 +33622,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "cosmetics-3d",
-   "why_here": "",
+   "section": "ship-looks",
+   "why_here": "Ship decor (a hookah).",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -33609,7 +33673,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "ButteryStancakes/UpturnedVariety",
@@ -33743,7 +33808,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "flashlight"
   },
   {
    "id": "chuxiaaaa/LoadingInfo",
@@ -33836,7 +33902,8 @@
     "immersive",
     "deprecated"
    ],
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "reserved-slots"
   },
   {
    "id": "s1ckboy/LethalHUD",
@@ -34210,7 +34277,8 @@
    ],
    "superseded_by": "MINE9289/BetterSprayPaintForkColors",
    "superseded_why": "Same mod plus 7 colours, the belt-slot fix and the v81 tank fix built in",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Hamunii/JetpackWarning",
@@ -34248,7 +34316,8 @@
     "how": "2026-12-02: tested on its own (with only its dependencies)"
    },
    "superseded_by": "ButteryStancakes/JetpackFixes",
-   "superseded_why": "JetpackFixes removes the random jetpack explosions this one only warns about; newer and more downloaded."
+   "superseded_why": "JetpackFixes removes the random jetpack explosions this one only warns about; newer and more downloaded.",
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Lega/TheDoctor",
@@ -34545,8 +34614,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "cosmetics-3d",
-   "why_here": "",
+   "section": "ship-looks",
+   "why_here": "The ship's posters.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -34994,7 +35063,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "MikuOreo/LCStatsTracker",
@@ -35209,7 +35279,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Scandal/Vandal_Electronics_Scanvan",
@@ -35245,7 +35316,8 @@
     "popular",
     "new",
     "lll"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "Scandal/ScandalLib",
@@ -35837,7 +35909,8 @@
     "popular",
     "new",
     "pre-v81"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "SimonTendo/LCLocalFixes",
@@ -36125,7 +36198,8 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "ButteryStancakes/RevisitStingers",
@@ -37234,7 +37308,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "FlipMods/ReservedSprayPaintSlot",
@@ -37271,7 +37346,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "FlipMods/ReservedUtilitySlot",
@@ -37307,7 +37383,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "Squid/ReservedBeltBagSlot",
@@ -37341,7 +37418,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Luck/LuckReservedBoombox",
@@ -37379,7 +37457,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "Luck/LuckReservedPersonalBoombox",
@@ -37417,7 +37496,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "DeathWrench/ReservedBoomboxSlot",
@@ -37451,7 +37531,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "DeathWrench/ReservedTZPSlot",
@@ -37485,7 +37566,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "BaronDrakula/ReservedAnimalSlot",
@@ -37522,7 +37604,8 @@
     "popular",
     "errors",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Enchanted_Games/ReservedSoundboardSlot",
@@ -37558,7 +37641,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "Zel/ReservedFlashPlus",
@@ -37594,7 +37678,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "Shlygly/ReservedVitaminDetectorSlot",
@@ -37630,7 +37715,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "Niro/LethalMonReservedSlot",
@@ -37667,7 +37753,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "IceLCMods/MoreReservedItemSlots",
@@ -37703,7 +37790,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "SnackSBR/ReservedRadarBoosterSlot",
@@ -37739,7 +37827,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "SnackSBR/ReservedPeeperSlot",
@@ -37774,7 +37863,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "reserved-slots"
   },
   {
    "id": "Azx/ReservedItemSlotCore_PlusNonScrapSlots",
@@ -37810,7 +37900,8 @@
     "tweak",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Vanilly/ReservedCustomScrapPosition",
@@ -37841,7 +37932,8 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "reserved-slots"
   },
   {
    "id": "Feiryn/LethalMon",
@@ -38184,7 +38276,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "PersonalizedDevelopmentHell/FreddyBrackenSounds",
@@ -38303,7 +38396,8 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "jombi/SuitsAndCosmetics",
@@ -38336,7 +38430,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "POTATOH/MoreCompanyCosmeticSorter",
@@ -38570,7 +38665,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "gear-tweaks"
   },
   {
    "id": "Hexa/Hexas_Cosmetics",
@@ -38638,7 +38734,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "bandaidroo/BandaidsMegaCosmetics",
@@ -39001,7 +39098,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "actibytes/SkellyGlowSuits",
@@ -39037,7 +39135,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "SpookyDookies/Spooky_Dookies_Glowsuits",
@@ -39075,7 +39174,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Crab_imitation/Space_Pajamas_Suit",
@@ -39113,7 +39213,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Ozone/BepInUtils",
@@ -39398,7 +39499,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "funtime_freddy488/FuntimeFoxy",
@@ -39465,7 +39567,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "Yakka_Productions/LeadMeOut",
@@ -39570,7 +39673,8 @@
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "mrov/LightsOut",
@@ -39632,7 +39736,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-tweaks"
   },
   {
    "id": "ZetaArcade/SpectateEnemiesFork",
@@ -39985,7 +40090,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "WolfGang/GoobasteraModel",
@@ -40017,7 +40123,8 @@
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "RandowSilver/Random_Suits",
@@ -40048,7 +40155,8 @@
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "Wataame/EternalFlashLights",
@@ -40080,7 +40188,8 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "flashlight"
   },
   {
    "id": "Bananegame/PlayerModelsBG",
@@ -40112,7 +40221,8 @@
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "nicolengo1/LegoYoda3DModel",
@@ -40143,7 +40253,8 @@
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "COREsEND/A_Rather_Silly_Player_Model",
@@ -40174,7 +40285,8 @@
     "content",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "ItsMazingerZ/Xenomorph_Suit",
@@ -40206,7 +40318,8 @@
     "content",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "subsection": "new-mesh"
   },
   {
    "id": "CubeMathsTeam/Masked_Model_Replacement",
@@ -41313,7 +41426,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "vanilla-mesh"
   },
   {
    "id": "ProjectSCP/ProjectSCP_Hats",
@@ -43612,7 +43726,12 @@
    ],
    "needed_by": [
     "quackinggander/SCPPosters",
-    "itekso/SCP_Posters"
+    "itekso/SCP_Posters",
+    "ZordAndCo/FunPosters",
+    "femboytv/FemboysAndFirearms",
+    "femboytv/LethalReynolds",
+    "femboytv/BoykisserPosters",
+    "femboytv/DeepRockPosters"
    ],
    "tested": {
     "level": "group",
@@ -44364,11 +44483,11 @@
    "prerelease": true,
    "last_updated": "2026-12-04",
    "icon": "https://raw.githubusercontent.com/9-7-8/LC_ShipPainter/v0.1.0/release/icon.png",
-   "section": "cosmetics-3d",
+   "section": "ship-looks",
    "kind": [
     "content"
    ],
-   "why_here": "Paint the ship inside and out: the closest cosmetics section.",
+   "why_here": "",
    "ours_mod": true,
    "pre_v81": false,
    "status": "testing",
@@ -45290,6 +45409,7 @@
    "tags": [
     "content",
     "tweak",
+    "immersive",
     "new",
     "mine"
    ],
@@ -45298,7 +45418,10 @@
    "live_tested": {
     "versions": "81.0.0",
     "date": "2026-12-04"
-   }
+   },
+   "vibe": [
+    "immersive"
+   ]
   },
   {
    "id": "9_7_8/No_Unfair_Traps",
@@ -45334,13 +45457,341 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "new",
     "mine"
    ],
    "live_tested": {
     "versions": "0.2.0 (as No Turrets)",
     "date": "2026-12-04"
-   }
+   },
+   "vibe": [
+    "immersive"
+   ]
+  },
+  {
+   "id": "MelanieMelicious/MelanieMelicious_2_sToRy_ShIp__works_w_Wider_Ship_Mod",
+   "namespace": "MelanieMelicious",
+   "name": "MelanieMelicious_2_sToRy_ShIp__works_w_Wider_Ship_Mod",
+   "description": "Very cool MelanieMelicious mod that makes the ship 2-stories tall. Compatible with Wider Ship Mod, Ship Windows (reset config), AND Celestial Tint. You can contact me in Lethal Company Modding Discord, I'll add more options later.",
+   "downloads": 1206956,
+   "last_updated": "2026-11-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MelanieMelicious-MelanieMelicious_2_sToRy_ShIp__works_w_Wider_Ship_Mod-2.2.17.png",
+   "thunderstore_tags": [
+    "misc",
+    "serverside"
+   ],
+   "sources": [
+    "ship-looks-2026-12-05"
+   ],
+   "section": "ship-looks",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "mborsh/Wider_Ship_Mod",
+   "namespace": "mborsh",
+   "name": "Wider_Ship_Mod",
+   "description": "Makes the ship 'a little' wider for you and your stuff.",
+   "downloads": 1112827,
+   "last_updated": "2025-06-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mborsh-Wider_Ship_Mod-1.4.3.png",
+   "thunderstore_tags": [
+    "misc"
+   ],
+   "sources": [
+    "ship-looks-2026-12-05"
+   ],
+   "section": "ship-looks",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MelanieMelicious/MelanieMelicious_Utility_Furniture_Pack",
+   "namespace": "MelanieMelicious",
+   "name": "MelanieMelicious_Utility_Furniture_Pack",
+   "description": "Wow, I made it a new mod for this title. Adds furniture items, many with intended functions such as storage or usable doors. You can find me in the Lethal Company Modding Discord.",
+   "downloads": 365674,
+   "last_updated": "2026-11-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MelanieMelicious-MelanieMelicious_Utility_Furniture_Pack-2.0.6.png",
+   "thunderstore_tags": [
+    "serverside",
+    "furniture"
+   ],
+   "sources": [
+    "ship-looks-2026-12-05"
+   ],
+   "section": "ship-looks",
+   "why_here": "Ship furniture.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "lll"
+   ]
+  },
+  {
+   "id": "ZordAndCo/FunPosters",
+   "namespace": "ZordAndCo",
+   "name": "FunPosters",
+   "description": "Adds over 153 (154) funny poster conglomerates to the ship!!",
+   "downloads": 214237,
+   "last_updated": "2025-01-26",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ZordAndCo-FunPosters-1.1.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "furniture",
+    "cosmetics",
+    "poster"
+   ],
+   "sources": [
+    "ship-looks-2026-12-05"
+   ],
+   "section": "ship-looks",
+   "why_here": "The ship's posters.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "deprecated_via": [
+    "femboytv-LethalPosters"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "femboytv/FemboysAndFirearms",
+   "namespace": "femboytv",
+   "name": "FemboysAndFirearms",
+   "description": "COMPATIBLE WITH v45. Adds 32 randomly changing Femboys & Firearms posters and paintings",
+   "downloads": 409132,
+   "last_updated": "2024-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/femboytv-FemboysAndFirearms-1.2.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "asset-replacements",
+    "poster"
+   ],
+   "sources": [
+    "ship-looks-2026-12-05"
+   ],
+   "section": "ship-looks",
+   "why_here": "The ship's posters and paintings.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme"
+   ],
+   "deprecated_via": [
+    "femboytv-LethalPosters"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "femboytv/LethalReynolds",
+   "namespace": "femboytv",
+   "name": "LethalReynolds",
+   "description": "COMPATIBLE WITH v45. Adds 7 randomly changing Ryan Reynolds posters and paintings",
+   "downloads": 341542,
+   "last_updated": "2024-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/femboytv-LethalReynolds-1.2.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "cosmetics",
+    "asset-replacements",
+    "poster"
+   ],
+   "sources": [
+    "ship-looks-2026-12-05"
+   ],
+   "section": "ship-looks",
+   "why_here": "The ship's posters and paintings.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "femboytv-LethalPosters"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "femboytv/BoykisserPosters",
+   "namespace": "femboytv",
+   "name": "BoykisserPosters",
+   "description": "COMPATIBLE WITH v45. Adds 6 randomly changing Boykisser posters and paintings",
+   "downloads": 278229,
+   "last_updated": "2024-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/femboytv-BoykisserPosters-1.2.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "cosmetics",
+    "asset-replacements",
+    "poster"
+   ],
+   "sources": [
+    "ship-looks-2026-12-05"
+   ],
+   "section": "ship-looks",
+   "why_here": "The ship's posters and paintings.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "meme",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "femboytv-LethalPosters"
+   ],
+   "tags": [
+    "content",
+    "meme",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "femboytv/DeepRockPosters",
+   "namespace": "femboytv",
+   "name": "DeepRockPosters",
+   "description": "COMPATIBLE WITH v45. Adds 16 randomly changing Deep Rock Galactic posters and paintings",
+   "downloads": 205353,
+   "last_updated": "2024-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/femboytv-DeepRockPosters-1.2.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "cosmetics",
+    "asset-replacements",
+    "poster"
+   ],
+   "sources": [
+    "ship-looks-2026-12-05"
+   ],
+   "section": "ship-looks",
+   "why_here": "The ship's posters and paintings.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "deprecated_via": [
+    "femboytv-LethalPosters"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "femboytv/LethalPaintings",
+   "namespace": "femboytv",
+   "name": "LethalPaintings",
+   "description": "COMPATIBLE WITH v45. Allows for editing of paintings",
+   "downloads": 1541000,
+   "last_updated": "2024-04-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/femboytv-LethalPaintings-1.2.3.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -45764,6 +46215,8 @@
   "gear": [
    "gear-content",
    "gear-tweaks",
+   "shotgun",
+   "flashlight",
    "reserved-slots"
   ]
  }

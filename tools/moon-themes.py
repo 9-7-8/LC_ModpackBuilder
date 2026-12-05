@@ -77,7 +77,8 @@ d = json.load(open("data/mods.json", encoding="utf-8"))
 by = {s: [] for s in SUBS}
 for m in d["mods"]:
     if m["section"] != "moons":
-        m.pop("subsection", None); continue
+        if m["section"] not in d.get("subsections", {}): m.pop("subsection", None)  # keep gear/suits sub-sections (subsections.py)
+        continue
     text = " ".join([m["name"].replace("_", " "), m["description"], " ".join(m.get("game_names", []))]).lower()
     sub = OVERRIDE.get(m["id"])
     if not sub:

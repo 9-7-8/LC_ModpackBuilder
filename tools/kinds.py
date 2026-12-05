@@ -6,7 +6,7 @@ import json
 
 DEFAULT = {
     "moons": ["content"], "interiors": ["content"], "new-monsters": ["content"], "scp": ["content"], "mascot-horror": ["content"], "unreal": ["content"], "oneshot-deltarune": ["content"], "minecraft": ["content"],
-    "model-replacers": ["content"], "enemy-reskins": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "scrap": ["content"],
+    "model-replacers": ["content"], "enemy-reskins": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "ship-looks": ["content"], "scrap": ["content"],
     "gear": ["tweak"], "sounds": ["content"], "emotes": ["content"],
     "moon-fixes": ["tweak"], "random-route": ["tweak"], "interior-fixes": ["tweak"], "monster-fixes": ["tweak"], "masked": ["tweak"],
     "kill-monsters": ["tweak"], "fired-team-wipe": ["tweak"], "game-modes": ["tweak"], "after-death": ["tweak"], "coroner": ["tweak"], "quota": ["tweak"],
@@ -43,7 +43,7 @@ EXCEPT = {
     # gear is tweaks by default (2026-12-02); these add new gear
     "9_7_8/PegasusInAJar": CONTENT, "Scoops/LethalPhones": CONTENT, "Flof/MemeSoundboard": CONTENT, "WhiteSpike/Shopping_Cart": CONTENT,
     "Jordo/BombCollar": CONTENT, "eXish/Batteries": CONTENT, "WhiteSpike/Wheelbarrow": CONTENT, "DuskWise/WiseWeapons": CONTENT,
-    "MissileMann/EliteFlashlight": CONTENT, "dopadream/Motion_Tracker_V3": CONTENT, "consequential/Oxygen": BOTH,
+    "MissileMann/EliteFlashlight": CONTENT, "DuskWise/DeadlyShotgun": CONTENT, "dopadream/Motion_Tracker_V3": CONTENT, "consequential/Oxygen": BOTH,
     "Scandal/Vandal_Electronics_Scanvan": CONTENT, "DevEisia/PiggyVarietyModFixed": CONTENT,
     "ButteryStancakes/ArtificeBlizzard": TWEAK, "Absolute_Lambda/Lambda_ExtraCoronerMessages": CONTENT, "Generic_GMD/Generic_Gordion_Overhaul": BOTH,
 }
