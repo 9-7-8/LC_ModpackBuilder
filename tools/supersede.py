@@ -52,10 +52,24 @@ DECISIONS = [
      "Its F key works without the reserved slot; both on F would toggle twice", "her"),
     ("PixL/KeepFurniture", "ButteryStancakes/KeepUnlocks",
      "Covers it with KeepFurniture and KeepUpgrades on; lets the game's fired reset run (safer)", "her"),
+    # fired/team-wipe audit 2026-12-05 (her ask: "there's no way none of those mods are alternates for the others"); code checked
+    ("guy7cc/LCNoPropsLost", "Dammsugare/KeepScrap",
+     "Same fix (skips the all-dead despawn in RoundManager.DespawnPropsAtEndOfRound); KeepScrap is newer, more downloaded, and also fixes the end-of-round stats and the game-over text."),
+    ("neahyu_friends/PreventLoosingScrap", "MrHydralisk/SaveOurLoot",
+     "Same per-item chance to keep each ship item after a wipe (SaveEachChance); SaveOurLoot is newer, more downloaded, needs no ConfigurableCompany, and adds save-all chance, value-based saving and belt bag/cruiser handling."),
 ]
 
 # Pairs that pass the rule but aren't clear enough to mark: for her to decide (not applied).
 BORDERLINE = [   # verdicts from the 2026-12-04 code check (decompiled DLLs vs v81); her call: leave unmarked
+    # fired/team-wipe audit 2026-12-05 (../modpack-builder-firing-audit-2026-12-05.md, local)
+    ("RaspberryProgramming/NoDeathDespawn", "Dammsugare/KeepScrap",
+     "SAME JOB: KeepScrap is the same patch plus the end-of-round stats and game-over text; but NoDeathDespawn is older AND more downloaded (434k vs 162k), so the strict rule fails. KeepScrap is in the friends pack."),
+    ("ascendtv/ScrapLossBalancer", "MrHydralisk/SaveOurLoot",
+     "PARTLY: SaveOurLoot's value-percent saving matches ScrapLossBalancer's TotalPercent mode, but not its per-player scaling (12.5% per player)."),
+    ("Rudeman/SimpleTeamLives", "Dammsugare/KeepScrap",
+     "PARTLY: SimpleTeamLives keeps the ship's scrap on a wipe by default (KeepScrap's job) and adds optional shared team lives; newer but far fewer downloads."),
+    ("gamehog44/LethalRadiation", "loaforc/FacilityMeltdown",
+     "PARTLY: both punish pulling the apparatus (QUEUE 5bl: \"may be redundant\"), differently: FacilityMeltdown = 2-minute meltdown, explosion, Geiger counter; LethalRadiation = hourly damage and blur inside, apparatus value. FacilityMeltdown is in the friends pack."),
     ("dopadream/BarberMaterialTweaks", "ButteryStancakes/BarberFixes",
      "NO: BarberFixes only fixes AI and sound; it never touches the Barber's material, which is all BarberMaterialTweaks changes. Use both."),
     ("SalakStudios/BetterShotgunShells", "MegaPiggy/BuyableShotgunShells",
@@ -98,6 +112,9 @@ GROUPS = [
     ["Badham_Mods/SCPFoundationDungeon", "Entity378/SCPFoundationDungeonPatched", "TamTeam/SCPFoundationDungeonFork"],
     ["taffyko/BetterSprayPaint", "Aspect/BetterSprayPaint_v80Fix", "MINE9289/BetterSprayPaintForkColors"],
     ["PixL/KeepFurniture", "ButteryStancakes/KeepUnlocks"],
+    ["RaspberryProgramming/NoDeathDespawn", "Dammsugare/KeepScrap", "guy7cc/LCNoPropsLost", "MrHydralisk/SaveOurLoot", "neahyu_friends/PreventLoosingScrap",
+     "ascendtv/ScrapLossBalancer", "Rudeman/SimpleTeamLives"],
+    ["gamehog44/LethalRadiation", "loaforc/FacilityMeltdown"],
     ["gugger/LegacyDunGenFix", "Zaggy1024/DunGenReferenceFixer"],
     ["Hamunii/JetpackWarning", "ButteryStancakes/JetpackFixes"],
     ["ButteryStancakes/VentSpawnFix", "ButteryStancakes/SpawnCycleFixes"],

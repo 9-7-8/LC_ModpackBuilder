@@ -20506,6 +20506,7 @@
     "tweak",
     "immersive",
     "popular",
+    "superseded",
     "pre-v81"
    ],
    "tested": {
@@ -20594,7 +20595,10 @@
       ]
      }
     }
-   ]
+   ],
+   "superseded_by": "Dammsugare/KeepScrap",
+   "superseded_why": "Same fix (skips the all-dead despawn in RoundManager.DespawnPropsAtEndOfRound); KeepScrap is newer, more downloaded, and also fixes the end-of-round stats and the game-over text.",
+   "needed_by": []
   },
   {
    "id": "MrHydralisk/SaveOurLoot",
@@ -20974,6 +20978,7 @@
    "tags": [
     "tweak",
     "immersive",
+    "superseded",
     "pre-v81"
    ],
    "tested": {
@@ -21057,7 +21062,10 @@
       ]
      }
     }
-   ]
+   ],
+   "superseded_by": "MrHydralisk/SaveOurLoot",
+   "superseded_why": "Same per-item chance to keep each ship item after a wipe (SaveEachChance); SaveOurLoot is newer, more downloaded, needs no ConfigurableCompany, and adds save-all chance, value-based saving and belt bag/cruiser handling.",
+   "needed_by": []
   },
   {
    "id": "PixL/KeepFurniture",
