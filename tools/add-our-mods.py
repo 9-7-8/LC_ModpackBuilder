@@ -66,7 +66,7 @@ TESTED = {
     "9_7_8/PegasusInAJar": ("lan", "2026-12-02: 0.1.1 in automated host + client runs; in-game self-tests on 0.1.0 and 0.1.1, one player. 0.1.2 is 0.1.1 without the test code and hasn't been run in the game. Nobody has played it by hand yet."),
     "9_7_8/ColliderFix": ("lan", "2026-12-02: 0.1.1 alone in an automated host + client run (passed); measuring runs with the build that became 0.1.0, one player. 0.1.2 is 0.1.1 without the test code and hasn't been run in the game." + NOBODY),
     "9_7_8/ShipPainter": ("lan", "2026-12-03: in-game self-tests (66 of 66, one player, also with ShipWindows, Wider Ship and 2 Story Ship) and an automated host + client run." + NOBODY),
-    "9_7_8/No_Turrets": ("none", "2026-12-04: built and checked against the v81 game code only; not run in the game yet." + NOBODY),
+    "9_7_8/No_Turrets": ("none", "2026-12-04: built and checked against the v81 game code (and Brutal Company Minus 0.13.22 / Emergency Dice Updated 1.14.2 for 0.2.0) only; not run in the game yet." + NOBODY),
     "9_7_8/BlameFinder": ("group", "2026-12-04: three automated one-player runs with mod lists; it now runs in every multi-mod smoke test here." + NOBODY),
     "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone and with LETHALRESONANCE." + NOBODY),
     "9_7_8/VoodooEnemy_v81_Patch": ("group", "2026-12-04: automated one-player runs alone (the ghost chased, teleported and killed a player; Coroner named it) and in the ~145-mod friends pack." + NOBODY),
