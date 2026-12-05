@@ -1811,6 +1811,7 @@
     "tweak",
     "immersive",
     "popular",
+    "superseded",
     "pre-v81"
    ],
    "kind": [
@@ -1822,7 +1823,10 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "FlipMods/ReservedFlashlightSlot",
+   "superseded_why": "Its F key works without the reserved slot; both on F would toggle twice",
+   "needed_by": []
   },
   {
    "id": "Sigurd/CSync",
@@ -21397,6 +21401,7 @@
     "tweak",
     "immersive",
     "popular",
+    "superseded",
     "pre-v81"
    ],
    "tested": {
@@ -21494,7 +21499,10 @@
       ]
      }
     }
-   ]
+   ],
+   "superseded_by": "ButteryStancakes/KeepUnlocks",
+   "superseded_why": "Covers it with KeepFurniture and KeepUpgrades on; lets the game's fired reset run (safer)",
+   "needed_by": []
   },
   {
    "id": "ButteryStancakes/KeepUnlocks",
@@ -32982,11 +32990,14 @@
     "tweak",
     "immersive",
     "deprecated",
+    "superseded",
     "pre-v81"
    ],
    "needed_by": [
     "Aspect/BetterSprayPaint_v80Fix"
-   ]
+   ],
+   "superseded_by": "MINE9289/BetterSprayPaintForkColors",
+   "superseded_why": "Same mod plus 7 colours, the belt-slot fix and the v81 tank fix built in"
   },
   {
    "id": "rectorado/FontUpdate",
@@ -34784,8 +34795,12 @@
     "immersive",
     "popular",
     "new",
+    "superseded",
     "needs-deprecated"
-   ]
+   ],
+   "superseded_by": "MINE9289/BetterSprayPaintForkColors",
+   "superseded_why": "Same mod plus 7 colours, the belt-slot fix and the v81 tank fix built in",
+   "needed_by": []
   },
   {
    "id": "Hamunii/JetpackWarning",
@@ -43361,16 +43376,12 @@
     "content",
     "immersive",
     "pop-culture",
-    "superseded",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   },
-   "superseded_by": "sapphlre/SCPSecretLaboratoryEscapeMusic",
-   "superseded_why": "Another take on the same thing (Apparatus / meltdown music); SCPSecretLaboratoryEscapeMusic is newer and more downloaded.",
-   "needed_by": []
+   }
   },
   {
    "id": "novanator/CASSIEAparatusDetonationSequence",
