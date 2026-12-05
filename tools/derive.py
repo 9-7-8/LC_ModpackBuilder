@@ -1,12 +1,13 @@
 """python -I tools/derive.py
 Recomputes the fields in data/mods.json that come from other data. Run it after any fetch or test.
 - tags: "pre-v81" (pre_v81), "lll" (LethalLevelLoader anywhere in its dependencies, from data/packages.json),
-  "errors" (has test_flags; old flags move to test_flags_old, see tools/old_flags.py), "superseded" (superseded_by, from tools/supersede.py), "leave-out" (notes start with "Leave it out"). New tags also need an entry in TAGS in index.html.
+  "errors" (has game-breaking test_flags; old flags move to test_flags_old, see tools/old_flags.py; harmless ones in tools/minor_flags.py get no tag), "superseded" (superseded_by, from tools/supersede.py), "leave-out" (notes start with "Leave it out"). New tags also need an entry in TAGS in index.html.
 - broken_via: listed mods it depends on (at any depth) that are broken_v81; the page turns those rows red too.
 - game_names: in-game moon names from data/moon-names.json (moons only)."""
 import json, os, sys, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from old_flags import is_old   # old, no longer relevant error flags (her ask, 2026-12-05)
+from minor_flags import is_minor   # harmless error flags: no ERRORS tag (her rule, 2026-12-05)
 NEW_SINCE = (datetime.date.today() - datetime.timedelta(days=365)).isoformat()
 
 d = json.load(open("data/mods.json", encoding="utf-8"))
@@ -43,7 +44,7 @@ for m in d["mods"]:
     if m.get("superseded_by"): tags.append("superseded")   # her supersede rule; set by tools/supersede.py
     if m.get("ours_mod"): tags.append("mine")
     if m.get("broken_v81") or m.get("broken_via"): tags.append("broken")
-    if m.get("test_flags") and not m.get("broken_v81"): tags.append("errors")
+    if m.get("test_flags") and not m.get("broken_v81") and not is_minor(m): tags.append("errors")
     if m.get("needs_patch"): tags.append("needs-patch")
     if m.get("update_candidate"): tags.append("ours")
     dv = sorted(k for k in closure(key) - {key} if pk.get(k, {}).get("deprecated"))
