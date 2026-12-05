@@ -13619,7 +13619,7 @@
     "immersive"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's Moon page part: Brutal Company Minus' numbers on the moons page with one line saying what they mean (checked: Its code (and LethalLevelLoader's, TerminalConflictFix's); not run in the game yet).",
+   "patcher_note": "Modpack Harmonizer's Moon page part: Brutal Company Minus' numbers on the moons page with one line saying what they mean (checked: Its code (and LethalLevelLoader's, TerminalConflictFix's)).",
    "harmonizer_parts": [
     {
      "part": "Moon page",
@@ -13629,9 +13629,9 @@
      ],
      "fix": [
       "Only with Brutal Company Minus, plugin `Drinkable.BrutalCompanyMinus`, and its \"Enable terminal text?\" and weather multipliers on; setting Moon page - General / Enabled: a postfix (`Priority.Last`) on `Terminal.TextPostProcess` puts one line above the moons page's header and takes out Brutal Company Minus' `Format:` line: `(xA, xB) by a moon: its weather today makes scrap worth A times as much, and B times as many pieces.` It works with LethalLevelLoader's moons page (Brutal Company Minus then uses its `ModifyTextNonVanilla`); TerminalConflictFix only hooks the terminal's word parsing, so it doesn't meet this.",
-      "| Mod | Version | How it was checked | |---|---|---| | Brutal Company Minus | 0.13.22 | Its code (and LethalLevelLoader's, TerminalConflictFix's); not run in the game yet |"
+      "| Mod | Version | How it was checked | |---|---|---| | Brutal Company Minus | 0.13.22 | Its code (and LethalLevelLoader's, TerminalConflictFix's). The 2026-12-05 game run (log) found the part turned itself off: Brutal Company Minus binds its two settings after its Awake, so they were still null at our start-up; now read when the page is drawn. Not run in the game again yet |"
      ],
-     "checked": "Its code (and LethalLevelLoader's, TerminalConflictFix's); not run in the game yet",
+     "checked": "Its code (and LethalLevelLoader's, TerminalConflictFix's). The 2026-12-05 game run (log) found the part turned itself off: Brutal Company Minus binds its two settings after its Awake, so they were still null at our start-up; now read when the page is drawn. Not run in the game again yet",
      "clashes_with": [
       "LethalLevelLoader"
      ],
@@ -13909,7 +13909,7 @@
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer fixes it on v81: Takes back exactly what each effect added, when the fish goes or the round ends (checked: not run in the game yet).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Takes back exactly what each effect added, when the fish goes or the round ends (checked: one-player automated game run 2026-12-05 (log)).",
    "harmonizer_parts": [
     {
      "part": "Surfaced clownfish",
@@ -13925,7 +13925,7 @@
       "A prefix replaces `NemoAI.OnDisable`: for each effect of that fish still running it stops the coroutine and takes back exactly what it added (and unlocks input), then clears the fish's own lists as its `OnDisable` meant to. If that goes wrong, the original runs.",
       "A postfix on `StartOfRound.ReviveDeadPlayers` (ship leaving or in orbit) takes back anything still recorded."
      ],
-     "checked": "Its code; not run in the game yet",
+     "checked": "Its code; one-player automated game run 2026-12-05 (log): with the part off, speed/jump stayed after the fish was destroyed (as in the friends session); with it on, they went back to the start values, and the reach boost was taken back at the end of the round. No two-player test",
      "clashes_with": [
       "EverythingCanDieAlternative"
      ],
