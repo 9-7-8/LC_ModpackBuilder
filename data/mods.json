@@ -42181,13 +42181,13 @@
    "thunderstore_tags": [],
    "title": "Sell Bodies v81 Fork",
    "description": "Entity378's Sell Bodies, with a much lighter asset bundle: less memory and a faster start, same gameplay. Removed at once if the creator asks.",
-   "version": "81.0.0",
+   "version": "81.0.1",
    "github_repo": "9-7-8/LC_ModForks",
-   "github_tag": "SellBodiesFixed_v81_Fork-v81.0.0",
-   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/SellBodiesFixed_v81_Fork-v81.0.0",
+   "github_tag": "SellBodiesFixed_v81_Fork-v81.0.1",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/SellBodiesFixed_v81_Fork-v81.0.1",
    "prerelease": true,
    "last_updated": "2026-12-05",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModForks/SellBodiesFixed_v81_Fork-v81.0.0/SellBodiesFixed/thunderstore/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModForks/SellBodiesFixed_v81_Fork-v81.0.1/SellBodiesFixed/thunderstore/icon.png",
    "section": "kill-monsters",
    "why_here": "A lighter Sell Bodies (same gameplay): about 100 MB less texture data and no 200 MB unpack at startup. Use it instead of the original, not with it.",
    "ours_mod": true,
@@ -42195,7 +42195,7 @@
    "status": "testing",
    "tested": {
     "level": "solo",
-    "how": "2026-12-04: an automated one-player run (4 kills gave 4 bodies with prices, no mod errors); memory not measured yet. Nobody has played it with a second player yet."
+    "how": "2026-12-04: an automated one-player run (4 kills gave 4 bodies with prices, no mod errors); memory not measured yet. 81.0.0 broke 26 meshes (black planes on screen near the Gameboy, seen by both players in the friends pack, 2026-12-04 night); 81.0.1 fixes it, checked by the host in play."
    },
    "downloads": 0,
    "on_thunderstore": "",
