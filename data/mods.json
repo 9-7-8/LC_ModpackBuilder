@@ -20113,7 +20113,7 @@
    "section": "coroner",
    "why_here": "Coroner + Mimics.",
    "status": "untested",
-   "notes": "",
+   "notes": "Leave it out: on v81 it calls a Coroner.API.SetCauseOfDeath overload Coroner 2.4.2 no longer has (an error every frame). Only needed with Mimics; recheck if Mimics is added.",
    "pre_v81": false,
    "test_flags": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): calls Coroner.API.SetCauseOfDeath(PlayerControllerB, AdvancedCauseOfDeath?), gone in Coroner 2.4.2: a MissingMethodException every frame (with the other Turkeysteaks standalones). Left out."
@@ -20186,7 +20186,7 @@
    "section": "coroner",
    "why_here": "Coroner + Scopophobia (Shy Guy).",
    "status": "untested",
-   "notes": "",
+   "notes": "Leave it out: on v81 it calls Coroner.API.SetCauseOfDeath with a nullable cause that Coroner 2.4.2 no longer has (an error every frame), and Coroner Integrations (same author, maintained) already covers Scopophobia.",
    "pre_v81": false,
    "test_flags": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): calls a Coroner API method gone in Coroner 2.4.2. Turkeysteaks/CoronerIntegrations covers Scopophobia."
@@ -20221,7 +20221,7 @@
    "section": "coroner",
    "why_here": "Coroner + The Cabinet.",
    "status": "untested",
-   "notes": "",
+   "notes": "Leave it out: on v81 it calls Coroner.API.SetCauseOfDeath with a nullable cause that Coroner 2.4.2 no longer has (an error every frame), and Coroner Integrations (same author, maintained) already covers The Cabinet.",
    "pre_v81": true,
    "test_flags": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): calls a Coroner API method gone in Coroner 2.4.2. Turkeysteaks/CoronerIntegrations covers The Cabinet."
@@ -20292,7 +20292,7 @@
    "section": "coroner",
    "why_here": "Coroner + Biodiversity.",
    "status": "untested",
-   "notes": "",
+   "notes": "Leave it out: on v81 it calls Coroner.API.SetCauseOfDeath with a nullable cause that Coroner 2.4.2 no longer has (an error every frame), and Coroner Integrations (same author, maintained) already covers Biodiversity.",
    "pre_v81": true,
    "test_flags": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): calls a Coroner API method gone in Coroner 2.4.2, every frame (53,911 errors in one run). Turkeysteaks/CoronerIntegrations covers Biodiversity."
@@ -42624,7 +42624,7 @@
    "section": "scp",
    "why_here": "",
    "status": "untested",
-   "notes": "",
+   "notes": "Leave it out: it ships the same asset bundle as SCPequipment's jailbird, so the two clash (\"another AssetBundle with the same files is already loaded\"). Use SCPequipment's jailbird.",
    "pre_v81": true,
    "test_flags": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): same asset bundle as ProjectSCP/SCPequipment's jailbird: \"another AssetBundle with the same files is already loaded\" and \"JAILBIRD BUNDLE IS NULL\". Don't use both."
@@ -43565,7 +43565,7 @@
    "section": "scp",
    "why_here": "",
    "status": "works",
-   "notes": "",
+   "notes": "Leave it out: one video's path is 264 characters inside a mod-manager profile, over Windows' 260 limit, so it can't install. No patch can fix a file path.",
    "pre_v81": true,
    "test_flags": [],
    "kind": [
