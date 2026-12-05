@@ -3411,7 +3411,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 193 mods (friends pack 5d, run 3), with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "Dead enemies leave bodies you can sell (modded enemies too), plus a store easter egg."
   },
   {
    "id": "xilophor/StaticNetcodeLib",
@@ -14178,7 +14180,9 @@
    ],
    "test_flags": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Failed to get networkobject reference for scrap\" 5 times on landing (RoundManager.SyncScrapValuesClientRpc), so some scrap values may not reach other players."
-   ]
+   ],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "The only one with missions: a daily target enemy (some special variants) with a reward."
   },
   {
    "id": "Wexop/TheThing",
@@ -15360,7 +15364,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "Configurable drops for every enemy, modded too: which item, how many, value and chance."
   },
   {
    "id": "Fandovec03/Natural_selection",
@@ -16310,7 +16316,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "Sell dead enemies, plus danger ranks on scan and Nutcrackers/Masked dropping their shotgun/mask."
   },
   {
    "id": "Astanpaeus/CreepyGirl",
@@ -24141,9 +24149,9 @@
    "subsection": "shotgun",
    "superseded_by": "Hypick/BetterShotgun",
    "superseded_why": "Same job (shells in the store and as scrap on moons); BetterShotgun is newer, more downloaded, works on any moon, and also improves the shotgun itself (no misfire, ammo count, reload options).",
+   "needed_by": [],
    "audited": "2026-12-05: Gear > Shotgun (QUEUE 5bn)",
-   "unique": "Nothing beyond Better Shotgun: shells in the store and on Rend, Dine and Titan.",
-   "needed_by": []
+   "unique": "Nothing beyond Better Shotgun: shells in the store and on Rend, Dine and Titan."
   },
   {
    "id": "goblinfiend/Druggie",
@@ -27461,6 +27469,7 @@
     "tweak",
     "immersive",
     "popular",
+    "superseded",
     "pre-v81"
    ],
    "tested": {
@@ -27541,7 +27550,12 @@
       ]
      }
     }
-   ]
+   ],
+   "superseded_by": "TheFluff/GetLootForKills",
+   "superseded_why": "Same job (scrap drops when you kill an enemy); GetLootForKills is newer, more downloaded, covers modded enemies too (MobDrops only 11 vanilla ones, despite its page) and sets the item, amount, value and chance per enemy.",
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "Nothing beyond Get Loot For Kills: one random moon scrap from 11 vanilla enemies.",
+   "needed_by": []
   },
   {
    "id": "ohotdog/LootableMusicTapes",
@@ -33181,7 +33195,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "An add-on: real death animations for enemies that had none (Old Bird, Ghost Girl, Barber, Spore Lizard, Coilhead, Jester)."
   },
   {
    "id": "Moroxide/ReservedCustomPosition",
@@ -35219,7 +35235,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "Every enemy killable, with an in-game menu per enemy, health bars and corpse removal."
   },
   {
    "id": "MikuOreo/Fairer_Fire_Exits",
@@ -45114,7 +45132,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "The only one with its own drop items that do things: healing, teleport and speed orbs, a spoon for semi-invincibility."
   },
   {
    "id": "Pandemonius/BodyRemover",
@@ -45235,7 +45255,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "Host-only: despawns dead enemies after a set time, against lag."
   },
   {
    "id": "Plotection/MoneyForKills",
@@ -45435,7 +45457,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "The only one that pays credits (to the bank and/or the quota) per kill."
   },
   {
    "id": "TheFluff/EverythingCanDie",
@@ -45561,7 +45585,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "Every enemy killable, with death explosions; the shotgun can set off mines and Boombas."
   },
   {
    "id": "9_7_8/VoodooEnemy_v81_Patch",
@@ -45787,7 +45813,9 @@
    },
    "vibe": [
     "immersive"
-   ]
+   ],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "Our fork of Sell Bodies Fixed: the same gameplay with a much lighter asset bundle (less memory, faster start)."
   },
   {
    "id": "9_7_8/No_Unfair_Traps",
