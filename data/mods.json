@@ -2226,6 +2226,7 @@
     "tweak",
     "meme",
     "popular",
+    "errors",
     "needs-patch",
     "pre-v81"
    ],
@@ -2252,7 +2253,9 @@
    "patcher_note": "Modpack Harmonizer fixes it on v81: Its main-menu check uses v81's call; the roulette's bet list is shown by our copy without the removed line (checked: one-player game run 2026-12-04 (log): the main menu has no error; the roulette not played...).",
    "test_flags_old": [
     "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. Left out of the friends pack.",
-    "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. That run had LethalCasino WITHOUT lethal_coder's Casino_v81_Patch (which this list adds automatically), so it says nothing about the pair; not tested with the patch yet.",
+    "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. That run had LethalCasino WITHOUT lethal_coder's Casino_v81_Patch (which this list adds automatically), so it says nothing about the pair; not tested with the patch yet."
+   ],
+   "test_flags": [
     "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out."
    ]
   },

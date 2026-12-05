@@ -1,0 +1,28 @@
+"""Error flags that are old and no longer relevant (her ask, 2026-12-05: "modpack builder shouldn't list old, no longer
+relevant errors"). derive.py (which runs last) moves them from test_flags to test_flags_old, so the page doesn't show
+them and they don't earn the ERRORS tag; the text is kept in the data.
+
+A flag is old when:
+  - the row installs our fork instead (install_instead) or adds our own patch/fork with it (auto_add, 9_7_8/ only): picking it never shows the error (automatic);
+  - Modpack Harmonizer fixes it (the row's "Exactly what Modpack Harmonizer changes" fold says how), listed in OLD below;
+  - a later flag on the same row says the same thing, or it was seen on an older version than the one listed (OLD below).
+Add a row to OLD when a fix lands; each entry is a piece of the flag's text that picks it out, with the reason."""
+
+OLD = {
+    "FlipMods/ReservedItemSlotCore": [("SessionManager.OnSaveGameValues", "Modpack Harmonizer's saving part fixes it")],
+    "EliteMasterEric/Coroner": [("Coroner 2.0.0 logs", "seen on Coroner 2.0.0; the list has 2.4.2, which works in the friends pack")],
+    "FlipMods/FasterItemDropship": [("DropshipUpdatePrefix", "Modpack Harmonizer's FasterItemDropship part fixes it")],
+    "mrgrm7/LethalCasino": [("Tested 2026-12-04 (friends pack, with Blame Finder)", "repeated by the later 5d line")],
+    "quackandcheese/MirrorDecor": [("Releasing render texture", "Modpack Harmonizer's MirrorDecor part fixes it")],
+    "TeamXiaolan/DawnLib": [("ordering terminal commands", "caused by MemeSoundboard's empty page, which Modpack Harmonizer fills in")],
+    "Flof/MemeSoundboard": [("null displayText", "Modpack Harmonizer's MemeSoundboard part fixes it")],
+    "Caigan/Tokucade_Scrap": [("goldencheese", "Modpack Harmonizer's Tokucade Scrap part fixes it")],
+    "flerouwu/LC_FastStartup": [("Failed to remove splash screen", "Modpack Harmonizer's Startup part fixes it")],
+}
+
+
+def is_old(m, flag):
+    ours = [x for x in [m.get("install_instead") or ""] + list(m.get("auto_add") or []) if x.startswith("9_7_8/")]
+    if ours:   # our own fork or patch comes with it
+        return True
+    return any(piece in flag for piece, _ in OLD.get(m["id"], []))

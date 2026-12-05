@@ -1,10 +1,12 @@
 """python -I tools/derive.py
 Recomputes the fields in data/mods.json that come from other data. Run it after any fetch or test.
 - tags: "pre-v81" (pre_v81), "lll" (LethalLevelLoader anywhere in its dependencies, from data/packages.json),
-  "errors" (has test_flags), "superseded" (superseded_by, from tools/supersede.py), "leave-out" (notes start with "Leave it out"). New tags also need an entry in TAGS in index.html.
+  "errors" (has test_flags; old flags move to test_flags_old, see tools/old_flags.py), "superseded" (superseded_by, from tools/supersede.py), "leave-out" (notes start with "Leave it out"). New tags also need an entry in TAGS in index.html.
 - broken_via: listed mods it depends on (at any depth) that are broken_v81; the page turns those rows red too.
 - game_names: in-game moon names from data/moon-names.json (moons only)."""
-import json, os, datetime
+import json, os, sys, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from old_flags import is_old   # old, no longer relevant error flags (her ask, 2026-12-05)
 NEW_SINCE = (datetime.date.today() - datetime.timedelta(days=365)).isoformat()
 
 d = json.load(open("data/mods.json", encoding="utf-8"))
@@ -25,6 +27,13 @@ for m in d["mods"]:
     via = sorted(broken[k] for k in closure(key) - {key} if k in broken)
     if via: m["broken_via"] = via
     else: m.pop("broken_via", None)
+    flags = m.get("test_flags", []) + m.get("test_flags_old", [])
+    cur = [f for f in flags if not is_old(m, f)]
+    old = [f for f in flags if is_old(m, f)]
+    if cur: m["test_flags"] = cur
+    else: m.pop("test_flags", None)
+    if old: m["test_flags_old"] = old
+    else: m.pop("test_flags_old", None)
     tags = list(m.get("kind", []))   # CONTENT / TWEAK always first (her rule, 2026-12-01)
     tags += m.get("vibe", [])   # then IMMERSIVE / MEME (+ POP CULTURE), only on mods players see
     # her rule (2026-12-01): popular = 10k+ downloads; new = first published in the last 12 months
