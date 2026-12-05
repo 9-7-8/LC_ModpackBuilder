@@ -5,7 +5,7 @@ derive.py turns `kind` into the first tags. Libraries count as tweaks: they add 
 import json
 
 DEFAULT = {
-    "core": ["tweak"], "weather": ["content"],
+    "core": ["tweak"], "weather": ["content"], "ship-tweaks": ["tweak"],
     "moons": ["content"], "interiors": ["content"], "new-monsters": ["content"], "scp": ["content"], "mascot-horror": ["content"], "unreal": ["content"], "oneshot-deltarune": ["content"], "minecraft": ["content"],
     "model-replacers": ["content"], "enemy-reskins": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "ship-looks": ["content"], "scrap": ["content"],
     "gear": ["tweak"], "sounds": ["content"], "emotes": ["content"],

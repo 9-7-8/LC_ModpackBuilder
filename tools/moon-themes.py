@@ -6,7 +6,8 @@ Keyword rules on the name, in-game names and description, then hand overrides. M
 their look fall into "other" until someone checks them."""
 import json, re, sys
 
-SUBS = ["clown", "forest", "desert", "cold", "swamp", "volcanic", "island-ocean", "urban", "pop-culture", "other"]
+SUBS = ["clown", "forest", "desert", "cold", "swamp", "volcanic", "island-ocean", "urban", "pop-culture", "other", "compilations"]
+# her words, 2026-12-05: "Keep, prefer singles, create a new "compilations" category under moons"
 RULES = [
     ("pop-culture", r"\b(scp|half[- ]?life|black mesa|xen\b|minecraft|peter griffin|family guy|fnaf|freddy|pizzeria|simpsons|springfield|mario|peach'?s castle|big boo|deltarune|unreal tournament|unreal\b|oneshot|touhou|crocs|mcdonald|morvdonalds|the thing|outpost 31|portal\b|zelda|majora|pokemon|sonic|star wars|backrooms|egypt)"),
     ("clown", r"\b(clown|circus|carnival|carnate|jester|bozo)"),
@@ -80,7 +81,7 @@ for m in d["mods"]:
         if m["section"] not in d.get("subsections", {}): m.pop("subsection", None)  # keep gear/suits sub-sections (subsections.py)
         continue
     text = " ".join([m["name"].replace("_", " "), m["description"], " ".join(m.get("game_names", []))]).lower()
-    sub = OVERRIDE.get(m["id"])
+    sub = "compilations" if m["id"] in {x["id"] for x in d.get("skipped_compilations", [])} else OVERRIDE.get(m["id"])
     if not sub:
         sub = next((s for s, rx in RULES if re.search(rx, text)), "other")
     m["subsection"] = sub

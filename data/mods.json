@@ -23,6 +23,7 @@
   "cosmetics-3d",
   "cosmetics-suits",
   "ship-looks",
+  "ship-tweaks",
   "game-modes",
   "fired-team-wipe",
   "after-death",
@@ -2578,8 +2579,8 @@
     "clientside"
    ],
    "rank": 60,
-   "section": "other",
-   "why_here": "Ship monitor body cam.",
+   "section": "ship-tweaks",
+   "why_here": "Body cams on the ship's monitor.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -21890,8 +21891,8 @@
    "sources": [
     "firing-patcher"
    ],
-   "section": "other",
-   "why_here": "",
+   "section": "ship-tweaks",
+   "why_here": "A storage inventory in the ship.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -23485,7 +23486,7 @@
     "items-top100"
    ],
    "section": "moons",
-   "why_here": "Adds 4 new moons (was misfiled in Scrap; her call, 2026-12-05).",
+   "why_here": "A compilation; single moons are preferred (her rule). Listed singly by the same author: 16 Attenuation, 24 Detritus, 77 Volition, 98 Retinue.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -23501,7 +23502,7 @@
     "popular",
     "lll"
    ],
-   "subsection": "other"
+   "subsection": "compilations"
   },
   {
    "id": "ViViKo/AllTheScrap",
@@ -23560,7 +23561,7 @@
     "items-top100"
    ],
    "section": "moons",
-   "why_here": "Adds 12 moons (was misfiled in Scrap; her call, 2026-12-05).",
+   "why_here": "A compilation; single moons are preferred (her rule). Listed singly by the same author: 02 Phobos / Deimos, 103 Shift, 28 Terra, 3 Bilge, 303 Acheron, 396 Tesla, 412 Fracture, 47 Chronos, 615 Noctis, 69 Kanie, 81 Deadlock, 874 Obscura.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -23576,7 +23577,7 @@
     "popular",
     "lll"
    ],
-   "subsection": "other"
+   "subsection": "compilations"
   },
   {
    "id": "Scintesto/Scavenger_Plushie",
@@ -29204,8 +29205,8 @@
    "sources": [
     "scrap-top100"
    ],
-   "section": "other",
-   "why_here": "Keep your items through the inverse teleporter.",
+   "section": "ship-tweaks",
+   "why_here": "The inverse teleporter keeps your items.",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -31830,8 +31831,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "gear",
-   "why_here": "",
+   "section": "ship-tweaks",
+   "why_here": "Moves the ship's magnet switch to the front.",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -31846,8 +31847,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-tweaks"
+   ]
   },
   {
    "id": "NotezyTeam/OopsAllFloodedFixed",
@@ -33558,8 +33558,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "hud",
-   "why_here": "",
+   "section": "ship-tweaks",
+   "why_here": "A second radar map on the terminal.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -33573,8 +33573,7 @@
     "tweak",
     "immersive",
     "popular"
-   ],
-   "subsection": "hud-main"
+   ]
   },
   {
    "id": "mattymatty/AdditionalNetworking",
@@ -34864,8 +34863,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "other",
-   "why_here": "",
+   "section": "ship-tweaks",
+   "why_here": "Votes needed for the ship to leave early.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -36136,8 +36135,8 @@
    "sources": [
     "lepe-core"
    ],
-   "section": "other",
-   "why_here": "",
+   "section": "ship-tweaks",
+   "why_here": "Random ship breakdowns: routing, teleporter, comms, door, lever, power.",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -36533,8 +36532,8 @@
    "sources": [
     "lepe-core"
    ],
-   "section": "other",
-   "why_here": "",
+   "section": "ship-tweaks",
+   "why_here": "Autosaves when the ship's lever is pulled.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -46254,6 +46253,39 @@
     "popular",
     "pre-v81"
    ]
+  },
+  {
+   "id": "CTNOriginals/MonitorDoorButtons",
+   "namespace": "CTNOriginals",
+   "name": "MonitorDoorButtons",
+   "description": "Add the door button panel to the main monitor in the front of the ship to open/close the door while monitoring.",
+   "downloads": 197510,
+   "last_updated": "2024-06-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/CTNOriginals-MonitorDoorButtons-1.1.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "ship-tweaks-2026-12-05"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Door buttons on the ship's main monitor.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -46365,7 +46397,8 @@
   "island-ocean",
   "urban",
   "pop-culture",
-  "other"
+  "other",
+  "compilations"
  ],
  "removed": [
   {
