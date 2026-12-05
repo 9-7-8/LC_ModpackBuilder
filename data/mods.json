@@ -16929,7 +16929,11 @@
    "github_url": "https://github.com/9-7-8/LC_ColliderFix/releases/tag/v0.1.2",
    "prerelease": true,
    "on_thunderstore": "",
-   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/ColliderFix/"
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/ColliderFix/",
+   "live_tested": {
+    "versions": "0.1.2",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/PegasusInAJar",
@@ -16977,7 +16981,11 @@
    "github_url": "https://github.com/9-7-8/LC_PegasusInAJar/releases/tag/v0.1.3",
    "prerelease": true,
    "on_thunderstore": "",
-   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/PegasusInAJar/"
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/PegasusInAJar/",
+   "live_tested": {
+    "versions": "0.1.3",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/CompanyRnD",
@@ -17092,7 +17100,11 @@
       ]
      }
     }
-   ]
+   ],
+   "live_tested": {
+    "versions": "0.5.5",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/CrewExpendable",
@@ -17142,7 +17154,11 @@
    "github_url": "https://github.com/9-7-8/LC_CrewExpendable/releases/tag/v0.1.4",
    "prerelease": true,
    "on_thunderstore": "",
-   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/CrewExpendable/"
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/CrewExpendable/",
+   "live_tested": {
+    "versions": "0.1.4",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/SuitTailor",
@@ -17189,7 +17205,11 @@
    "github_tag": "v0.3.2",
    "github_url": "https://github.com/9-7-8/LC_SuitTailor/releases/tag/v0.3.2",
    "prerelease": true,
-   "on_thunderstore": "https://thunderstore.io/c/lethal-company/p/9_7_8/SuitTailor/"
+   "on_thunderstore": "https://thunderstore.io/c/lethal-company/p/9_7_8/SuitTailor/",
+   "live_tested": {
+    "versions": "0.3.2",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/LazyMoons",
@@ -17234,7 +17254,11 @@
    "github_tag": "v0.1.0",
    "github_url": "https://github.com/9-7-8/LC_LazyMoons/releases/tag/v0.1.0",
    "prerelease": false,
-   "on_thunderstore": "https://thunderstore.io/c/lethal-company/p/9_7_8/LazyMoons/"
+   "on_thunderstore": "https://thunderstore.io/c/lethal-company/p/9_7_8/LazyMoons/",
+   "live_tested": {
+    "versions": "0.1.0",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "Magic_Wesley/Wesleys_Moons",
@@ -45151,7 +45175,11 @@
     "tweak",
     "new",
     "mine"
-   ]
+   ],
+   "live_tested": {
+    "versions": "0.1.3, 0.1.4",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/ShipPainter",
@@ -45194,7 +45222,11 @@
     "immersive",
     "new",
     "mine"
-   ]
+   ],
+   "live_tested": {
+    "versions": "0.1.0",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/BlameFinder",
@@ -45233,7 +45265,11 @@
     "tweak",
     "new",
     "mine"
-   ]
+   ],
+   "live_tested": {
+    "versions": "0.2.0",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/LCSoundTool_v81_Fork",
@@ -45275,7 +45311,11 @@
    ],
    "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/LCSoundTool_v81_Fork/",
    "fork_why": "Needed by: Creepy Girl and Freddy Bracken Sounds (in the friends pack), CustomSounds and 24 more sound mods on the list. The original still works on v81 but is deprecated.",
-   "fork_original": "no00ob/LCSoundTool"
+   "fork_original": "no00ob/LCSoundTool",
+   "live_tested": {
+    "versions": "81.1.0",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/CustomSounds_v81_Fork",
@@ -45317,7 +45357,11 @@
    ],
    "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/CustomSounds_v81_Fork/",
    "fork_why": "Needed by: Creepy Girl and Freddy Bracken Sounds (in the friends pack) and 23 more sound packs on the list. The original still works on v81 but is deprecated; ours also wins over old copies bundled inside sound packs.",
-   "fork_original": "Clementinise/CustomSounds"
+   "fork_original": "Clementinise/CustomSounds",
+   "live_tested": {
+    "versions": "81.1.0",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "N4ghtwolf/EnemyLoot",
@@ -45916,7 +45960,11 @@
     "mine"
    ],
    "fork_why": "Kept for: the Voodoo Enemy monster (in the friends pack). On v81 the original's AI never ran.",
-   "fork_original": "Cantan/VoodooEnemy"
+   "fork_original": "Cantan/VoodooEnemy",
+   "live_tested": {
+    "versions": "81.0.0",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/VileVendingMachine_v81_Fork",
@@ -45957,7 +46005,11 @@
     "mine"
    ],
    "fork_why": "Kept for: the Vile Vending Machine monster (in the friends pack). On v81 the original never finished setting up.",
-   "fork_original": "MeatBallDemon/VileVendingMachine"
+   "fork_original": "MeatBallDemon/VileVendingMachine",
+   "live_tested": {
+    "versions": "81.0.0",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/SkullEnemy_v81_Fork",
@@ -45998,7 +46050,11 @@
     "mine"
    ],
    "fork_why": "Kept for: the Skull Enemy monster (in the friends pack). On v81 the original threw an error every frame it touched a player and never killed anyone.",
-   "fork_original": "Mikusch/SkullEnemy"
+   "fork_original": "Mikusch/SkullEnemy",
+   "live_tested": {
+    "versions": "81.0.0",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/HoarderBugUseItems_v81_Patch",
@@ -46039,7 +46095,11 @@
     "mine"
    ],
    "fork_why": "Kept for: hoarding bugs that use the items they pick up (in the friends pack). On v81 a bug holding a walkie-talkie threw an error every frame and its AI stopped.",
-   "fork_original": "mattplays/HoarderBugUseItems"
+   "fork_original": "mattplays/HoarderBugUseItems",
+   "live_tested": {
+    "versions": "81.0.0",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/SellBodiesFixed_v81_Fork",
@@ -46082,7 +46142,11 @@
     "mine"
    ],
    "fork_why": "Kept for: selling the bodies of monsters you kill (in the friends pack). Not broken on v81: made as a lighter build (about 100 MB less texture data, no 200 MB unpack at startup).",
-   "fork_original": "Entity378/SellBodiesFixed"
+   "fork_original": "Entity378/SellBodiesFixed",
+   "live_tested": {
+    "versions": "81.0.0",
+    "date": "2026-12-04"
+   }
   },
   {
    "id": "9_7_8/No_Unfair_Traps",
@@ -46121,7 +46185,11 @@
     "tweak",
     "new",
     "mine"
-   ]
+   ],
+   "live_tested": {
+    "versions": "0.2.0 (as No Turrets)",
+    "date": "2026-12-04"
+   }
   }
  ],
  "v81_cutoff": "2026-04-08",

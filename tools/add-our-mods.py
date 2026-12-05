@@ -88,6 +88,19 @@ FORK_ORIGINAL = {
 for _mid in OURS:
     if re.search(r"_v81_(Fork|Patch)$", _mid) and _mid not in FORK_WHY: sys.exit(f"{_mid} is a fork but has no FORK_WHY line")
     if re.search(r"_v81_(Fork|Patch)$", _mid) and _mid not in FORK_ORIGINAL: sys.exit(f"{_mid} is a fork but has no FORK_ORIGINAL entry")
+# Live multi-player: played by real people together (her definition, 2026-12-04: "a session like we had tonight").
+# Versions in her Friends Pack profile during the 2026-12-04 friends session (5-8 players). mine.html shows these
+# plus the test level of the newest version (TESTED, or live if the newest version is one of these).
+LIVE = {
+    "9_7_8/CompanyRnD": "0.5.5", "9_7_8/CrewExpendable": "0.1.4", "9_7_8/SuitTailor": "0.3.2",
+    "9_7_8/LazyMoons": "0.1.0", "9_7_8/PegasusInAJar": "0.1.3", "9_7_8/ColliderFix": "0.1.2",
+    "9_7_8/ShipPainter": "0.1.0", "9_7_8/BlameFinder": "0.2.0", "9_7_8/Modpack_Harmonizer": "0.1.3, 0.1.4",
+    "9_7_8/No_Unfair_Traps": "0.2.0 (as No Turrets)", "9_7_8/CustomSounds_v81_Fork": "81.1.0",
+    "9_7_8/LCSoundTool_v81_Fork": "81.1.0", "9_7_8/HoarderBugUseItems_v81_Patch": "81.0.0",
+    "9_7_8/SellBodiesFixed_v81_Fork": "81.0.0", "9_7_8/SkullEnemy_v81_Fork": "81.0.0",
+    "9_7_8/VileVendingMachine_v81_Fork": "81.0.0", "9_7_8/VoodooEnemy_v81_Patch": "81.0.0",
+}
+LIVE_DATE = "2026-12-04"
 # Our test records (each repo's README Testing section / TESTING.md). Nothing here has been played by two people yet.
 NOBODY = " Nobody has played it with a second player yet."
 TESTED = {
@@ -178,6 +191,8 @@ for mid, (repo, prefix, title, section, kind, why, icon_path) in OURS.items():
               "on_thunderstore": f"https://thunderstore.io/c/lethal-company/p/{ns}/{nm}/" if lr else ""})
     if mid in FORK_WHY: m["fork_why"] = FORK_WHY[mid]
     else: m.pop("fork_why", None)
+    if mid in LIVE: m["live_tested"] = {"versions": LIVE[mid], "date": LIVE_DATE}
+    else: m.pop("live_tested", None)
     if mid in FORK_ORIGINAL: m["fork_original"] = FORK_ORIGINAL[mid]
     else: m.pop("fork_original", None)
     if lr: m["thunderstore_tags"] = [c["slug"] for c in lr["categories"] if c["slug"] not in ("mods", "bepinex")]

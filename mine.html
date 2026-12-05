@@ -126,6 +126,9 @@ footer{margin-top:50px;color:var(--text-faint);font-size:12px}
 .card .orig{margin:0 0 8px;font-size:.85em;font-weight:300;color:#b9b9b9;overflow-wrap:anywhere}
 .card .orig b{font-weight:400}
 .card .orig a{color:inherit}
+.card .tests{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.card .tt{font-size:.78em;font-weight:400;padding:2px 6px;border:1px solid currentColor;letter-spacing:.02em}
+.card .tt.live{color:#7fc98f}.card .tt.auto{color:#e0c060}.card .tt.none{color:#e07070}
 </style>
 </head>
 <body>
@@ -164,6 +167,17 @@ function originalLine(m) {
   const notes = [o.deprecated || (o.tags || []).includes("deprecated") ? "deprecated" : "", date < "2026-04-08" ? "before v81" : ""].filter(Boolean);
   return `<p class="orig"><b>Original:</b> <a href="https://thunderstore.io/c/lethal-company/p/${esc(author)}/${esc(name)}/" target="_blank" rel="noopener">${esc(name)}</a> by ${esc(author)}, last updated ${esc(date)}${notes.length ? ` (${notes.join(", ")})` : ""}</p>`;
 }
+// how it's been tested (her ask, 2026-12-04): the version played live by people, then the newest version's level
+const LEVEL = { none: "Untested", solo: "Automated single-player", group: "Automated single-player", lan: "Automated multi-player", people: "Live multi-player" };
+function testTags(m) {
+  const tags = [];
+  const live = m.live_tested;
+  if (live) tags.push(`<span class="tt live">Live multi-player: ${esc(live.versions)} (${esc(live.date)})</span>`);
+  const liveVers = live ? live.versions.split(",").map(v => v.trim().split(" ")[0]) : [];
+  const level = liveVers.includes(m.version) ? "Live multi-player" : (LEVEL[(m.tested || {}).level] || "Untested");
+  tags.push(`<span class="tt ${level.startsWith("Live") ? "live" : level === "Untested" ? "none" : "auto"}">${esc(m.version || "")}: ${esc(level)}</span>`);
+  return `<div class="tests">${tags.join("")}</div>`;
+}
 function card(m) {
   const links = [`<a href="${esc(repoLink(m))}" target="_blank" rel="noopener">GitHub</a>`];
   if (m.github_url) links.push(`<a href="${esc(m.github_url)}" target="_blank" rel="noopener">Release</a>`);
@@ -171,7 +185,7 @@ function card(m) {
   else if (m.thunderstore_hidden) links.push(`<a href="${esc(m.thunderstore_hidden)}" target="_blank" rel="noopener">Thunderstore (hidden)</a>`);
   return `<div class="card"><img src="${esc(m.icon)}" alt="" loading="lazy">
     <div><div class="t">${esc(m.title || m.id.split("/")[1])} <span class="v">${esc(m.version || "")}</span>${m.prerelease ? '<span class="pre">pre-release</span>' : ""}</div>
-    <p>${esc(firstSentence(m.description))}</p>${whyLine(m)}${originalLine(m)}<div class="links">${links.join("")}</div></div></div>`;
+    <p>${esc(firstSentence(m.description))}</p>${whyLine(m)}${originalLine(m)}<div class="links">${links.join("")}</div>${testTags(m)}</div></div>`;
 }
 fetch("data/mods.json").then(r => r.json()).then(d => {
   byId = Object.fromEntries(d.mods.map(m => [m.id, m]));
