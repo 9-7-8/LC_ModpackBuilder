@@ -383,8 +383,8 @@
     "equipment"
    ],
    "rank": 9,
-   "section": "gear",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials (her call, 2026-12-05; 16M+ downloads).",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -406,8 +406,7 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-04: tested on its own (with only its dependencies)"
-   },
-   "subsection": "reserved-slots"
+   }
   },
   {
    "id": "x753/Mimics",
