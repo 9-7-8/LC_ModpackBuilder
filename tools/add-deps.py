@@ -7,6 +7,7 @@ UA = {"User-Agent": "mod-list-script"}
 SKIP = {"9_7_8-Diversity_v81_Fork": "Our rejected Diversity re-upload; replaced by the Diversity v81 Patch.",
         "lethal_coder-Casino_v81_Patch": "Added automatically with LethalCasino (auto_add)."}
 PLACE = {
+    "Nips-Brutal_Company_Plus": ("brutal-company", "Brutal Company Plus (deprecated by its author); Brutal Company Additions needs it."),
     "AuroraBytes-Scopophobia": ("scp", "Adds Shy Guy (SCP-096)."),
     "Nikki-USC_Vortex": ("moons", ""),
     "Magic_Wesley-Decrepit_Store": ("interiors", ""),

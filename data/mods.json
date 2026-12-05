@@ -38,6 +38,7 @@
   "emotes",
   "performance",
   "broad",
+  "brutal-company",
   "library",
   "other"
  ],
@@ -215,6 +216,7 @@
     }
    ],
    "test_flags_old": [
+    "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then.",
     "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then.",
     "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then.",
     "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then.",
@@ -1202,6 +1204,7 @@
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
    },
    "test_flags_old": [
+    "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
     "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
     "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
     "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
@@ -2223,6 +2226,7 @@
     "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix.",
     "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix.",
     "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix.",
+    "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix.",
     "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix."
    ]
   },
@@ -2277,6 +2281,7 @@
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "patcher_note": "Modpack Harmonizer fixes it on v81: Its main-menu check uses v81's call; the roulette's bet list is shown by our copy without the removed line (checked: one-player game run 2026-12-04 (log): the main menu has no error; one-player game run...).",
    "test_flags_old": [
+    "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
     "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
     "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
     "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
@@ -3696,6 +3701,7 @@
     "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",
     "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",
     "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",
+    "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",
     "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it."
    ],
    "subsection": "furniture"
@@ -3956,6 +3962,7 @@
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
    },
    "test_flags_old": [
+    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw.",
     "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw.",
     "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw.",
     "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw.",
@@ -13700,8 +13707,8 @@
    "sources": [
     "monsters-top100"
    ],
-   "section": "broad",
-   "why_here": "40+ random events each day.",
+   "section": "brutal-company",
+   "why_here": "The base mod: random events each landing (40+); now kept up by new maintainers.",
    "status": "untested",
    "notes": "Friends pack, 2026-12-04: 0.13.22 logs harmless errors (see the warning above), plus \"Enemy prefab is null\" when an event adds an enemy, and on a client in someone else's lobby one \"Write permissions (Server) for this client instance is not allowed\" from its event text. It still runs; a Modpack Harmonizer fix is planned.",
    "pre_v81": false,
@@ -14382,6 +14389,7 @@
     "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out.",
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out."
    ],
    "subsection": "fr-monsters"
@@ -14512,6 +14520,7 @@
    "install_instead": "9_7_8/VileVendingMachine_v81_Fork",
    "github_only": "https://github.com/9-7-8/LC_ModForks/releases/tag/VileVendingMachine_v81_Fork-v81.0.0",
    "test_flags_old": [
+    "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only.",
     "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only.",
     "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only.",
     "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only.",
@@ -14825,6 +14834,7 @@
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "patcher_note": "Modpack Harmonizer fixes it on v81: Skips the undefined tag (nothing used it) (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...).",
    "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out.",
@@ -15646,6 +15656,7 @@
     "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only.",
     "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only.",
     "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only.",
+    "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only.",
     "Blame Finder's scan (2026-12-04): SkullEnemyAI.OnCollideWithPlayer calls PlayerControllerB.KillPlayer(Vector3, bool, CauseOfDeath, int), an overload v81 changed, so the Skull can't kill a player it touches. No error until that happens.",
     "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only."
    ]
@@ -15798,6 +15809,7 @@
     "9_7_8/HoarderBugUseItems_v81_Patch"
    ],
    "test_flags_old": [
+    "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only.",
     "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only.",
     "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only.",
     "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only.",
@@ -16141,6 +16153,7 @@
     }
    ],
    "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out.",
@@ -16549,6 +16562,7 @@
     "9_7_8/VoodooEnemy_v81_Patch"
    ],
    "test_flags_old": [
+    "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
     "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
     "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
     "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
@@ -23093,6 +23107,7 @@
     "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
     "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
     "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
+    "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
     "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it."
    ],
    "subsection": "gear-content"
@@ -24359,6 +24374,7 @@
     "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out.",
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out."
    ]
   },
@@ -25068,6 +25084,7 @@
    "install_instead": "9_7_8/LethalExpansion_v81_Fork",
    "github_only": "https://github.com/9-7-8/LC_ModForks/releases/tag/LethalExpansion_v81_Fork-v81.0.0",
    "test_flags_old": [
+    "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only.",
     "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only.",
     "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only.",
     "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only.",
@@ -26260,6 +26277,7 @@
    "install_instead": "9_7_8/LethalExpansionCore_v81_Fork",
    "github_only": "https://github.com/9-7-8/LC_ModForks/releases/tag/LethalExpansionCore_v81_Fork-v81.0.0",
    "test_flags_old": [
+    "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only.",
     "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only.",
     "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only.",
     "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only.",
@@ -27764,6 +27782,7 @@
     }
    ],
    "test_flags_old": [
+    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
     "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
     "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
     "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
@@ -31089,6 +31108,7 @@
     "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config.",
     "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config.",
     "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config.",
+    "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config.",
     "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config."
    ]
   },
@@ -31167,8 +31187,6 @@
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
    },
    "subsection": "apparatus",
-   "audited": "2026-12-05: Facility Meltdown vs Lethal Radiation (QUEUE 5bl)",
-   "unique": "Damage every hour and screen blur inside after the apparatus is pulled, and it sets the apparatus value.",
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "patcher_note": "Modpack Harmonizer fixes it on v81: Takes that postfix out and adds one that does what it means: the radiation text while the apparatus is out and no enemy... (checked: one-player game run with Facility Meltdown 2026-12-05 (before: a monster at the door, the...).",
    "harmonizer_parts": [
@@ -31194,7 +31212,9 @@
       "game": []
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Facility Meltdown vs Lethal Radiation (QUEUE 5bl)",
+   "unique": "Damage every hour and screen blur inside after the apparatus is pulled, and it sets the apparatus value."
   },
   {
    "id": "TestAccount666/NoPocketSounds",
@@ -35477,6 +35497,7 @@
     }
    ],
    "test_flags_old": [
+    "Friends pack run 2026-12-05 (with Blame Finder): a NullReferenceException in its GameNetworkManager.Disconnect prefix, once, when the game is closed while hosting (it skips that call's other patches).",
     "Friends pack run 2026-12-05 (with Blame Finder): a NullReferenceException in its GameNetworkManager.Disconnect prefix, once, when the game is closed while hosting (it skips that call's other patches)."
    ]
   },
@@ -41413,6 +41434,7 @@
     "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out.",
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out."
    ],
    "subsection": "fr-monsters"
@@ -41455,6 +41477,7 @@
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "patcher_note": "Modpack Harmonizer fixes it on v81: Makes that call the new way (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...).",
    "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out.",
@@ -46704,6 +46727,446 @@
     "popular",
     "pre-v81"
    ]
+  },
+  {
+   "id": "SoftDiamond/BrutalCompanyMinusExtraReborn",
+   "namespace": "SoftDiamond",
+   "name": "BrutalCompanyMinusExtraReborn",
+   "description": "V81+ Continued Fork of BrutalCompanyMinusExtra. More Events, Mod Integrations, and Chaos! Also an API too!",
+   "downloads": 491519,
+   "last_updated": "2026-10-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SoftDiamond-BrutalCompanyMinusExtraReborn-2.2.2.png",
+   "thunderstore_tags": [
+    "tools",
+    "clientside",
+    "serverside",
+    "hazards",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "A fork of Brutal Company Minus with 200+ events and many mod integrations.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Sculas/BrutalCompanyAdditions",
+   "namespace": "Sculas",
+   "name": "BrutalCompanyAdditions",
+   "description": "Adds more events to Brutal Company Plus!",
+   "downloads": 251334,
+   "last_updated": "2023-12-16",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Sculas-BrutalCompanyAdditions-2.1.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside"
+   ],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "Events for Brutal Company Plus (deprecated).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "Nips-Brutal_Company_Plus"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "DerplingDevelopments/SavageCompany",
+   "namespace": "DerplingDevelopments",
+   "name": "SavageCompany",
+   "description": "Savage Company is a Brutal Company-inspired mod that takes the original concept and runs a mile with it, adding many new features and much more replayablity.",
+   "downloads": 51304,
+   "last_updated": "2024-01-25",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/DerplingDevelopments-SavageCompany-1.1.3.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "serverside",
+    "monsters"
+   ],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "Its own Brutal-style mod: moon heat, a points system and its own UI.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "funO/Chaotic_Company",
+   "namespace": "funO",
+   "name": "Chaotic_Company",
+   "description": "BrutalCompany like mod built on top of BrutalCompanyMinus with a focus on chaos. Currently WIP.",
+   "downloads": 7652,
+   "last_updated": "2024-10-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/funO-Chaotic_Company-0.5.1.png",
+   "thunderstore_tags": [
+    "monsters",
+    "weather",
+    "hazards"
+   ],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "Built on Brutal Company Minus, aimed at big modpacks (WIP).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Tomatobird/BCMHQModule",
+   "namespace": "Tomatobird",
+   "name": "BCMHQModule",
+   "description": "High Quota addon for Brutal Company Minus.",
+   "downloads": 5252,
+   "last_updated": "2026-10-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tomatobird-BCMHQModule-1.6.4.png",
+   "thunderstore_tags": [
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "Add-on for Brutal Company Minus: High Quota run support.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Bknibb/BrutalCompanyMinusCurrentEventsCommand",
+   "namespace": "Bknibb",
+   "name": "BrutalCompanyMinusCurrentEventsCommand",
+   "description": "Adds a command to list the details about the currently active events for Brutal Company Minus",
+   "downloads": 3677,
+   "last_updated": "2025-02-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Bknibb-BrutalCompanyMinusCurrentEventsCommand-1.1.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "Add-on for Brutal Company Minus: an 'events' terminal command.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Bknibb/BrutalCompanyMinusExtraRebornCurrentEventsCommand",
+   "namespace": "Bknibb",
+   "name": "BrutalCompanyMinusExtraRebornCurrentEventsCommand",
+   "description": "Adds a command to list the details about the currently active events for Brutal Company Minus Extra Reborn",
+   "downloads": 440,
+   "last_updated": "2026-06-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Bknibb-BrutalCompanyMinusExtraRebornCurrentEventsCommand-1.0.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "Add-on for Extra Reborn: an 'events' terminal command.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "mr_hat/BCMERMoreEvents",
+   "namespace": "mr_hat",
+   "name": "BCMERMoreEvents",
+   "description": "[v81] More events for Brutal Company Minus Extra Reborn",
+   "downloads": 1201,
+   "last_updated": "2026-07-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mr_hat-BCMERMoreEvents-0.0.1.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside"
+   ],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "Add-on for Extra Reborn: more events.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "SoftDiamond/BCMERDice",
+   "namespace": "SoftDiamond",
+   "name": "BCMERDice",
+   "description": "A Emergency-Dice like inspired mod for Brutal Company Minus Extra Reborn",
+   "downloads": 835,
+   "last_updated": "2026-06-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SoftDiamond-BCMERDice-0.1.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "items",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "Add-on for Extra Reborn: a die that forces events.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "content",
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "tweak",
+    "immersive",
+    "new",
+    "lll"
+   ]
+  },
+  {
+   "id": "SoftDiamond/BCMERTwitch",
+   "namespace": "SoftDiamond",
+   "name": "BCMERTwitch",
+   "description": "BCMER Addon that adds Twitch Compat",
+   "downloads": 45,
+   "last_updated": "2026-11-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SoftDiamond-BCMERTwitch-0.0.3.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "serverside"
+   ],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "Add-on for Extra Reborn: Twitch chat triggers events.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "PikaTeam/WeightedCategoryPatch",
+   "namespace": "PikaTeam",
+   "name": "WeightedCategoryPatch",
+   "description": "A lightweight patch for BrutalCompanyMinusExtraReborn that improves event selection when `Use custom weights?` is enabled.",
+   "downloads": 526,
+   "last_updated": "2026-06-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/PikaTeam-WeightedCategoryPatch-1.0.4.png",
+   "thunderstore_tags": [
+    "misc",
+    "bug-fixes",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "Add-on for Extra Reborn: category-aware custom weights.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "erockuli/BCMERMoreExitsLadderPatch",
+   "namespace": "erockuli",
+   "name": "BCMERMoreExitsLadderPatch",
+   "description": "Event-driven BCMER More Exits ladder fitting with configurable ceiling probes, safer floor selection, extended ladder interaction, and no per-frame Update polling.",
+   "downloads": 69,
+   "last_updated": "2026-10-24",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/erockuli-BCMERMoreExitsLadderPatch-1.0.0.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "brutal-2026-12-05"
+   ],
+   "section": "brutal-company",
+   "why_here": "Add-on for Extra Reborn: fixes its More Exits ladders.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Nips/Brutal_Company_Plus",
+   "namespace": "Nips",
+   "name": "Brutal_Company_Plus",
+   "description": "A customizable hardcore mod that randomizes events ranging between insanity and normal. (Based off Brutal Company By: 2018)",
+   "downloads": 0,
+   "last_updated": "2023-12-20",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Nips-Brutal_Company_Plus-3.5.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "brutal-company",
+   "why_here": "Brutal Company Plus (deprecated by its author); Brutal Company Additions needs it.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "deprecated": true,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "deprecated",
+    "pre-v81"
+   ],
+   "needed_by": [
+    "Sculas/BrutalCompanyAdditions"
+   ],
+   "vibe": [
+    "immersive"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -47137,7 +47600,10 @@
   "pokefranzi/Catnap_Adult_AU",
   "pokefranzi/Catnap",
   "Nuclear_Fox/CatNap_Plushie",
-  "GooberTeam/PoppyPlaytimeSound"
+  "GooberTeam/PoppyPlaytimeSound",
+  "funO/Chaotic_Company",
+  "Bknibb/BrutalCompanyMinusCurrentEventsCommand",
+  "Nips/Brutal_Company_Plus"
  ],
  "subsections": {
   "cosmetics-suits": [
