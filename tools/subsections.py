@@ -13,10 +13,15 @@ P = json.load(open("data/packages.json", encoding="utf-8"))
 # her ask, 2026-12-05: "create a sub category under ship looks for furniture, and move all the furniture there."
 FURNITURE = {"quackandcheese/MirrorDecor", "Beaniebe/Beanies_Furniture", "Ratijas/HookahPlace", "ScienceBird/MoreCupboards",
              "MelanieMelicious/MelanieMelicious_Utility_Furniture_Pack", "mattymatty/FurnitureLock", "mr_hat/BasedDecorPlacement"}
+# her words, 2026-12-05: "Make vehicles, then put the pegasus under vehicles." (the Cruiser keeps its own sub-section)
+VEHICLES = {"Scandal/Vandal_Electronics_Scanvan", "9_7_8/PegasusInAJar"}
+# her words, 2026-12-05: "keep both, but create a new "aparatus" category, and note the differences between the mods."
+APPARATUS = {"loaforc/FacilityMeltdown", "gamehog44/LethalRadiation", "lethal_coder/PizzaProbabilityUpdated"}
 SUIT_TOOLS = {"x753/More_Suits", "Verity/TooManySuits", "Hexnet111/SuitSaver", "BatTeam/LethalFashion", "9_7_8/SuitTailor"}
 d["subsections"] = {
     "cosmetics-suits": ["vanilla-mesh", "new-mesh", "suit-tools"],
-    "gear": ["gear-content", "gear-tweaks", "cruiser", "shotgun", "flashlight", "reserved-slots"],
+    "gear": ["gear-content", "gear-tweaks", "cruiser", "vehicles", "shotgun", "flashlight", "reserved-slots"],
+    "interior-fixes": ["interior-fixes-main", "apparatus"],
     "ship-looks": ["ship-looks-main", "furniture"],
 }
 def deps(i):
@@ -28,11 +33,14 @@ for m in d["mods"]:
                            "new-mesh" if "ModelReplacementAPI" in deps(i) else "vanilla-mesh")
     elif s == "gear":
         text = (m["name"] + " " + (m.get("description") or "")).lower()
-        m["subsection"] = ("reserved-slots" if "reserved" in m["name"].lower() else
+        m["subsection"] = ("vehicles" if i in VEHICLES else
+                           "reserved-slots" if "reserved" in m["name"].lower() else
                            "shotgun" if re.search(r"shotgun|\bshells\b", text) else
                            "flashlight" if re.search(r"flash ?lights?", text) else
-                           "cruiser" if re.search(r"cruiser|scanvan", text) else
+                           "cruiser" if re.search(r"cruiser", text) else
                            "gear-content" if "content" in m.get("kind", []) else "gear-tweaks")
+    elif s == "interior-fixes":
+        m["subsection"] = "apparatus" if i in APPARATUS else "interior-fixes-main"
     elif s == "ship-looks":
         m["subsection"] = "furniture" if i in FURNITURE else "ship-looks-main"
     elif s != "moons":
