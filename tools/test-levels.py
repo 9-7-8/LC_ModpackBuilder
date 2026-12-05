@@ -44,7 +44,11 @@ GROUPS = [
     ("MB-Oldest-I", "2026-12-02", {"Jackexe/Lethal_Prop_Hunt", "skypenguin/Alpha_Warhead_Meltdown", "FlipMods/ReservedItemSlotCore"}),
     ("MB-Oldest-J", "2026-12-02", {"cl1ck/Xen_Interior", "HardyBrosFlightSchool/MinecraftInteriors", "MemeSCP/53_Alketras", "Kesomannen/CompetitiveCompany", "EliteMasterEric/Coroner"}),
     ("MB-Oldest-K", "2026-12-02", {"MrUnrealTeam/SchoolDungeon", "ProjectSCP/DevilDeal", "itekso/SCPCB_Soundpack", "mrov/LethalRichPresenceExperimental", "FlipMods/ReservedItemSlotCore"}),
-    ("MB-Oldest-L", "2026-12-02", {"necrowing/DramaMask", "EliteMasterEric/Coroner", "FlipMods/ReservedItemSlotCore"}),   # Emblem logs "no images" errors by default: not a fault   # 28 of 38 installed (Thunderstore 429s); credit comes from the saved mods.yml
+    ("MB-Oldest-L", "2026-12-02", {"necrowing/DramaMask", "EliteMasterEric/Coroner", "FlipMods/ReservedItemSlotCore"}),
+    # friends pack round 5d (2026-12-04, ~250 mods, with Blame Finder): the final copy; mods with errors of their own aren't credited
+    ("MB-5d", "2026-12-04", {"DrinkableWater/Brutal_Company_Minus", "AntlerShed/EnemySkinRegistry", "Lega/TheDoctor", "x753/Peepers",
+                             "Snowlance/Rats", "slayer6409/Emergency_Dice_Updated", "SoftDiamond/RollingGiant", "bcs4313/Soul_Devourer_Enemy",
+                             "slayer6409/NightOfTheLivingMimic", "flerouwu/LC_FastStartup", "doggosuki/Huntdown"}),   # credit comes from tests/runs/2026-12-04-MB-5d/mods.yml
 ]
 # solo runs: mod -> date (the mod + its own dependencies)
 SOLO = {
@@ -135,6 +139,30 @@ FLAGS = {
     "Yoshify/DiscJockey": "Oldest batch E 2026-12-02: one error of its own when leaving a game (its disconnect patch failed to destroy the NetworkManager). Everything else in the run was clean.",
     "PopleZoo/BetterItemScan": "Solo test 2026-12-01: clean apart from 2 errors in the game's own meteor shower code.",
 }
+
+# friends pack round 5d (2026-12-04): what Blame Finder found, in the ~250-mod pack (flags, not solo-confirmed)
+_5D = "Friends pack 5d, 2026-12-04 (with Blame Finder): "
+FLAGS.update({
+    "Goobius/Scary_Coil_Head": _5D + "calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out.",
+    "necrowing/DramaMask": _5D + "\"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out.",
+    "Orion/DontBlink": _5D + "calls the pre-v81 HasLineOfSightToPosition. CptDristyler/DontBlinkV81 is its v81 rebuild.",
+    "ProjectSCP/SCP4666": _5D + "built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out.",
+    "ProjectSCP/SCP3199": _5D + "\"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out.",
+    "ProjectSCP/SCP999": _5D + "a NullReferenceException in SnowyLib's TargetClosestEnemy on every AI interval (7,605 in one run, after other enemies were removed). Left out.",
+    "Sconeys/AnomalousDucks": _5D + "its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out.",
+    "Bob123/Haunted_Harpist": _5D + "4 members gone in v81 (EnableEnemyMesh, ChooseFarthestNodeFromPosition, HasLineOfSightToPosition, EntranceTeleport.exitPoint). Left out.",
+    "EliteMasterEric/CoronerMimics": _5D + "calls Coroner.API.SetCauseOfDeath(PlayerControllerB, AdvancedCauseOfDeath?), gone in Coroner 2.4.2: a MissingMethodException every frame (with the other Turkeysteaks standalones). Left out.",
+    "Turkeysteaks/CoronerBiodiversity": _5D + "calls a Coroner API method gone in Coroner 2.4.2, every frame (53,911 errors in one run). Turkeysteaks/CoronerIntegrations covers Biodiversity.",
+    "Turkeysteaks/CoronerScopophobia": _5D + "calls a Coroner API method gone in Coroner 2.4.2. Turkeysteaks/CoronerIntegrations covers Scopophobia.",
+    "Turkeysteaks/CoronerTheCabinet": _5D + "calls a Coroner API method gone in Coroner 2.4.2. Turkeysteaks/CoronerIntegrations covers The Cabinet.",
+    "elmish/LCJailbird": _5D + "same asset bundle as ProjectSCP/SCPequipment's jailbird: \"another AssetBundle with the same files is already loaded\" and \"JAILBIRD BUNDLE IS NULL\". Don't use both.",
+    "Inculta/SCP087B_Death_Music_Replacement": _5D + "ships its own CustomSounds.dll, which loads instead of the CustomSounds you installed (e.g. our v81 fork).",
+    "mrgrm7/LethalCasino": "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
+    "Ccode_lang/The_Rolling_Chair": _5D + "after it died (killed by another enemy, EverythingCanDieAlternative + SellBodies installed) the log filled with \"Start coroutine B!!!\" without end (4,164 lines). Left out.",
+    "Reiko88/Observer": _5D + "a NullReferenceException in ObserversAI.PlayAtmosphereClientRpc (4 times). Left out.",
+    "ProjectSCP/SCP966": _5D + "after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out.",
+    "DrinkableWater/Brutal_Company_Minus": _5D + "(1) NullReferenceException at start-up: it reads Mimics' spawn-weight NetworkVariables as static fields (Mimics 2.7.4 has them per instance), so its compatibility events after Mimics are never added; (2) \"Failed to destroy network objects.\" twice per ship leave; (3) when it restores a moon's enemy list as the ship leaves, a vent already set to spawn an enemy it had added throws ArgumentOutOfRangeException every frame until the moon unloads (193 in one run). It still runs.",
+})
 
 d = json.load(open("data/mods.json", encoding="utf-8"))
 by = {m["id"]: m for m in d["mods"]}

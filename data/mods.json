@@ -895,7 +895,7 @@
    "rank": 24,
    "section": "coroner",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [
@@ -915,7 +915,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "MonoDetour/MonoDetour",
@@ -1140,7 +1144,7 @@
    "rank": 31,
    "section": "masked",
    "why_here": "Voice mimicking for the Masked.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -1158,7 +1162,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "fumiko/CullFactory",
@@ -1958,7 +1966,8 @@
    ],
    "test_flags": [
     "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. Left out of the friends pack.",
-    "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. That run had LethalCasino WITHOUT lethal_coder's Casino_v81_Patch (which this list adds automatically), so it says nothing about the pair; not tested with the patch yet."
+    "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. That run had LethalCasino WITHOUT lethal_coder's Casino_v81_Patch (which this list adds automatically), so it says nothing about the pair; not tested with the patch yet.",
+    "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out."
    ],
    "tested": {
     "level": "solo",
@@ -3076,7 +3085,7 @@
    "rank": 82,
    "section": "masked",
    "why_here": "Fixes for masks and the Masked.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -3094,7 +3103,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Alice/DungeonGenerationPlus",
@@ -3112,7 +3125,7 @@
    "rank": 83,
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -3127,7 +3140,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Kittenji/Herobrine",
@@ -3909,7 +3926,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -3928,7 +3945,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Tolian/Tomb",
@@ -8280,7 +8301,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -8299,7 +8320,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Magic_Wesley/Heap",
@@ -12988,11 +13013,14 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): 4 members gone in v81 (EnableEnemyMesh, ChooseFarthestNodeFromPosition, HasLineOfSightToPosition, EntranceTeleport.exitPoint). Left out."
+   ],
    "tags": [
     "content",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -13018,7 +13046,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13032,7 +13060,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "ButteryStancakes/BarberFixes",
@@ -13051,7 +13083,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13065,7 +13097,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Kittenji/Football",
@@ -13164,12 +13200,15 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): (1) NullReferenceException at start-up: it reads Mimics' spawn-weight NetworkVariables as static fields (Mimics 2.7.4 has them per instance), so its compatibility events after Mimics are never added; (2) \"Failed to destroy network objects.\" twice per ship leave; (3) when it restores a moon's enemy list as the ship leaves, a vent already set to spawn an enemy it had added throws ArgumentOutOfRangeException every frame until the moon unloads (193 in one run). It still runs."
+   ],
    "tags": [
     "content",
     "tweak",
     "immersive",
-    "popular"
+    "popular",
+    "errors"
    ],
    "kind": [
     "content",
@@ -13195,7 +13234,7 @@
    ],
    "section": "new-monsters",
    "why_here": "Variants of vanilla monsters, made for his moons.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13210,7 +13249,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "SillySquad/Arachnophilia",
@@ -13267,7 +13310,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13277,7 +13320,11 @@
    ],
    "kind": [
     "tweak"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "HoffmanTV/angry_british_bug",
@@ -13382,7 +13429,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13396,7 +13443,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "SurfacedTeam/Surfaced",
@@ -13420,7 +13471,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13434,7 +13485,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Wexop/CountryRoadCreature",
@@ -13453,7 +13508,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13467,7 +13522,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "raydenoir/SCP173CoilheadSFX",
@@ -13567,7 +13626,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13581,7 +13640,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "bcs4313/Moai_Enemy",
@@ -13634,7 +13697,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13650,7 +13713,11 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "ProjectSCP/SCP966",
@@ -13674,12 +13741,15 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out."
+   ],
    "tags": [
     "content",
     "immersive",
     "pop-culture",
-    "popular"
+    "popular",
+    "errors"
    ],
    "kind": [
     "content"
@@ -13837,7 +13907,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13851,7 +13921,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "DistinctBlaze/ExtraEnemyVariety",
@@ -13871,7 +13945,7 @@
    ],
    "section": "enemy-reskins",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -13886,7 +13960,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zehs/ToilHead",
@@ -13906,7 +13984,7 @@
    ],
    "section": "new-monsters",
    "why_here": "Monster variants (some with turrets on their heads).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13922,7 +14000,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Panton/Racist_Hoarding_Bugs",
@@ -13983,7 +14065,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -13997,7 +14079,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Sconeys/Gnomes",
@@ -14061,12 +14147,15 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): a NullReferenceException in SnowyLib's TargetClosestEnemy on every AI interval (7,605 in one run, after other enemies were removed). Left out."
+   ],
    "tags": [
     "content",
     "immersive",
     "pop-culture",
-    "popular"
+    "popular",
+    "errors"
    ],
    "kind": [
     "content"
@@ -14098,12 +14187,15 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out."
+   ],
    "tags": [
     "content",
     "immersive",
     "pop-culture",
-    "popular"
+    "popular",
+    "errors"
    ],
    "kind": [
     "content"
@@ -14129,7 +14221,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -14143,7 +14235,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "VirusTLNR/LethalIntelligenceExperimental",
@@ -14197,7 +14293,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -14211,7 +14307,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "ProjectSCP/HeavyItemSCPs",
@@ -14232,7 +14332,7 @@
    ],
    "section": "scp",
    "why_here": "SCP items that come with a monster.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -14248,7 +14348,11 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Cabinet_crew/TheCabinet",
@@ -14268,7 +14372,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -14282,7 +14386,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "DistinctBlaze/ColorfulEnemyVariety",
@@ -14302,7 +14410,7 @@
    ],
    "section": "enemy-reskins",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -14317,7 +14425,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Caseuhdeeyuh/MolesterLootBug",
@@ -15210,11 +15322,14 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out."
+   ],
    "tags": [
     "tweak",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -15325,7 +15440,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -15341,7 +15456,11 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "VELD/Enhanced_Monsters",
@@ -15730,7 +15849,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -15746,7 +15865,11 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork",
@@ -18540,7 +18663,7 @@
    ],
    "section": "scp",
    "why_here": "(SCP; would otherwise be in interiors)",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -18558,7 +18681,11 @@
     "popular",
     "new",
     "lll"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "DemonMae/Spelunkers_Caverns_Interior",
@@ -18980,7 +19107,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls Coroner.API.SetCauseOfDeath(PlayerControllerB, AdvancedCauseOfDeath?), gone in Coroner 2.4.2: a MissingMethodException every frame (with the other Turkeysteaks standalones). Left out."
+   ],
    "kind": [
     "tweak"
    ],
@@ -18990,7 +19119,8 @@
    "tags": [
     "tweak",
     "immersive",
-    "popular"
+    "popular",
+    "errors"
    ]
   },
   {
@@ -19011,7 +19141,7 @@
    ],
    "section": "coroner",
    "why_here": "Coroner + many monster mods (list in its README).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -19025,7 +19155,11 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Turkeysteaks/CoronerScopophobia",
@@ -19046,7 +19180,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls a Coroner API method gone in Coroner 2.4.2. Turkeysteaks/CoronerIntegrations covers Scopophobia."
+   ],
    "kind": [
     "tweak"
    ],
@@ -19056,7 +19192,8 @@
    "tags": [
     "tweak",
     "immersive",
-    "popular"
+    "popular",
+    "errors"
    ]
   },
   {
@@ -19078,7 +19215,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls a Coroner API method gone in Coroner 2.4.2. Turkeysteaks/CoronerIntegrations covers The Cabinet."
+   ],
    "kind": [
     "tweak"
    ],
@@ -19089,6 +19228,7 @@
     "tweak",
     "immersive",
     "popular",
+    "errors",
     "pre-v81"
    ]
   },
@@ -19146,7 +19286,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls a Coroner API method gone in Coroner 2.4.2, every frame (53,911 errors in one run). Turkeysteaks/CoronerIntegrations covers Biodiversity."
+   ],
    "kind": [
     "tweak"
    ],
@@ -19156,6 +19298,7 @@
    "tags": [
     "tweak",
     "immersive",
+    "errors",
     "pre-v81"
    ]
   },
@@ -19173,7 +19316,7 @@
    ],
    "section": "coroner",
    "why_here": "The report names who the Masked was copying.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -19187,7 +19330,11 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "V0id/CoronerFix",
@@ -19206,7 +19353,7 @@
    ],
    "section": "coroner",
    "why_here": "Stops Coroner's log spam.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -19216,7 +19363,11 @@
    "tags": [
     "tweak",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Absolute_Lambda/Lambda_ExtraCoronerMessages",
@@ -19237,7 +19388,7 @@
    ],
    "section": "coroner",
    "why_here": "More death messages.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -19251,7 +19402,11 @@
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "WompProductions/CoronerCustomMessages",
@@ -21474,7 +21629,7 @@
    ],
    "section": "library",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -21484,7 +21639,11 @@
    "tags": [
     "tweak",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Alice/YourOwnPersonalBoombox",
@@ -21707,7 +21866,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -21721,7 +21880,11 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "SalakStudios/BetterShotgunShells",
@@ -21828,7 +21991,8 @@
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Oldest batch L 2026-12-02: it needs LethalCompanyInputUtils but doesn't list it; without InputUtils its start-up stops while patching (ReflectionTypeLoadException in PatchExcept), so it likely does nothing. Install InputUtils with it."
+    "Oldest batch L 2026-12-02: it needs LethalCompanyInputUtils but doesn't list it; without InputUtils its start-up stops while patching (ReflectionTypeLoadException in PatchExcept), so it likely does nothing. Install InputUtils with it.",
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out."
    ],
    "kind": [
     "content",
@@ -21897,7 +22061,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -21908,7 +22072,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "AntlerShed/EnemySkinRegistry",
@@ -21953,7 +22121,7 @@
    ],
    "section": "scp",
    "why_here": "Adds Shy Guy (SCP-096).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -21970,7 +22138,11 @@
     "pop-culture",
     "popular",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "BLB_Thunderstore_Mods_LOL/SpectreLib",
@@ -22135,7 +22307,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "Fixes monster spawn cycles.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -22150,7 +22322,11 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "ButteryStancakes/VentSpawnFix",
@@ -22429,7 +22605,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -22440,7 +22616,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "HolographicWings/LethalExpansion",
@@ -22592,7 +22772,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -22602,7 +22782,11 @@
    "tags": [
     "tweak",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "LethalAPI/LethalAPI_Terminal",
@@ -22649,7 +22833,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -22660,7 +22844,11 @@
     "tweak",
     "popular",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Magic_Wesley/Decrepit_Store",
@@ -22708,7 +22896,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -22719,7 +22907,11 @@
     "tweak",
     "popular",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Magic_Wesley/Wesleys_Weathers",
@@ -22905,7 +23097,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -22916,7 +23108,11 @@
     "tweak",
     "popular",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "RiskofThunder/BepInEx_GUI",
@@ -23156,7 +23352,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -23167,7 +23363,11 @@
     "tweak",
     "popular",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "SolidStone/SolidLib",
@@ -23352,7 +23552,7 @@
    ],
    "section": "masked",
    "why_here": "Fixes invisible Masked on v81.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -23366,7 +23566,11 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "WaterGun/WaterGunLib",
@@ -23449,7 +23653,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -23460,7 +23664,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zaggy1024/SmartEnemyPathfinding",
@@ -23476,7 +23684,7 @@
    ],
    "section": "monster-fixes",
    "why_here": "Smarter monster pathfinding.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -23490,7 +23698,11 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zehs/TwitchChatAPI",
@@ -23506,7 +23718,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -23517,7 +23729,11 @@
     "tweak",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "bbepis/BepInExPack",
@@ -23912,7 +24128,7 @@
    ],
    "section": "library",
    "why_here": "Needed by mods on this list.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -23922,7 +24138,11 @@
    "tags": [
     "tweak",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "pseudopulse/SeekersPatcher",
@@ -24310,7 +24530,7 @@
    ],
    "section": "random-route",
    "why_here": "RouteRandom brought up to date (2026) and works with LethalConstellations. Same commands; pick it over the original for a current version, though it has fewer downloads.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -24326,7 +24546,11 @@
     "popular"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer fixes it on v81: Gives those two pages an empty text (\"\"); turns itself off when a RouteRandomRedexed version gives them text (checked: Automated: Blame Finder's two \"page with no text\" lines with 0.1.2, gone with 0.1.3;). Modpack Harmonizer's routerandomredexed:  (checked: Its decompiled code; Blame Finder's terminal check and the smoke test typing route random)."
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Gives those two pages an empty text (\"\"); turns itself off when a RouteRandomRedexed version gives them text (checked: Automated: Blame Finder's two \"page with no text\" lines with 0.1.2, gone with 0.1.3;). Modpack Harmonizer's routerandomredexed:  (checked: Its decompiled code; Blame Finder's terminal check and the smoke test typing route random).",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Index154/RandomRouteOnly",
@@ -26179,7 +26403,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): a NullReferenceException in ObserversAI.PlayAtmosphereClientRpc (4 times). Left out."
+   ],
    "kind": [
     "content"
    ],
@@ -26190,7 +26416,8 @@
     "content",
     "immersive",
     "popular",
-    "new"
+    "new",
+    "errors"
    ]
   },
   {
@@ -29319,7 +29546,7 @@
    ],
    "section": "gear",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -29334,7 +29561,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "dopadream/Motion_Tracker_V3",
@@ -30390,7 +30621,7 @@
    ],
    "section": "kill-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -30407,7 +30638,11 @@
     "new"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's kill enemies part: Its animations play to the end before a corpse is removed or hidden (checked: Our game check)."
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Its animations play to the end before a corpse is removed or hidden (checked: Our game check).",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Moroxide/ReservedCustomPosition",
@@ -30835,7 +31070,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -30850,7 +31085,11 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zaggy1024/TwoRadarMaps",
@@ -32094,7 +32333,7 @@
    ],
    "section": "kill-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -32110,7 +32349,11 @@
     "popular"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's kill enemies part: Waits for SellBodies' bodies (any Body Spawn Delay) and DeathAnimations' animations, then removes as usual (checked: Our game check)."
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Waits for SellBodies' bodies (any Body Spawn Delay) and DeathAnimations' animations, then removes as usual (checked: Our game check).",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "MikuOreo/Fairer_Fire_Exits",
@@ -33178,7 +33421,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): after it died (killed by another enemy, EverythingCanDieAlternative + SellBodies installed) the log filled with \"Start coroutine B!!!\" without end (4,164 lines). Left out."
+   ],
    "kind": [
     "content"
    ],
@@ -33188,7 +33433,8 @@
    "tags": [
     "content",
     "immersive",
-    "popular"
+    "popular",
+    "errors"
    ]
   },
   {
@@ -33582,7 +33828,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -33597,7 +33843,11 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "seechela/LethalElementsForky",
@@ -33751,7 +34001,7 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -33766,7 +34016,11 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "cookiecaker/SigurdsScrap",
@@ -36308,7 +36562,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -36324,7 +36578,11 @@
     "immersive",
     "pop-culture",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "ProjectSCP/SCP939",
@@ -36343,7 +36601,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -36359,7 +36617,11 @@
     "immersive",
     "pop-culture",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "ProjectSCP/SCP053",
@@ -36378,7 +36640,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -36394,7 +36656,11 @@
     "immersive",
     "pop-culture",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zaolchi/SCP500B",
@@ -36413,7 +36679,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -36430,7 +36696,11 @@
     "pop-culture",
     "popular",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Teaisnt/UmamusumePlayerModels",
@@ -37451,7 +37721,9 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls the pre-v81 HasLineOfSightToPosition. CptDristyler/DontBlinkV81 is its v81 rebuild."
+   ],
    "kind": [
     "content"
    ],
@@ -37464,6 +37736,7 @@
     "immersive",
     "pop-culture",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "tested": {
@@ -37745,7 +38018,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -37761,7 +38034,11 @@
     "immersive",
     "pop-culture",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Sconeys/AnomalousDucks",
@@ -37786,7 +38063,9 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out."
+   ],
    "kind": [
     "content"
    ],
@@ -37799,6 +38078,7 @@
     "immersive",
     "pop-culture",
     "popular",
+    "errors",
     "pre-v81"
    ],
    "tested": {
@@ -37828,7 +38108,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out."
+   ],
    "kind": [
     "content"
    ],
@@ -37840,7 +38122,8 @@
     "content",
     "immersive",
     "pop-culture",
-    "popular"
+    "popular",
+    "errors"
    ]
   },
   {
@@ -38313,7 +38596,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -38329,7 +38612,11 @@
     "immersive",
     "pop-culture",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "TFE/Simple_Suits_for_More_Suits",
@@ -38508,7 +38795,9 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): ships its own CustomSounds.dll, which loads instead of the CustomSounds you installed (e.g. our v81 fork)."
+   ],
    "kind": [
     "content"
    ],
@@ -38525,6 +38814,7 @@
     "immersive",
     "pop-culture",
     "popular",
+    "errors",
     "needs-deprecated",
     "pre-v81"
    ],
@@ -38876,7 +39166,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [],
@@ -38894,7 +39184,11 @@
     "popular",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Juustiiin/Alpha_Warhead_Meltdown_UPDATED",
@@ -38995,7 +39289,9 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [],
+   "test_flags": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): same asset bundle as ProjectSCP/SCPequipment's jailbird: \"another AssetBundle with the same files is already loaded\" and \"JAILBIRD BUNDLE IS NULL\". Don't use both."
+   ],
    "kind": [
     "content"
    ],
@@ -39008,6 +39304,7 @@
     "immersive",
     "pop-culture",
     "popular",
+    "errors",
     "pre-v81"
    ]
   },
@@ -39227,7 +39524,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -39243,7 +39540,11 @@
     "immersive",
     "pop-culture",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "TrashRamen/Trashramens_Random_Models",
@@ -39300,7 +39601,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -39316,7 +39617,11 @@
     "immersive",
     "pop-culture",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "TamTeam/SCPFoundationDungeonFork",
@@ -39334,7 +39639,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -39351,7 +39656,11 @@
     "pop-culture",
     "new",
     "lll"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Razz/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
@@ -39723,7 +40032,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -39739,7 +40048,11 @@
     "immersive",
     "pop-culture",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Pounderinos/MTFVoices",
@@ -40105,7 +40418,7 @@
    ],
    "section": "scp",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -40121,7 +40434,11 @@
     "immersive",
     "pop-culture",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "Zealryn/SCP_CB_SL_AudioPack_Edit",
@@ -41632,7 +41949,7 @@
    ],
    "section": "kill-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "test_flags": [],
@@ -41648,7 +41965,11 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
+   }
   },
   {
    "id": "TheFluff/EverythingCanDie",
