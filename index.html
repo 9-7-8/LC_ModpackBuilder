@@ -122,6 +122,9 @@ button.big{font-size:16px;padding:.7rem 1.6rem;color:var(--neon);border-color:va
 #tray{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0;margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
 #tray b{font-weight:500;color:var(--neon);text-shadow:var(--text-glow)}
 #tray .muted{color:var(--text-faint);font-size:12px}
+#traymore{display:none}
+/* phones (her ask, 2026-12-05: the pinned tray took half the screen): only the summary line stays pinned; "More" opens the rest */
+@media (max-width:700px){#tray{padding:6px 0;gap:4px 10px;font-size:13px;max-height:45vh;overflow:auto}#traymore{display:inline-block;margin-left:auto;font-size:12px;padding:.2rem .6rem}#tray:not(.open)>:not(.keep){display:none}}
 .flag{font-size:13px;color:var(--text);border-left:2px dashed var(--text-dim);padding-left:.5rem;margin-top:4px}
 .empty{color:var(--text-faint);font-size:13px;padding:10px 0}
 footer{margin-top:50px;color:var(--text-faint);font-size:12px}
@@ -485,6 +488,7 @@ function ensureHarmonizer() {
 }
 const resetPack = () => { picked.clear(); autoPicked.clear(); localStorage.setItem("mb-autopicked", "[]"); packx = { name: "", pins: {}, extras: {}, github: [], replaces: {} }; ensureHarmonizer(); savePackx(); save(); render(); };
 
+let trayOpen = false;   // phones: the tray shows only its summary until "More" (2026-12-05)
 function tray() {
   const t = document.getElementById("tray");
   const need = packNeed();
@@ -499,7 +503,7 @@ function tray() {
     .map(([p, l]) => `<span class="rec">You picked ${l.length} mod${l.length > 1 ? "s" : ""} ${esc(p.split("/")[1].replace(/_/g, " "))} supports: add it so ${l.length > 1 ? "they work together" : "it works with the rest of your pack"}.</span>`).join("");
   const nx = Object.keys(packx.extras).length, ng = packGithub().length;
   t.innerHTML = picked.size || nx
-    ? `${packx.name ? `<span><b>${esc(packx.name)}</b></span>` : ""}<span><b>${picked.size}</b> picked + ${deps} they need</span>${nx ? `<span>${nx} not on this list (from a pack code)</span>` : ""}${ng ? `<span>${ng} from GitHub</span>` : ""}<span>about <b>${bytes(size)}</b></span>
+    ? `${packx.name ? `<span class="keep"><b>${esc(packx.name)}</b></span>` : ""}<span class="keep"><b>${picked.size}</b> picked + ${deps} they need</span>${nx ? `<span>${nx} not on this list (from a pack code)</span>` : ""}${ng ? `<span>${ng} from GitHub</span>` : ""}<span class="keep">about <b>${bytes(size)}</b></span><button id="traymore" class="keep" aria-expanded="${trayOpen}">${trayOpen ? "Less" : "More"}</button>
        <button id="clearall">Uncheck everything</button><button id="dlpack">Download modpack file</button><button id="dllauncher">Download Pack Launcher file</button>${recs}${bad ? `<span style="color:#e06c6c">${bad} picked ${bad === 1 ? "is" : "are"} broken on v81</span>` : ""}
        <span class="muted">The modpack file opens in r2modman or the Thunderstore Mod Manager: Import profile, then From file.${ng ? " It can't fetch GitHub releases (our own mods), so it tells you which to import by hand; the Pack Launcher file installs them too." : ""}</span>
        <span class="muted">Added up from each mod's download size, which is close to what it takes in the profile folder.${unknown ? ` ${unknown} have no size yet.` : ""}</span>`
@@ -508,6 +512,9 @@ function tray() {
   const dll = document.getElementById("dllauncher"); if (dll) dll.onclick = downloadLauncher;
   const c = document.getElementById("clearall");
   if (c) c.onclick = resetPack;
+  t.classList.toggle("open", trayOpen);
+  const more = document.getElementById("traymore");
+  if (more) more.onclick = () => { trayOpen = !trayOpen; tray(); };
 }
 
 function render() {
