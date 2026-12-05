@@ -26,7 +26,7 @@ OURS = {
         "Earlier crews' bodies, gear and letters turn up on moons.", None),
     "9_7_8/PegasusInAJar": ("9-7-8/LC_PegasusInAJar", "v", "Pegasus in a Jar", "gear", ["content"], "A rideable pegasus kept in a jar.", None),
     "9_7_8/ColliderFix": ("9-7-8/LC_ColliderFix", "v", "Collider Fix", "other", ["tweak"], "Fixes the cause of BoxCollider warnings.", None),
-    "9_7_8/ShipPainter": ("9-7-8/LC_ShipPainter", "v", "Ship Painter", "cosmetics-3d", ["content"],
+    "9_7_8/ShipPainter": ("9-7-8/LC_ShipPainter", "v", "Ship Painter", "ship-looks", ["content"],
         "Paint the ship inside and out: the closest cosmetics section.", "release/icon.png"),
     "9_7_8/BlameFinder": ("9-7-8/LC_BlameFinder", "v", "Blame Finder", "other", ["tweak"],
         "For finding which mod in a pack causes an error.", "release/icon.png"),
