@@ -75,7 +75,7 @@ AUDITED = {   # id: (audit key, unique line)
     "mrgrm7/LethalCasino": ("quota", "A whole casino at the Company to gamble your scrap (roulette, blackjack, slots...)."),
     "Kaza/GamblingMachineAtTheCompanyFork": ("quota", "Just gambling machines at the Company (a v73 fork of the original)."),
     "Azx/LethalCasinoAtmFix": ("quota", "A fix for Lethal Casino: its ATM can set an item's value to exactly 0."),
-    "lethal_coder/Casino_v81_Patch": ("quota", "A v81 fix for Lethal Casino's main-menu error (Modpack Harmonizer also fixes it, plus the roulette)."),
+    "lethal_coder/Casino_v81_Patch": ("quota", "A v81 fix for Lethal Casino's main-menu error only; not needed with Modpack Harmonizer 0.1.6, which fixes that and the roulette."),
     "confusingus/LethalCasinoTweaks": ("quota", "A fix for Lethal Casino's blackjack: the deck is shuffled only when needed."),
     "AlexTheDragonnn/NoQuota": ("quota", "Only stops you being fired, nothing else."),
     "Anubis/ExtraDaysToDeadline": ("quota", "Buy one extra day at a time; also fixes enemy spawns and the buy rate with long deadlines."),
