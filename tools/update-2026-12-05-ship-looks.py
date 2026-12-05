@@ -24,10 +24,7 @@ NEW = {
     "mborsh/Wider_Ship_Mod": "",
     "MelanieMelicious/MelanieMelicious_Utility_Furniture_Pack": "Ship furniture.",
     "ZordAndCo/FunPosters": "The ship's posters.",
-    "femboytv/FemboysAndFirearms": "The ship's posters and paintings.",
-    "femboytv/LethalReynolds": "The ship's posters and paintings.",
-    "femboytv/BoykisserPosters": "The ship's posters and paintings.",
-    "femboytv/DeepRockPosters": "The ship's posters and paintings.",
+    # the four femboytv poster packs added here were removed the same day (her call: NSFW), see update-2026-12-05-core-furniture.py
 }
 have = {m["id"]: m for m in d["mods"]}
 for i, why in MOVE.items():
