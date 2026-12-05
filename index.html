@@ -143,6 +143,7 @@ footer{margin-top:50px;color:var(--text-faint);font-size:12px}
 </main>
 <script>
 const SECTION_INFO = {
+  "core": ["Core essentials", "The mods most people should be running: the set we assume everyone has, and test all our mods against."],
   "moons": ["Moons", ""],
   "moon-fixes": ["Moon fixes", "Tweaks to moons already in the game: prices, routing, weather, looks, landing."],
   "random-route": ["Random route", "Go to a random moon: pick the one whose way of doing it suits your group."],
@@ -166,7 +167,7 @@ const SECTION_INFO = {
   "scan": ["Scan tweaks", "Changes to scanning: what the scan shows, how it works, and the terminal's scan command."],
   "fired-team-wipe": ["Fired / team wipe tweaks", "What happens when you're fired or everyone dies."],
   "after-death": ["After-death tweaks", "Spectating and what the dead can do."],
-  "coroner": ["Coroner", "Coroner (cause of death on the performance report) and the add-ons that fit with it."],
+  "coroner": ["Coroner", "Add-ons for Coroner (cause of death on the performance report); Coroner itself is in Core essentials."],
   "quota": ["Quota tweaks", ""],
   "scrap": ["Scrap", ""],
   "gear": ["Gear", ""],
@@ -574,7 +575,7 @@ function render() {
   const entries = [];
   for (const key of data.sections) if (!inGroup[key]) entries.push([(SECTION_INFO[key] || [key])[0], key, null]);
   for (const [gk, g] of Object.entries(data.section_groups || {})) entries.push([g.label, null, gk]);
-  entries.sort((a, b) => a[0].localeCompare(b[0]));
+  entries.sort((a, b) => (b[1] === "core") - (a[1] === "core") || a[0].localeCompare(b[0]));  // Core essentials always on top (her ask, 2026-12-05)
   for (const [label, key, gk] of entries) {
     if (key) {
       if (!keep(key)) continue;

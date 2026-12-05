@@ -17,7 +17,7 @@ import json, os, re, subprocess, sys, tempfile, urllib.request, zipfile
 UA = {"User-Agent": "mod-list-script"}
 # id: (repo, tag prefix ("v" = plain v1.2.3 tags), title, section, kind, why_here, icon path in the repo for mods not on Thunderstore)
 OURS = {
-    "9_7_8/Modpack_Harmonizer": ("9-7-8/LC_ModpackHarmonizer", "v", "Modpack Harmonizer", "other", ["tweak"],
+    "9_7_8/Modpack_Harmonizer": ("9-7-8/LC_ModpackHarmonizer", "v", "Modpack Harmonizer", "core", ["tweak"],
         "Makes the mods in a pack work together; on by default here.", "release/icon.png"),
     "9_7_8/CompanyRnD": ("9-7-8/company-rnd", "v", "Company R&D", "late-game", ["content", "tweak"], "Upgrade every item by researching scrap.", None),
     "9_7_8/SuitTailor": ("9-7-8/LC_SuitTailor", "v", "Suit Tailor", "cosmetics-suits", ["content"], "", None),
