@@ -56,6 +56,10 @@ h2 .fold{cursor:pointer;user-select:none}
 h2 .fold::before{content:"▾";display:inline-block;width:1.1em;color:var(--text-faint);transition:transform .15s ease}
 section.closed h2 .fold::before{transform:rotate(-90deg)}
 section.closed > :not(h2){display:none}
+h3.sub .fold{cursor:pointer;user-select:none}
+h3.sub .fold::before{content:"▾";display:inline-block;width:1.1em;color:var(--text-faint);transition:transform .15s ease}
+.subgrp.closed h3.sub .fold::before{transform:rotate(-90deg)}
+.subgrp.closed > :not(h3){display:none}
 section.group{border:1px solid var(--line-soft);padding:0 14px 10px;margin-top:34px}
 section.group > h2{border-bottom:0;margin-top:10px}
 section.group section{margin-top:22px}
@@ -145,7 +149,8 @@ footer{margin-top:50px;color:var(--text-faint);font-size:12px}
 const SECTION_INFO = {
   "core": ["Core essentials", "The mods most people should be running: the set we assume everyone has, and test all our mods against."],
   "moons": ["Moons", ""],
-  "moon-fixes": ["Moon fixes", "Tweaks to moons already in the game: prices, routing, weather, looks, landing."],
+  "weather": ["Weather", "Weathers and everything that changes them: new weathers, weather odds and tweaks, the weather library, and eclipse (eclipse counts as weather)."],
+  "moon-fixes": ["Moon fixes", "Tweaks to moons already in the game: prices, routing, looks, landing. Weather has its own section."],
   "random-route": ["Random route", "Go to a random moon: pick the one whose way of doing it suits your group."],
   "interiors": ["Interiors", ""],
   "interior-fixes": ["Interior fixes", "Fixes and tweaks to interiors, traps and everything inside that isn't a monster."],
@@ -181,7 +186,7 @@ const SECTION_INFO = {
   "other": ["Other", ""],
 };
 const SUB_INFO = { "vanilla-mesh": "Vanilla mesh (recolours of the game's suit)", "new-mesh": "New mesh (new models)", "suit-tools": "Suit tools",
-  "gear-content": "New gear", "gear-tweaks": "Gear tweaks", "ship-looks-main": "Paint, windows, size and posters", "furniture": "Furniture", "shotgun": "Shotgun", "flashlight": "Flashlight", "reserved-slots": "Reserved slots (gear tweaks)", "clown": "Clown", "forest": "Forest", "desert": "Desert", "cold": "Cold", "swamp": "Swamp", "volcanic": "Volcanic", "island-ocean": "Island / Ocean", "urban": "Urban / Suburban", "pop-culture": "Pop culture", "other": "Other" };
+  "gear-content": "New gear", "gear-tweaks": "Gear tweaks", "ship-looks-main": "Paint, windows, size and posters", "furniture": "Furniture", "cruiser": "Cruiser", "shotgun": "Shotgun", "flashlight": "Flashlight", "reserved-slots": "Reserved slots (gear tweaks)", "clown": "Clown", "forest": "Forest", "desert": "Desert", "cold": "Cold", "swamp": "Swamp", "volcanic": "Volcanic", "island-ocean": "Island / Ocean", "urban": "Urban / Suburban", "pop-culture": "Pop culture", "other": "Other" };
 const LEVELS = {
   "group": ["▮▯▯▯", "Loaded in a group run"],
   "solo": ["▮▮▯▯", "Tested on its own"],
@@ -526,9 +531,10 @@ function render() {
       ? subs.map(sk => [sk, mods.filter(m => (m.subsection || subs[subs.length - 1]) === sk)]).filter(g => g[1].length)
       : [[null, mods]];
     for (const [sk, list] of groups) {
+    const fk = "sub:" + key + "/" + sk;   // sub-sections fold too (her ask, 2026-12-05: "each sub category on the modpack builder should be collapsible")
     if (sk) {
       visible[key + "/" + sk] = list.map(m => m.id);
-      html += `<h3 class="sub">${esc(SUB_INFO[sk] || sk)}<span class="n">${list.length}</span><span class="secbtns"><button data-all="${key}/${sk}">Check all</button><button data-none="${key}/${sk}">Uncheck all</button></span></h3>`;
+      html += `<div class="subgrp${closed.has(fk) ? " closed" : ""}"><h3 class="sub"><span class="fold" data-fold="${fk}" role="button" tabindex="0" aria-expanded="${!closed.has(fk)}">${esc(SUB_INFO[sk] || sk)}</span><span class="n">${list.length}</span><span class="secbtns"><button data-all="${key}/${sk}">Check all</button><button data-none="${key}/${sk}">Uncheck all</button></span></h3>`;
     }
     for (const m of list) {
       const url = m.github_url || `https://thunderstore.io/c/lethal-company/p/${encodeURIComponent(m.namespace)}/${encodeURIComponent(m.name)}/`;
@@ -564,6 +570,7 @@ function render() {
           ${m.github_repo ? `GitHub ${esc(m.version)}${m.prerelease ? " pre-release" : ""}<br>released` : `${fmt(m.downloads)} downloads<br>updated`} ${esc(m.last_updated)}${sz ? `<br>${bytes(sz)}` : ""}</div>
       </div>`;
     }
+    if (sk) html += `</div>`;
     }
     html += `</section>`;
     secHtml[key] = html;
@@ -646,7 +653,7 @@ document.addEventListener("click", e => {
     const k = fold.dataset.fold;
     closed.has(k) ? closed.delete(k) : closed.add(k);
     localStorage.setItem("mb-closed", JSON.stringify([...closed]));
-    fold.closest("section").classList.toggle("closed", closed.has(k));
+    fold.closest(".subgrp, section").classList.toggle("closed", closed.has(k));
     fold.setAttribute("aria-expanded", !closed.has(k));
     return;
   }
@@ -697,7 +704,8 @@ Promise.all([
     const b = document.createElement("button");
     b.textContent = label;
     b.onclick = () => {
-      const keys = [...data.sections, ...Object.keys(data.section_groups || {}).map(g => "group:" + g)];
+      const keys = [...data.sections, ...Object.keys(data.section_groups || {}).map(g => "group:" + g),
+        ...Object.entries({ moons: data.moon_subsections, ...(data.subsections || {}) }).flatMap(([k, subs]) => (subs || []).map(sk => "sub:" + k + "/" + sk))];
       for (const k of keys) fold ? closed.add(k) : closed.delete(k);
       localStorage.setItem("mb-closed", JSON.stringify([...closed]));
       render();

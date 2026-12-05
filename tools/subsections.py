@@ -4,7 +4,8 @@ Sub-sections outside moons (moons: tools/moon-themes.py), her asks of 2026-12-02
   suit tools (loaders, pagers, savers) get their own small group.
 - gear: content (new gear), tweaks (changes to gear), and reserved slots (a gear tweak of their own).
   Her asks of 2026-12-05: "create a "shotgun" sub category under gear, which contains all the mods relating to the
-  shotgun and/or shells" and "create a "flashlight" sub category under gear". Reserved-slot mods stay in reserved slots,
+  shotgun and/or shells" and "create a "flashlight" sub category under gear"; "create a cruiser subcategory under gear for
+  modpack builder" (the Company Cruiser and the Scanvan vehicle). Reserved-slot mods stay in reserved slots,
   even the flashlight ones (Claude's call, asked of her 2026-12-05)."""
 import json, re
 d = json.load(open("data/mods.json", encoding="utf-8"))
@@ -15,7 +16,7 @@ FURNITURE = {"quackandcheese/MirrorDecor", "Beaniebe/Beanies_Furniture", "Ratija
 SUIT_TOOLS = {"x753/More_Suits", "Verity/TooManySuits", "Hexnet111/SuitSaver", "BatTeam/LethalFashion", "9_7_8/SuitTailor"}
 d["subsections"] = {
     "cosmetics-suits": ["vanilla-mesh", "new-mesh", "suit-tools"],
-    "gear": ["gear-content", "gear-tweaks", "shotgun", "flashlight", "reserved-slots"],
+    "gear": ["gear-content", "gear-tweaks", "cruiser", "shotgun", "flashlight", "reserved-slots"],
     "ship-looks": ["ship-looks-main", "furniture"],
 }
 def deps(i):
@@ -30,6 +31,7 @@ for m in d["mods"]:
         m["subsection"] = ("reserved-slots" if "reserved" in m["name"].lower() else
                            "shotgun" if re.search(r"shotgun|\bshells\b", text) else
                            "flashlight" if re.search(r"flash ?lights?", text) else
+                           "cruiser" if re.search(r"cruiser|scanvan", text) else
                            "gear-content" if "content" in m.get("kind", []) else "gear-tweaks")
     elif s == "ship-looks":
         m["subsection"] = "furniture" if i in FURNITURE else "ship-looks-main"

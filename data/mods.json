@@ -5,6 +5,7 @@
   "core",
   "moons",
   "moon-fixes",
+  "weather",
   "random-route",
   "interiors",
   "interior-fixes",
@@ -3795,8 +3796,8 @@
     "weather"
    ],
    "rank": 85,
-   "section": "library",
-   "why_here": "",
+   "section": "weather",
+   "why_here": "The weather library most weather mods need.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -7583,8 +7584,8 @@
    "sources": [
     "moons-top100"
    ],
-   "section": "moon-fixes",
-   "why_here": "Fog weather.",
+   "section": "weather",
+   "why_here": "Fog weather presets.",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -22705,7 +22706,7 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "gear-tweaks"
+   "subsection": "cruiser"
   },
   {
    "id": "Zigzag/ChillaxScraps",
@@ -22757,8 +22758,8 @@
    "sources": [
     "items-top100"
    ],
-   "section": "gear",
-   "why_here": "",
+   "section": "broad",
+   "why_here": "Size changes for players and enemies, a shrink ray, potions, enemy behaviours and events (her call, 2026-12-05).",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -22775,8 +22776,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "gear-content"
+   ]
   },
   {
    "id": "Flof/MemeSoundboard",
@@ -24582,7 +24582,8 @@
     "GooberTeam/PoppyPlaytimeSound",
     "pineapple3333/Bracken_Neck_UwU",
     "Floppaladn/HuggyWuggyPolish",
-    "DwaynePL/HuggyWuggyGay"
+    "DwaynePL/HuggyWuggyGay",
+    "RoidVoid335/The_Boiled_Ambience"
    ],
    "deprecated_via": [
     "no00ob-LCSoundTool"
@@ -24670,7 +24671,7 @@
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
    },
-   "subsection": "gear-tweaks"
+   "subsection": "cruiser"
   },
   {
    "id": "Generic_GMD/Generic_Doorscript",
@@ -25048,19 +25049,19 @@
    "sources": [
     "dependency"
    ],
-   "section": "moon-fixes",
-   "why_here": "Five new weathers.",
+   "section": "weather",
+   "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
    "kind": [
-    "tweak"
+    "content"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "tweak",
+    "content",
     "immersive",
     "popular",
     "lll"
@@ -26152,7 +26153,8 @@
     "TENDO2/edited_resonance_soundoverhaul_for_friends20",
     "pineapple3333/Bracken_Neck_UwU",
     "Floppaladn/HuggyWuggyPolish",
-    "DwaynePL/HuggyWuggyGay"
+    "DwaynePL/HuggyWuggyGay",
+    "RoidVoid335/The_Boiled_Ambience"
    ],
    "fork": {
     "label": "LCSoundTool v81 Fork (ours)",
@@ -30470,7 +30472,7 @@
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
    },
-   "subsection": "gear-tweaks"
+   "subsection": "cruiser"
   },
   {
    "id": "XuXiaolan/ReXuvination",
@@ -30521,26 +30523,27 @@
    "sources": [
     "lepe-extra"
    ],
-   "section": "sounds",
-   "why_here": "",
+   "section": "gear",
+   "why_here": "A Company Cruiser mod (was in sounds; her ask, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": false,
    "kind": [
-    "content"
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "content",
+    "tweak",
     "immersive",
     "popular"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "cruiser"
   },
   {
    "id": "DiFFoZ/HarmonyXTranspilerFix",
@@ -32222,19 +32225,19 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "moon-fixes",
+   "section": "weather",
    "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
    "kind": [
-    "tweak"
+    "content"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "tweak",
+    "content",
     "immersive",
     "popular",
     "pre-v81"
@@ -32734,19 +32737,19 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "moon-fixes",
+   "section": "weather",
    "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
    "kind": [
-    "tweak"
+    "content"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "tweak",
+    "content",
     "immersive",
     "popular",
     "pre-v81"
@@ -33559,18 +33562,20 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "moon-fixes",
+   "section": "weather",
    "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
    "kind": [
+    "content",
     "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
+    "content",
     "tweak",
     "immersive",
     "popular"
@@ -34019,7 +34024,7 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "moon-fixes",
+   "section": "weather",
    "why_here": "",
    "status": "untested",
    "notes": "",
@@ -34656,19 +34661,19 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "moon-fixes",
+   "section": "weather",
    "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
    "kind": [
-    "tweak"
+    "content"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "tweak",
+    "content",
     "immersive",
     "popular",
     "new",
@@ -35289,7 +35294,7 @@
     "immersive",
     "popular"
    ],
-   "subsection": "gear-tweaks"
+   "subsection": "cruiser"
   },
   {
    "id": "Scandal/Vandal_Electronics_Scanvan",
@@ -35326,7 +35331,7 @@
     "new",
     "lll"
    ],
-   "subsection": "gear-content"
+   "subsection": "cruiser"
   },
   {
    "id": "Scandal/ScandalLib",
@@ -35526,8 +35531,8 @@
    "sources": [
     "lepe-core"
    ],
-   "section": "sounds",
-   "why_here": "",
+   "section": "gear",
+   "why_here": "A Company Cruiser mod (was in sounds; her ask, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -35546,7 +35551,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "cruiser"
   },
   {
    "id": "TestAccount666/ScannableTools",
@@ -35702,8 +35708,8 @@
    "sources": [
     "lepe-core"
    ],
-   "section": "late-game",
-   "why_here": "",
+   "section": "gear",
+   "why_here": "A Company Cruiser mod (was in late-game; her ask, 2026-12-05).",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -35720,7 +35726,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "cruiser"
   },
   {
    "id": "DaanSmoki/ReviveDesyncPatch",
@@ -36122,8 +36129,8 @@
    "sources": [
     "lepe-core"
    ],
-   "section": "moon-fixes",
-   "why_here": "",
+   "section": "weather",
+   "why_here": "Which weathers each moon gets.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -36640,19 +36647,19 @@
    "sources": [
     "lepe-core"
    ],
-   "section": "moon-fixes",
+   "section": "weather",
    "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
    "kind": [
-    "tweak"
+    "content"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "tweak",
+    "content",
     "immersive",
     "popular",
     "new"
@@ -36706,19 +36713,19 @@
    "sources": [
     "lepe-core"
    ],
-   "section": "moon-fixes",
+   "section": "weather",
    "why_here": "",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
    "kind": [
-    "tweak"
+    "content"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "tweak",
+    "content",
     "immersive",
     "popular"
    ]
@@ -37261,8 +37268,8 @@
    "sources": [
     "game-modes"
    ],
-   "section": "game-modes",
-   "why_here": "",
+   "section": "weather",
+   "why_here": "Every day eclipsed (her rule: eclipse counts as weather).",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -45615,6 +45622,340 @@
     "pre-v81"
    ],
    "subsection": "ship-looks-main"
+  },
+  {
+   "id": "stormytuna/EclipseOnly",
+   "namespace": "stormytuna",
+   "name": "EclipseOnly",
+   "description": "Eclipse Only does what it says on the tin, it makes it so every planet is Eclipsed constantly",
+   "downloads": 128052,
+   "last_updated": "2023-12-09",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/stormytuna-EclipseOnly-1.0.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "weather-2026-12-05"
+   ],
+   "section": "weather",
+   "why_here": "Every moon eclipsed (her rule: eclipse counts as weather).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "ironbean/MeteorShowerChance",
+   "namespace": "ironbean",
+   "name": "MeteorShowerChance",
+   "description": "v64. Allows you to customize the chance of a meteor shower.",
+   "downloads": 163890,
+   "last_updated": "2024-09-06",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/ironbean-MeteorShowerChance-1.1.1.png",
+   "thunderstore_tags": [
+    "serverside",
+    "weather",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "weather-2026-12-05"
+   ],
+   "section": "weather",
+   "why_here": "Meteor shower odds.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "WhiteSpike/Weather_Probe",
+   "namespace": "WhiteSpike",
+   "name": "Weather_Probe",
+   "description": "Mod focused on providing an interactive terminal application where you can alter current weathers of the moons with Company Credits",
+   "downloads": 129123,
+   "last_updated": "2026-01-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/WhiteSpike-Weather_Probe-1.0.3.png",
+   "thunderstore_tags": [
+    "weather"
+   ],
+   "sources": [
+    "weather-2026-12-05"
+   ],
+   "section": "weather",
+   "why_here": "Change a moon's weather from the terminal.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "zeus1000/RealisticWeather",
+   "namespace": "zeus1000",
+   "name": "RealisticWeather",
+   "description": "Replaces all weather sounds by realistic ones. [V64]",
+   "downloads": 92679,
+   "last_updated": "2024-09-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/zeus1000-RealisticWeather-1.2.3.png",
+   "thunderstore_tags": [
+    "audio"
+   ],
+   "sources": [
+    "weather-2026-12-05"
+   ],
+   "section": "weather",
+   "why_here": "Weather sounds.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "mrov/CompanyWeathers",
+   "namespace": "mrov",
+   "name": "CompanyWeathers",
+   "description": "Add weathers to the Company moons",
+   "downloads": 44895,
+   "last_updated": "2025-02-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mrov-CompanyWeathers-0.0.2.png",
+   "thunderstore_tags": [
+    "weather"
+   ],
+   "sources": [
+    "weather-2026-12-05"
+   ],
+   "section": "weather",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "RobuxTRex/Weather_Gains",
+   "namespace": "RobuxTRex",
+   "name": "Weather_Gains",
+   "description": "WeatherGains is a Lethal Company mod powered by BepInEx that changes the value and spawn rate of scrap based on the weather!",
+   "downloads": 41223,
+   "last_updated": "2026-01-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RobuxTRex-Weather_Gains-2.0.1.png",
+   "thunderstore_tags": [
+    "serverside",
+    "weather",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "weather-2026-12-05"
+   ],
+   "section": "weather",
+   "why_here": "Scrap value per weather.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "RoidVoid335/The_Boiled_Ambience",
+   "namespace": "RoidVoid335",
+   "name": "The_Boiled_Ambience",
+   "description": "\"Do you hear it?\" The EclipsedAmbience and Girl VoiceCry/Hey ambient sound is replaced by \"The Boiled One\", an analog horror creature from Doctor Nowhere. If you're alone and want to poop your pants this is for you.",
+   "downloads": 42269,
+   "last_updated": "2025-12-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/RoidVoid335-The_Boiled_Ambience-1.2.0.png",
+   "thunderstore_tags": [
+    "audio",
+    "monsters"
+   ],
+   "sources": [
+    "weather-2026-12-05"
+   ],
+   "section": "weather",
+   "why_here": "The eclipse ambience sound (her rule: eclipse counts as weather).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "deprecated_via": [
+    "Clementinise-CustomSounds",
+    "no00ob-LCSoundTool"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "needs-deprecated",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Ozzymods/DisableStormyWeather",
+   "namespace": "Ozzymods",
+   "name": "DisableStormyWeather",
+   "description": "Reroll Stormy to other weather.",
+   "downloads": 37416,
+   "last_updated": "2024-01-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Ozzymods-DisableStormyWeather-1.0.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "weather-2026-12-05"
+   ],
+   "section": "weather",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "mr_hat/TemporalStorm",
+   "namespace": "mr_hat",
+   "name": "TemporalStorm",
+   "description": "[v81] Adds Vintage Story's Temporal Storm as a weather",
+   "downloads": 34473,
+   "last_updated": "2026-10-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/mr_hat-TemporalStorm-0.1.9.png",
+   "thunderstore_tags": [
+    "items",
+    "monsters",
+    "furniture",
+    "weather",
+    "hazards"
+   ],
+   "sources": [
+    "weather-2026-12-05"
+   ],
+   "section": "weather",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive",
+    "pop-culture"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "pop-culture",
+    "popular",
+    "new"
+   ]
+  },
+  {
+   "id": "Generic_GMD/Generic_Weathers",
+   "namespace": "Generic_GMD",
+   "name": "Generic_Weathers",
+   "description": "Adds 4 new weathers to the game. yeah.",
+   "downloads": 22655,
+   "last_updated": "2026-07-13",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Generic_GMD-Generic_Weathers-1.1.0.png",
+   "thunderstore_tags": [
+    "items",
+    "weather"
+   ],
+   "sources": [
+    "weather-2026-12-05"
+   ],
+   "section": "weather",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "new",
+    "lll"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -46058,6 +46399,7 @@
   "gear": [
    "gear-content",
    "gear-tweaks",
+   "cruiser",
    "shotgun",
    "flashlight",
    "reserved-slots"

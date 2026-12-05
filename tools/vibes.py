@@ -5,7 +5,7 @@ Default for visible mods is immersive; MEME lists the jokes. Claude's first sort
 import json
 
 UNSEEN_SECTIONS = {"library", "performance"}
-UNSEEN = {"BepInEx/BepInExPack", "AinaVT/LethalConfig",
+UNSEEN = {"mrov/WeatherRegistry", "BepInEx/BepInExPack", "AinaVT/LethalConfig",
           # libraries in Core essentials (2026-12-05)
           "Evaisa/LethalLib", "Rune580/LethalCompany_InputUtils", "IAmBatby/LethalLevelLoader", "Evaisa/HookGenPatcher", "MonoDetour/MonoDetour_BepInEx_5",
           "Evaisa/FixPluginTypesSerialization", "Sigurd/CSync", "WhiteSpike/Interactive_Terminal_API", "V0id/CoronerFix", "Zaggy1024/DunGenReferenceFixer", "9_7_8/ColliderFix", "9_7_8/Modpack_Harmonizer", "9_7_8/BlameFinder", "AudioKnight/StarlancerAIFix",
@@ -57,6 +57,7 @@ POP = {
     "DemonMae/Skaarj_Outpost_Interior", "DemonMae/Nali_Haven_Interior", "DemonMae/Abandoned_Foundry_Interior",
     "DemonMae/Red_Apartments_Interior", "DemonMae/Green_Ruins_Interior", "DemonMae/Blue_Mines_Interior",
     "DemonMae/Gray_Apartments_Interior", "DemonMae/Darkworld_Interior", "DemonMae/Cyberworld_Interior", "DemonMae/TV_World_Interior",
+    "mr_hat/TemporalStorm",
 }
 d = json.load(open("data/mods.json", encoding="utf-8"))
 counts = {"immersive": 0, "meme": 0, "pop-culture": 0, "none": 0}
