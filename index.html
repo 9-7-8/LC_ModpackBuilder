@@ -202,6 +202,7 @@ const TAGS = {
   "popular": { label: "POPULAR", color: "#ff8f5a", title: "10,000+ downloads." },
   "new":     { label: "NEW",     color: "#9cf06b", title: "First published in the last 12 months." },
   "deprecated": { label: "DEPRECATED", color: "#8a8a8a", title: "Its author marked it deprecated on Thunderstore." },
+  "superseded": { label: "SUPERSEDED", color: "#8a8a8a", title: "A newer, more downloaded mod does the same job (see the line under it)." },
   "needs-deprecated": { label: "NEEDS DEPRECATED", color: "#b0b0b0", title: "Depends on a package its author marked deprecated." },
   "needs-patch": { label: "NEEDS PATCH", color: "#ffd23f", title: "Works on v81 with a patch that's added automatically when you pick it." },
   "mine":    { label: "OUR MOD",  color: "#ffffff", title: "Made by us." },
@@ -222,6 +223,7 @@ const sortName = m => (moonTitle(m) || m.name).replace(/^[\d\s\-_]+/, "").toLowe
 
 let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, hideDeprecated = true, hideUntested = false, hideUntestedOld = false, hiddenTags = new Set(), visible = {};
 const isBroken = m => !!(m.broken_v81 || m.broken_via);
+const isRetired = m => (m.tags || []).includes("deprecated") || (m.tags || []).includes("superseded");   // hidden by default (her rule, 2026-12-04)
 let closed = new Set(JSON.parse(localStorage.getItem("mb-closed") || "[]"));
 const seenGroups = new Set(JSON.parse(localStorage.getItem("mb-groups-seen") || "[]"));
 let picked = new Set(JSON.parse(localStorage.getItem("mb-picked") || "[]"));
@@ -476,7 +478,7 @@ function render() {
   for (const key of data.sections) {
     let html = "";
     const [label, blurb] = SECTION_INFO[key] || [key, ""];
-    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(m.tags || []).some(t => hiddenTags.has(t)) && !(hideBroken && isBroken(m)) && !(hideDeprecated && (m.tags || []).includes("deprecated")) &&
+    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(m.tags || []).some(t => hiddenTags.has(t)) && !(hideBroken && isBroken(m)) && !(hideDeprecated && isRetired(m)) &&
       (!q || [m.name, m.title || "", m.namespace, m.description, m.notes, ...(m.game_names || [])].join(" ").toLowerCase().includes(q)))
       .sort(key === "moons" ? (a, b) => sortName(a).localeCompare(sortName(b)) : (a, b) => b.downloads - a.downloads)
       .sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0));
@@ -515,7 +517,8 @@ function render() {
           ${m.fork ? `<div class="fork">Use instead: <a href="${esc(m.fork.url)}" target="_blank" rel="noopener">${esc(m.fork.label)}</a>${m.fork.github ? ` (<a href="${esc(m.fork.github)}" target="_blank" rel="noopener">source</a>)` : ""}. ${esc(m.fork.note)}</div>` : ""}
           ${(m.auto_add || []).length ? `<div class="auto">Picking it also adds ${m.auto_add.map(esc).join(", ")}.</div>` : ""}
           ${m.install_instead ? `<div class="auto">Picking it installs ${esc(m.install_instead)} instead of the original${m.github_only ? `, from <a href="${esc(m.github_only)}" target="_blank" rel="noopener">its GitHub release</a> (not on Thunderstore). Mods that need the original get the fork too` : ""}.</div>` : ""}
-          ${(m.needed_by || []).length ? `<div class="via">Deprecated, but ${m.needed_by.length} mod${m.needed_by.length > 1 ? "s" : ""} here need${m.needed_by.length > 1 ? "" : "s"} it: ${m.needed_by.map(esc).join(", ")}.</div>` : ""}
+          ${m.superseded_by ? (() => { const r = data.mods.find(x => x.id === m.superseded_by); return `<div class="via">Superseded by ${r ? `<a href="${esc(r.github_url || `https://thunderstore.io/c/lethal-company/p/${encodeURIComponent(r.namespace)}/${encodeURIComponent(r.name)}/`)}" target="_blank" rel="noopener">${esc(r.title || r.name.replace(/_/g, " "))}</a> by ${esc(r.namespace)}` : esc(m.superseded_by)}${m.superseded_why ? `: ${esc(m.superseded_why)}` : "."}</div>`; })() : ""}
+          ${(m.needed_by || []).length ? `<div class="via">${(m.tags || []).includes("deprecated") ? "Deprecated" : "Superseded"}, but ${m.needed_by.length} mod${m.needed_by.length > 1 ? "s" : ""} here need${m.needed_by.length > 1 ? "" : "s"} it: ${m.needed_by.map(esc).join(", ")}.</div>` : ""}
           ${(m.deprecated_via || []).length ? `<div class="flag">Needs deprecated: ${m.deprecated_via.map(esc).join(", ")}.</div>` : ""}
           ${(m.patch_explain || []).map(t => `<div class="patch">${esc(t)}</div>`).join("")}
           ${m.patcher_note ? `<div class="patch">${esc(m.patcher_note)}</div>` : ""}
@@ -678,9 +681,9 @@ Promise.all([
   br.setAttribute("aria-pressed", "false");
   br.onclick = () => { hideBroken = !hideBroken; br.textContent = brLabel(); br.setAttribute("aria-pressed", !hideBroken); render(); };
   f.appendChild(br);
-  // deprecated packages are hidden by default too (her rule); ticking a mod that needs one still adds it
+  // deprecated and superseded packages are hidden by default too (her rules, 2026-12-02 and 2026-12-04); ticking a mod that needs one still adds it
   const dp = document.createElement("button");
-  const dpLabel = () => `${hideDeprecated ? "Show" : "Hide"} deprecated (${d.mods.filter(m => (m.tags || []).includes("deprecated")).length})`;
+  const dpLabel = () => `${hideDeprecated ? "Show" : "Hide"} deprecated / superseded (${d.mods.filter(isRetired).length})`;
   dp.textContent = dpLabel();
   dp.onclick = () => { hideDeprecated = !hideDeprecated; dp.textContent = dpLabel(); render(); };
   f.appendChild(dp);

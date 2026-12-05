@@ -1,7 +1,7 @@
 """python -I tools/derive.py
 Recomputes the fields in data/mods.json that come from other data. Run it after any fetch or test.
 - tags: "pre-v81" (pre_v81), "lll" (LethalLevelLoader anywhere in its dependencies, from data/packages.json),
-  "errors" (has test_flags). New tags also need an entry in TAGS in index.html.
+  "errors" (has test_flags), "superseded" (superseded_by, from tools/supersede.py). New tags also need an entry in TAGS in index.html.
 - broken_via: listed mods it depends on (at any depth) that are broken_v81; the page turns those rows red too.
 - game_names: in-game moon names from data/moon-names.json (moons only)."""
 import json, os, datetime
@@ -31,6 +31,7 @@ for m in d["mods"]:
     if m.get("downloads", 0) >= 10000: tags.append("popular")
     if pk.get(key, {}).get("created", "") >= NEW_SINCE: tags.append("new")
     if m.get("deprecated") or pk.get(key, {}).get("deprecated"): tags.append("deprecated")
+    if m.get("superseded_by"): tags.append("superseded")   # her supersede rule; set by tools/supersede.py
     if m.get("ours_mod"): tags.append("mine")
     if m.get("broken_v81") or m.get("broken_via"): tags.append("broken")
     if m.get("test_flags") and not m.get("broken_v81"): tags.append("errors")
@@ -45,8 +46,8 @@ for m in d["mods"]:
     if m["section"] == "moons" and names.get(m["id"]): m["game_names"] = names[m["id"]]
     else: m.pop("game_names", None)
 json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
-for m in d["mods"]:   # deprecated packages: which listed mods still need them
-    if "deprecated" in m["tags"]:
+for m in d["mods"]:   # deprecated / superseded packages: which listed mods still need them
+    if "deprecated" in m["tags"] or "superseded" in m["tags"]:
         k = m["id"].replace("/", "-", 1)
         m["needed_by"] = [x["id"] for x in d["mods"] if k in pk.get(x["id"].replace("/", "-", 1), {}).get("deps", [])]
     else:
@@ -56,4 +57,6 @@ neither = [m["id"] for m in d["mods"] if "popular" not in m["tags"] and "new" no
 d["neither_popular_nor_new"] = neither
 json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
 print("popular:", sum("popular" in m["tags"] for m in d["mods"]), "| new:", sum("new" in m["tags"] for m in d["mods"]), "| neither:", len(neither))
+print("hidden by default (deprecated or superseded):", sum("deprecated" in m["tags"] or "superseded" in m["tags"] for m in d["mods"]),
+      "| superseded:", sum("superseded" in m["tags"] for m in d["mods"]))
 print("lll:", sum("lll" in m["tags"] for m in d["mods"]), "| moons with names:", sum(bool(m.get("game_names")) for m in moons), "of", len(moons))
