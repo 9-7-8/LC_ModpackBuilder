@@ -127,6 +127,7 @@ namespace ModpackBuilderSmokeTest
                 if (!joined) { Finish("INCOMPLETE (no client)"); yield break; }
                 yield return new WaitForSecondsRealtime(15f);
                 RecordWorld("orbit_start", sor);
+                if (ClosetWanted) { yield return HostCloset(sor); yield break; }
 
                 string moon = Arg("--mb-moon=");
                 if (moon != null)
@@ -248,7 +249,7 @@ namespace ModpackBuilderSmokeTest
                     if (menu == null) break;
                     if (Transport != null) Transport.SetConnectionData("127.0.0.1", LanPort);
                     menu.StartAClient();
-                    for (float t = 0; t < 30; t += 0.5f)
+                    for (float t = 0; t < 120; t += 0.5f)   // a big pack can take over 30 s to load the ship scene (2026-12-04)
                     {
                         var s0 = StartOfRound.Instance;
                         if (s0 != null && s0.localPlayerController != null) { sor = s0; break; }
@@ -267,6 +268,7 @@ namespace ModpackBuilderSmokeTest
                 Step(sor.localPlayerController.playerClientId != 0, $"in the ship as player #{sor.localPlayerController.playerClientId}");
                 yield return new WaitForSecondsRealtime(15f);
                 RecordWorld("orbit_start", sor);
+                if (ClosetWanted) { yield return ClientCloset(sor); yield break; }
 
                 phase = "waiting for landing";
                 bool landed = false;

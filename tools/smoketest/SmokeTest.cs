@@ -170,6 +170,7 @@ namespace ModpackBuilderSmokeTest
 
             void Update()
             {
+                Heartbeat();
                 if (!quitting && Time.realtimeSinceStartup > GiveUpAfter) Finish($"GAVE UP after {GiveUpAfter:0} s during '{phase}'");
                 if (StopOnError && !quitting && firstError != null)
                 {
