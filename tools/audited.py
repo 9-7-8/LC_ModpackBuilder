@@ -11,6 +11,7 @@ AUDITS = {   # key: (date, what was audited, where the notes are)
     "shotgun": ("2026-12-05", "Gear > Shotgun (QUEUE 5bn)", "tools/supersede.py DECISIONS/BORDERLINE, shotgun audit comments"),
     "kill": ("2026-12-05", "Kill monsters section (QUEUE 5bp)", "tools/supersede.py DECISIONS/BORDERLINE, kill monsters audit comments"),
     "scan": ("2026-12-05", "Scan section (QUEUE 5ce)", "tools/supersede.py BORDERLINE, scan audit comments"),
+    "quota": ("2026-12-05", "Quota section (QUEUE 5cb part 1)", "tools/supersede.py BORDERLINE, quota audit comments"),
     "apparatus": ("2026-12-05", "Facility Meltdown vs Lethal Radiation (QUEUE 5bl)", "../modpack-builder-firing-audit-2026-12-05.md (local)"),
 }
 
@@ -69,6 +70,21 @@ AUDITED = {   # id: (audit key, unique line)
     "XuXiaolan/ScannableLuck": ("scan", "Shows a luck scan node on furniture that gives luck."),
     "TestAccount666/GoodItemScan": ("scan", "Replaces the scan itself: up to 666 nodes, animations, colours, better performance."),
     "TestAccount666/ScannableTools": ("scan", "The only one that makes tools (flashlights, shovels... modded too) scannable."),
+    # quota
+    "mrgrm7/LethalCasino": ("quota", "A whole casino at the Company to gamble your scrap (roulette, blackjack, slots...)."),
+    "Kaza/GamblingMachineAtTheCompanyFork": ("quota", "Just gambling machines at the Company (a v73 fork of the original)."),
+    "Azx/LethalCasinoAtmFix": ("quota", "A fix for Lethal Casino: its ATM can set an item's value to exactly 0."),
+    "lethal_coder/Casino_v81_Patch": ("quota", "A v81 fix for Lethal Casino's main-menu error (Modpack Harmonizer also fixes it, plus the roulette)."),
+    "confusingus/LethalCasinoTweaks": ("quota", "A fix for Lethal Casino's blackjack: the deck is shuffled only when needed."),
+    "AlexTheDragonnn/NoQuota": ("quota", "Only stops you being fired, nothing else."),
+    "Anubis/ExtraDaysToDeadline": ("quota", "Buy one extra day at a time; also fixes enemy spawns and the buy rate with long deadlines."),
+    "WhiteSpike/Extend_Deadline": ("quota", "Buy several deadline days at once in an interactive terminal menu, with scaling costs."),
+    "seechela/Configurable_Quota": ("quota", "The everything-quota mod: start, growth, rollover, random or growing deadlines, death penalties, wipe losses, buy rate, player-count scaling, or no quota."),
+    "LethalOrg/ProgressiveDeadline": ("quota", "The deadline grows with the quota (quota divided by a rising daily-scrap figure)."),
+    "SillySquad/CustomDeathPenalty": ("quota", "Fines and quota increases for dead crew, plus quota-scaled scrap value and interior size."),
+    "Zehs/SellMyScrap": ("quota", "Terminal commands to sell scrap from the ship or the cruiser without carrying it."),
+    "Six_The_Dollar/GrabToSell_Without_NoSellLimit_Dependency": ("quota", "Grab To Sell (pick scrap to sell by grabbing it) without its NoSellLimit dependency."),
+    "blink9803/AutoFlyToCompany": ("quota", "The only one that flies the ship to the Company by itself on the last day."),
 }
 
 if __name__ == "__main__":

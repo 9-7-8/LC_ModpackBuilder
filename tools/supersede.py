@@ -79,6 +79,15 @@ BORDERLINE = [   # verdicts from the 2026-12-04 code check (decompiled DLLs vs v
      "KEEP BOTH (her call, 2026-12-05; both in Interior fixes > Apparatus with their differences). PARTLY: both punish pulling the apparatus (QUEUE 5bl: \"may be redundant\"), differently: FacilityMeltdown = 2-minute meltdown, explosion, Geiger counter; LethalRadiation = hourly damage and blur inside, apparatus value. FacilityMeltdown is in the friends pack."),
     ("dopadream/BarberMaterialTweaks", "ButteryStancakes/BarberFixes",
      "NO: BarberFixes only fixes AI and sound; it never touches the Barber's material, which is all BarberMaterialTweaks changes. Use both."),
+    # quota audit 2026-12-05 (QUEUE 5cb part 1), READMEs/changelogs: nothing passes the rule (Configurable Quota covers the most but has the fewest downloads)
+    ("Anubis/ExtraDaysToDeadline", "WhiteSpike/Extend_Deadline",
+     "PARTLY: both sell extra deadline days at the terminal. Extra Days: one day per purchase, tries not to touch the deadline logic, and fixes enemy spawns and buy rate with long deadlines; Extend Deadline: pick how many days in an interactive menu, scaling costs. Extend Deadline is newer but less downloaded."),
+    ("LethalOrg/ProgressiveDeadline", "seechela/Configurable_Quota",
+     "PARTLY: Configurable Quota can also grow the deadline with the quota (plus much more), but it is far less downloaded, so the rule fails; Progressive Deadline's formula (quota / daily scrap) is its own."),
+    ("AlexTheDragonnn/NoQuota", "seechela/Configurable_Quota",
+     "PARTLY: Configurable Quota can turn the quota off entirely (the deadline reads NEVER), which is No Quota's whole job; less downloaded, so the rule fails."),
+    ("SillySquad/CustomDeathPenalty", "seechela/Configurable_Quota",
+     "PARTLY: both set credit fines and quota increases when crew die; Custom Death Penalty's quota-scaled scrap value and interior size are its own. Configurable Quota is newer but less downloaded."),
     # scan audit 2026-12-05 (QUEUE 5ce), READMEs/changelogs: nothing passes the rule
     ("ThePotato/scanForItemsFix", "Nebulaetrix/ScanFix",
      "PARTLY: both touch the terminal's scan command. scanForItemsFix only fixes the error that prints [scanForItems] (an item's min value above its max); ScanFix shows true scrap values and adds a scan in orbit. Not shown that ScanFix avoids that error, and scanForItemsFix is newer but less downloaded."),

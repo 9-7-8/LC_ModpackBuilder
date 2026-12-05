@@ -2284,7 +2284,9 @@
     "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
     "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. Left out of the friends pack.",
     "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. That run had LethalCasino WITHOUT lethal_coder's Casino_v81_Patch (which this list adds automatically), so it says nothing about the pair; not tested with the patch yet."
-   ]
+   ],
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "A whole casino at the Company to gamble your scrap (roulette, blackjack, slots...)."
   },
   {
    "id": "PopleZoo/BetterItemScan",
@@ -22273,7 +22275,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "Only stops you being fired, nothing else."
   },
   {
    "id": "TheWilczur/CupboardWipeProtection",
@@ -24035,7 +24039,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "Buy one extra day at a time; also fixes enemy spawns and the buy rate with long deadlines."
   },
   {
    "id": "SZAKI/RemoteRemastered",
@@ -27155,7 +27161,9 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "Terminal commands to sell scrap from the ship or the cruiser without carrying it."
   },
   {
    "id": "DaXcess/LethalCompanyVR",
@@ -28257,7 +28265,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "Fines and quota increases for dead crew, plus quota-scaled scrap value and interior size."
   },
   {
    "id": "rainbow137/MikuScrap",
@@ -29203,7 +29213,9 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "Just gambling machines at the Company (a v73 fork of the original)."
   },
   {
    "id": "Um_no/QualityCompany",
@@ -32901,7 +32913,9 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "Buy several deadline days at once in an interactive terminal menu, with scaling costs."
   },
   {
    "id": "Rminin/FinallyCorrectKeys",
@@ -35129,7 +35143,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "The everything-quota mod: start, growth, rollover, random or growing deadlines, death penalties, wipe losses, buy rate, player-count scaling, or no quota."
   },
   {
    "id": "Lutschlon/EverythingCanDieAlternative",
@@ -36109,7 +36125,9 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "A fix for Lethal Casino: its ATM can set an item's value to exactly 0."
   },
   {
    "id": "4902/No_Console_Spam",
@@ -36366,7 +36384,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-05: loaded in a group of 5 mods (Modpack Harmonizer's Lethal Casino run), with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "A v81 fix for Lethal Casino's main-menu error (Modpack Harmonizer also fixes it, plus the roulette)."
   },
   {
    "id": "JacobG5/ReverbTriggerFix",
@@ -36568,7 +36588,9 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "A fix for Lethal Casino's blackjack: the deck is shuffled only when needed."
   },
   {
    "id": "CptDristyler/ScaledFallDamageV81",
@@ -38403,7 +38425,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "Grab To Sell (pick scrap to sell by grabbing it) without its NoSellLimit dependency."
   },
   {
    "id": "LTGVE/VeryLateCompany",
@@ -38470,7 +38494,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "The only one that flies the ship to the Company by itself on the last day."
   },
   {
    "id": "LethalOrg/ProgressiveDeadline",
@@ -38551,7 +38577,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "The deadline grows with the quota (quota divided by a rising daily-scrap figure)."
   },
   {
    "id": "Libeclubeurs/SomeSuits",
