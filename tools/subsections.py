@@ -52,6 +52,7 @@ d["subsections"] = {
     "hud": ["hud-main", "display", "loading-screen"],
     **{f: FR_SUBS for f in FRANCHISE},
     "ship-looks": ["ship-looks-main", "furniture"],
+    "scrap": ["scrap-content", "scrap-tweaks"],   # her words, 2026-12-05: "also create a scrap tweaks category"
 }
 def deps(i):
     return " ".join(P.get(i.replace("/", "-"), {}).get("deps") or [])
@@ -76,6 +77,8 @@ for m in d["mods"]:
         m["subsection"] = "apparatus" if i in APPARATUS else "interior-fixes-main"
     elif s == "ship-looks":
         m["subsection"] = "furniture" if i in FURNITURE else "ship-looks-main"
+    elif s == "scrap":   # tweaks change existing scrap (values, weights, spawns, presents, curses) instead of adding new scrap
+        m["subsection"] = "scrap-tweaks" if "tweak" in m.get("kind", []) else "scrap-content"
     elif s != "moons":
         m.pop("subsection", None)
 json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)

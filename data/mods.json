@@ -1514,7 +1514,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "AllToasters/SpectateEnemies",
@@ -19719,7 +19720,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "MonesMonesowicz/Abandoned_Factory",
@@ -22421,7 +22423,8 @@
     "popular",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Scintesto/Monster_Plushies",
@@ -22458,7 +22461,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "etherealemil/UsualScrap",
@@ -22492,7 +22496,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "AinaVT/YippeeScrap",
@@ -22533,7 +22538,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "ButteryStancakes/MeleeFixes",
@@ -22601,7 +22607,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Kittenji/Groan_Tube_Scrap",
@@ -22634,7 +22641,8 @@
     "content",
     "meme",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Zigzag/PremiumScraps",
@@ -22666,7 +22674,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Scoops/LethalPhones",
@@ -22737,7 +22746,8 @@
     "meme",
     "pop-culture",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "WhiteSpike/Custom_Item_Behaviour_Library",
@@ -22916,7 +22926,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Toybox/LittleCompany",
@@ -23066,7 +23077,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Kittenji/LaserPointerDetonator",
@@ -23185,7 +23197,8 @@
    "tested": {
     "level": "lan",
     "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansionCore v81 Fork)"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "RogueCodes/ReservedKeySlot",
@@ -23262,7 +23275,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "WhiteSpike/Shopping_Cart",
@@ -23411,7 +23425,8 @@
     "popular",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "eXish/Batteries",
@@ -23663,7 +23678,8 @@
    "tested": {
     "level": "lan",
     "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansion v81 Fork)"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "TheWildSkelaah/SkelaahsWildMoons",
@@ -23735,7 +23751,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "Lega/CursedScraps",
@@ -23769,7 +23786,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-tweaks"
   },
   {
    "id": "WhiteSpike/Wheelbarrow",
@@ -23839,7 +23857,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Snowlance/WearableItemsAPI",
@@ -24204,7 +24223,8 @@
    "tested": {
     "level": "lan",
     "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansion v81 Fork)"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "necrowing/DramaMask",
@@ -27416,7 +27436,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-tweaks"
   },
   {
    "id": "RKC/MoreItems",
@@ -27614,7 +27635,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "Caigan/Tokucade_Scrap",
@@ -27688,7 +27710,8 @@
     "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
     "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned.",
     "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part)."
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Dafini/Dafis_Mega_Scrap_Pack_Emporium",
@@ -27721,7 +27744,8 @@
     "popular",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Spantle/BidenSoda",
@@ -27796,7 +27820,8 @@
     "immersive",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Nikki/SlaughterhouseScraps",
@@ -27829,7 +27854,8 @@
     "immersive",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "granny/ScrapCalculator",
@@ -27938,7 +27964,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "4902/Minecraft_Scraps",
@@ -28004,7 +28031,8 @@
     "meme",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "lvnqa/GojoScrap",
@@ -28043,7 +28071,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "czech_lethal/AlltheScrapsMod",
@@ -28083,7 +28112,8 @@
    "tested": {
     "level": "lan",
     "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansionCore v81 Fork)"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "JusteLoneWolf/MoreScraps",
@@ -28115,7 +28145,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Zehs/TakeyPlush",
@@ -28148,7 +28179,8 @@
     "content",
     "meme",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "SillySquad/CustomDeathPenalty",
@@ -28310,7 +28342,8 @@
    "tested": {
     "level": "lan",
     "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansionCore v81 Fork)"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "RealeStudios/WhompsFortress",
@@ -28419,7 +28452,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "BLB_Thunderstore_Mods_LOL/Boom_Scraps",
@@ -28451,7 +28485,8 @@
     "immersive",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Taker/CannabisCompany",
@@ -28487,7 +28522,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "BoboBoba/XIVItems",
@@ -28526,7 +28562,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "MoonJuice/RubberChicken",
@@ -28563,7 +28600,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "goblinfiend/Trophy",
@@ -28603,7 +28641,8 @@
    "tested": {
     "level": "lan",
     "how": "2026-12-02: two game copies on one PC, host and client (with our LethalExpansion v81 Fork)"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "bcs4313/Lethal_Nuke",
@@ -28635,7 +28674,8 @@
     "meme",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Zehs/BlahajPlush",
@@ -28669,7 +28709,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Swaggies/AccurateClockItem",
@@ -28741,7 +28782,8 @@
     "popular",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "RealeStudios/ShiftingSandLand",
@@ -28852,7 +28894,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "Reiko88/Observer",
@@ -28923,7 +28966,8 @@
     "content",
     "meme",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Pineguys/SillyScrap",
@@ -28954,7 +28998,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "SillySquad/BetterTotalScrap",
@@ -29023,7 +29068,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Pikmanfan2002/PikminScrap",
@@ -29062,7 +29108,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "Badham_Mods/SCP_Scrap_Breached",
@@ -29142,7 +29189,8 @@
     "popular",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Canigou_Sudio/Sonic_Scraps",
@@ -29181,7 +29229,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "Kaza/GamblingMachineAtTheCompanyFork",
@@ -29344,7 +29393,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-content"
   },
   {
    "id": "kerotein/TeleporterItems",
@@ -29468,7 +29518,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-tweaks"
   },
   {
    "id": "zMods/DynamicScrapsAmount",
@@ -29502,7 +29553,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "scrap-tweaks"
   },
   {
    "id": "9_7_8/Diversity_v81_Patch",
@@ -32329,7 +32381,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "riveren/TurretSounds",
@@ -32431,7 +32484,8 @@
     "popular",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Treyson/Frisbee",
@@ -32463,7 +32517,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "DemonMae/Black_Fog_Weather",
@@ -36189,7 +36244,8 @@
     "meme",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "MINE9289/BetterSprayPaintForkColors",
@@ -36823,7 +36879,8 @@
     "popular",
     "new",
     "lll"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "mattymatty/Matty_Fixes",
@@ -37146,7 +37203,8 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "HQ_Team/LethalThingsReloaded",
@@ -37351,7 +37409,8 @@
     "popular",
     "new",
     "lll"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Gogozooom/Hide_And_Seek",
@@ -39656,7 +39715,8 @@
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "ProjectSCP/SCP682",
@@ -40192,7 +40252,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Crafty_Glitches/HSRChimerasLIB",
@@ -40223,7 +40284,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Crafty_Glitches/HSRBaseChimerasLIB",
@@ -40254,7 +40316,8 @@
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Crafty_Glitches/HonkaiCatCakesLIB",
@@ -40285,7 +40348,8 @@
     "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "MonesMonesowicz/Abandoned_Cinema",
@@ -40381,7 +40445,8 @@
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "Crafty_Glitches/HSRFigurinesMod",
@@ -40412,7 +40477,8 @@
     "content",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "scrap-content"
   },
   {
    "id": "TheDoofuses/The_Crew_Suits",
@@ -47016,6 +47082,10 @@
   "ship-looks": [
    "ship-looks-main",
    "furniture"
+  ],
+  "scrap": [
+   "scrap-content",
+   "scrap-tweaks"
   ]
  }
 }
