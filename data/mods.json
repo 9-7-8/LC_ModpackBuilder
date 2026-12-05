@@ -2795,7 +2795,8 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-04: tested on its own (with only its dependencies)"
-   }
+   },
+   "subsection": "fr-moons"
   },
   {
    "id": "TheFluff/FairAI",
@@ -3779,7 +3780,8 @@
    "vibe": [
     "meme",
     "pop-culture"
-   ]
+   ],
+   "subsection": "fr-monsters"
   },
   {
    "id": "mrov/WeatherRegistry",
@@ -4098,7 +4100,8 @@
    },
    "superseded_by": "Vulf/GokuBracken",
    "superseded_why": "Another take on the same thing (Bracken model swaps); GokuBracken is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-monsters"
   },
   {
    "id": "Bobbie/UniTask",
@@ -5105,7 +5108,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-moons"
   },
   {
    "id": "Tolian/Harloth",
@@ -6363,7 +6367,8 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "darmuh/LethalConstellations",
@@ -6442,7 +6447,8 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-04: tested on its own (with only its dependencies)"
-   }
+   },
+   "subsection": "fr-moons"
   },
   {
    "id": "Tolian/Spectralis",
@@ -7028,7 +7034,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-moons"
   },
   {
    "id": "Tolian/Azure",
@@ -9283,7 +9290,8 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Rockwell_moon",
@@ -9642,7 +9650,8 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Lament_moon",
@@ -10257,7 +10266,8 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Shutter_moon",
@@ -10326,7 +10336,8 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Zeta_moon",
@@ -10396,7 +10407,8 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Frahg_Moon",
@@ -14025,7 +14037,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "doggosuki/Huntdown",
@@ -14233,7 +14246,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "ProjectSCP/SCP966",
@@ -14274,7 +14288,8 @@
    "patcher_note": "Modpack Harmonizer fixes it on v81: Goes back to roaming, as when it loses a player (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...).",
    "test_flags_old": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out."
-   ]
+   ],
+   "subsection": "fr-monsters"
   },
   {
    "id": "AriDev/JesterFree",
@@ -14671,7 +14686,8 @@
    "vibe": [
     "immersive",
     "pop-culture"
-   ]
+   ],
+   "subsection": "fr-monsters"
   },
   {
    "id": "ProjectSCP/SCP3199",
@@ -14712,7 +14728,8 @@
    "patcher_note": "Modpack Harmonizer fixes it on v81: Skips the undefined tag (nothing used it) (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...).",
    "test_flags_old": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out."
-   ]
+   ],
+   "subsection": "fr-monsters"
   },
   {
    "id": "Wexop/BigMouth",
@@ -14857,7 +14874,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "Cabinet_crew/TheCabinet",
@@ -15150,7 +15168,8 @@
    ],
    "superseded_by": "Crazybloglog/Horrifying_Bracken",
    "superseded_why": "Another take on the same thing (Bracken sound swaps); Horrifying Bracken is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-other"
   },
   {
    "id": "Electric131/IsThisTheWayICame",
@@ -16123,7 +16142,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "VELD/Enhanced_Monsters",
@@ -16599,7 +16619,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork",
@@ -17356,7 +17377,8 @@
     "level": "solo",
     "how": "2026-12-02: tested on its own (with only its dependencies)"
    },
-   "broken_v81": true
+   "broken_v81": true,
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Gothic_Monastery_Interior",
@@ -17391,7 +17413,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Gray_Apartments_Interior",
@@ -17426,7 +17449,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "LethalMatt/PlayZone",
@@ -17687,7 +17711,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "Sniper1_1/CabIn",
@@ -17819,7 +17844,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "MelanieMelicious/Melanie_Interiors_MelanieMelicious",
@@ -17887,7 +17913,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Raven_Manor_Interior",
@@ -18026,7 +18053,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "Tolian/Tolian_Interiors",
@@ -18128,7 +18156,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Studio_Interior",
@@ -18196,7 +18225,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Niven_Reactor_Interior",
@@ -18231,7 +18261,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Rrajigar_Mine_Interior",
@@ -18266,7 +18297,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Skaarj_Outpost_Interior",
@@ -18301,7 +18333,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "LustrousLuna/Eternal_Void",
@@ -18370,7 +18403,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "RedHuskyStudios/USC_Vortex_Interiors",
@@ -18444,7 +18478,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "Entity378/SCPFoundationDungeonPatched",
@@ -18480,7 +18515,8 @@
     "popular",
     "pre-v81",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/ACF_Interior",
@@ -18689,7 +18725,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Red_Apartments_Interior",
@@ -18724,7 +18761,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "MrKixcat/Junkrooms",
@@ -18858,7 +18896,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "MrKixcat/Shatteredrooms",
@@ -18962,7 +19001,8 @@
     "popular",
     "new",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "v0xx/SectorBeta_Interior",
@@ -19197,7 +19237,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Blue_Mines_Interior",
@@ -19232,7 +19273,8 @@
     "pop-culture",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "fr-moons"
   },
   {
    "id": "Swif2D/SuperAdminMenu",
@@ -19438,7 +19480,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-moons"
   },
   {
    "id": "DemonMae/Spelunkers_Caverns_Interior",
@@ -24245,7 +24288,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "BLB_Thunderstore_Mods_LOL/SpectreLib",
@@ -27781,7 +27825,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-scrap"
   },
   {
    "id": "Wexop/ColorfulJarOfPickles",
@@ -28910,7 +28955,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-scrap"
   },
   {
    "id": "RealeStudios/SM64Scrap",
@@ -29731,7 +29777,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "EliteMasterEric/WackyCosmetics",
@@ -38410,7 +38457,8 @@
    },
    "superseded_by": "Crazybloglog/Horrifying_Bracken",
    "superseded_why": "Another take on the same thing (Bracken sound swaps); Horrifying Bracken is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-other"
   },
   {
    "id": "Sehelitar/HazardControl",
@@ -39075,7 +39123,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "PupVR/Pups_Cute_Cosmetics",
@@ -39440,7 +39489,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "ProjectSCP/SCP939",
@@ -39478,7 +39528,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "ProjectSCP/SCP053",
@@ -39516,7 +39567,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "Zaolchi/SCP500B",
@@ -39555,7 +39607,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-scrap"
   },
   {
    "id": "Teaisnt/UmamusumePlayerModels",
@@ -39622,7 +39675,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "inki/HSRSuits",
@@ -40542,7 +40596,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "Orion/DontBlink",
@@ -40622,7 +40677,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "quackinggander/SCPPosters",
@@ -40664,7 +40720,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "s1ckboy/SCP_Intro",
@@ -40703,7 +40760,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "Frostty/SCP173Coilhead",
@@ -40750,7 +40808,8 @@
    ],
    "superseded_by": "raydenoir/SCP173CoilheadSFX",
    "superseded_why": "Both replace the Coilhead with SCP-173; this one needs LC_API and is broken on v81, raydenoir's works and includes sounds.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-monsters"
   },
   {
    "id": "TomatoRob/SCP999",
@@ -40791,7 +40850,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "ProjectSCP/DevilDeal",
@@ -40838,7 +40898,8 @@
     "level": "solo",
     "how": "2026-12-02: tested on its own (with only its dependencies)"
    },
-   "broken_v81": true
+   "broken_v81": true,
+   "subsection": "fr-monsters"
   },
   {
    "id": "ProjectSCP/SCP3166",
@@ -40878,7 +40939,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "Sconeys/AnomalousDucks",
@@ -40957,7 +41019,8 @@
    ],
    "test_flags_old": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out."
-   ]
+   ],
+   "subsection": "fr-monsters"
   },
   {
    "id": "ProjectSCP/SCP4666",
@@ -40998,7 +41061,8 @@
    "patcher_note": "Modpack Harmonizer fixes it on v81: Makes that call the new way (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...).",
    "test_flags_old": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out."
-   ]
+   ],
+   "subsection": "fr-monsters"
   },
   {
    "id": "BrotherPig/Dclass_Suits",
@@ -41036,7 +41100,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "s1ckboy/SCP_Theme",
@@ -41076,7 +41141,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "Lethal_Global_Occult/Lethal_Foundation_Suits",
@@ -41114,7 +41180,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "waitstop/Scp035Mask",
@@ -41152,7 +41219,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "S12Researchers/ResearchStaffSuit",
@@ -41194,7 +41262,8 @@
    ],
    "broken_via": [
     "2018/LC_API"
-   ]
+   ],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "ProjectSCP/SCP_Suits",
@@ -41232,7 +41301,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "sapphlre/SCPSecretLaboratoryEscapeMusic",
@@ -41270,7 +41340,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "zyaeth/SCP_Containment_Breach_AudioPack",
@@ -41314,7 +41385,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "Shabubu/JesterSCP",
@@ -41358,7 +41430,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "ProjectSCP/ProjectSCP_Suits",
@@ -41396,7 +41469,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "potato117/SCPDuck",
@@ -41439,7 +41513,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "ProjectSCP/SCP2006",
@@ -41478,7 +41553,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-monsters"
   },
   {
    "id": "TFE/Simple_Suits_for_More_Suits",
@@ -41548,7 +41624,8 @@
     "immersive",
     "pop-culture",
     "popular"
-   ]
+   ],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "itekso/SCP_Posters",
@@ -41590,7 +41667,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "HzCs/SCPCBMainMenuMuzak",
@@ -41633,7 +41711,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "Inculta/SCP087B_Death_Music_Replacement",
@@ -41680,7 +41759,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "MemeSCP/53_Alketras",
@@ -41725,7 +41805,8 @@
     "level": "solo",
     "how": "2026-12-02: tested on its own (with only its dependencies)"
    },
-   "broken_v81": true
+   "broken_v81": true,
+   "subsection": "fr-moons"
   },
   {
    "id": "itekso/SCPCB_Theme",
@@ -41766,7 +41847,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "ModdingCompany/SCP_Containment_Breach_ModelReplacement",
@@ -41803,7 +41885,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "itekso/SCPCB_Soundpack",
@@ -41842,7 +41925,8 @@
     "popular",
     "errors",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-other"
   },
   {
    "id": "Clemonade_Stand/ClemsSCP914Patch",
@@ -41887,7 +41971,8 @@
    ],
    "broken_via": [
     "Badham_Mods/SCPFoundationDungeon"
-   ]
+   ],
+   "subsection": "fr-scrap"
   },
   {
    "id": "Slendcorp/SCP_Lore_TV",
@@ -41925,7 +42010,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "BrotherPig/BrotherPigs_Suits",
@@ -41963,7 +42049,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "spookyrobbie/SCP_DClassSuit",
@@ -42001,7 +42088,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "ProjectSCP/SCPequipment",
@@ -42040,7 +42128,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-scrap"
   },
   {
    "id": "Juustiiin/Alpha_Warhead_Meltdown_UPDATED",
@@ -42081,7 +42170,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "skypenguin/Alpha_Warhead_Meltdown",
@@ -42119,7 +42209,8 @@
     "popular",
     "errors",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-other"
   },
   {
    "id": "elmish/LCJailbird",
@@ -42158,7 +42249,8 @@
     "errors",
     "leave-out",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-scrap"
   },
   {
    "id": "CapitanHacha/SCP_suit",
@@ -42196,7 +42288,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "AboveFire/SCP3199Config",
@@ -42239,7 +42332,8 @@
    ],
    "broken_via": [
     "TheWeavers/LethalBestiary"
-   ]
+   ],
+   "subsection": "fr-other"
   },
   {
    "id": "gerpy/Gerpys_Ambience_and_Escape_Music",
@@ -42277,7 +42371,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "Clemonade_Stand/ClemsAudio",
@@ -42353,7 +42448,8 @@
     "pop-culture",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "ProjectSCP/ItemSCPs",
@@ -42390,7 +42486,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-scrap"
   },
   {
    "id": "TrashRamen/Trashramens_Random_Models",
@@ -42427,7 +42524,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "ProjectSCP/SCPWeapons",
@@ -42465,7 +42563,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-scrap"
   },
   {
    "id": "TamTeam/SCPFoundationDungeonFork",
@@ -42503,7 +42602,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-moons"
   },
   {
    "id": "Razz/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
@@ -42545,7 +42645,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "FxRbit_PixelParty/Custom_Meltdown",
@@ -42582,7 +42683,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "AZoT22/Alpha_Warhead_Meltdown_Lightweight",
@@ -42619,7 +42721,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "GhostCN/SCPGHOST_Boombox_Pack",
@@ -42702,7 +42805,8 @@
    },
    "superseded_by": "Razz/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
    "superseded_why": "Same SCP: Secret Laboratory sound pack (same description and dependencies); Razz's is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-other"
   },
   {
    "id": "Lucah08/SCPSecretLaboratoryEscapeMusic",
@@ -42743,7 +42847,8 @@
    },
    "superseded_by": "AZoT22/Alpha_Warhead_Meltdown_Lightweight",
    "superseded_why": "Another take on the same thing (Apparatus / meltdown music); Alpha Warhead Meltdown Lightweight is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-other"
   },
   {
    "id": "YourFurnace/DclassModels",
@@ -42780,7 +42885,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "Fudoki/SCPSL_ESCAPE_MELTDOWN",
@@ -42818,7 +42924,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "novanator/CASSIEAparatusDetonationSequence",
@@ -42860,7 +42967,8 @@
    },
    "superseded_by": "sapphlre/SCPSecretLaboratoryEscapeMusic",
    "superseded_why": "Another take on the same thing (Apparatus / meltdown music); SCPSecretLaboratoryEscapeMusic is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-other"
   },
   {
    "id": "CptDristyler/DontBlinkV81",
@@ -42943,7 +43051,8 @@
    },
    "superseded_by": "HoffmanTV/angry_british_bug",
    "superseded_why": "Another take on the same thing (Hoarding Bug voice swaps); angry british bug is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-other"
   },
   {
    "id": "Serj4458/SCP_FilesPlus",
@@ -42980,7 +43089,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "Nino/SCPRecolor",
@@ -43017,7 +43127,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "BTW/SCPMeltdown1000QuotaStareEscapeMusic",
@@ -43058,7 +43169,8 @@
    },
    "superseded_by": "AZoT22/Alpha_Warhead_Meltdown_Lightweight",
    "superseded_why": "Another take on the same thing (Apparatus / meltdown music); Alpha Warhead Meltdown Lightweight is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-other"
   },
   {
    "id": "The_Autumn_Reign/SCP_Videos_Redone_The_2nd_Time",
@@ -43096,7 +43208,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "Tailsfan90k/Markiplier_Horror_Game_Pack_2012_",
@@ -43129,7 +43242,8 @@
     "immersive",
     "pop-culture",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-other"
   },
   {
    "id": "lilscp/dreggman_music",
@@ -43202,7 +43316,8 @@
     "immersive",
     "pop-culture",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-other"
   },
   {
    "id": "Eiterbrocken/EiterbrockensCustomSoundsEDBP",
@@ -43244,7 +43359,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "V0id/SCP3166Fix",
@@ -43282,7 +43398,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "Zealryn/SCP_CB_SL_AudioPack_Edit",
@@ -43325,7 +43442,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "MemeSCP/MrKiplingSounds",
@@ -43367,7 +43485,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "fr-other"
   },
   {
    "id": "TENDO2/edited_resonance_soundoverhaul_for_friends20",
@@ -43862,7 +43981,8 @@
    "needed_by": [
     "Nuclear_Fox/LethalPlaytime",
     "LethargiqueCompany/Lethargique_Creatures"
-   ]
+   ],
+   "subsection": "fr-monsters"
   },
   {
    "id": "Nuclear_Fox/LethalPlaytime",
@@ -43906,7 +44026,8 @@
    ],
    "needed_by": [
     "LethargiqueCompany/Lethargique_Creatures"
-   ]
+   ],
+   "subsection": "fr-monsters"
   },
   {
    "id": "LethargiqueCompany/Lethargique_Creatures",
@@ -43947,7 +44068,8 @@
     "pop-culture",
     "new",
     "needs-deprecated"
-   ]
+   ],
+   "subsection": "fr-monsters"
   },
   {
    "id": "Shadowie/Catnap",
@@ -43980,7 +44102,8 @@
     "immersive",
     "pop-culture",
     "popular"
-   ]
+   ],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "Shadowie/DogDay",
@@ -44013,7 +44136,8 @@
     "immersive",
     "pop-culture",
     "popular"
-   ]
+   ],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "funtime_freddy488/HuggyWuggyPlayermodel",
@@ -44047,7 +44171,8 @@
     "immersive",
     "pop-culture",
     "new"
-   ]
+   ],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "funtime_freddy488/DoctorSawyerModel",
@@ -44081,7 +44206,8 @@
     "immersive",
     "pop-culture",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "TsuShi/DogDay",
@@ -44116,7 +44242,8 @@
    ],
    "superseded_by": "Shadowie/DogDay",
    "superseded_why": "Another take on the same thing (Dog Day player models); DogDay is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "TsuShi/Bobby_Bearhug",
@@ -44147,7 +44274,8 @@
     "immersive",
     "pop-culture",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "pokefranzi/Catnap_Adult_AU",
@@ -44184,7 +44312,8 @@
    ],
    "superseded_by": "Shadowie/Catnap",
    "superseded_why": "Another take on the same thing (Catnap player models); Catnap is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "pokefranzi/Catnap",
@@ -44222,7 +44351,8 @@
    ],
    "needed_by": [],
    "superseded_by": "Shadowie/Catnap",
-   "superseded_why": "Another take on the same thing (Catnap player models); Catnap is newer and more downloaded."
+   "superseded_why": "Another take on the same thing (Catnap player models); Catnap is newer and more downloaded.",
+   "subsection": "fr-cosmetics"
   },
   {
    "id": "Nuclear_Fox/CatNap_Plushie",
@@ -44257,7 +44387,8 @@
     "deprecated",
     "pre-v81"
    ],
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-scrap"
   },
   {
    "id": "GooberTeam/PoppyPlaytimeSound",
@@ -44295,7 +44426,8 @@
     "pop-culture",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-other"
   },
   {
    "id": "pineapple3333/Bracken_Neck_UwU",
@@ -44340,7 +44472,8 @@
    ],
    "superseded_by": "Crazybloglog/Horrifying_Bracken",
    "superseded_why": "Another take on the same thing (Bracken sound swaps); Horrifying Bracken is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-other"
   },
   {
    "id": "Floppaladn/HuggyWuggyPolish",
@@ -44379,7 +44512,8 @@
     "new",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "subsection": "fr-other"
   },
   {
    "id": "DwaynePL/HuggyWuggyGay",
@@ -44422,7 +44556,8 @@
    ],
    "superseded_by": "Floppaladn/HuggyWuggyPolish",
    "superseded_why": "Another take on the same thing (Huggy Wuggy \"On cie zje\" sound); HuggyWuggyPolish is newer and more downloaded.",
-   "needed_by": []
+   "needed_by": [],
+   "subsection": "fr-other"
   },
   {
    "id": "9_7_8/LethalExpansionCore_v81_Fork",
@@ -46585,6 +46720,41 @@
    "hud-main",
    "display",
    "loading-screen"
+  ],
+  "scp": [
+   "fr-moons",
+   "fr-monsters",
+   "fr-cosmetics",
+   "fr-scrap",
+   "fr-other"
+  ],
+  "mascot-horror": [
+   "fr-moons",
+   "fr-monsters",
+   "fr-cosmetics",
+   "fr-scrap",
+   "fr-other"
+  ],
+  "unreal": [
+   "fr-moons",
+   "fr-monsters",
+   "fr-cosmetics",
+   "fr-scrap",
+   "fr-other"
+  ],
+  "oneshot-deltarune": [
+   "fr-moons",
+   "fr-monsters",
+   "fr-cosmetics",
+   "fr-scrap",
+   "fr-other"
+  ],
+  "minecraft": [
+   "fr-moons",
+   "fr-monsters",
+   "fr-cosmetics",
+   "fr-scrap",
+   "fr-other"
   ],
   "ship-looks": [
    "ship-looks-main",
