@@ -62,6 +62,8 @@ BLAME_RUNS = [
     ("friends-pack/group-logs/ffe-2026-12-05-blame.txt", "2026-12-05", "friends pack update with Fairer Fire Exits"),
     ("modpack-harmonizer/test-logs/2026-12-05-MB-MHCasino2/BlameFinder-report.txt", "2026-12-05", "Modpack Harmonizer's Lethal Casino run"),
     ("modpack-harmonizer/test-logs/2026-12-05-MB-MHSymb-fix1/BlameFinder-report.txt", "2026-12-05", "Modpack Harmonizer's Symbiosis run"),
+    ("modpack-builder/tests/runs/2026-12-05-MB-BCMinus/BlameFinder-report.txt", "2026-12-05", "Brutal Company Minus with its add-ons"),
+    ("modpack-builder/tests/runs/2026-12-05-MB-BCMER/BlameFinder-report.txt", "2026-12-05", "Brutal Company Minus Extra Reborn with its add-ons"),
 ]
 NOT_CREDITED = {"AntlerShed/EnemySkinRegistry", "Lega/TheDoctor", "x753/Peepers"}
 # solo runs: mod -> date (the mod + its own dependencies)
@@ -75,6 +77,7 @@ SOLO = {
     "Clementinise/CustomSounds": "2026-12-01", "no00ob/LCSoundTool": "2026-12-01",
     "Metrollen/FNAF_Moon": "2026-12-04", "Zingar/SecretLabs": "2026-12-04", "Guodan/Crest": "2026-12-04", "RosiePies/290_Summit": "2026-12-04",
     "quackandcheese/MirrorDecor": "2026-12-04", "FlipMods/ReservedFlashlightSlot": "2026-12-04",
+    "funO/Chaotic_Company": "2026-12-05",
 }
 # two-copy LAN runs (tests/runs/2026-12-02-lan-*): same items, enemies and credits on host and client
 LAN = {
@@ -92,6 +95,7 @@ LAN = {
 LE_ONLY = {"MoonriseProject/Springfield"}
 # tested and broken on v81 (errors of its own), with why
 BROKEN = {
+    "funO/Chaotic_Company": "Solo test 2026-12-05 (with Blame Finder): broken on v81. Its events fail to start (Method not found: SpawnableItemWithRarity constructor), a Toil-Head handler throws 3,671 TypeLoadExceptions, and after dying the ship never left (NullReferenceException in StartOfRound.ShipLeave). It also calls six game methods v81 changed (enemy AI, KillPlayer, nav mesh). Last updated 2024-10; Brutal Company Minus and Extra Reborn both work.",
     "NeatWolf/Tranquillity": "Tested 2026-12-04 (friends pack): broken on v81. Its moon bundle carries an interior built before v80's DunGen change: 490 \"referenced script (DunGen...) is missing\" warnings and LethalLevelLoader can't register its interior (\"Cannot Network Register ExtendedDungeonFlow ... Null DungeonFlow\"). Found in a run with only Tranquillity and 290 Summit; 290 Summit alone was clean. Content mod: flagged.",
     "MrUnrealTeam/SchoolDungeon": "Solo test 2026-12-02: broken on v81. LethalLevelLoader can't register its interior (School: null DungeonFlow, the DunGen change in v80). Content mod: flagged.",
     "ProjectSCP/DevilDeal": "Tested 2026-12-02: on its own it doesn't load (it needs LethalLib but doesn't list it). With LethalLib installed (oldest batch K), its save-data network message isn't registered (KeyNotFoundException in RequestLoadSaveDataServerRPC). Content mod: flagged.",
@@ -132,6 +136,10 @@ DEPRECATED = {
         "Deprecated here (her call, 2026-12-04): broken on v81 (MissingMethodException: CompatibleNoun constructor in the terminal's Awake, which can stop store items being added), and RouteRandomRedexed does everything it does and more, and works on v81. Pick that instead."),
 }
 FLAGS = {
+    "DrinkableWater/Brutal_Company_Minus": "Tested 2026-12-05 with its add-ons (Blame Finder): landing, dying and leaving fine; its Warzone event logs \"Failed to destroy network objects\" 4 times when the ship leaves.",
+    "Bknibb/BrutalCompanyMinusCurrentEventsCommand": "Tested 2026-12-05 with Brutal Company Minus (Blame Finder): a KeyNotFoundException twice in EventManager.ChooseEvents (its own patch), and its event descriptions are out of date (\"ChineseProduce\" vs \"CheapProduce\"). The round still played through.",
+    "Sculas/BrutalCompanyAdditions": "Tested 2026-12-05 (Blame Finder, all Brutal Company mods together): calls MenuManager.DisplayMenuNotification(string, string), which v81 doesn't have (MissingMethodException at the main menu, in its \"patch failed\" message).",
+    "Nips/Brutal_Company_Plus": "Tested 2026-12-05 (Blame Finder start-up scan): its lightning strike calls RoundManager.GetRandomNavMeshPositionInBoxPredictable, which v81 doesn't have, so that event would throw when it fires.",
     "mrgrm7/LethalCasino": "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. That run had LethalCasino WITHOUT lethal_coder's Casino_v81_Patch (which this list adds automatically), so it says nothing about the pair; not tested with the patch yet.",
     "Caigan/Tokucade_Scrap": "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
     "Zingar/SecretLabs": "Solo test 2026-12-04: 29 \"Agent 'Manticoil' not on nav mesh when trying to set destination\" errors on Experimentation in one run (not seen in the 90-mod friends pack run). Landing, dying and leaving were fine.",
