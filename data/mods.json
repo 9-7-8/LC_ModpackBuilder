@@ -17387,7 +17387,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 356,
+   "downloads": 358,
    "last_updated": "2026-12-04",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -17438,7 +17438,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 404,
+   "downloads": 408,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -46619,13 +46619,13 @@
    "thunderstore_tags": [],
    "title": "Sell Bodies v81 Fork",
    "description": "Entity378's Sell Bodies, with a much lighter asset bundle: less memory and a faster start, same gameplay. Removed at once if the creator asks.",
-   "version": "81.0.1",
+   "version": "81.1.0",
    "github_repo": "9-7-8/LC_ModForks",
-   "github_tag": "SellBodiesFixed_v81_Fork-v81.0.1",
-   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/SellBodiesFixed_v81_Fork-v81.0.1",
+   "github_tag": "SellBodiesFixed_v81_Fork-v81.1.0",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/SellBodiesFixed_v81_Fork-v81.1.0",
    "prerelease": true,
    "last_updated": "2026-12-05",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModForks/SellBodiesFixed_v81_Fork-v81.0.1/SellBodiesFixed/thunderstore/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModForks/SellBodiesFixed_v81_Fork-v81.1.0/SellBodiesFixed/thunderstore/icon.png",
    "section": "kill-monsters",
    "why_here": "A lighter Sell Bodies (same gameplay): about 100 MB less texture data and no 200 MB unpack at startup. Use it instead of the original, not with it.",
    "ours_mod": true,
