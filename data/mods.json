@@ -266,12 +266,7 @@
    ],
    "test_flags_old": [
     "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then.",
-    "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then.",
-    "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then.",
-    "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then.",
-    "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then.",
-    "Oldest batches F and G 2026-12-02: throws a NullReferenceException in SessionManager.OnSaveGameValues while the game saves on leaving (once in each). Landing, dying and leaving were fine.",
-    "Oldest batches F and G 2026-12-02, and on its own 2026-12-04: throws a NullReferenceException in SessionManager.OnSaveGameValues when the game saves while quitting (NetworkManager is already gone). Our Modpack Harmonizer 0.1.1 (saving part) skips the hook only then."
+    "Oldest batches F and G 2026-12-02: throws a NullReferenceException in SessionManager.OnSaveGameValues while the game saves on leaving (once in each). Landing, dying and leaving were fine."
    ]
   },
   {
@@ -1448,11 +1443,6 @@
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
    },
    "test_flags_old": [
-    "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
-    "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
-    "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
-    "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
-    "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause.",
     "Oldest batch J 2026-12-02: Coroner 2.0.0 logs 10 errors at start-up, \"Could not find PlayerControllerB.KillPlayer call ... Safely aborting\" (giants, kidnapper fox, cruiser, landmines, turrets, spike traps, falling out of bounds and more), so those deaths likely get no Coroner cause."
    ]
   },
@@ -2468,11 +2458,6 @@
     }
    ],
    "test_flags_old": [
-    "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix.",
-    "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix.",
-    "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix.",
-    "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix.",
-    "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix.",
     "Friends pack 2026-12-04: after landing it threw a NullReferenceException every frame (3,541 in one run) in DropshipUpdatePrefix."
    ]
   },
@@ -2527,11 +2512,6 @@
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "patcher_note": "Modpack Harmonizer fixes it on v81: Its main-menu check uses v81's call; the roulette's bet list is shown by our copy without the removed line (checked: one-player game run 2026-12-04 (log): the main menu has no error; one-player game run...).",
    "test_flags_old": [
-    "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
-    "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
-    "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
-    "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
-    "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
     "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
     "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. Left out of the friends pack.",
     "Tested 2026-12-04 (friends pack, with Blame Finder): calls MenuManager.DisplayMenuNotification(string, string), which v81 no longer has, so it logs a MissingMethodException at the main menu (twice), and its roulette uses HUDManager.loadingDarkenScreen, which is gone too, so the roulette's bet display would fail. That run had LethalCasino WITHOUT lethal_coder's Casino_v81_Patch (which this list adds automatically), so it says nothing about the pair; not tested with the patch yet."
@@ -3945,11 +3925,6 @@
     }
    ],
    "test_flags_old": [
-    "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",
-    "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",
-    "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",
-    "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",
-    "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it.",
     "Friends pack 2026-12-04: with MoreCompany, its resolution setting releases the mirror's render texture while the mirror camera still uses it (\"Releasing render texture that is set as Camera.targetTexture!\"). Unmaintained (2024): our MirrorDecor v81 Patch fixes it."
    ],
    "subsection": "furniture"
@@ -4211,12 +4186,7 @@
    },
    "test_flags_old": [
     "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw.",
-    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw.",
-    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw.",
-    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw.",
-    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw.",
-    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Not seen in other runs; landing, dying and leaving were fine.",
-    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw."
+    "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Not seen in other runs; landing, dying and leaving were fine."
    ]
   },
   {
@@ -14641,11 +14611,6 @@
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "patcher_note": "Modpack Harmonizer fixes it on v81: Goes back to roaming, as when it loses a player (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...).",
    "test_flags_old": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): after another enemy hit it (EverythingCanDieAlternative), a NullReferenceException in its DoAIInterval every AI interval (32 times). Left out."
    ],
    "subsection": "fr-monsters"
@@ -14776,11 +14741,6 @@
    "install_instead": "9_7_8/VileVendingMachine_v81_Fork",
    "github_only": "https://github.com/9-7-8/LC_ModForks/releases/tag/VileVendingMachine_v81_Fork-v81.0.0",
    "test_flags_old": [
-    "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only.",
     "The original fails on v81 (three game methods and a field it uses changed or were removed, so it threw as soon as it spawned and never placed itself), so picking it installs our Vile Vending Machine v81 Fork instead. The fork is a GitHub release only."
    ]
   },
@@ -15091,11 +15051,6 @@
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "patcher_note": "Modpack Harmonizer fixes it on v81: Skips the undefined tag (nothing used it) (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...).",
    "test_flags_old": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out."
    ],
    "subsection": "fr-monsters"
@@ -15912,12 +15867,7 @@
    "github_only": "https://github.com/9-7-8/LC_ModForks/releases/tag/SkullEnemy_v81_Fork-v81.0.0",
    "test_flags_old": [
     "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only.",
-    "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only.",
-    "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only.",
-    "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only.",
-    "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only.",
-    "Blame Finder's scan (2026-12-04): SkullEnemyAI.OnCollideWithPlayer calls PlayerControllerB.KillPlayer(Vector3, bool, CauseOfDeath, int), an overload v81 changed, so the Skull can't kill a player it touches. No error until that happens.",
-    "The original can't kill a player it touches on v81 (it calls a KillPlayer overload v81 changed, and throws each time), so picking it installs our Skull Enemy v81 Fork instead. The fork is a GitHub release only."
+    "Blame Finder's scan (2026-12-04): SkullEnemyAI.OnCollideWithPlayer calls PlayerControllerB.KillPlayer(Vector3, bool, CauseOfDeath, int), an overload v81 changed, so the Skull can't kill a player it touches. No error until that happens."
    ]
   },
   {
@@ -16069,12 +16019,7 @@
    ],
    "test_flags_old": [
     "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only.",
-    "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only.",
-    "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only.",
-    "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only.",
-    "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only.",
-    "Blame Finder's scan (2026-12-04): its walkie-talkie use calls RoundManager.PlayRandomClip(AudioSource, AudioClip[], bool, float, int), changed in v81, so a Hoarding Bug using a walkie would throw. No error until that happens.",
-    "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only."
+    "Blame Finder's scan (2026-12-04): its walkie-talkie use calls RoundManager.PlayRandomClip(AudioSource, AudioClip[], bool, float, int), changed in v81, so a Hoarding Bug using a walkie would throw. No error until that happens."
    ]
   },
   {
@@ -16413,11 +16358,6 @@
     }
    ],
    "test_flags_old": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): calls EnemyAI.PlayerIsTargetable and PlayerControllerB.HasLineOfSightToPosition with their pre-v81 parameters; it fails when a Coil Head moves. Left out."
    ]
   },
@@ -16823,11 +16763,6 @@
     "9_7_8/VoodooEnemy_v81_Patch"
    ],
    "test_flags_old": [
-    "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
-    "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
-    "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
-    "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
-    "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only.",
     "Needs our VoodooEnemy v81 Patch on v81 (added automatically): without it, its AI throws every frame (four game methods it calls changed in v81) and the ghost never moves. The patch is a GitHub release only."
    ]
   },
@@ -23464,11 +23399,6 @@
     }
    ],
    "test_flags_old": [
-    "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
-    "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
-    "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
-    "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
-    "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it.",
     "Friends pack 2026-12-04: its store item's info page has no text (null displayText), so DawnLib's terminal set-up throws a NullReferenceException every time you host. Unmaintained (2023): our MemeSoundboard v81 Patch fixes it."
    ],
    "subsection": "gear-content"
@@ -24773,11 +24703,6 @@
     }
    ],
    "test_flags_old": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): \"Undefined target method\" for its ItemActivatePatch at start-up, and a TypeLoadException (DunGen.CoroutineHelper) in HUDManager.Start. Left out."
    ]
   },
@@ -25487,11 +25412,6 @@
    "install_instead": "9_7_8/LethalExpansion_v81_Fork",
    "github_only": "https://github.com/9-7-8/LC_ModForks/releases/tag/LethalExpansion_v81_Fork-v81.0.0",
    "test_flags_old": [
-    "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only.",
     "The original fails to load on v81 (TypeLoadException on DunGen types, and thousands of SoftMask errors), so picking it installs our LethalExpansion v81 Fork instead. The fork is a GitHub release only."
    ]
   },
@@ -26681,11 +26601,6 @@
    "install_instead": "9_7_8/LethalExpansionCore_v81_Fork",
    "github_only": "https://github.com/9-7-8/LC_ModForks/releases/tag/LethalExpansionCore_v81_Fork-v81.0.0",
    "test_flags_old": [
-    "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only.",
-    "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only.",
     "The original fails on v81 (about 6,800 SoftMask errors and a DunGen type that no longer loads), so picking it installs our LethalExpansionCore v81 Fork instead. The fork is a GitHub release only."
    ]
   },
@@ -28188,12 +28103,7 @@
    ],
    "test_flags_old": [
     "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
-    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
-    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
-    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
-    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part).",
-    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned.",
-    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned. Fixed by Modpack Harmonizer 0.1.3 (its Tokucade Scrap part)."
+    "Tested 2026-12-04 (friends pack): its Golden Cheese scrap has no scan node (\"Scan node is missing for item!: goldencheese\" when it spawns), so it can't be scanned."
    ],
    "subsection": "scrap-content"
   },
@@ -31515,11 +31425,6 @@
     }
    ],
    "test_flags_old": [
-    "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config.",
-    "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config.",
-    "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config.",
-    "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config.",
-    "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config.",
     "Friends pack 2026-12-04: in big packs it logs \"Failed to remove splash screen: 15 seconds has passed since startup!\". Fix: Splashes / Duration = 90 in its config."
    ]
   },
@@ -35985,8 +35890,6 @@
     }
    ],
    "test_flags_old": [
-    "Friends pack run 2026-12-05 (with Blame Finder): a NullReferenceException in its GameNetworkManager.Disconnect prefix, once, when the game is closed while hosting (it skips that call's other patches).",
-    "Friends pack run 2026-12-05 (with Blame Finder): a NullReferenceException in its GameNetworkManager.Disconnect prefix, once, when the game is closed while hosting (it skips that call's other patches).",
     "Friends pack run 2026-12-05 (with Blame Finder): a NullReferenceException in its GameNetworkManager.Disconnect prefix, once, when the game is closed while hosting (it skips that call's other patches)."
    ]
   },
@@ -42066,11 +41969,6 @@
     }
    ],
    "test_flags_old": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out."
    ],
    "subsection": "fr-monsters"
@@ -42113,11 +42011,6 @@
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "patcher_note": "Modpack Harmonizer fixes it on v81: Makes that call the new way (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...).",
    "test_flags_old": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out.",
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out.",
     "Friends pack 5d, 2026-12-04 (with Blame Finder): built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out."
    ],
    "subsection": "fr-monsters"
