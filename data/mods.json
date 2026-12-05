@@ -17544,7 +17544,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 358,
+   "downloads": 364,
    "last_updated": "2026-12-04",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -46021,12 +46021,12 @@
    "thunderstore_tags": [],
    "title": "CustomSounds v81 Fork",
    "description": "Clementinise's CustomSounds 2.3.2, rebuilt for v81. Sound packs made for CustomSounds keep working. Removed at once if the creator asks.",
-   "version": "81.1.0",
+   "version": "81.2.0",
    "github_repo": "9-7-8/LC_ModForks",
-   "github_tag": "CustomSounds_v81_Fork-v81.1.0",
-   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/CustomSounds_v81_Fork-v81.1.0",
-   "prerelease": false,
-   "last_updated": "2026-12-02",
+   "github_tag": "CustomSounds_v81_Fork-v81.2.0",
+   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/CustomSounds_v81_Fork-v81.2.0",
+   "prerelease": true,
+   "last_updated": "2026-12-05",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-CustomSounds_v81_Fork-81.1.0.png",
    "section": "library",
    "kind": [
@@ -46035,7 +46035,7 @@
    "why_here": "Our v81 fork of Clementinise's CustomSounds (deprecated); replaces the original when both are installed.",
    "ours_mod": true,
    "pre_v81": false,
-   "status": "works",
+   "status": "testing",
    "tested": {
     "level": "lan",
     "how": "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and in a large pack. Nobody has played it with a second player yet."
