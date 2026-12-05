@@ -9,6 +9,7 @@ over = json.load(open(sys.argv[5], encoding="utf-8")) if len(sys.argv) > 5 else 
 DATA = "data/mods.json"
 d = json.load(open(DATA, encoding="utf-8"))
 have = {m["id"]: m for m in d["mods"]}
+skipped = {x["id"] for x in d.get("skipped_compilations", [])}
 added, seen, n = [], [], 0
 for r in json.load(open(src, encoding="utf-8")):
     if r["modpack"]:
@@ -17,6 +18,8 @@ for r in json.load(open(src, encoding="utf-8")):
     if n > count:
         break
     key = f'{r["namespace"]}/{r["name"]}'
+    if key in skipped:   # an author's compilation (her rule: prefer single moons); never re-add it in another section
+        continue
     if key in have:
         have[key].setdefault("sources", ["top100"])
         if label not in have[key]["sources"]:

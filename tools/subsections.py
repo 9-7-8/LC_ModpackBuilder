@@ -17,11 +17,17 @@ FURNITURE = {"quackandcheese/MirrorDecor", "Beaniebe/Beanies_Furniture", "Ratija
 VEHICLES = {"Scandal/Vandal_Electronics_Scanvan", "9_7_8/PegasusInAJar"}
 # her words, 2026-12-05: "keep both, but create a new "aparatus" category, and note the differences between the mods."
 APPARATUS = {"loaforc/FacilityMeltdown", "gamehog44/LethalRadiation", "lethal_coder/PizzaProbabilityUpdated"}
+# her words, 2026-12-05: "VR + ultrawide mods (plus any other display mods) go in a subcategory under HUD labeled Display";
+# "also create a sub category for loading screen mods"
+DISPLAY = {"LethalCompanyModding/LCUltrawide_Community", "DaXcess/LethalCompanyVR", "Rozebud/FOV_Adjust",
+           "Rumi/FixCameraResolution", "nodelll/kruumys_FixResolution"}
+LOADING = {"Bertogim/LoadingScreen", "chuxiaaaa/LoadingInfo", "Darkbrewery/Emblem", "Enova/LoadingTips", "ZaboomafooW/BetterLoadingScreen"}
 SUIT_TOOLS = {"x753/More_Suits", "Verity/TooManySuits", "Hexnet111/SuitSaver", "BatTeam/LethalFashion", "9_7_8/SuitTailor"}
 d["subsections"] = {
     "cosmetics-suits": ["vanilla-mesh", "new-mesh", "suit-tools"],
     "gear": ["gear-content", "gear-tweaks", "cruiser", "vehicles", "shotgun", "flashlight", "reserved-slots"],
     "interior-fixes": ["interior-fixes-main", "apparatus"],
+    "hud": ["hud-main", "display", "loading-screen"],
     "ship-looks": ["ship-looks-main", "furniture"],
 }
 def deps(i):
@@ -39,6 +45,8 @@ for m in d["mods"]:
                            "flashlight" if re.search(r"flash ?lights?", text) else
                            "cruiser" if re.search(r"cruiser", text) else
                            "gear-content" if "content" in m.get("kind", []) else "gear-tweaks")
+    elif s == "hud":
+        m["subsection"] = "display" if i in DISPLAY else "loading-screen" if i in LOADING else "hud-main"
     elif s == "interior-fixes":
         m["subsection"] = "apparatus" if i in APPARATUS else "interior-fixes-main"
     elif s == "ship-looks":
