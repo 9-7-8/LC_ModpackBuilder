@@ -13,6 +13,7 @@ AUDITS = {   # key: (date, what was audited, where the notes are)
     "scan": ("2026-12-05", "Scan section (QUEUE 5ce)", "tools/supersede.py BORDERLINE, scan audit comments"),
     "quota": ("2026-12-05", "Quota section (QUEUE 5cb part 1)", "tools/supersede.py BORDERLINE, quota audit comments"),
     "free-moons": ("2026-12-05", "Cheaper Fuel Company vs Free Moons (QUEUE 5cm)", "tools/supersede.py DECISIONS comment"),
+    "brutal": ("2026-12-05", "Brutal Company section (QUEUE 5e)", "tools/supersede.py BORDERLINE, Brutal Company audit comments"),
     "apparatus": ("2026-12-05", "Facility Meltdown vs Lethal Radiation (QUEUE 5bl)", "../modpack-builder-firing-audit-2026-12-05.md (local)"),
 }
 
@@ -89,6 +90,21 @@ AUDITED = {   # id: (audit key, unique line)
     # free moons (moon-fixes)
     "SlushyRH/FreeeeeeMoooooons": ("free-moons", "Every moon route costs 0, and the confirm page says so."),
     "TimeMonkey/Cheaper_Fuel_Company": ("free-moons", "Nothing beyond Free Moons: routes cost 0, but the confirm page still shows the old price."),
+    # brutal company
+    "DrinkableWater/Brutal_Company_Minus": ("brutal", "The original-line mod: 40+ random events per landing, highly configurable, with events for other mods; kept up by new maintainers."),
+    "SoftDiamond/BrutalCompanyMinusExtraReborn": ("brutal", "The biggest event set (200+), many mod integrations, a website/API, and the most add-ons."),
+    "DerplingDevelopments/SavageCompany": ("brutal", "The only one with moon heat, a points system and its own on-screen UI."),
+    "funO/Chaotic_Company": ("brutal", "Brutal Company Minus reworked for big modpacks: no monster hordes, monster types hidden (WIP, no event config)."),
+    "Sculas/BrutalCompanyAdditions": ("brutal", "Extra events for Brutal Company Plus, which its author deprecated."),
+    "Nips/Brutal_Company_Plus": ("brutal", "The older Brutal Company Plus; deprecated by its author."),
+    "Tomatobird/BCMHQModule": ("brutal", "Add-on for Brutal Company Minus: tunes it for High Quota runs."),
+    "Bknibb/BrutalCompanyMinusCurrentEventsCommand": ("brutal", "Add-on for Brutal Company Minus: an 'events' terminal command listing today's events."),
+    "Bknibb/BrutalCompanyMinusExtraRebornCurrentEventsCommand": ("brutal", "The same 'events' command, for Extra Reborn."),
+    "mr_hat/BCMERMoreEvents": ("brutal", "Add-on for Extra Reborn: more events (Nutcrackers shooting eggs, time loops, healing mines...)."),
+    "SoftDiamond/BCMERDice": ("brutal", "Add-on for Extra Reborn: a die that forces good or bad events for the next day."),
+    "SoftDiamond/BCMERTwitch": ("brutal", "Add-on for Extra Reborn: Twitch chat can trigger events (host only)."),
+    "PikaTeam/WeightedCategoryPatch": ("brutal", "Add-on for Extra Reborn: keeps event categories when custom weights are on."),
+    "erockuli/BCMERMoreExitsLadderPatch": ("brutal", "Add-on for Extra Reborn: fits its More Exits ladders to the floor."),
 }
 
 if __name__ == "__main__":

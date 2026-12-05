@@ -84,6 +84,11 @@ BORDERLINE = [   # verdicts from the 2026-12-04 code check (decompiled DLLs vs v
      "KEEP BOTH (her call, 2026-12-05; both in Interior fixes > Apparatus with their differences). PARTLY: both punish pulling the apparatus (QUEUE 5bl: \"may be redundant\"), differently: FacilityMeltdown = 2-minute meltdown, explosion, Geiger counter; LethalRadiation = hourly damage and blur inside, apparatus value. FacilityMeltdown is in the friends pack."),
     ("dopadream/BarberMaterialTweaks", "ButteryStancakes/BarberFixes",
      "NO: BarberFixes only fixes AI and sound; it never touches the Barber's material, which is all BarberMaterialTweaks changes. Use both."),
+    # Brutal Company audit 2026-12-05 (QUEUE 5e), READMEs: nothing passes the rule
+    ("DrinkableWater/Brutal_Company_Minus", "SoftDiamond/BrutalCompanyMinusExtraReborn",
+     "PARTLY: Extra Reborn is a fork (via Brutal Company Minus Extra) with far more events (200+), more mod integrations and its own add-ons; Brutal Company Minus is still maintained, is more downloaded, and has its own add-ons (High Quota module). Different event sets, so neither does the other's whole job; the rule fails anyway (Extra Reborn has fewer downloads)."),
+    ("funO/Chaotic_Company", "DrinkableWater/Brutal_Company_Minus",
+     "PARTLY: Chaotic Company is built on Brutal Company Minus but changes the monster events (no hordes, hidden monster types) for big modpacks, and has no event config yet (WIP)."),
     # quota audit 2026-12-05 (QUEUE 5cb part 1), READMEs/changelogs: nothing passes the rule (Configurable Quota covers the most but has the fewest downloads)
     ("Anubis/ExtraDaysToDeadline", "WhiteSpike/Extend_Deadline",
      "PARTLY: both sell extra deadline days at the terminal. Extra Days: one day per purchase, tries not to touch the deadline logic, and fixes enemy spawns and buy rate with long deadlines; Extend Deadline: pick how many days in an interactive menu, scaling costs. Extend Deadline is newer but less downloaded."),
