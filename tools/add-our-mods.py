@@ -30,8 +30,8 @@ OURS = {
         "Paint the ship inside and out: the closest cosmetics section.", "release/icon.png"),
     "9_7_8/BlameFinder": ("9-7-8/LC_BlameFinder", "v", "Blame Finder", "other", ["tweak"],
         "For finding which mod in a pack causes an error.", "release/icon.png"),
-    "9_7_8/No_Turrets": ("9-7-8/LC_NoTurrets", "v", "No Turrets", "interior-fixes", ["tweak"],
-        "Removes turrets, or swaps them for another trap; host only.", "release/icon.png"),
+    "9_7_8/No_Unfair_Traps": ("9-7-8/LC_NoUnfairTraps", "v", "No Unfair Traps", "interior-fixes", ["tweak"],
+        "An on/off switch for every trap (turrets and spike roof traps off by default); host only.", "release/icon.png"),
     "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork": ("9-7-8/LC_ModForks", "loaforcsSoundAPI_LethalCompany_v81_Fork-v",
         "loaforcsSoundAPI LethalCompany v81 Fork", "library", ["tweak"], "Our v81 fork of loaforc's SoundAPI add-on.", None),
     "9_7_8/VoodooEnemy_v81_Patch": ("9-7-8/LC_ModForks", "VoodooEnemy_v81_Patch-v", "VoodooEnemy v81 Patch", "library", ["tweak"],
@@ -66,7 +66,7 @@ TESTED = {
     "9_7_8/PegasusInAJar": ("lan", "2026-12-02: 0.1.1 in automated host + client runs; in-game self-tests on 0.1.0 and 0.1.1, one player. 0.1.2 is 0.1.1 without the test code and hasn't been run in the game. Nobody has played it by hand yet."),
     "9_7_8/ColliderFix": ("lan", "2026-12-02: 0.1.1 alone in an automated host + client run (passed); measuring runs with the build that became 0.1.0, one player. 0.1.2 is 0.1.1 without the test code and hasn't been run in the game." + NOBODY),
     "9_7_8/ShipPainter": ("lan", "2026-12-03: in-game self-tests (66 of 66, one player, also with ShipWindows, Wider Ship and 2 Story Ship) and an automated host + client run." + NOBODY),
-    "9_7_8/No_Turrets": ("none", "2026-12-04: built and checked against the v81 game code (and Brutal Company Minus 0.13.22 / Emergency Dice Updated 1.14.2 for 0.2.0) only; not run in the game yet." + NOBODY),
+    "9_7_8/No_Unfair_Traps": ("none", "2026-12-04: built and checked against decompiled code (the game, Brutal Company Minus, Emergency Dice, LethalLevelLoader, DawnLib and the trap mods it hooks) only; not run in the game yet." + NOBODY),
     "9_7_8/BlameFinder": ("group", "2026-12-04: three automated one-player runs with mod lists; it now runs in every multi-mod smoke test here." + NOBODY),
     "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone and with LETHALRESONANCE." + NOBODY),
     "9_7_8/VoodooEnemy_v81_Patch": ("group", "2026-12-04: automated one-player runs alone (the ghost chased, teleported and killed a player; Coroner named it) and in the ~145-mod friends pack." + NOBODY),
@@ -82,6 +82,8 @@ TESTED = {
 }
 # ours, but not listed any more: why, what replaces it (pack codes that name it tick that instead), its GitHub repo
 RETIRED = {
+    "9_7_8/No_Turrets": ("Renamed 2026-12-04 to No Unfair Traps (same GitHub repo, now LC_NoUnfairTraps).",
+        "9_7_8/No_Unfair_Traps", "9-7-8/LC_NoUnfairTraps"),
     "9_7_8/Firing_And_Team_Wipe_Patcher": ("Deprecated 2026-12-03: merged into our Modpack Harmonizer (its firing and team wipes part); its GitHub repo is archived.",
         "9_7_8/Modpack_Harmonizer", "9-7-8/LC_FiringAndTeamWipePatcher"),
 }
