@@ -79,6 +79,13 @@ BORDERLINE = [   # verdicts from the 2026-12-04 code check (decompiled DLLs vs v
      "KEEP BOTH (her call, 2026-12-05; both in Interior fixes > Apparatus with their differences). PARTLY: both punish pulling the apparatus (QUEUE 5bl: \"may be redundant\"), differently: FacilityMeltdown = 2-minute meltdown, explosion, Geiger counter; LethalRadiation = hourly damage and blur inside, apparatus value. FacilityMeltdown is in the friends pack."),
     ("dopadream/BarberMaterialTweaks", "ButteryStancakes/BarberFixes",
      "NO: BarberFixes only fixes AI and sound; it never touches the Barber's material, which is all BarberMaterialTweaks changes. Use both."),
+    # scan audit 2026-12-05 (QUEUE 5ce), READMEs/changelogs: nothing passes the rule
+    ("ThePotato/scanForItemsFix", "Nebulaetrix/ScanFix",
+     "PARTLY: both touch the terminal's scan command. scanForItemsFix only fixes the error that prints [scanForItems] (an item's min value above its max); ScanFix shows true scrap values and adds a scan in orbit. Not shown that ScanFix avoids that error, and scanForItemsFix is newer but less downloaded."),
+    ("DaanSmoki/ShipLootTotal", "PopleZoo/BetterItemScan",
+     "PARTLY: BetterItemScan can show the ship's total too (ShowShipTotalOnly), but it's older and more downloaded, so the rule can't mark ShipLootTotal; ShipLootTotal is the minimal one-popup version."),
+    ("PopleZoo/BetterItemScan", "TestAccount666/GoodItemScan",
+     "NO: both replace the scan, but for different things: BetterItemScan lists each scanned item's price, the total and which items meet the quota; GoodItemScan raises the node limit to 666, with animations, colours and better performance."),
     # kill monsters audit 2026-12-05 (QUEUE 5bp), READMEs + decompiled MobDrops 1.3.0 / GetLootForKills 1.2.5
     ("TheFluff/EverythingCanDie", "Lutschlon/EverythingCanDieAlternative",
      "PARTLY: both make every enemy killable with set health. EverythingCanDie adds death explosions and lets the shotgun set off mines; the Alternative adds an in-game menu, health bars and corpse removal. The Alternative is newer but less downloaded, so the rule fails (it's the one in the friends pack)."),
