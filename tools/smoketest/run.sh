@@ -18,11 +18,11 @@ MIN="${MB_MIN_FREE:-5500}"   # small one-mod profiles can use MB_MIN_FREE=4500
 HERE="$(cd "$(dirname "$0")" && pwd)"
 mkdir -p "$BASE/BepInEx/plugins/ModpackBuilderSmokeTest"
 cp "$HERE/bin/Release/netstandard2.1/ModpackBuilderSmokeTest.dll" "$BASE/BepInEx/plugins/ModpackBuilderSmokeTest/" || exit 2
-# Blame Finder in every test with more than one mod (her rule, 2026-12-04), unless the profile already has it or MB_NO_BLAME=1.
+# Blame Finder in every mod test (her rule, 2026-12-04, widened 2026-12-05: "All mod tests need to run with my mod blame mod"), unless the profile already has it or MB_NO_BLAME=1 (only for Blame Finder's own clean run).
 BF="$HERE/../../../blame-finder/src/BlameFinder/bin/Release/netstandard2.1/BlameFinder.dll"
 NMODS=$(ls "$BASE/BepInEx/plugins" | grep -v -x -e ModpackBuilderSmokeTest -e BlameFinderTest | wc -l)
 rm -rf "$BASE/BepInEx/plugins/BlameFinderTest"
-if [ -z "$MB_NO_BLAME" ] && [ "$NMODS" -gt 1 ] && [ -f "$BF" ] && ! find "$BASE/BepInEx/plugins" -name BlameFinder.dll | grep -q .; then
+if [ -z "$MB_NO_BLAME" ] && [ "$NMODS" -ge 1 ] && [ -f "$BF" ] && ! find "$BASE/BepInEx/plugins" -name BlameFinder.dll | grep -q .; then
   mkdir -p "$BASE/BepInEx/plugins/BlameFinderTest" && cp "$BF" "$BASE/BepInEx/plugins/BlameFinderTest/" && echo "Blame Finder added for this run"
 fi
 rm -f "$OUT" "$BASE/BepInEx/BlameFinder-report.txt"

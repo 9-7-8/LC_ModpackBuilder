@@ -146,12 +146,12 @@ def run(profile, out, extra):
     for side, d in (("host", host_dir), ("client", client_dir)):
         pdir = os.path.join(d, "BepInEx", "plugins", "ModpackBuilderSmokeTest"); os.makedirs(pdir, exist_ok=True)
         shutil.copy2(DLL, pdir)
-        # Blame Finder in every test with more than one mod (her rule, 2026-12-04), unless already there or MB_NO_BLAME=1
+        # Blame Finder in every mod test (her rule, 2026-12-04, widened 2026-12-05), unless already there or MB_NO_BLAME=1
         plug = os.path.join(d, "BepInEx", "plugins"); bdir = os.path.join(plug, "BlameFinderTest")
         if os.path.isdir(bdir): shutil.rmtree(bdir)
         has_bf = any("BlameFinder.dll" in fs for _, _, fs in os.walk(plug))
         nmods = len([n for n in os.listdir(plug) if n not in ("ModpackBuilderSmokeTest", "BlameFinderTest")])
-        if not os.environ.get("MB_NO_BLAME") and nmods > 1 and os.path.isfile(BF_DLL) and not has_bf:
+        if not os.environ.get("MB_NO_BLAME") and nmods >= 1 and os.path.isfile(BF_DLL) and not has_bf:
             os.makedirs(bdir); shutil.copy2(BF_DLL, bdir); print(side, "+ Blame Finder")
         bf_rep = os.path.join(d, "BepInEx", "BlameFinder-report.txt")
         if os.path.exists(bf_rep): os.remove(bf_rep)
