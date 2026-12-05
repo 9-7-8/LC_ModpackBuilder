@@ -33872,22 +33872,23 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "other",
-   "why_here": "",
+   "section": "gear",
+   "why_here": "Worn versions of store gear and new light tools, found in the facility or bought (her call, 2026-12-05).",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
    "kind": [
-    "tweak"
+    "content"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
-    "tweak",
+    "content",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "gear-content"
   },
   {
    "id": "mr_hat/DimmingFlashlights",
