@@ -1,18 +1,26 @@
 """python -I tools/supersede.py [candidates [N] | apply]
-Her supersede rule: a mod that's newer (later last_updated) AND more downloaded than one doing the same job
-supersedes it. Superseded mods stay on the list (old pack codes still tick them) but get `superseded_by` +
-`superseded_why`; derive.py tags them `superseded` and the page hides them by default with the deprecated ones.
+Her supersede rules (2026-12-04). Superseded mods stay on the list (old pack codes still tick them) with
+`superseded_by` + `superseded_why`; derive.py tags them `superseded` and the page hides them by default with the
+deprecated ones. Three ways a pair gets marked, each with a one-line reason:
+- "strict" (DECISIONS): same job, the other mod is newer (last_updated) AND more downloaded.
+- "works" (DECISIONS with rule "works"): "Works on v81 should always supercede doesn't work, but this requires them both
+  to be tested": same job, both tested by us (status works/broken or `tested` set), the old one broken on v81 and
+  the new one works, whatever the dates and downloads. Untested mods are never superseded this way.
+- "variant" (VARIANTS): "Yes, all variants": content variants of the same thing (reskins, model swaps, sound packs
+  of the same enemy/item/sound), grouped by what they change. Inside a group the strict rule applies pairwise; each
+  beaten mod points at the most downloaded group member that beats it and isn't beaten itself.
 
 candidates   lists likely pairs doing the same job (same section, close name/description, or a GROUPS entry)
-             that pass the rule and aren't in DECISIONS or BORDERLINE yet. Review them; confident ones go in DECISIONS by hand.
-apply        (the default) writes DECISIONS into data/mods.json, checking the rule again for each pair, and
-             clears marks this tool made that are no longer in DECISIONS. Run tools/derive.py after it.
+             that pass the strict rule and aren't reviewed yet (DECISIONS / BORDERLINE). Review them by hand.
+apply        (the default) writes all three into data/mods.json, checking the rules again, and clears marks this
+             tool made that no longer hold. Run tools/derive.py after it. It also links `removed` entries whose why
+             says "Superseded by ns/Name" to that mod (`superseded_by`), for the page's "Show alternates".
 
-Never marks one of our mods (ours_mod), a mod she put in the pack (in-pack / partial: listed for her instead),
-or a pair whose newer mod is broken, deprecated or itself superseded."""
+Never marks one of our mods (ours_mod) or a mod she put in the pack (in-pack / partial: listed for her instead),
+and never points at a mod that is broken, deprecated or itself superseded."""
 import json, re, sys, math, collections
 
-# (old mod, newer mod that replaces it, one-line reason shown on the page). Reviewed by hand, 2026-12-04.
+# (old mod, mod that replaces it, one-line reason shown on the page[, rule]). Rule "strict" unless given. Reviewed by hand.
 DECISIONS = [
     ("Ezio_Bugmaker/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music", "Razz/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
      "Same SCP: Secret Laboratory sound pack (same description and dependencies); Razz's is newer and more downloaded."),
@@ -28,14 +36,18 @@ DECISIONS = [
      "Its author merged all of it into SpawnCycleFixes and says to use that instead (the two conflict)."),
     ("Frostty/SCP173Coilhead", "raydenoir/SCP173CoilheadSFX",
      "Both replace the Coilhead with SCP-173; this one needs LC_API and is broken on v81, raydenoir's works and includes sounds."),
+    ("gugger/LegacyDunGenFix", "Zaggy1024/DunGenReferenceFixer",
+     "Same fix for interiors built before v80 moved DunGen into its own DLL; DunGenReferenceFixer is newer and far more downloaded."),   # her yes, 2026-12-04
+    ("Hamunii/JetpackWarning", "ButteryStancakes/JetpackFixes",
+     "JetpackFixes removes the random jetpack explosions this one only warns about; newer and more downloaded."),   # her yes, 2026-12-04
+    ("Yorimor/CustomStoryLogs", "Magic_Wesley/CustomStoryLogsFixed",
+     "Same library; ours tests: the original crashes on v81 (solo run), the fixed one works.", "works"),
 ]
 
 # Pairs that pass the rule but aren't clear enough to mark: for her to decide (not applied).
 BORDERLINE = [
-    ("gugger/LegacyDunGenFix", "Zaggy1024/DunGenReferenceFixer", "Same fix for pre-v80 interiors, one day apart; gugger's is aimed at the SCP Foundation Dungeon case."),
     ("PixL/KeepFurniture", "ButteryStancakes/KeepUnlocks", "Same job, but KeepFurniture is in the friends pack and Modpack Harmonizer offers both as choices."),
     ("taffyko/BetterSprayPaint", "MINE9289/BetterSprayPaintForkColors", "Original is deprecated; two routes to v81 (this fork, or Aspect's v80Fix that needs the original)."),
-    ("Hamunii/JetpackWarning", "ButteryStancakes/JetpackFixes", "JetpackFixes removes the random explosions the warning warns about; different approach."),
     ("dopadream/BarberMaterialTweaks", "ButteryStancakes/BarberFixes", "Overlap on Barber fixes, not clear BarberFixes covers the materials."),
     ("SalakStudios/BetterShotgunShells", "MegaPiggy/BuyableShotgunShells", "Both sell shells; BetterShotgunShells also spawns them on T3 moons."),
     ("Renegades/WalkieUse", "FlipMods/ReservedWalkieSlot", "The slot also gives a talk key, but WalkieUse works without the reserved slots."),
@@ -44,6 +56,26 @@ BORDERLINE = [
     ("DiFFoZ/CompanyCruiserFix", "DiggC/CruiserImproved", "Not checked that CruiserImproved fixes the dropship error on custom moons."),
     ("Fudoki/SCPSL_ESCAPE_MELTDOWN", "sapphlre/SCPSecretLaboratoryEscapeMusic", "Same idea (SCP:SL escape music), different takes: taste."),
 ]
+
+# Content variants of the same thing, by what they change (her rule: "Yes, all variants"). Reviewed by hand, 2026-12-04.
+VARIANTS = {
+    "Jester music swaps": ["atg/FreeJester", "AriDev/JesterFree", "Mugen/FreeJesterPlus", "Shabubu/JesterSCP"],
+    "Bracken model swaps": ["Vulf/GokuBracken", "OrtonLongGaming/FreddyBracken"],
+    "Bracken sound swaps": ["Crazybloglog/Horrifying_Bracken", "J_Mods/CreepyBrackens", "PersonalizedDevelopmentHell/FreddyBrackenSounds",
+                            "pineapple3333/Bracken_Neck_UwU"],
+    "Coilhead model swaps": ["raydenoir/SCP173CoilheadSFX", "raydenoir/WeepingAngels", "CommanderJoJo/ThiccCoilHead", "Frostty/SCP173Coilhead"],
+    "Hoarding Bug voice swaps": ["sunnobunno/YippeeMod", "HoffmanTV/angry_british_bug", "JacuJ/YippeeTwo", "Pounderinos/MTFVoices"],
+    "Thumper swaps": ["swaptzy/SonicThumper", "Juustiiin/DIO_Thumper"],
+    "Apparatus / meltdown music": ["sapphlre/SCPSecretLaboratoryEscapeMusic", "Juustiiin/Alpha_Warhead_Meltdown_UPDATED",
+                                   "skypenguin/Alpha_Warhead_Meltdown", "FxRbit_PixelParty/Custom_Meltdown", "AZoT22/Alpha_Warhead_Meltdown_Lightweight",
+                                   "Lucah08/SCPSecretLaboratoryEscapeMusic", "Fudoki/SCPSL_ESCAPE_MELTDOWN", "novanator/CASSIEAparatusDetonationSequence",
+                                   "BTW/SCPMeltdown1000QuotaStareEscapeMusic", "lilscp/musicacancerosa"],
+    "SCP: Secret Laboratory sound packs": ["Ezio_Bugmaker/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music",
+                                           "Razz/Lethal_Company_Secret_Laboratory_SCP_Sounds_and_Music"],
+    "Catnap player models": ["Shadowie/Catnap", "pokefranzi/Catnap", "pokefranzi/Catnap_Adult_AU"],
+    "Dog Day player models": ["Shadowie/DogDay", "TsuShi/DogDay"],
+    "Huggy Wuggy \"On cie zje\" sound": ["Floppaladn/HuggyWuggyPolish", "DwaynePL/HuggyWuggyGay"],
+}
 
 # Known groups of mods for the same fix or job, for `candidates` (any section).
 GROUPS = [
@@ -69,13 +101,26 @@ def words(s):
 def rule_ok(old, new):
     return new.get("last_updated", "") > old.get("last_updated", "") and new.get("downloads", 0) > old.get("downloads", 0)
 
-def blocked(old, new):
-    """Why a pair can't be marked automatically, or None."""
+def tested(m):
+    return m["status"] in ("works", "broken") or bool(m.get("tested"))
+
+def bad_target(m):
+    if m.get("broken_v81") or m.get("broken_via"): return "broken on v81"
+    if m.get("deprecated") or "deprecated" in m.get("tags", []): return "deprecated"
+    if m.get("superseded_by") and "superseded_why" not in m: return "itself superseded"   # marks made outside this tool
+    return None
+
+def blocked(old, new, rule="strict"):
+    """Why a pair can't be marked, or None."""
     if old.get("ours_mod") or new.get("ours_mod"): return "one of ours"
     if old["status"] in HERS: return f"status {old['status']} (hers)"
-    if new.get("broken_v81") or new.get("broken_via"): return "the newer one is broken on v81"
-    if new.get("deprecated") or "deprecated" in new.get("tags", []): return "the newer one is deprecated"
-    if new.get("superseded_by"): return "the newer one is itself superseded"
+    b = bad_target(new)
+    if b: return f"the replacement is {b}"
+    if rule == "works":
+        if not (tested(old) and tested(new)): return "not both tested by us"
+        if not (old["status"] == "broken" or old.get("broken_v81")): return "the old one isn't tested broken on v81"
+        if new["status"] != "works": return "the replacement isn't tested works"
+        return None
     if not rule_ok(old, new): return "fails the rule (newer AND more downloads)"
     return None
 
@@ -84,7 +129,7 @@ def load():
 
 def candidates(d, top):
     mods = [m for m in d["mods"] if not m.get("ours_mod") and not m.get("superseded_by")]
-    decided = {o for o, _, _ in DECISIONS + BORDERLINE}   # reviewed already
+    decided = {t[0] for t in DECISIONS + BORDERLINE}   # reviewed already
     docs = {m["id"]: words(m["name"]) * 3 + words(m.get("description", "")) for m in mods}
     df = collections.Counter(w for t in docs.values() for w in set(t))
     n = len(docs)
@@ -117,22 +162,46 @@ def candidates(d, top):
               f"{nw['id']} ({nw['downloads']}, {nw['last_updated']}, {nw['status']}){'  BLOCKED: ' + why if why else ''}")
         print(f"      old: {o.get('description', '')[:110]}\n      new: {nw.get('description', '')[:110]}")
 
+def variant_pairs(byid):
+    """(old, new, why) for every content variant beaten by another in its group."""
+    out = []
+    for group, ids in VARIANTS.items():
+        ms = [byid[i] for i in ids if i in byid]
+        ok = [o for o in ms if not bad_target(o)]   # possible replacements
+        beaten = {m["id"] for m in ms if any(rule_ok(m, o) for o in ok)}
+        for m in ms:
+            top = [o for o in ok if rule_ok(m, o) and o["id"] not in beaten]
+            if not top: continue
+            n = max(top, key=lambda o: o["downloads"])
+            out.append((m["id"], n["id"], f"Another take on the same thing ({group}); {n['name'].replace('_', ' ')} is newer and more downloaded.", "variant"))
+    return out
+
 def apply(d):
     byid = {m["id"]: m for m in d["mods"]}
     want, problems = {}, []
-    for old, new, why in DECISIONS:
+    for t in DECISIONS + variant_pairs(byid):
+        old, new, why, rule = (t + ("strict",))[:4]
+        if old in want: continue   # a hand decision wins over a variant pair
         if old not in byid or new not in byid: problems.append(f"{old} -> {new}: not on the list"); continue
-        b = blocked(byid[old], byid[new])
-        if b: problems.append(f"{old} -> {new}: {b}"); continue
-        want[old] = (new, why)
-    marked = cleared = 0
+        b = blocked(byid[old], byid[new], rule)
+        if b: problems.append(f"{old} -> {new} ({rule}): {b}"); continue
+        want[old] = (new, why, rule)
+    for old in [o for o, (n, _, _) in want.items() if n in want]:   # never point at a mod that is itself superseded
+        problems.append(f"{old} -> {want[old][0]}: the replacement is itself superseded"); want.pop(old)
+    marked = cleared = 0; by_rule = collections.Counter()
     for m in d["mods"]:
         if m["id"] in want:
-            m["superseded_by"], m["superseded_why"] = want[m["id"]]; marked += 1
-        elif "superseded_why" in m:   # made by this tool earlier, no longer decided
+            m["superseded_by"], m["superseded_why"], rule = want[m["id"]]; marked += 1; by_rule[rule] += 1
+        elif "superseded_why" in m:   # made by this tool earlier, no longer holds
             m.pop("superseded_by", None); m.pop("superseded_why", None); cleared += 1
+    linked = 0
+    for r in d.get("removed", []):   # older superseded mods kept in `removed`: link them for "Show alternates"
+        mm = re.search(r"Superseded by ([A-Za-z0-9_]+/[A-Za-z0-9_]+)", r.get("why", ""))
+        if mm and mm.group(1) in byid and not r.get("replaced_by"): r["superseded_by"] = mm.group(1); linked += 1
     json.dump(d, open("data/mods.json", "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
-    print(f"marked {marked}, cleared {cleared}; superseded in all: {sum(bool(m.get('superseded_by')) for m in d['mods'])}")
+    print(f"marked {marked} {dict(by_rule)}, cleared {cleared}; superseded in all: {sum(bool(m.get('superseded_by')) for m in d['mods'])}; removed linked: {linked}")
+    for o, (n, w, r) in sorted(want.items()):
+        print(f"  [{r}] {o} -> {n}" + ("  (status " + byid[o]["status"] + ")" if byid[o]["status"] not in ("untested", "works", "broken", "testing") else ""))
     for p in problems: print("NOT MARKED:", p)
 
 if __name__ == "__main__":

@@ -94,6 +94,13 @@ h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02
 .hz ul{margin:2px 0 4px;padding-left:1.1rem}
 .hz li{margin:2px 0}
 .hz code{font-size:12px;color:var(--text);overflow-wrap:anywhere}
+.alts{font-size:13px;color:var(--text-dim);margin-top:4px;overflow-wrap:anywhere}
+.alts summary{cursor:pointer;color:var(--text);padding:4px 0}
+.alts .altrow{display:grid;grid-template-columns:22px 1fr;gap:2px 6px;align-items:start;border-left:2px solid var(--line);padding:4px 0 4px .5rem;margin:4px 0}
+.alts .altrow.broken{border-left-color:#e06c6c;background:rgba(224,108,108,.10)}
+.alts .altrow input{width:18px;height:18px;margin:2px 0 0;cursor:pointer}
+.alts .altrow .status{font-size:11px;margin-left:4px}
+.alts .altwhy{grid-column:2}
 #tray .rec{color:#ffd23f}
 .mod.broken{background:rgba(224,108,108,.13);box-shadow:inset 3px 0 0 #e06c6c}
 .mod.broken.picked{background:rgba(224,108,108,.22)}
@@ -412,7 +419,29 @@ function downloadLauncher() {
 // (her rule, 2026-12-04). Unticking it is remembered in "mb-harmonizer-off" until they tick it again.
 const HARMONIZER = "9_7_8/Modpack_Harmonizer";
 // What Modpack Harmonizer changes in a mod, part by part (harmonizer_parts, from its README by tools/add-patcher-mods.py)
-const openHz = new Set();
+const openHz = new Set(), openAlts = new Set();
+// "Show alternates" (her ask, 2026-12-04): the mods a row is considered to replace, superseded rows and removed ones
+let altCache = null;
+function altIndex() {
+  if (altCache) return altCache;
+  altCache = {};
+  for (const x of data.mods) if (x.superseded_by) (altCache[x.superseded_by] ||= []).push({ m: x });
+  for (const r of data.removed || []) { const by = r.replaced_by || r.superseded_by; if (by) (altCache[by] ||= []).push({ r }); }
+  return altCache;
+}
+function altsHtml(m) {
+  const list = altIndex()[m.id];
+  if (!list || !list.length) return "";
+  const tsUrl = id => `https://thunderstore.io/c/lethal-company/p/${id.split("/").map(encodeURIComponent).join("/")}/`;
+  return `<details class="alts" data-alts="${esc(m.id)}"${openAlts.has(m.id) ? " open" : ""}><summary>Show alternates (${list.length})</summary>` +
+    list.map(({ m: a, r }) => a
+      ? `<div class="altrow${isBroken(a) ? " broken" : ""}"><input type="checkbox" class="pick alt" data-id="${esc(a.id)}" ${picked.has(a.id) ? "checked" : ""} aria-label="Pick ${esc(a.title || a.name)}">` +
+        `<span><a href="${esc(a.github_url || tsUrl(a.id))}" target="_blank" rel="noopener">${esc(a.title || a.name.replace(/_/g, " "))}</a> <span class="by">by ${esc(a.namespace)}</span><span class="status ${esc(a.status)}">${esc(STATUS[a.status] || a.status)}</span>${isBroken(a) ? ` <span class="status broken">broken on v81</span>` : ""}</span>` +
+        `<span class="altwhy">${esc(a.superseded_why || "")}</span></div>`
+      : `<div class="altrow"><span></span><span><a href="${esc(tsUrl(r.id))}" target="_blank" rel="noopener">${esc(r.id.split("/")[1].replace(/_/g, " "))}</a> <span class="by">by ${esc(r.id.split("/")[0])}</span> <span class="status rejected">removed from the list</span></span><span class="altwhy">${esc(r.why || "")}</span></div>`
+    ).join("") + `</details>`;
+}
+document.addEventListener("toggle", e => { const d = e.target; if (d.dataset && d.dataset.alts) d.open ? openAlts.add(d.dataset.alts) : openAlts.delete(d.dataset.alts); }, true);
 const md = t => esc(t).replace(/`([^`]+)`/g, "<code>$1</code>");
 function hzHtml(m) {
   const parts = m.harmonizer_parts || [];
@@ -523,6 +552,7 @@ function render() {
           ${(m.patch_explain || []).map(t => `<div class="patch">${esc(t)}</div>`).join("")}
           ${m.patcher_note ? `<div class="patch">${esc(m.patcher_note)}</div>` : ""}
           ${hzHtml(m)}
+          ${altsHtml(m)}
           ${m.id === HARMONIZER ? `<div class="patch">Ticked for everyone by default: it only acts on the mods it supports (marked in yellow) and does nothing on its own. Untick it to leave it out; the page remembers that.</div>` : ""}
           ${m.notes ? `<div class="notes">${esc(m.notes)}</div>` : ""}
         </div>
@@ -602,6 +632,7 @@ document.addEventListener("change", e => {
   if (id === HARMONIZER) setHarmonizerOff(!e.target.checked);
   if (e.target.checked) { const before = picked.size; addWithDeps(id); save(); if (picked.size > before + 1) { render(); return; } }
   else { picked.delete(id); if (dropOrphans()) { save(); render(); return; } }
+  if (e.target.classList.contains("alt")) { save(); render(); return; }   // an alternate inside another row: redraw so its own row matches
   e.target.closest(".mod").classList.toggle("picked", e.target.checked);
   save(); tray();
 });

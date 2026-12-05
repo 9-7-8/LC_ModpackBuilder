@@ -4058,6 +4058,7 @@
    "tags": [
     "tweak",
     "popular",
+    "superseded",
     "broken",
     "pre-v81"
    ],
@@ -4070,7 +4071,14 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-01: tested on its own (with only its dependencies)"
-   }
+   },
+   "superseded_by": "Magic_Wesley/CustomStoryLogsFixed",
+   "superseded_why": "Same library; ours tests: the original crashes on v81 (solo run), the fixed one works.",
+   "needed_by": [
+    "RosiePies/59_Affliction",
+    "Nikki/USC_Vortex",
+    "RosiePies/RoseLib"
+   ]
   },
   {
    "id": "OrtonLongGaming/FreddyBracken",
@@ -4102,6 +4110,7 @@
     "meme",
     "pop-culture",
     "popular",
+    "superseded",
     "pre-v81"
    ],
    "kind": [
@@ -4114,7 +4123,10 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "Vulf/GokuBracken",
+   "superseded_why": "Another take on the same thing (Bracken model swaps); GokuBracken is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "Bobbie/UniTask",
@@ -15337,6 +15349,7 @@
     "meme",
     "pop-culture",
     "popular",
+    "superseded",
     "pre-v81"
    ],
    "kind": [
@@ -15378,7 +15391,10 @@
       "game": []
      }
     }
-   ]
+   ],
+   "superseded_by": "Crazybloglog/Horrifying_Bracken",
+   "superseded_why": "Another take on the same thing (Bracken sound swaps); Horrifying Bracken is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "Electric131/IsThisTheWayICame",
@@ -32061,8 +32077,12 @@
     "content",
     "immersive",
     "popular",
+    "superseded",
     "pre-v81"
-   ]
+   ],
+   "superseded_by": "HoffmanTV/angry_british_bug",
+   "superseded_why": "Another take on the same thing (Hoarding Bug voice swaps); angry british bug is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "DuskWise/DeadlyShotgun",
@@ -34795,13 +34815,16 @@
    "tags": [
     "tweak",
     "immersive",
-    "deprecated"
+    "deprecated",
+    "superseded"
    ],
    "needed_by": [],
    "tested": {
     "level": "solo",
     "how": "2026-12-02: tested on its own (with only its dependencies)"
-   }
+   },
+   "superseded_by": "ButteryStancakes/JetpackFixes",
+   "superseded_why": "JetpackFixes removes the random jetpack explosions this one only warns about; newer and more downloaded."
   },
   {
    "id": "Lega/TheDoctor",
@@ -38876,13 +38899,17 @@
     "immersive",
     "pop-culture",
     "popular",
+    "superseded",
     "needs-deprecated",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "Crazybloglog/Horrifying_Bracken",
+   "superseded_why": "Another take on the same thing (Bracken sound swaps); Horrifying Bracken is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "Sehelitar/HazardControl",
@@ -43253,12 +43280,16 @@
     "content",
     "immersive",
     "pop-culture",
+    "superseded",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "AZoT22/Alpha_Warhead_Meltdown_Lightweight",
+   "superseded_why": "Another take on the same thing (Apparatus / meltdown music); Alpha Warhead Meltdown Lightweight is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "YourFurnace/DclassModels",
@@ -43330,12 +43361,16 @@
     "content",
     "immersive",
     "pop-culture",
+    "superseded",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "sapphlre/SCPSecretLaboratoryEscapeMusic",
+   "superseded_why": "Another take on the same thing (Apparatus / meltdown music); SCPSecretLaboratoryEscapeMusic is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "novanator/CASSIEAparatusDetonationSequence",
@@ -43369,12 +43404,16 @@
     "content",
     "immersive",
     "pop-culture",
+    "superseded",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "sapphlre/SCPSecretLaboratoryEscapeMusic",
+   "superseded_why": "Another take on the same thing (Apparatus / meltdown music); SCPSecretLaboratoryEscapeMusic is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "CptDristyler/DontBlinkV81",
@@ -43449,13 +43488,17 @@
     "content",
     "immersive",
     "pop-culture",
+    "superseded",
     "needs-deprecated",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "HoffmanTV/angry_british_bug",
+   "superseded_why": "Another take on the same thing (Hoarding Bug voice swaps); angry british bug is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "Serj4458/SCP_FilesPlus",
@@ -43564,12 +43607,16 @@
     "content",
     "immersive",
     "pop-culture",
+    "superseded",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "AZoT22/Alpha_Warhead_Meltdown_Lightweight",
+   "superseded_why": "Another take on the same thing (Apparatus / meltdown music); Alpha Warhead Meltdown Lightweight is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "The_Autumn_Reign/SCP_Videos_Redone_The_2nd_Time",
@@ -43958,12 +44005,16 @@
    "tags": [
     "content",
     "immersive",
+    "superseded",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "AZoT22/Alpha_Warhead_Meltdown_Lightweight",
+   "superseded_why": "Another take on the same thing (Apparatus / meltdown music); Alpha Warhead Meltdown Lightweight is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "gugger/LegacyDunGenFix",
@@ -43994,8 +44045,12 @@
    "tags": [
     "tweak",
     "immersive",
-    "new"
-   ]
+    "new",
+    "superseded"
+   ],
+   "superseded_by": "Zaggy1024/DunGenReferenceFixer",
+   "superseded_why": "Same fix for interiors built before v80 moved DunGen into its own DLL; DunGenReferenceFixer is newer and far more downloaded.",
+   "needed_by": []
   },
   {
    "id": "Ameboids/ameboidmiscpack",
@@ -44637,8 +44692,12 @@
     "content",
     "immersive",
     "pop-culture",
+    "superseded",
     "pre-v81"
-   ]
+   ],
+   "superseded_by": "Shadowie/DogDay",
+   "superseded_why": "Another take on the same thing (Dog Day player models); DogDay is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "TsuShi/Bobby_Bearhug",
@@ -44703,8 +44762,12 @@
     "content",
     "immersive",
     "pop-culture",
+    "superseded",
     "pre-v81"
-   ]
+   ],
+   "superseded_by": "Shadowie/Catnap",
+   "superseded_why": "Another take on the same thing (Catnap player models); Catnap is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "pokefranzi/Catnap",
@@ -44738,9 +44801,12 @@
     "immersive",
     "pop-culture",
     "deprecated",
+    "superseded",
     "pre-v81"
    ],
-   "needed_by": []
+   "needed_by": [],
+   "superseded_by": "Shadowie/Catnap",
+   "superseded_why": "Another take on the same thing (Catnap player models); Catnap is newer and more downloaded."
   },
   {
    "id": "Nuclear_Fox/CatNap_Plushie",
@@ -44855,9 +44921,13 @@
     "immersive",
     "pop-culture",
     "popular",
+    "superseded",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "superseded_by": "Crazybloglog/Horrifying_Bracken",
+   "superseded_why": "Another take on the same thing (Bracken sound swaps); Horrifying Bracken is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "Floppaladn/HuggyWuggyPolish",
@@ -44935,9 +45005,13 @@
     "immersive",
     "pop-culture",
     "new",
+    "superseded",
     "needs-deprecated",
     "pre-v81"
-   ]
+   ],
+   "superseded_by": "Floppaladn/HuggyWuggyPolish",
+   "superseded_why": "Another take on the same thing (Huggy Wuggy \"On cie zje\" sound); HuggyWuggyPolish is newer and more downloaded.",
+   "needed_by": []
   },
   {
    "id": "9_7_8/LethalExpansionCore_v81_Fork",
@@ -46151,23 +46225,28 @@
   },
   {
    "id": "Beepsterr/RandomMoon",
-   "why": "Superseded by Zigzag/RandomMoonFX (random moon on lever pull; newer and more downloads)."
+   "why": "Superseded by Zigzag/RandomMoonFX (random moon on lever pull; newer and more downloads).",
+   "superseded_by": "Zigzag/RandomMoonFX"
   },
   {
    "id": "Weables/WeablesMod",
-   "why": "Superseded by stormytuna/RouteRandom (random free moon from the terminal; newer and more downloads)."
+   "why": "Superseded by stormytuna/RouteRandom (random free moon from the terminal; newer and more downloads).",
+   "superseded_by": "stormytuna/RouteRandom"
   },
   {
    "id": "InnohvaCorp/RandomMoons",
-   "why": "Superseded by 4902/Random_Moons (random moon from the terminal; newer and more downloads)."
+   "why": "Superseded by 4902/Random_Moons (random moon from the terminal; newer and more downloads).",
+   "superseded_by": "4902/Random_Moons"
   },
   {
    "id": "stormytuna/SellFromTerminal",
-   "why": "Superseded by Zehs/SellMyScrap (sell from the terminal; newer and more downloads)."
+   "why": "Superseded by Zehs/SellMyScrap (sell from the terminal; newer and more downloads).",
+   "superseded_by": "Zehs/SellMyScrap"
   },
   {
    "id": "Nebulaetrix/BetterPresents",
-   "why": "Superseded by RedCrowbar/BuffedPresents (better presents; newer and more downloads)."
+   "why": "Superseded by RedCrowbar/BuffedPresents (better presents; newer and more downloads).",
+   "superseded_by": "RedCrowbar/BuffedPresents"
   },
   {
    "id": "mod_divider/CONTENT",
@@ -46195,35 +46274,43 @@
   },
   {
    "id": "Tibnan/Lethal_Company_Hide_n_Seek",
-   "why": "Superseded by Gogozooom/Hide_And_Seek: newer, more downloads, same game mode."
+   "why": "Superseded by Gogozooom/Hide_And_Seek: newer, more downloads, same game mode.",
+   "superseded_by": "Gogozooom/Hide_And_Seek"
   },
   {
    "id": "OpJosMods/HideNSeek",
-   "why": "Superseded by Gogozooom/Hide_And_Seek: newer, more downloads, same game mode."
+   "why": "Superseded by Gogozooom/Hide_And_Seek: newer, more downloads, same game mode.",
+   "superseded_by": "Gogozooom/Hide_And_Seek"
   },
   {
    "id": "JaredIsCoding/FishInABarrel",
-   "why": "Superseded by Gogozooom/Hide_And_Seek: newer, more downloads, same game mode."
+   "why": "Superseded by Gogozooom/Hide_And_Seek: newer, more downloads, same game mode.",
+   "superseded_by": "Gogozooom/Hide_And_Seek"
   },
   {
    "id": "Vincenzo/ImpostorCompany",
-   "why": "Superseded by Azx/LethalTraitor: newer, more downloads, same game mode."
+   "why": "Superseded by Azx/LethalTraitor: newer, more downloads, same game mode.",
+   "superseded_by": "Azx/LethalTraitor"
   },
   {
    "id": "Sporekid/ImpostorMod",
-   "why": "Superseded by Azx/LethalTraitor: newer, more downloads, same game mode."
+   "why": "Superseded by Azx/LethalTraitor: newer, more downloads, same game mode.",
+   "superseded_by": "Azx/LethalTraitor"
   },
   {
    "id": "TinyTaurenTeam/TinyTaurenMurder",
-   "why": "Superseded by Azx/LethalTraitor: newer, more downloads, same game mode."
+   "why": "Superseded by Azx/LethalTraitor: newer, more downloads, same game mode.",
+   "superseded_by": "Azx/LethalTraitor"
   },
   {
    "id": "DeathWrench/ReservedKeySlot",
-   "why": "Superseded by RogueCodes/ReservedKeySlot: newer, more downloads, same slot."
+   "why": "Superseded by RogueCodes/ReservedKeySlot: newer, more downloads, same slot.",
+   "superseded_by": "RogueCodes/ReservedKeySlot"
   },
   {
    "id": "Graze/ReservedShotGunSlot",
-   "why": "Superseded by FlipMods/ReservedWeaponSlot: newer, more downloads, holds shotguns too."
+   "why": "Superseded by FlipMods/ReservedWeaponSlot: newer, more downloads, holds shotguns too.",
+   "superseded_by": "FlipMods/ReservedWeaponSlot"
   },
   {
    "id": "riverbible/ReservedFlashlightSlotKR",
