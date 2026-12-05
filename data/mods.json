@@ -213,6 +213,55 @@
       "clashing": [],
       "game": []
      }
+    },
+    {
+     "part": "Keybinds",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
+     "problem": [
+      "Mods pick their keys without knowing about each other. In the friends pack (2026-12-05): LethalEmotesAPI's random emote on F (the flashlight slot), its emote wheel on C (Don't Blink's manual blink and, with this part, night vision), J for LethalHands, DinguPet and Company R&D, B for the game's build mode and Pegasus' bag, Lategame Upgrades' night vision on Left Alt (ReservedItemSlotCore's hotbar swap).",
+      "Fixed keys. These never move:",
+      "The core mods' keys (setting Core mods, Modpack Builder's Core essentials; her answers 2026-12-05), in this order, so the earlier one keeps its key when two clash: ReservedItemSlotCore (Left Alt swap hotbars, Right Alt toggle), ReservedFlashlightSlot (F), ReservedWalkieSlot (X), Lategame Upgrades (night vision Left Alt, which so moves to C; its Left Shift currency counter shares Sprint and is left as it is, her answer). A core mod's key that shares a game key is left as it is.",
+      "What this part does. At the main menu (and again when a game starts, for mods that bind their key settings late, and whenever InputUtils reloads a mod's controls), it reads every key: each mod's InputUtils actions (keyboard and mouse bindings) and every key setting in other mods' configs (`KeyCode`, InputSystem `Key`, a `KeyboardShortcut` without modifiers, or a text setting named \"...Key\" holding one letter, like Company R&D's `HeadlampKey = H`; such a key only moves to another letter). Then, in the order it first saw them (remembered in `BepInEx/config/nine78.modpackharmonizer.keybinds.json`, so a mod added later is the one that moves), each key that's taken moves to the first free key of: the left hand's keys (` 1-5 Q-T A-G Z-B) by distance from S, then the rest by distance from S. With the game's and core keys taken that's C, 3, 4, 5, `, then 6, Y, H, N, 7, ...",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | ReservedItemSlotCore, ReservedFlashlightSlot, ReservedWalkieSlot | as in the friends pack, 2026-12-05 | `FlipMods.ReservedItemSlotCore`, `FlipMods.ReservedFlashlightSlot`, `FlipMods.ReservedWalkieSlot` | Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is) | | Lategame Upgrades | as in the friends pack | `com.malco.lethalcompany.moreshipupgrades` | Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer) | | LethalEmotesAPI | 1.18.0 | `com.weliveinasociety.CustomEmotesAPI` | Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only | | ReservedWeaponSlot | as in the friends pack | `FlipMods.ReservedWeaponSlot` | Toggle T (push-to-talk) -> ` (her answer: not core) | | Pegasus in a Jar | as in the friends pack | `nine78.pegasusinajar` | Bag key B (build mode) -> 6, in its config (her answer); unload U kept | | Company R&D | 0.5.5 | `nine78.companyrnd` | Effects key J -> Y (text setting); headlamp H kept | | Don't Blink | as in the friends pack | `Orion.DontBlink` | Manual blink C -> N, in its config | | DinguPet, LethalHands | as in the friends pack | `com.tavin.dingupet`, `SlapitNow.LethalHands` | DinguPet keeps J (seen first); LethalHands' square up J -> 7 |",
+      "Also in the runs, not moved: ToggleMute (M, free), QuickQuitToMenu and Interactive Terminal API (left alone), Brutal Company Minus (no clash).",
+      "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
+      "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
+     ],
+     "broken": "Quitting the game from a lobby logs `Error while disconnecting: NullReferenceException` (its save hook runs after the network manager is gone). Actively maintained: reported upstream as cmooref17/Lethal-Company-ReservedItemSlotMods#74",
+     "does": "Skips that hook only while the game is quitting",
+     "rows": [
+      [
+       "Supported mods",
+       "With ReservedFlashlightSlot, ReservedWalkieSlot. "
+      ]
+     ],
+     "checked": "Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is)",
+     "clashes_with": [
+      "Company R&D",
+      "Pegasus in a Jar",
+      "Lategame Upgrades",
+      "Interactive Terminal API",
+      "LethalCompany InputUtils",
+      "Brutal Company Minus",
+      "ReservedFlashlightSlot",
+      "ReservedWalkieSlot",
+      "LethalEmotesAPI",
+      "ReservedWeaponSlot",
+      "Don't Blink",
+      "DinguPet",
+      "LethalHands"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`MenuManager::Start`, `StartOfRound::Start`",
+        "Postfix",
+        "Reads every key and moves clashing ones (see Keybinds)"
+       ]
+      ]
+     }
     }
    ],
    "test_flags_old": [
@@ -409,7 +458,58 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-04: tested on its own (with only its dependencies)"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is)).",
+   "harmonizer_parts": [
+    {
+     "part": "Keybinds",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
+     "problem": [
+      "Mods pick their keys without knowing about each other. In the friends pack (2026-12-05): LethalEmotesAPI's random emote on F (the flashlight slot), its emote wheel on C (Don't Blink's manual blink and, with this part, night vision), J for LethalHands, DinguPet and Company R&D, B for the game's build mode and Pegasus' bag, Lategame Upgrades' night vision on Left Alt (ReservedItemSlotCore's hotbar swap).",
+      "Fixed keys. These never move:",
+      "The core mods' keys (setting Core mods, Modpack Builder's Core essentials; her answers 2026-12-05), in this order, so the earlier one keeps its key when two clash: ReservedItemSlotCore (Left Alt swap hotbars, Right Alt toggle), ReservedFlashlightSlot (F), ReservedWalkieSlot (X), Lategame Upgrades (night vision Left Alt, which so moves to C; its Left Shift currency counter shares Sprint and is left as it is, her answer). A core mod's key that shares a game key is left as it is.",
+      "What this part does. At the main menu (and again when a game starts, for mods that bind their key settings late, and whenever InputUtils reloads a mod's controls), it reads every key: each mod's InputUtils actions (keyboard and mouse bindings) and every key setting in other mods' configs (`KeyCode`, InputSystem `Key`, a `KeyboardShortcut` without modifiers, or a text setting named \"...Key\" holding one letter, like Company R&D's `HeadlampKey = H`; such a key only moves to another letter). Then, in the order it first saw them (remembered in `BepInEx/config/nine78.modpackharmonizer.keybinds.json`, so a mod added later is the one that moves), each key that's taken moves to the first free key of: the left hand's keys (` 1-5 Q-T A-G Z-B) by distance from S, then the rest by distance from S. With the game's and core keys taken that's C, 3, 4, 5, `, then 6, Y, H, N, 7, ...",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | ReservedItemSlotCore, ReservedFlashlightSlot, ReservedWalkieSlot | as in the friends pack, 2026-12-05 | `FlipMods.ReservedItemSlotCore`, `FlipMods.ReservedFlashlightSlot`, `FlipMods.ReservedWalkieSlot` | Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is) | | Lategame Upgrades | as in the friends pack | `com.malco.lethalcompany.moreshipupgrades` | Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer) | | LethalEmotesAPI | 1.18.0 | `com.weliveinasociety.CustomEmotesAPI` | Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only | | ReservedWeaponSlot | as in the friends pack | `FlipMods.ReservedWeaponSlot` | Toggle T (push-to-talk) -> ` (her answer: not core) | | Pegasus in a Jar | as in the friends pack | `nine78.pegasusinajar` | Bag key B (build mode) -> 6, in its config (her answer); unload U kept | | Company R&D | 0.5.5 | `nine78.companyrnd` | Effects key J -> Y (text setting); headlamp H kept | | Don't Blink | as in the friends pack | `Orion.DontBlink` | Manual blink C -> N, in its config | | DinguPet, LethalHands | as in the friends pack | `com.tavin.dingupet`, `SlapitNow.LethalHands` | DinguPet keeps J (seen first); LethalHands' square up J -> 7 |",
+      "Also in the runs, not moved: ToggleMute (M, free), QuickQuitToMenu and Interactive Terminal API (left alone), Brutal Company Minus (no clash).",
+      "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
+      "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
+     ],
+     "rows": [
+      [
+       "Supported mods",
+       "With ReservedItemSlotCore, ReservedWalkieSlot. "
+      ]
+     ],
+     "checked": "Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is)",
+     "clashes_with": [
+      "ReservedItemSlotCore",
+      "Company R&D",
+      "Pegasus in a Jar",
+      "Lategame Upgrades",
+      "Interactive Terminal API",
+      "LethalCompany InputUtils",
+      "Brutal Company Minus",
+      "ReservedWalkieSlot",
+      "LethalEmotesAPI",
+      "ReservedWeaponSlot",
+      "Don't Blink",
+      "DinguPet",
+      "LethalHands"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`MenuManager::Start`, `StartOfRound::Start`",
+        "Postfix",
+        "Reads every key and moves clashing ones (see Keybinds)"
+       ]
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "x753/Mimics",
@@ -531,7 +631,58 @@
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
    },
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is)).",
+   "harmonizer_parts": [
+    {
+     "part": "Keybinds",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
+     "problem": [
+      "Mods pick their keys without knowing about each other. In the friends pack (2026-12-05): LethalEmotesAPI's random emote on F (the flashlight slot), its emote wheel on C (Don't Blink's manual blink and, with this part, night vision), J for LethalHands, DinguPet and Company R&D, B for the game's build mode and Pegasus' bag, Lategame Upgrades' night vision on Left Alt (ReservedItemSlotCore's hotbar swap).",
+      "Fixed keys. These never move:",
+      "The core mods' keys (setting Core mods, Modpack Builder's Core essentials; her answers 2026-12-05), in this order, so the earlier one keeps its key when two clash: ReservedItemSlotCore (Left Alt swap hotbars, Right Alt toggle), ReservedFlashlightSlot (F), ReservedWalkieSlot (X), Lategame Upgrades (night vision Left Alt, which so moves to C; its Left Shift currency counter shares Sprint and is left as it is, her answer). A core mod's key that shares a game key is left as it is.",
+      "What this part does. At the main menu (and again when a game starts, for mods that bind their key settings late, and whenever InputUtils reloads a mod's controls), it reads every key: each mod's InputUtils actions (keyboard and mouse bindings) and every key setting in other mods' configs (`KeyCode`, InputSystem `Key`, a `KeyboardShortcut` without modifiers, or a text setting named \"...Key\" holding one letter, like Company R&D's `HeadlampKey = H`; such a key only moves to another letter). Then, in the order it first saw them (remembered in `BepInEx/config/nine78.modpackharmonizer.keybinds.json`, so a mod added later is the one that moves), each key that's taken moves to the first free key of: the left hand's keys (` 1-5 Q-T A-G Z-B) by distance from S, then the rest by distance from S. With the game's and core keys taken that's C, 3, 4, 5, `, then 6, Y, H, N, 7, ...",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | ReservedItemSlotCore, ReservedFlashlightSlot, ReservedWalkieSlot | as in the friends pack, 2026-12-05 | `FlipMods.ReservedItemSlotCore`, `FlipMods.ReservedFlashlightSlot`, `FlipMods.ReservedWalkieSlot` | Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is) | | Lategame Upgrades | as in the friends pack | `com.malco.lethalcompany.moreshipupgrades` | Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer) | | LethalEmotesAPI | 1.18.0 | `com.weliveinasociety.CustomEmotesAPI` | Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only | | ReservedWeaponSlot | as in the friends pack | `FlipMods.ReservedWeaponSlot` | Toggle T (push-to-talk) -> ` (her answer: not core) | | Pegasus in a Jar | as in the friends pack | `nine78.pegasusinajar` | Bag key B (build mode) -> 6, in its config (her answer); unload U kept | | Company R&D | 0.5.5 | `nine78.companyrnd` | Effects key J -> Y (text setting); headlamp H kept | | Don't Blink | as in the friends pack | `Orion.DontBlink` | Manual blink C -> N, in its config | | DinguPet, LethalHands | as in the friends pack | `com.tavin.dingupet`, `SlapitNow.LethalHands` | DinguPet keeps J (seen first); LethalHands' square up J -> 7 |",
+      "Also in the runs, not moved: ToggleMute (M, free), QuickQuitToMenu and Interactive Terminal API (left alone), Brutal Company Minus (no clash).",
+      "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
+      "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
+     ],
+     "rows": [
+      [
+       "Supported mods",
+       "With ReservedItemSlotCore, ReservedFlashlightSlot. "
+      ]
+     ],
+     "checked": "Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is)",
+     "clashes_with": [
+      "ReservedItemSlotCore",
+      "Company R&D",
+      "Pegasus in a Jar",
+      "Lategame Upgrades",
+      "Interactive Terminal API",
+      "LethalCompany InputUtils",
+      "Brutal Company Minus",
+      "ReservedFlashlightSlot",
+      "LethalEmotesAPI",
+      "ReservedWeaponSlot",
+      "Don't Blink",
+      "DinguPet",
+      "LethalHands"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`MenuManager::Start`, `StartOfRound::Start`",
+        "Postfix",
+        "Reads every key and moves clashing ones (see Keybinds)"
+       ]
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "malco/Lategame_Upgrades",
@@ -573,7 +724,7 @@
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: whether its upgrades are kept. Team wipe: Scrap Keeper (checked: Partly in game). Modpack Harmonizer's kill enemies part: Its Hunter sample can be stopped by the menu (checked: Our game check). Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice (checked: Its decompiled code; the simulation. Not in game). Modpack Harmonizer's Death fines part: CustomDeathPenalty's fines with Lategame Upgrades' Life Insurance: its fine until Life Insurance is bought, then Life Insurance on top (checked: Its decompiled code; the simulation below; one-player automated game run 2026-12-05 (log)...).",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: whether its upgrades are kept. Team wipe: Scrap Keeper (checked: Partly in game). Modpack Harmonizer's kill enemies part: Its Hunter sample can be stopped by the menu (checked: Our game check). Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice (checked: Its decompiled code; the simulation. Not in game). Modpack Harmonizer's Death fines part: CustomDeathPenalty's fines with Lategame Upgrades' Life Insurance: its fine until Life Insurance is bought, then Life Insurance on top (checked: Its decompiled code; the simulation below; one-player automated game run 2026-12-05 (log)...). Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is...).",
    "harmonizer_parts": [
     {
      "part": "Firing and team wipes",
@@ -758,6 +909,47 @@
         "`HUDManager::ApplyPenalty`",
         "Transpiler (last)",
         "The fine for each dead player: CustomDeathPenalty's, then Life Insurance on top (the lower of its two ways); Lategame Upgrades' own call there is taken out (when: CustomDeathPenalty + Lategame Upgrades)"
+       ]
+      ]
+     }
+    },
+    {
+     "part": "Keybinds",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
+     "problem": [
+      "Mods pick their keys without knowing about each other. In the friends pack (2026-12-05): LethalEmotesAPI's random emote on F (the flashlight slot), its emote wheel on C (Don't Blink's manual blink and, with this part, night vision), J for LethalHands, DinguPet and Company R&D, B for the game's build mode and Pegasus' bag, Lategame Upgrades' night vision on Left Alt (ReservedItemSlotCore's hotbar swap).",
+      "Fixed keys. These never move:",
+      "The core mods' keys (setting Core mods, Modpack Builder's Core essentials; her answers 2026-12-05), in this order, so the earlier one keeps its key when two clash: ReservedItemSlotCore (Left Alt swap hotbars, Right Alt toggle), ReservedFlashlightSlot (F), ReservedWalkieSlot (X), Lategame Upgrades (night vision Left Alt, which so moves to C; its Left Shift currency counter shares Sprint and is left as it is, her answer). A core mod's key that shares a game key is left as it is.",
+      "What this part does. At the main menu (and again when a game starts, for mods that bind their key settings late, and whenever InputUtils reloads a mod's controls), it reads every key: each mod's InputUtils actions (keyboard and mouse bindings) and every key setting in other mods' configs (`KeyCode`, InputSystem `Key`, a `KeyboardShortcut` without modifiers, or a text setting named \"...Key\" holding one letter, like Company R&D's `HeadlampKey = H`; such a key only moves to another letter). Then, in the order it first saw them (remembered in `BepInEx/config/nine78.modpackharmonizer.keybinds.json`, so a mod added later is the one that moves), each key that's taken moves to the first free key of: the left hand's keys (` 1-5 Q-T A-G Z-B) by distance from S, then the rest by distance from S. With the game's and core keys taken that's C, 3, 4, 5, `, then 6, Y, H, N, 7, ...",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | ReservedItemSlotCore, ReservedFlashlightSlot, ReservedWalkieSlot | as in the friends pack, 2026-12-05 | `FlipMods.ReservedItemSlotCore`, `FlipMods.ReservedFlashlightSlot`, `FlipMods.ReservedWalkieSlot` | Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is) | | Lategame Upgrades | as in the friends pack | `com.malco.lethalcompany.moreshipupgrades` | Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer) | | LethalEmotesAPI | 1.18.0 | `com.weliveinasociety.CustomEmotesAPI` | Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only | | ReservedWeaponSlot | as in the friends pack | `FlipMods.ReservedWeaponSlot` | Toggle T (push-to-talk) -> ` (her answer: not core) | | Pegasus in a Jar | as in the friends pack | `nine78.pegasusinajar` | Bag key B (build mode) -> 6, in its config (her answer); unload U kept | | Company R&D | 0.5.5 | `nine78.companyrnd` | Effects key J -> Y (text setting); headlamp H kept | | Don't Blink | as in the friends pack | `Orion.DontBlink` | Manual blink C -> N, in its config | | DinguPet, LethalHands | as in the friends pack | `com.tavin.dingupet`, `SlapitNow.LethalHands` | DinguPet keeps J (seen first); LethalHands' square up J -> 7 |",
+      "Also in the runs, not moved: ToggleMute (M, free), QuickQuitToMenu and Interactive Terminal API (left alone), Brutal Company Minus (no clash).",
+      "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
+      "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
+     ],
+     "checked": "Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer)",
+     "clashes_with": [
+      "ReservedItemSlotCore",
+      "Company R&D",
+      "Pegasus in a Jar",
+      "Interactive Terminal API",
+      "LethalCompany InputUtils",
+      "Brutal Company Minus",
+      "ReservedFlashlightSlot",
+      "ReservedWalkieSlot",
+      "LethalEmotesAPI",
+      "ReservedWeaponSlot",
+      "Don't Blink",
+      "DinguPet",
+      "LethalHands"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`MenuManager::Start`, `StartOfRound::Start`",
+        "Postfix",
+        "Reads every key and moves clashing ones (see Keybinds)"
        ]
       ]
      }
@@ -1130,7 +1322,58 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported...).",
+   "harmonizer_parts": [
+    {
+     "part": "Keybinds",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
+     "problem": [
+      "Mods pick their keys without knowing about each other. In the friends pack (2026-12-05): LethalEmotesAPI's random emote on F (the flashlight slot), its emote wheel on C (Don't Blink's manual blink and, with this part, night vision), J for LethalHands, DinguPet and Company R&D, B for the game's build mode and Pegasus' bag, Lategame Upgrades' night vision on Left Alt (ReservedItemSlotCore's hotbar swap).",
+      "Fixed keys. These never move:",
+      "The game's own keys, as the player set them: W A S D, Space, Shift, Ctrl, E, Q, G, R, Z, T (push-to-talk), 1, 2 (emotes), B, V, X (build mode: build, confirm, store), Tab, /, Enter, Escape, left and right mouse, the scroll wheel. Left out: H (`SpeedCheat`, which only acts with Sprint held) and C (`SetFreeCamera`, which does nothing in v81).",
+      "What this part does. At the main menu (and again when a game starts, for mods that bind their key settings late, and whenever InputUtils reloads a mod's controls), it reads every key: each mod's InputUtils actions (keyboard and mouse bindings) and every key setting in other mods' configs (`KeyCode`, InputSystem `Key`, a `KeyboardShortcut` without modifiers, or a text setting named \"...Key\" holding one letter, like Company R&D's `HeadlampKey = H`; such a key only moves to another letter). Then, in the order it first saw them (remembered in `BepInEx/config/nine78.modpackharmonizer.keybinds.json`, so a mod added later is the one that moves), each key that's taken moves to the first free key of: the left hand's keys (` 1-5 Q-T A-G Z-B) by distance from S, then the rest by distance from S. With the game's and core keys taken that's C, 3, 4, 5, `, then 6, Y, H, N, 7, ...",
+      "It only moves keys still at the mod's default (or at its own earlier pick). A key the player set is never touched, only reported.",
+      "Mouse buttons are never moved (there are too few); their clashes are only reported.",
+      "InputUtils keys move with a binding override (applied every start; InputUtils saves it only if the player saves their controls). Config keys are set in the mod's config, so they stay.",
+      "Mods left alone (setting): mods whose keys only act in their own screen or with other keys held: Interactive Terminal API (cursor keys in its terminal screens), SpectateEnemies (while spectating), Emergency Dice (fly keys meant to be Space/Ctrl), QuickQuitToMenu (Ctrl+Shift+Alt+Q).",
+      "The terminal page (`harmonize`, Keybinds) lists what moved and what was left, and why. The log says the same.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | ReservedItemSlotCore, ReservedFlashlightSlot, ReservedWalkieSlot | as in the friends pack, 2026-12-05 | `FlipMods.ReservedItemSlotCore`, `FlipMods.ReservedFlashlightSlot`, `FlipMods.ReservedWalkieSlot` | Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is) | | Lategame Upgrades | as in the friends pack | `com.malco.lethalcompany.moreshipupgrades` | Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer) | | LethalEmotesAPI | 1.18.0 | `com.weliveinasociety.CustomEmotesAPI` | Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only | | ReservedWeaponSlot | as in the friends pack | `FlipMods.ReservedWeaponSlot` | Toggle T (push-to-talk) -> ` (her answer: not core) | | Pegasus in a Jar | as in the friends pack | `nine78.pegasusinajar` | Bag key B (build mode) -> 6, in its config (her answer); unload U kept | | Company R&D | 0.5.5 | `nine78.companyrnd` | Effects key J -> Y (text setting); headlamp H kept | | Don't Blink | as in the friends pack | `Orion.DontBlink` | Manual blink C -> N, in its config | | DinguPet, LethalHands | as in the friends pack | `com.tavin.dingupet`, `SlapitNow.LethalHands` | DinguPet keeps J (seen first); LethalHands' square up J -> 7 |",
+      "Also in the runs, not moved: ToggleMute (M, free), QuickQuitToMenu and Interactive Terminal API (left alone), Brutal Company Minus (no clash).",
+      "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
+      "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
+     ],
+     "checked": "Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only",
+     "clashes_with": [
+      "ReservedItemSlotCore",
+      "Company R&D",
+      "Pegasus in a Jar",
+      "Lategame Upgrades",
+      "Interactive Terminal API",
+      "LethalCompany InputUtils",
+      "Emergency Dice Updated",
+      "Brutal Company Minus",
+      "ReservedFlashlightSlot",
+      "ReservedWalkieSlot",
+      "ReservedWeaponSlot",
+      "Don't Blink",
+      "DinguPet",
+      "LethalHands"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`MenuManager::Start`, `StartOfRound::Start`",
+        "Postfix",
+        "Reads every key and moves clashing ones (see Keybinds)"
+       ]
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "Evaisa/FixPluginTypesSerialization",
@@ -16916,7 +17159,58 @@
     "date": "2026-12-04"
    },
    "subsection": "vehicles",
-   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/PegasusInAJar/"
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/PegasusInAJar/",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: Bag key B (build mode) -> 6, in its config (her answer); unload U kept).",
+   "harmonizer_parts": [
+    {
+     "part": "Keybinds",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
+     "problem": [
+      "Mods pick their keys without knowing about each other. In the friends pack (2026-12-05): LethalEmotesAPI's random emote on F (the flashlight slot), its emote wheel on C (Don't Blink's manual blink and, with this part, night vision), J for LethalHands, DinguPet and Company R&D, B for the game's build mode and Pegasus' bag, Lategame Upgrades' night vision on Left Alt (ReservedItemSlotCore's hotbar swap).",
+      "Fixed keys. These never move:",
+      "The game's own keys, as the player set them: W A S D, Space, Shift, Ctrl, E, Q, G, R, Z, T (push-to-talk), 1, 2 (emotes), B, V, X (build mode: build, confirm, store), Tab, /, Enter, Escape, left and right mouse, the scroll wheel. Left out: H (`SpeedCheat`, which only acts with Sprint held) and C (`SetFreeCamera`, which does nothing in v81).",
+      "What this part does. At the main menu (and again when a game starts, for mods that bind their key settings late, and whenever InputUtils reloads a mod's controls), it reads every key: each mod's InputUtils actions (keyboard and mouse bindings) and every key setting in other mods' configs (`KeyCode`, InputSystem `Key`, a `KeyboardShortcut` without modifiers, or a text setting named \"...Key\" holding one letter, like Company R&D's `HeadlampKey = H`; such a key only moves to another letter). Then, in the order it first saw them (remembered in `BepInEx/config/nine78.modpackharmonizer.keybinds.json`, so a mod added later is the one that moves), each key that's taken moves to the first free key of: the left hand's keys (` 1-5 Q-T A-G Z-B) by distance from S, then the rest by distance from S. With the game's and core keys taken that's C, 3, 4, 5, `, then 6, Y, H, N, 7, ...",
+      "It only moves keys still at the mod's default (or at its own earlier pick). A key the player set is never touched, only reported.",
+      "Mouse buttons are never moved (there are too few); their clashes are only reported.",
+      "InputUtils keys move with a binding override (applied every start; InputUtils saves it only if the player saves their controls). Config keys are set in the mod's config, so they stay.",
+      "Mods left alone (setting): mods whose keys only act in their own screen or with other keys held: Interactive Terminal API (cursor keys in its terminal screens), SpectateEnemies (while spectating), Emergency Dice (fly keys meant to be Space/Ctrl), QuickQuitToMenu (Ctrl+Shift+Alt+Q).",
+      "The terminal page (`harmonize`, Keybinds) lists what moved and what was left, and why. The log says the same.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | ReservedItemSlotCore, ReservedFlashlightSlot, ReservedWalkieSlot | as in the friends pack, 2026-12-05 | `FlipMods.ReservedItemSlotCore`, `FlipMods.ReservedFlashlightSlot`, `FlipMods.ReservedWalkieSlot` | Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is) | | Lategame Upgrades | as in the friends pack | `com.malco.lethalcompany.moreshipupgrades` | Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer) | | LethalEmotesAPI | 1.18.0 | `com.weliveinasociety.CustomEmotesAPI` | Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only | | ReservedWeaponSlot | as in the friends pack | `FlipMods.ReservedWeaponSlot` | Toggle T (push-to-talk) -> ` (her answer: not core) | | Pegasus in a Jar | as in the friends pack | `nine78.pegasusinajar` | Bag key B (build mode) -> 6, in its config (her answer); unload U kept | | Company R&D | 0.5.5 | `nine78.companyrnd` | Effects key J -> Y (text setting); headlamp H kept | | Don't Blink | as in the friends pack | `Orion.DontBlink` | Manual blink C -> N, in its config | | DinguPet, LethalHands | as in the friends pack | `com.tavin.dingupet`, `SlapitNow.LethalHands` | DinguPet keeps J (seen first); LethalHands' square up J -> 7 |",
+      "Also in the runs, not moved: ToggleMute (M, free), QuickQuitToMenu and Interactive Terminal API (left alone), Brutal Company Minus (no clash).",
+      "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
+      "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
+     ],
+     "checked": "Bag key B (build mode) -> 6, in its config (her answer); unload U kept",
+     "clashes_with": [
+      "ReservedItemSlotCore",
+      "Company R&D",
+      "Lategame Upgrades",
+      "Interactive Terminal API",
+      "LethalCompany InputUtils",
+      "Emergency Dice Updated",
+      "Brutal Company Minus",
+      "ReservedFlashlightSlot",
+      "ReservedWalkieSlot",
+      "LethalEmotesAPI",
+      "ReservedWeaponSlot",
+      "Don't Blink",
+      "DinguPet",
+      "LethalHands"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`MenuManager::Start`, `StartOfRound::Start`",
+        "Postfix",
+        "Reads every key and moves clashing ones (see Keybinds)"
+       ]
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "9_7_8/CompanyRnD",
@@ -16966,7 +17260,7 @@
    "prerelease": true,
    "on_thunderstore": "",
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: research, active gear effects, items stored at the Company, and unfinished research (checked: Partly in game).",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: research, active gear effects, items stored at the Company, and unfinished research (checked: Partly in game). Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: Effects key J -> Y (text setting); headlamp H kept).",
    "harmonizer_parts": [
     {
      "part": "Firing and team wipes",
@@ -17025,6 +17319,53 @@
         "`GameNetworkManager::ResetSavedGameValues`, `StartOfRound::ResetShipFurniture`, `UnlockableSuit::SwitchSuitClientRpc`",
         "Empty prefix, added then removed",
         "Makes HarmonyX rebuild the method, so other mods' transpilers read the new setting (when: a setting read in a transpiler is changed)"
+       ]
+      ]
+     }
+    },
+    {
+     "part": "Keybinds",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
+     "problem": [
+      "Mods pick their keys without knowing about each other. In the friends pack (2026-12-05): LethalEmotesAPI's random emote on F (the flashlight slot), its emote wheel on C (Don't Blink's manual blink and, with this part, night vision), J for LethalHands, DinguPet and Company R&D, B for the game's build mode and Pegasus' bag, Lategame Upgrades' night vision on Left Alt (ReservedItemSlotCore's hotbar swap).",
+      "Fixed keys. These never move:",
+      "The game's own keys, as the player set them: W A S D, Space, Shift, Ctrl, E, Q, G, R, Z, T (push-to-talk), 1, 2 (emotes), B, V, X (build mode: build, confirm, store), Tab, /, Enter, Escape, left and right mouse, the scroll wheel. Left out: H (`SpeedCheat`, which only acts with Sprint held) and C (`SetFreeCamera`, which does nothing in v81).",
+      "What this part does. At the main menu (and again when a game starts, for mods that bind their key settings late, and whenever InputUtils reloads a mod's controls), it reads every key: each mod's InputUtils actions (keyboard and mouse bindings) and every key setting in other mods' configs (`KeyCode`, InputSystem `Key`, a `KeyboardShortcut` without modifiers, or a text setting named \"...Key\" holding one letter, like Company R&D's `HeadlampKey = H`; such a key only moves to another letter). Then, in the order it first saw them (remembered in `BepInEx/config/nine78.modpackharmonizer.keybinds.json`, so a mod added later is the one that moves), each key that's taken moves to the first free key of: the left hand's keys (` 1-5 Q-T A-G Z-B) by distance from S, then the rest by distance from S. With the game's and core keys taken that's C, 3, 4, 5, `, then 6, Y, H, N, 7, ...",
+      "It only moves keys still at the mod's default (or at its own earlier pick). A key the player set is never touched, only reported.",
+      "Mouse buttons are never moved (there are too few); their clashes are only reported.",
+      "InputUtils keys move with a binding override (applied every start; InputUtils saves it only if the player saves their controls). Config keys are set in the mod's config, so they stay.",
+      "Mods left alone (setting): mods whose keys only act in their own screen or with other keys held: Interactive Terminal API (cursor keys in its terminal screens), SpectateEnemies (while spectating), Emergency Dice (fly keys meant to be Space/Ctrl), QuickQuitToMenu (Ctrl+Shift+Alt+Q).",
+      "The terminal page (`harmonize`, Keybinds) lists what moved and what was left, and why. The log says the same.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | ReservedItemSlotCore, ReservedFlashlightSlot, ReservedWalkieSlot | as in the friends pack, 2026-12-05 | `FlipMods.ReservedItemSlotCore`, `FlipMods.ReservedFlashlightSlot`, `FlipMods.ReservedWalkieSlot` | Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is) | | Lategame Upgrades | as in the friends pack | `com.malco.lethalcompany.moreshipupgrades` | Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer) | | LethalEmotesAPI | 1.18.0 | `com.weliveinasociety.CustomEmotesAPI` | Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only | | ReservedWeaponSlot | as in the friends pack | `FlipMods.ReservedWeaponSlot` | Toggle T (push-to-talk) -> ` (her answer: not core) | | Pegasus in a Jar | as in the friends pack | `nine78.pegasusinajar` | Bag key B (build mode) -> 6, in its config (her answer); unload U kept | | Company R&D | 0.5.5 | `nine78.companyrnd` | Effects key J -> Y (text setting); headlamp H kept | | Don't Blink | as in the friends pack | `Orion.DontBlink` | Manual blink C -> N, in its config | | DinguPet, LethalHands | as in the friends pack | `com.tavin.dingupet`, `SlapitNow.LethalHands` | DinguPet keeps J (seen first); LethalHands' square up J -> 7 |",
+      "Also in the runs, not moved: ToggleMute (M, free), QuickQuitToMenu and Interactive Terminal API (left alone), Brutal Company Minus (no clash).",
+      "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
+      "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
+     ],
+     "checked": "Effects key J -> Y (text setting); headlamp H kept",
+     "clashes_with": [
+      "ReservedItemSlotCore",
+      "Pegasus in a Jar",
+      "Lategame Upgrades",
+      "Interactive Terminal API",
+      "LethalCompany InputUtils",
+      "Emergency Dice Updated",
+      "Brutal Company Minus",
+      "ReservedFlashlightSlot",
+      "ReservedWalkieSlot",
+      "LethalEmotesAPI",
+      "ReservedWeaponSlot",
+      "Don't Blink",
+      "DinguPet",
+      "LethalHands"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`MenuManager::Start`, `StartOfRound::Start`",
+        "Postfix",
+        "Reads every key and moves clashing ones (see Keybinds)"
        ]
       ]
      }
@@ -17099,7 +17440,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 352,
+   "downloads": 355,
    "last_updated": "2026-12-04",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -17150,7 +17491,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 396,
+   "downloads": 399,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -37843,7 +38184,58 @@
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
    },
-   "subsection": "reserved-slots"
+   "subsection": "reserved-slots",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: Toggle T (push-to-talk) ->  (her answer: not core)).",
+   "harmonizer_parts": [
+    {
+     "part": "Keybinds",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
+     "problem": [
+      "Mods pick their keys without knowing about each other. In the friends pack (2026-12-05): LethalEmotesAPI's random emote on F (the flashlight slot), its emote wheel on C (Don't Blink's manual blink and, with this part, night vision), J for LethalHands, DinguPet and Company R&D, B for the game's build mode and Pegasus' bag, Lategame Upgrades' night vision on Left Alt (ReservedItemSlotCore's hotbar swap).",
+      "Fixed keys. These never move:",
+      "The game's own keys, as the player set them: W A S D, Space, Shift, Ctrl, E, Q, G, R, Z, T (push-to-talk), 1, 2 (emotes), B, V, X (build mode: build, confirm, store), Tab, /, Enter, Escape, left and right mouse, the scroll wheel. Left out: H (`SpeedCheat`, which only acts with Sprint held) and C (`SetFreeCamera`, which does nothing in v81).",
+      "What this part does. At the main menu (and again when a game starts, for mods that bind their key settings late, and whenever InputUtils reloads a mod's controls), it reads every key: each mod's InputUtils actions (keyboard and mouse bindings) and every key setting in other mods' configs (`KeyCode`, InputSystem `Key`, a `KeyboardShortcut` without modifiers, or a text setting named \"...Key\" holding one letter, like Company R&D's `HeadlampKey = H`; such a key only moves to another letter). Then, in the order it first saw them (remembered in `BepInEx/config/nine78.modpackharmonizer.keybinds.json`, so a mod added later is the one that moves), each key that's taken moves to the first free key of: the left hand's keys (` 1-5 Q-T A-G Z-B) by distance from S, then the rest by distance from S. With the game's and core keys taken that's C, 3, 4, 5, `, then 6, Y, H, N, 7, ...",
+      "It only moves keys still at the mod's default (or at its own earlier pick). A key the player set is never touched, only reported.",
+      "Mouse buttons are never moved (there are too few); their clashes are only reported.",
+      "InputUtils keys move with a binding override (applied every start; InputUtils saves it only if the player saves their controls). Config keys are set in the mod's config, so they stay.",
+      "Mods left alone (setting): mods whose keys only act in their own screen or with other keys held: Interactive Terminal API (cursor keys in its terminal screens), SpectateEnemies (while spectating), Emergency Dice (fly keys meant to be Space/Ctrl), QuickQuitToMenu (Ctrl+Shift+Alt+Q).",
+      "The terminal page (`harmonize`, Keybinds) lists what moved and what was left, and why. The log says the same.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | ReservedItemSlotCore, ReservedFlashlightSlot, ReservedWalkieSlot | as in the friends pack, 2026-12-05 | `FlipMods.ReservedItemSlotCore`, `FlipMods.ReservedFlashlightSlot`, `FlipMods.ReservedWalkieSlot` | Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is) | | Lategame Upgrades | as in the friends pack | `com.malco.lethalcompany.moreshipupgrades` | Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer) | | LethalEmotesAPI | 1.18.0 | `com.weliveinasociety.CustomEmotesAPI` | Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only | | ReservedWeaponSlot | as in the friends pack | `FlipMods.ReservedWeaponSlot` | Toggle T (push-to-talk) -> ` (her answer: not core) | | Pegasus in a Jar | as in the friends pack | `nine78.pegasusinajar` | Bag key B (build mode) -> 6, in its config (her answer); unload U kept | | Company R&D | 0.5.5 | `nine78.companyrnd` | Effects key J -> Y (text setting); headlamp H kept | | Don't Blink | as in the friends pack | `Orion.DontBlink` | Manual blink C -> N, in its config | | DinguPet, LethalHands | as in the friends pack | `com.tavin.dingupet`, `SlapitNow.LethalHands` | DinguPet keeps J (seen first); LethalHands' square up J -> 7 |",
+      "Also in the runs, not moved: ToggleMute (M, free), QuickQuitToMenu and Interactive Terminal API (left alone), Brutal Company Minus (no clash).",
+      "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
+      "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
+     ],
+     "checked": "Toggle T (push-to-talk) -> ` (her answer: not core)",
+     "clashes_with": [
+      "ReservedItemSlotCore",
+      "Company R&D",
+      "Pegasus in a Jar",
+      "Lategame Upgrades",
+      "Interactive Terminal API",
+      "LethalCompany InputUtils",
+      "Emergency Dice Updated",
+      "Brutal Company Minus",
+      "ReservedFlashlightSlot",
+      "ReservedWalkieSlot",
+      "LethalEmotesAPI",
+      "Don't Blink",
+      "DinguPet",
+      "LethalHands"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`MenuManager::Start`, `StartOfRound::Start`",
+        "Postfix",
+        "Reads every key and moves clashing ones (see Keybinds)"
+       ]
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "FlipMods/ReservedSprayPaintSlot",
@@ -40293,7 +40685,64 @@
    "tested": {
     "level": "group",
     "how": "2026-12-05: loaded in a group of 175 mods (friends pack update with Lethal Hands), with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: DinguPet keeps J (seen first); LethalHands' square up J -> 7).",
+   "harmonizer_parts": [
+    {
+     "part": "Keybinds",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
+     "problem": [
+      "Mods pick their keys without knowing about each other. In the friends pack (2026-12-05): LethalEmotesAPI's random emote on F (the flashlight slot), its emote wheel on C (Don't Blink's manual blink and, with this part, night vision), J for LethalHands, DinguPet and Company R&D, B for the game's build mode and Pegasus' bag, Lategame Upgrades' night vision on Left Alt (ReservedItemSlotCore's hotbar swap).",
+      "Fixed keys. These never move:",
+      "The game's own keys, as the player set them: W A S D, Space, Shift, Ctrl, E, Q, G, R, Z, T (push-to-talk), 1, 2 (emotes), B, V, X (build mode: build, confirm, store), Tab, /, Enter, Escape, left and right mouse, the scroll wheel. Left out: H (`SpeedCheat`, which only acts with Sprint held) and C (`SetFreeCamera`, which does nothing in v81).",
+      "What this part does. At the main menu (and again when a game starts, for mods that bind their key settings late, and whenever InputUtils reloads a mod's controls), it reads every key: each mod's InputUtils actions (keyboard and mouse bindings) and every key setting in other mods' configs (`KeyCode`, InputSystem `Key`, a `KeyboardShortcut` without modifiers, or a text setting named \"...Key\" holding one letter, like Company R&D's `HeadlampKey = H`; such a key only moves to another letter). Then, in the order it first saw them (remembered in `BepInEx/config/nine78.modpackharmonizer.keybinds.json`, so a mod added later is the one that moves), each key that's taken moves to the first free key of: the left hand's keys (` 1-5 Q-T A-G Z-B) by distance from S, then the rest by distance from S. With the game's and core keys taken that's C, 3, 4, 5, `, then 6, Y, H, N, 7, ...",
+      "It only moves keys still at the mod's default (or at its own earlier pick). A key the player set is never touched, only reported.",
+      "Mouse buttons are never moved (there are too few); their clashes are only reported.",
+      "InputUtils keys move with a binding override (applied every start; InputUtils saves it only if the player saves their controls). Config keys are set in the mod's config, so they stay.",
+      "Mods left alone (setting): mods whose keys only act in their own screen or with other keys held: Interactive Terminal API (cursor keys in its terminal screens), SpectateEnemies (while spectating), Emergency Dice (fly keys meant to be Space/Ctrl), QuickQuitToMenu (Ctrl+Shift+Alt+Q).",
+      "The terminal page (`harmonize`, Keybinds) lists what moved and what was left, and why. The log says the same.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | ReservedItemSlotCore, ReservedFlashlightSlot, ReservedWalkieSlot | as in the friends pack, 2026-12-05 | `FlipMods.ReservedItemSlotCore`, `FlipMods.ReservedFlashlightSlot`, `FlipMods.ReservedWalkieSlot` | Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is) | | Lategame Upgrades | as in the friends pack | `com.malco.lethalcompany.moreshipupgrades` | Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer) | | LethalEmotesAPI | 1.18.0 | `com.weliveinasociety.CustomEmotesAPI` | Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only | | ReservedWeaponSlot | as in the friends pack | `FlipMods.ReservedWeaponSlot` | Toggle T (push-to-talk) -> ` (her answer: not core) | | Pegasus in a Jar | as in the friends pack | `nine78.pegasusinajar` | Bag key B (build mode) -> 6, in its config (her answer); unload U kept | | Company R&D | 0.5.5 | `nine78.companyrnd` | Effects key J -> Y (text setting); headlamp H kept | | Don't Blink | as in the friends pack | `Orion.DontBlink` | Manual blink C -> N, in its config | | DinguPet, LethalHands | as in the friends pack | `com.tavin.dingupet`, `SlapitNow.LethalHands` | DinguPet keeps J (seen first); LethalHands' square up J -> 7 |",
+      "Also in the runs, not moved: ToggleMute (M, free), QuickQuitToMenu and Interactive Terminal API (left alone), Brutal Company Minus (no clash).",
+      "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
+      "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
+     ],
+     "rows": [
+      [
+       "Supported mods",
+       "With DinguPet. "
+      ]
+     ],
+     "checked": "DinguPet keeps J (seen first); LethalHands' square up J -> 7",
+     "clashes_with": [
+      "ReservedItemSlotCore",
+      "Company R&D",
+      "Pegasus in a Jar",
+      "Lategame Upgrades",
+      "Interactive Terminal API",
+      "LethalCompany InputUtils",
+      "Emergency Dice Updated",
+      "Brutal Company Minus",
+      "ReservedFlashlightSlot",
+      "ReservedWalkieSlot",
+      "LethalEmotesAPI",
+      "ReservedWeaponSlot",
+      "Don't Blink",
+      "DinguPet"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`MenuManager::Start`, `StartOfRound::Start`",
+        "Postfix",
+        "Reads every key and moves clashing ones (see Keybinds)"
+       ]
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "ZetaArcade/SpectateEnemiesFork",
@@ -43431,7 +43880,58 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: Manual blink C -> N, in its config).",
+   "harmonizer_parts": [
+    {
+     "part": "Keybinds",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
+     "problem": [
+      "Mods pick their keys without knowing about each other. In the friends pack (2026-12-05): LethalEmotesAPI's random emote on F (the flashlight slot), its emote wheel on C (Don't Blink's manual blink and, with this part, night vision), J for LethalHands, DinguPet and Company R&D, B for the game's build mode and Pegasus' bag, Lategame Upgrades' night vision on Left Alt (ReservedItemSlotCore's hotbar swap).",
+      "Fixed keys. These never move:",
+      "The game's own keys, as the player set them: W A S D, Space, Shift, Ctrl, E, Q, G, R, Z, T (push-to-talk), 1, 2 (emotes), B, V, X (build mode: build, confirm, store), Tab, /, Enter, Escape, left and right mouse, the scroll wheel. Left out: H (`SpeedCheat`, which only acts with Sprint held) and C (`SetFreeCamera`, which does nothing in v81).",
+      "What this part does. At the main menu (and again when a game starts, for mods that bind their key settings late, and whenever InputUtils reloads a mod's controls), it reads every key: each mod's InputUtils actions (keyboard and mouse bindings) and every key setting in other mods' configs (`KeyCode`, InputSystem `Key`, a `KeyboardShortcut` without modifiers, or a text setting named \"...Key\" holding one letter, like Company R&D's `HeadlampKey = H`; such a key only moves to another letter). Then, in the order it first saw them (remembered in `BepInEx/config/nine78.modpackharmonizer.keybinds.json`, so a mod added later is the one that moves), each key that's taken moves to the first free key of: the left hand's keys (` 1-5 Q-T A-G Z-B) by distance from S, then the rest by distance from S. With the game's and core keys taken that's C, 3, 4, 5, `, then 6, Y, H, N, 7, ...",
+      "It only moves keys still at the mod's default (or at its own earlier pick). A key the player set is never touched, only reported.",
+      "Mouse buttons are never moved (there are too few); their clashes are only reported.",
+      "InputUtils keys move with a binding override (applied every start; InputUtils saves it only if the player saves their controls). Config keys are set in the mod's config, so they stay.",
+      "Mods left alone (setting): mods whose keys only act in their own screen or with other keys held: Interactive Terminal API (cursor keys in its terminal screens), SpectateEnemies (while spectating), Emergency Dice (fly keys meant to be Space/Ctrl), QuickQuitToMenu (Ctrl+Shift+Alt+Q).",
+      "The terminal page (`harmonize`, Keybinds) lists what moved and what was left, and why. The log says the same.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | ReservedItemSlotCore, ReservedFlashlightSlot, ReservedWalkieSlot | as in the friends pack, 2026-12-05 | `FlipMods.ReservedItemSlotCore`, `FlipMods.ReservedFlashlightSlot`, `FlipMods.ReservedWalkieSlot` | Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is) | | Lategame Upgrades | as in the friends pack | `com.malco.lethalcompany.moreshipupgrades` | Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer) | | LethalEmotesAPI | 1.18.0 | `com.weliveinasociety.CustomEmotesAPI` | Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only | | ReservedWeaponSlot | as in the friends pack | `FlipMods.ReservedWeaponSlot` | Toggle T (push-to-talk) -> ` (her answer: not core) | | Pegasus in a Jar | as in the friends pack | `nine78.pegasusinajar` | Bag key B (build mode) -> 6, in its config (her answer); unload U kept | | Company R&D | 0.5.5 | `nine78.companyrnd` | Effects key J -> Y (text setting); headlamp H kept | | Don't Blink | as in the friends pack | `Orion.DontBlink` | Manual blink C -> N, in its config | | DinguPet, LethalHands | as in the friends pack | `com.tavin.dingupet`, `SlapitNow.LethalHands` | DinguPet keeps J (seen first); LethalHands' square up J -> 7 |",
+      "Also in the runs, not moved: ToggleMute (M, free), QuickQuitToMenu and Interactive Terminal API (left alone), Brutal Company Minus (no clash).",
+      "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
+      "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
+     ],
+     "checked": "Manual blink C -> N, in its config",
+     "clashes_with": [
+      "ReservedItemSlotCore",
+      "Company R&D",
+      "Pegasus in a Jar",
+      "Lategame Upgrades",
+      "Interactive Terminal API",
+      "LethalCompany InputUtils",
+      "Emergency Dice Updated",
+      "Brutal Company Minus",
+      "ReservedFlashlightSlot",
+      "ReservedWalkieSlot",
+      "LethalEmotesAPI",
+      "ReservedWeaponSlot",
+      "DinguPet",
+      "LethalHands"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`MenuManager::Start`, `StartOfRound::Start`",
+        "Postfix",
+        "Reads every key and moves clashing ones (see Keybinds)"
+       ]
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "Pounderinos/MTFVoices",
@@ -45078,13 +45578,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.7",
+   "version": "0.1.8",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.7",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.7",
+   "github_tag": "v0.1.8",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.8",
    "prerelease": true,
    "last_updated": "2026-12-05",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.7/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.8/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -47215,6 +47715,89 @@
    ],
    "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
    "unique": "The older Brutal Company Plus; deprecated by its author."
+  },
+  {
+   "id": "SEXO67/DinguPet",
+   "namespace": "SEXO67",
+   "name": "DinguPet",
+   "description": "Dingu, the old cathedral beetle priest, as a ship pet ($30). Follows you, carries loot back to the ship, murmurs like an old sage, dances with you, trips on his back and needs a hand.",
+   "downloads": 488,
+   "last_updated": "2026-11-30",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SEXO67-DinguPet-0.8.0.png",
+   "thunderstore_tags": [
+    "tools",
+    "suits",
+    "equipment",
+    "items",
+    "cosmetics",
+    "ai-generated"
+   ],
+   "sources": [
+    "harmonizer"
+   ],
+   "section": "other",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "patcher_note": "Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: DinguPet keeps J (seen first); LethalHands' square up J -> 7).",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "harmonizer_parts": [
+    {
+     "part": "Keybinds",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
+     "problem": [
+      "Mods pick their keys without knowing about each other. In the friends pack (2026-12-05): LethalEmotesAPI's random emote on F (the flashlight slot), its emote wheel on C (Don't Blink's manual blink and, with this part, night vision), J for LethalHands, DinguPet and Company R&D, B for the game's build mode and Pegasus' bag, Lategame Upgrades' night vision on Left Alt (ReservedItemSlotCore's hotbar swap).",
+      "Fixed keys. These never move:",
+      "The game's own keys, as the player set them: W A S D, Space, Shift, Ctrl, E, Q, G, R, Z, T (push-to-talk), 1, 2 (emotes), B, V, X (build mode: build, confirm, store), Tab, /, Enter, Escape, left and right mouse, the scroll wheel. Left out: H (`SpeedCheat`, which only acts with Sprint held) and C (`SetFreeCamera`, which does nothing in v81).",
+      "What this part does. At the main menu (and again when a game starts, for mods that bind their key settings late, and whenever InputUtils reloads a mod's controls), it reads every key: each mod's InputUtils actions (keyboard and mouse bindings) and every key setting in other mods' configs (`KeyCode`, InputSystem `Key`, a `KeyboardShortcut` without modifiers, or a text setting named \"...Key\" holding one letter, like Company R&D's `HeadlampKey = H`; such a key only moves to another letter). Then, in the order it first saw them (remembered in `BepInEx/config/nine78.modpackharmonizer.keybinds.json`, so a mod added later is the one that moves), each key that's taken moves to the first free key of: the left hand's keys (` 1-5 Q-T A-G Z-B) by distance from S, then the rest by distance from S. With the game's and core keys taken that's C, 3, 4, 5, `, then 6, Y, H, N, 7, ...",
+      "It only moves keys still at the mod's default (or at its own earlier pick). A key the player set is never touched, only reported.",
+      "Mouse buttons are never moved (there are too few); their clashes are only reported.",
+      "InputUtils keys move with a binding override (applied every start; InputUtils saves it only if the player saves their controls). Config keys are set in the mod's config, so they stay.",
+      "Mods left alone (setting): mods whose keys only act in their own screen or with other keys held: Interactive Terminal API (cursor keys in its terminal screens), SpectateEnemies (while spectating), Emergency Dice (fly keys meant to be Space/Ctrl), QuickQuitToMenu (Ctrl+Shift+Alt+Q).",
+      "The terminal page (`harmonize`, Keybinds) lists what moved and what was left, and why. The log says the same.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | ReservedItemSlotCore, ReservedFlashlightSlot, ReservedWalkieSlot | as in the friends pack, 2026-12-05 | `FlipMods.ReservedItemSlotCore`, `FlipMods.ReservedFlashlightSlot`, `FlipMods.ReservedWalkieSlot` | Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is) | | Lategame Upgrades | as in the friends pack | `com.malco.lethalcompany.moreshipupgrades` | Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer) | | LethalEmotesAPI | 1.18.0 | `com.weliveinasociety.CustomEmotesAPI` | Emote wheel C -> 3, random emote F -> 4, join V -> 5; the wheel's mouse buttons reported only | | ReservedWeaponSlot | as in the friends pack | `FlipMods.ReservedWeaponSlot` | Toggle T (push-to-talk) -> ` (her answer: not core) | | Pegasus in a Jar | as in the friends pack | `nine78.pegasusinajar` | Bag key B (build mode) -> 6, in its config (her answer); unload U kept | | Company R&D | 0.5.5 | `nine78.companyrnd` | Effects key J -> Y (text setting); headlamp H kept | | Don't Blink | as in the friends pack | `Orion.DontBlink` | Manual blink C -> N, in its config | | DinguPet, LethalHands | as in the friends pack | `com.tavin.dingupet`, `SlapitNow.LethalHands` | DinguPet keeps J (seen first); LethalHands' square up J -> 7 |",
+      "Also in the runs, not moved: ToggleMute (M, free), QuickQuitToMenu and Interactive Terminal API (left alone), Brutal Company Minus (no clash).",
+      "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
+      "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
+     ],
+     "rows": [
+      [
+       "Supported mods",
+       "With LethalHands. "
+      ]
+     ],
+     "checked": "DinguPet keeps J (seen first); LethalHands' square up J -> 7",
+     "clashes_with": [
+      "ReservedItemSlotCore",
+      "Company R&D",
+      "Pegasus in a Jar",
+      "Lategame Upgrades",
+      "Interactive Terminal API",
+      "LethalCompany InputUtils",
+      "Emergency Dice Updated",
+      "Brutal Company Minus",
+      "ReservedFlashlightSlot",
+      "ReservedWalkieSlot",
+      "LethalEmotesAPI",
+      "ReservedWeaponSlot",
+      "Don't Blink",
+      "LethalHands"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`MenuManager::Start`, `StartOfRound::Start`",
+        "Postfix",
+        "Reads every key and moves clashing ones (see Keybinds)"
+       ]
+      ]
+     }
+    }
+   ],
+   "tags": []
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -47651,7 +48234,8 @@
   "GooberTeam/PoppyPlaytimeSound",
   "funO/Chaotic_Company",
   "Bknibb/BrutalCompanyMinusCurrentEventsCommand",
-  "Nips/Brutal_Company_Plus"
+  "Nips/Brutal_Company_Plus",
+  "SEXO67/DinguPet"
  ],
  "subsections": {
   "cosmetics-suits": [
