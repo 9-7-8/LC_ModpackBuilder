@@ -1891,7 +1891,6 @@
    "tags": [
     "tweak",
     "popular",
-    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -2295,7 +2294,6 @@
     "tweak",
     "immersive",
     "popular",
-    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -2553,7 +2551,6 @@
     "tweak",
     "immersive",
     "popular",
-    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -2781,7 +2778,6 @@
     "immersive",
     "pop-culture",
     "popular",
-    "errors",
     "pre-v81",
     "lll"
    ],
@@ -23028,7 +23024,6 @@
     "tweak",
     "immersive",
     "popular",
-    "errors",
     "pre-v81"
    ]
   },
@@ -28736,8 +28731,7 @@
     "content",
     "immersive",
     "popular",
-    "new",
-    "errors"
+    "new"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "patcher_note": "Modpack Harmonizer fixes it on v81: Gives that chaser the Observer's sound source (checked: loads and patches with no error in the one-player game run 2026-12-04 (log) (SCP-3199...)."
@@ -31343,7 +31337,6 @@
     "tweak",
     "immersive",
     "popular",
-    "errors",
     "pre-v81"
    ]
   },
@@ -37733,7 +37726,6 @@
     "tweak",
     "immersive",
     "popular",
-    "errors",
     "pre-v81"
    ],
    "subsection": "reserved-slots"
@@ -41924,7 +41916,6 @@
     "immersive",
     "pop-culture",
     "popular",
-    "errors",
     "pre-v81"
    ],
    "subsection": "fr-other"
@@ -42208,7 +42199,6 @@
     "immersive",
     "pop-culture",
     "popular",
-    "errors",
     "pre-v81"
    ],
    "subsection": "fr-other"
