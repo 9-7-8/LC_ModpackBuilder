@@ -66,19 +66,100 @@ namespace ModpackBuilderSmokeTest
             // run once a pack is known to be broken). Waits 3 s so Blame Finder can name the mod, then writes and quits.
             static readonly bool StopOnError = Environment.GetCommandLineArgs().Contains("--mb-stop-on-error");
             volatile string firstError; float firstErrorAt = -1f;
+            readonly StringBuilder early = new StringBuilder();   // what ReadEarlyErrors found (or why it couldn't)
 
-            void Awake() => Application.logMessageReceivedThreaded += OnLog;
+            // Three ways an error reaches us (2026-12-04, QUEUE 5j: a Sell Bodies run counted 0 errors though it had two):
+            // Unity's log; BepInEx log sources (a plugin's Logger.LogError never reaches Unity's log); and everything
+            // logged before this Awake (BepInEx loads plugins in GUID order, so most mods' Awake runs before ours),
+            // read back from BepInEx's LogOutput.log.
+            void Awake()
+            {
+                Application.logMessageReceivedThreaded += OnLog;
+                BepInEx.Logging.Logger.Listeners.Add(new BepListener(this));
+                try { ReadEarlyErrors(); } catch (Exception e) { early.AppendLine($"couldn't read the errors logged before the smoke test loaded: {e.GetType().Name}: {e.Message}"); }
+            }
 
             void OnLog(string msg, string stack, LogType type)
             {
                 if (type != LogType.Error && type != LogType.Exception && type != LogType.Assert) return;
+                Count(phase, type == LogType.Exception, type.ToString(), msg, stack);
+            }
+
+            void Count(string when, bool exception, string kind, string msg, string stack)
+            {
                 lock (errors)
                 {
-                    if (type == LogType.Exception) exceptionCount++; else errorCount++;
-                    if (firstError == null) firstError = $"[{phase}] {type}: {(msg ?? "").Split('\n')[0]}";
+                    if (exception) exceptionCount++; else errorCount++;
+                    if (firstError == null) firstError = $"[{when}] {kind}: {(msg ?? "").Split('\n')[0]}";
                     if (errors.Length < 400000)
-                        errors.AppendLine($"[{phase}] {type}: {msg}\n    {string.Join("\n    ", (stack ?? "").Split('\n').Where(l => l.Trim().Length > 0).Take(6))}");
+                        errors.AppendLine($"[{when}] {kind}: {msg}\n    {string.Join("\n    ", (stack ?? "").Split('\n').Where(l => l.Trim().Length > 0).Take(6))}");
                 }
+            }
+
+            /// <summary>Errors from BepInEx log sources (plugins' own loggers, BepInEx itself). Unity's own messages
+            /// come to OnLog directly, so BepInEx's copy of them ("Unity Log") is skipped.</summary>
+            sealed class BepListener : BepInEx.Logging.ILogListener
+            {
+                readonly Driver d;
+                [ThreadStatic] static bool busy;
+                internal BepListener(Driver d) { this.d = d; }
+                public void LogEvent(object sender, BepInEx.Logging.LogEventArgs e)
+                {
+                    if ((e.Level & (BepInEx.Logging.LogLevel.Error | BepInEx.Logging.LogLevel.Fatal)) == 0 || busy) return;
+                    if (e.Source == null || e.Source is BepInEx.Logging.UnityLogSource || e.Source.SourceName == "Unity Log") return;
+                    busy = true;
+                    try { d.Count(d.phase, false, $"{e.Level} from {e.Source.SourceName}", e.Data?.ToString() ?? "", ""); }
+                    catch { }
+                    finally { busy = false; }
+                }
+                public void Dispose() { }
+            }
+
+            /// <summary>Every Error/Fatal entry already in this game's LogOutput.log (written before this Awake).</summary>
+            void ReadEarlyErrors()
+            {
+                var disk = BepInEx.Logging.Logger.Listeners.OfType<BepInEx.Logging.DiskLogListener>().FirstOrDefault();
+                if (disk?.LogWriter == null) { early.AppendLine("BepInEx's disk log is off: errors logged before the smoke test loaded aren't counted"); return; }
+                if (!disk.WriteFromUnityLog) early.AppendLine("BepInEx.cfg WriteUnityLog is off: Unity errors logged before the smoke test loaded aren't counted");
+                disk.LogWriter.Flush();
+                string path = LogFileOf(disk.LogWriter) ?? Path.Combine(Paths.BepInExRootPath, "LogOutput.log");
+                string text;
+                using (var fs = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
+                using (var r = new StreamReader(fs)) text = r.ReadToEnd();
+                var entry = new System.Text.RegularExpressions.Regex(@"^\[(Error|Fatal) *: *([^\]]*?)\] ?(.*)$");
+                var lines = text.Replace("\r", "").Split('\n');
+                int found = 0;
+                for (int i = 0; i < lines.Length; i++)
+                {
+                    var m = entry.Match(lines[i]);
+                    if (!m.Success) continue;
+                    var body = new StringBuilder(m.Groups[3].Value);
+                    int j = i + 1;
+                    for (; j < lines.Length && !lines[j].StartsWith("["); j++) body.Append('\n').Append(lines[j]);
+                    string msg = body.ToString().TrimEnd(), stack = "";
+                    int st = msg.IndexOf("\nStack trace:\n", StringComparison.Ordinal);
+                    if (st >= 0) { stack = msg.Substring(st + 14); msg = msg.Substring(0, st); }
+                    string source = m.Groups[2].Value.Trim();
+                    bool unity = source == "Unity Log";
+                    Count("before the smoke test loaded", unity && st >= 0, unity ? (st >= 0 ? "Exception" : "Error") : $"{m.Groups[1].Value} from {source}", msg, stack);
+                    found++;
+                    i = j - 1;
+                }
+                early.AppendLine($"{found} error(s) logged before the smoke test loaded (read from {Path.GetFileName(path)})");
+            }
+
+            /// <summary>The file BepInEx's disk log writes to: LogOutput.log, or LogOutput.log.1... when another game
+            /// on this PC (lan.py's second client) has the first one open.</summary>
+            static string LogFileOf(TextWriter w)
+            {
+                for (int depth = 0; w != null && depth < 3; depth++)
+                {
+                    if (w is StreamWriter sw) return (sw.BaseStream as FileStream)?.Name;
+                    var inner = w.GetType().GetFields(System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public)
+                        .FirstOrDefault(f => typeof(TextWriter).IsAssignableFrom(f.FieldType));
+                    w = inner?.GetValue(w) as TextWriter;
+                }
+                return null;
             }
 
             static string Arg(string prefix) => Environment.GetCommandLineArgs().FirstOrDefault(a => a.StartsWith(prefix))?.Substring(prefix.Length);
@@ -196,7 +277,7 @@ namespace ModpackBuilderSmokeTest
                 quitting = true;
                 phase = "quitting";
                 string body;
-                lock (errors) body = $"{how}\n{exceptionCount} exceptions, {errorCount} errors\n\n{steps}{(facts.Length > 0 ? "\n--- facts ---\n" + facts : "")}{(kills.Length > 0 ? "\n--- kill tests ---\n" + kills : "")}\n--- errors and exceptions ---\n{errors}";
+                lock (errors) body = $"{how}\n{exceptionCount} exceptions, {errorCount} errors\n{early}\n{steps}{(facts.Length > 0 ? "\n--- facts ---\n" + facts : "")}{(kills.Length > 0 ? "\n--- kill tests ---\n" + kills : "")}\n--- errors and exceptions ---\n{errors}";
                 File.WriteAllText(Out, body);
                 Application.quitting += DeleteSave;
                 DeleteSave();
