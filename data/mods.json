@@ -17159,7 +17159,6 @@
     "date": "2026-12-04"
    },
    "subsection": "vehicles",
-   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/PegasusInAJar/",
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "patcher_note": "Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: Bag key B (build mode) -> 6, in its config (her answer); unload U kept).",
    "harmonizer_parts": [
@@ -17210,7 +17209,8 @@
       ]
      }
     }
-   ]
+   ],
+   "thunderstore_hidden": "https://thunderstore.io/c/lethal-company/p/9_7_8/PegasusInAJar/"
   },
   {
    "id": "9_7_8/CompanyRnD",
@@ -17440,7 +17440,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 355,
+   "downloads": 356,
    "last_updated": "2026-12-04",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -24476,7 +24476,48 @@
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
    },
    "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
-   "unique": "Buy one extra day at a time; also fixes enemy spawns and the buy rate with long deadlines."
+   "unique": "Buy one extra day at a time; also fixes enemy spawns and the buy rate with long deadlines.",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Deadline part: Deadline mods with each other: ExtraDaysToDeadline steps aside, Configurable Quota and ProgressiveDeadline's longer deadline wins, one buy-days command (checked: one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log)...).",
+   "harmonizer_parts": [
+    {
+     "part": "Deadline",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#deadline",
+     "problem": [
+      "Three mods set the deadline when a new quota starts, and the last one by load order won. Configurable Quota 2.0.0 sets it in its prefix on `TimeOfDay.SetNewProfitQuota` (which replaces the game's method), and ProgressiveDeadline 2.0.0 and ExtraDaysToDeadline 2.2.2 set it again in their postfixes. ExtraDaysToDeadline's `ResetDeadline` means to leave the deadline alone when another deadline mod is installed, but its test is \"not A or not B or ...\", which is true unless all of them are installed, so it always set 3 days.",
+      "Extend Deadline 1.0.4 (`extend deadline`) and ExtraDaysToDeadline (`buyday`) both sell extra days at the terminal, each with its own enemy spawn workaround for long deadlines."
+     ],
+     "fix": [
+      "Host only; each piece only when its mods are installed:",
+      "ExtraDaysToDeadline steps aside when Configurable Quota or ProgressiveDeadline (or one of the mods its own check lists: DynamicDeadline, Brutal Company, Brutal Company Plus) is installed: its `SetNewProfitQuota` postfix is taken off the game's method. Its `buyday`, its ship reset when fired and its enemy spawn workaround stay.",
+      "One buy-days command: with Extend Deadline and ExtraDaysToDeadline both installed, Extend Deadline's terminal parser and its enemy spawn workaround are taken off; ExtraDaysToDeadline's `buyday` stays. Why that one (her rule: what a player expects, else easier): it is cheaper (about half the current quota per day, against a flat 800), and the better known of the two (on 2026-12-05: 292,577 downloads and a rating of 21, against 260,987 and 7). The log says so when the game starts.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Configurable Quota | 2.0.0 | `com.seeya.configurablequota` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | ProgressiveDeadline | 2.0.0 | `LethalOrg.ProgressiveDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | ExtraDaysToDeadline | 2.2.2 | `ExtraDaysToDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | Extend Deadline | 1.0.4 | `com.github.WhiteSpike.ExtendDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save |",
+      "Setting Deadline - General / Enabled."
+     ],
+     "checked": "one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save",
+     "clashes_with": [
+      "Configurable Quota",
+      "ProgressiveDeadline",
+      "Extend Deadline"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`TimeOfDay::SetNewProfitQuota`",
+        "Prefix (first), Postfix (first), Postfix (last), Finalizer",
+        "Notes the quota count and Configurable Quota's deadline; keeps the longer deadline, sets the days counter, syncs (when: Configurable Quota + ProgressiveDeadline)"
+       ],
+       [
+        "`StartOfRound::SetTimeAndPlanetToSavedSettings`",
+        "Postfix (last)",
+        "Start of a run: the longer starting deadline (when: Configurable Quota + ProgressiveDeadline)"
+       ]
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "SZAKI/RemoteRemastered",
@@ -33424,7 +33465,46 @@
     "pre-v81"
    ],
    "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
-   "unique": "Buy several deadline days at once in an interactive terminal menu, with scaling costs."
+   "unique": "Buy several deadline days at once in an interactive terminal menu, with scaling costs.",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Deadline part: Deadline mods with each other: ExtraDaysToDeadline steps aside, Configurable Quota and ProgressiveDeadline's longer deadline wins, one buy-days command (checked: one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log)...).",
+   "harmonizer_parts": [
+    {
+     "part": "Deadline",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#deadline",
+     "problem": [
+      "Extend Deadline 1.0.4 (`extend deadline`) and ExtraDaysToDeadline (`buyday`) both sell extra days at the terminal, each with its own enemy spawn workaround for long deadlines."
+     ],
+     "fix": [
+      "Host only; each piece only when its mods are installed:",
+      "One buy-days command: with Extend Deadline and ExtraDaysToDeadline both installed, Extend Deadline's terminal parser and its enemy spawn workaround are taken off; ExtraDaysToDeadline's `buyday` stays. Why that one (her rule: what a player expects, else easier): it is cheaper (about half the current quota per day, against a flat 800), and the better known of the two (on 2026-12-05: 292,577 downloads and a rating of 21, against 260,987 and 7). The log says so when the game starts.",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Configurable Quota | 2.0.0 | `com.seeya.configurablequota` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | ProgressiveDeadline | 2.0.0 | `LethalOrg.ProgressiveDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | ExtraDaysToDeadline | 2.2.2 | `ExtraDaysToDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | Extend Deadline | 1.0.4 | `com.github.WhiteSpike.ExtendDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save |",
+      "Setting Deadline - General / Enabled."
+     ],
+     "checked": "one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save",
+     "clashes_with": [
+      "Configurable Quota",
+      "ProgressiveDeadline",
+      "ExtraDaysToDeadline"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`TimeOfDay::SetNewProfitQuota`",
+        "Prefix (first), Postfix (first), Postfix (last), Finalizer",
+        "Notes the quota count and Configurable Quota's deadline; keeps the longer deadline, sets the days counter, syncs (when: Configurable Quota + ProgressiveDeadline)"
+       ],
+       [
+        "`StartOfRound::SetTimeAndPlanetToSavedSettings`",
+        "Postfix (last)",
+        "Start of a run: the longer starting deadline (when: Configurable Quota + ProgressiveDeadline)"
+       ]
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "Rminin/FinallyCorrectKeys",
@@ -35602,7 +35682,7 @@
     "new"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only).",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only). Modpack Harmonizer's Deadline part: Deadline mods with each other: ExtraDaysToDeadline steps aside, Configurable Quota and ProgressiveDeadline's longer deadline wins, one buy-days command (checked: one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log)...).",
    "harmonizer_parts": [
     {
      "part": "Tweaks",
@@ -35648,6 +35728,44 @@
         "`PlayerControllerB::ConnectClientToPlayerObject`",
         "Postfix (last)",
         "Sets key lines again (GeneralImprovements reads its keys as the player connects)"
+       ]
+      ]
+     }
+    },
+    {
+     "part": "Deadline",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#deadline",
+     "problem": [
+      "Three mods set the deadline when a new quota starts, and the last one by load order won. Configurable Quota 2.0.0 sets it in its prefix on `TimeOfDay.SetNewProfitQuota` (which replaces the game's method), and ProgressiveDeadline 2.0.0 and ExtraDaysToDeadline 2.2.2 set it again in their postfixes. ExtraDaysToDeadline's `ResetDeadline` means to leave the deadline alone when another deadline mod is installed, but its test is \"not A or not B or ...\", which is true unless all of them are installed, so it always set 3 days.",
+      "In the run the days counter once said 3 while 4 days were left (ProgressiveDeadline sets the time left but not the counter), and Configurable Quota's 3 starting days became ProgressiveDeadline's 2."
+     ],
+     "fix": [
+      "Host only; each piece only when its mods are installed:",
+      "ExtraDaysToDeadline steps aside when Configurable Quota or ProgressiveDeadline (or one of the mods its own check lists: DynamicDeadline, Brutal Company, Brutal Company Plus) is installed: its `SetNewProfitQuota` postfix is taken off the game's method. Its `buyday`, its ship reset when fired and its enemy spawn workaround stay.",
+      "Configurable Quota and ProgressiveDeadline: the longer deadline wins (her rule: when in doubt, easier). At each new quota a prefix of ours notes `timesFulfilledQuota`, a postfix of ours that runs first notes the time left Configurable Quota chose, and a postfix that runs last keeps the longer of that and ProgressiveDeadline's. At the start of a run (no day spent, no quota met), after `StartOfRound.SetTimeAndPlanetToSavedSettings`, Configurable Quota's starting days (its own `GetDeadlineSelection` and `GetDeadlineBonus`) against ProgressiveDeadline's. Then the days counter is set from the time left (`TimeOfDay.UpdateProfitQuotaCurrentTime`), the time is sent to everyone (`SyncTimeClientRpc`, which ProgressiveDeadline follows for its buying rate), Configurable Quota's days sync is sent, and ProgressiveDeadline's saved `deadlineAmount` gets the same days, so a reload keeps them. Nothing happens when no new quota started (MoneyForKills keeping the quota, Configurable Quota's rollover hold).",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Configurable Quota | 2.0.0 | `com.seeya.configurablequota` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | ProgressiveDeadline | 2.0.0 | `LethalOrg.ProgressiveDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | ExtraDaysToDeadline | 2.2.2 | `ExtraDaysToDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | Extend Deadline | 1.0.4 | `com.github.WhiteSpike.ExtendDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save |",
+      "Setting Deadline - General / Enabled."
+     ],
+     "checked": "one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save",
+     "clashes_with": [
+      "MoneyForKills",
+      "ProgressiveDeadline",
+      "ExtraDaysToDeadline",
+      "Extend Deadline"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`TimeOfDay::SetNewProfitQuota`",
+        "Prefix (first), Postfix (first), Postfix (last), Finalizer",
+        "Notes the quota count and Configurable Quota's deadline; keeps the longer deadline, sets the days counter, syncs (when: Configurable Quota + ProgressiveDeadline)"
+       ],
+       [
+        "`StartOfRound::SetTimeAndPlanetToSavedSettings`",
+        "Postfix (last)",
+        "Start of a run: the longer starting deadline (when: Configurable Quota + ProgressiveDeadline)"
        ]
       ]
      }
@@ -39128,7 +39246,7 @@
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice (checked: Its decompiled code; a player's log from the session where the deadline never came; the...).",
+   "patcher_note": "Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice (checked: Its decompiled code; a player's log from the session where the deadline never came; the...). Modpack Harmonizer's Deadline part: Deadline mods with each other: ExtraDaysToDeadline steps aside, Configurable Quota and ProgressiveDeadline's longer deadline wins, one buy-days command (checked: one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log)...).",
    "harmonizer_parts": [
     {
      "part": "Quota",
@@ -39167,6 +39285,44 @@
         "`TimeOfDay::SetNewProfitQuota`",
         "Prefix (first), Finalizer",
         "Notes `timesFulfilledQuota` on the host (and clears the note). Changes nothing (when: MoneyForKills + ProgressiveDeadline, Lategame Upgrades or Emergency Dice)"
+       ]
+      ]
+     }
+    },
+    {
+     "part": "Deadline",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#deadline",
+     "problem": [
+      "Three mods set the deadline when a new quota starts, and the last one by load order won. Configurable Quota 2.0.0 sets it in its prefix on `TimeOfDay.SetNewProfitQuota` (which replaces the game's method), and ProgressiveDeadline 2.0.0 and ExtraDaysToDeadline 2.2.2 set it again in their postfixes. ExtraDaysToDeadline's `ResetDeadline` means to leave the deadline alone when another deadline mod is installed, but its test is \"not A or not B or ...\", which is true unless all of them are installed, so it always set 3 days.",
+      "In the run the days counter once said 3 while 4 days were left (ProgressiveDeadline sets the time left but not the counter), and Configurable Quota's 3 starting days became ProgressiveDeadline's 2."
+     ],
+     "fix": [
+      "Host only; each piece only when its mods are installed:",
+      "ExtraDaysToDeadline steps aside when Configurable Quota or ProgressiveDeadline (or one of the mods its own check lists: DynamicDeadline, Brutal Company, Brutal Company Plus) is installed: its `SetNewProfitQuota` postfix is taken off the game's method. Its `buyday`, its ship reset when fired and its enemy spawn workaround stay.",
+      "Configurable Quota and ProgressiveDeadline: the longer deadline wins (her rule: when in doubt, easier). At each new quota a prefix of ours notes `timesFulfilledQuota`, a postfix of ours that runs first notes the time left Configurable Quota chose, and a postfix that runs last keeps the longer of that and ProgressiveDeadline's. At the start of a run (no day spent, no quota met), after `StartOfRound.SetTimeAndPlanetToSavedSettings`, Configurable Quota's starting days (its own `GetDeadlineSelection` and `GetDeadlineBonus`) against ProgressiveDeadline's. Then the days counter is set from the time left (`TimeOfDay.UpdateProfitQuotaCurrentTime`), the time is sent to everyone (`SyncTimeClientRpc`, which ProgressiveDeadline follows for its buying rate), Configurable Quota's days sync is sent, and ProgressiveDeadline's saved `deadlineAmount` gets the same days, so a reload keeps them. Nothing happens when no new quota started (MoneyForKills keeping the quota, Configurable Quota's rollover hold).",
+      "| Mod | Version | Plugin | Checked | |---|---|---|---| | Configurable Quota | 2.0.0 | `com.seeya.configurablequota` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | ProgressiveDeadline | 2.0.0 | `LethalOrg.ProgressiveDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | ExtraDaysToDeadline | 2.2.2 | `ExtraDaysToDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save | | Extend Deadline | 1.0.4 | `com.github.WhiteSpike.ExtendDeadline` | one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save |",
+      "Setting Deadline - General / Enabled."
+     ],
+     "checked": "one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log): starting deadline 3 days (Configurable Quota) instead of 2; four new quotas kept the longer (3, 3, 3, 4 days) with the days counter matching; the patches taken off were gone from the game's methods; no errors except ExtraDaysToDeadline's own \"Could not find save file\" on a new save",
+     "clashes_with": [
+      "MoneyForKills",
+      "Configurable Quota",
+      "ExtraDaysToDeadline",
+      "Extend Deadline"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`TimeOfDay::SetNewProfitQuota`",
+        "Prefix (first), Postfix (first), Postfix (last), Finalizer",
+        "Notes the quota count and Configurable Quota's deadline; keeps the longer deadline, sets the days counter, syncs (when: Configurable Quota + ProgressiveDeadline)"
+       ],
+       [
+        "`StartOfRound::SetTimeAndPlanetToSavedSettings`",
+        "Postfix (last)",
+        "Start of a run: the longer starting deadline (when: Configurable Quota + ProgressiveDeadline)"
        ]
       ]
      }
@@ -45578,13 +45734,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.8",
+   "version": "0.1.9",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.8",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.8",
+   "github_tag": "v0.1.9",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.9",
    "prerelease": true,
    "last_updated": "2026-12-05",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.8/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.9/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
