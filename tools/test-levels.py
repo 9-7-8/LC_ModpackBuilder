@@ -78,6 +78,7 @@ SOLO = {
     "Metrollen/FNAF_Moon": "2026-12-04", "Zingar/SecretLabs": "2026-12-04", "Guodan/Crest": "2026-12-04", "RosiePies/290_Summit": "2026-12-04",
     "quackandcheese/MirrorDecor": "2026-12-04", "FlipMods/ReservedFlashlightSlot": "2026-12-04",
     "funO/Chaotic_Company": "2026-12-05",
+    "DerplingDevelopments/SavageCompany": "2026-12-05",
 }
 # two-copy LAN runs (tests/runs/2026-12-02-lan-*): same items, enemies and credits on host and client
 LAN = {

@@ -47421,7 +47421,7 @@
    ],
    "section": "brutal-company",
    "why_here": "Its own Brutal-style mod: moon heat, a points system and its own UI.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "kind": [
@@ -47438,6 +47438,10 @@
     "popular",
     "pre-v81"
    ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-05: tested on its own (with only its dependencies)"
+   },
    "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
    "unique": "The only one with moon heat, a points system and its own on-screen UI."
   },
