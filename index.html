@@ -218,6 +218,7 @@ const TAGS = {
   "new":     { label: "NEW",     color: "#9cf06b", title: "First published in the last 12 months." },
   "deprecated": { label: "DEPRECATED", color: "#8a8a8a", title: "Its author marked it deprecated on Thunderstore." },
   "superseded": { label: "SUPERSEDED", color: "#8a8a8a", title: "A newer, more downloaded mod does the same job (see the line under it)." },
+  "paid-api": { label: "NEEDS PAID API KEY", color: "#8a8a8a", title: "Needs a paid outside service (an API key or subscription) to work; hidden by default." },
   "leave-out": { label: "LEAVE IT OUT", color: "#8a8a8a", title: "Our advice is to leave it out of a pack (the reason is in its notes)." },
   "needs-deprecated": { label: "NEEDS DEPRECATED", color: "#b0b0b0", title: "Depends on a package its author marked deprecated." },
   "needs-patch": { label: "NEEDS PATCH", color: "#ffd23f", title: "Works on v81 with a patch that's added automatically when you pick it." },
@@ -237,9 +238,10 @@ const moonTitle = m => (m.game_names && m.game_names.length)
   ? (m.game_names.length > 4 ? m.game_names.slice(0, 4).join(", ") + ` +${m.game_names.length - 4} more` : m.game_names.join(", ")) : null;
 const sortName = m => (moonTitle(m) || m.name).replace(/^[\d\s\-_]+/, "").toLowerCase();
 
-let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, hideDeprecated = true, hideLeaveOut = true, hideUntested = false, hideUntestedOld = false, hiddenTags = new Set(), visible = {};
+let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, hideDeprecated = true, hideLeaveOut = true, hidePaid = true, hideUntested = false, hideUntestedOld = false, hiddenTags = new Set(), visible = {};
 const isBroken = m => !!(m.broken_v81 || m.broken_via);
-const isLeaveOut = m => (m.tags || []).includes("leave-out");   // hidden by default (her ask, 2026-12-05)
+const isLeaveOut = m => (m.tags || []).includes("leave-out");
+const isPaid = m => (m.tags || []).includes("paid-api");   // hidden by default (her rule, 2026-12-05)   // hidden by default (her ask, 2026-12-05)
 const isRetired = m => (m.tags || []).includes("deprecated") || (m.tags || []).includes("superseded");   // hidden by default (her rule, 2026-12-04)
 let closed = new Set(JSON.parse(localStorage.getItem("mb-closed") || "[]"));
 const seenGroups = new Set(JSON.parse(localStorage.getItem("mb-groups-seen") || "[]"));
@@ -517,7 +519,7 @@ function render() {
   for (const key of data.sections) {
     let html = "";
     const [label, blurb] = SECTION_INFO[key] || [key, ""];
-    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(m.tags || []).some(t => hiddenTags.has(t)) && !(hideBroken && isBroken(m)) && !(hideDeprecated && isRetired(m)) && !(hideLeaveOut && isLeaveOut(m)) &&
+    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(m.tags || []).some(t => hiddenTags.has(t)) && !(hideBroken && isBroken(m)) && !(hideDeprecated && isRetired(m)) && !(hideLeaveOut && isLeaveOut(m)) && !(hidePaid && isPaid(m)) &&
       (!q || [m.name, m.title || "", m.namespace, m.description, m.notes, ...(m.game_names || [])].join(" ").toLowerCase().includes(q)))
       .sort(key === "moons" ? (a, b) => sortName(a).localeCompare(sortName(b)) : (a, b) => b.downloads - a.downloads)
       .sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0));
@@ -552,6 +554,7 @@ function render() {
           <div class="desc">${esc(m.description)}</div>
           ${m.github_repo ? `<div class="auto">Ours. Packs made here take it from <a href="${esc(m.github_url)}" target="_blank" rel="noopener">its GitHub release ${esc(m.github_tag)}</a>${m.prerelease ? " (a pre-release: not played by two people yet)" : ""}${m.on_thunderstore ? `, not from <a href="${esc(m.on_thunderstore)}" target="_blank" rel="noopener">Thunderstore</a>, which may have an older version` : ""}.</div>` : ""}
           ${m.why_here ? `<div class="why">${esc(m.why_here)}</div>` : ""}
+          ${m.paid_why ? `<div class="why">Needs a paid service: ${esc(m.paid_why)}.</div>` : ""}
           ${m.unique ? `<div class="why uniq" title="${esc("Audited " + (m.audited || ""))}">Audited. Unique here: ${esc(m.unique)}</div>` : ""}
           ${(m.test_flags || []).map(t => `<div class="flag">⚠ ${esc(t)}</div>`).join("")}
           ${m.broken_via ? `<div class="via">Needs ${m.broken_via.map(esc).join(", ")}, which ${m.broken_via.length > 1 ? "are" : "is"} broken on v81.</div>` : ""}
@@ -579,7 +582,7 @@ function render() {
   }
   const inGroup = {};
   for (const [gk, g] of Object.entries(data.section_groups || {})) for (const k of g.sections) inGroup[k] = gk;
-  const filtering = hideDeprecated || hideLeaveOut || hiddenTags.size || hideOld || hideUntested || hideUntestedOld || q || shown.size < Object.keys(STATUS).length;
+  const filtering = hideDeprecated || hideLeaveOut || hidePaid || hiddenTags.size || hideOld || hideUntested || hideUntestedOld || q || shown.size < Object.keys(STATUS).length;
   const keep = k => secCount[k] > 0 || !filtering;
   const entries = [];
   for (const key of data.sections) if (!inGroup[key]) entries.push([(SECTION_INFO[key] || [key])[0], key, null]);
@@ -740,6 +743,12 @@ Promise.all([
   lo.textContent = loLabel();
   lo.onclick = () => { hideLeaveOut = !hideLeaveOut; lo.textContent = loLabel(); render(); };
   f.appendChild(lo);
+  // mods that need a paid outside service are hidden by default too (her rule, 2026-12-05)
+  const pa = document.createElement("button");
+  const paLabel = () => `${hidePaid ? "Show" : "Hide"} "needs paid API key" (${d.mods.filter(isPaid).length})`;
+  pa.textContent = paLabel();
+  pa.onclick = () => { hidePaid = !hidePaid; pa.textContent = paLabel(); render(); };
+  f.appendChild(pa);
   document.getElementById("foot").textContent =
     `${d.mods.length} mods listed. Download counts and dates from Thunderstore on ${d.updated}. Dates are when the mod was last updated, not proof it works on ${d.game_version}.`;
   document.getElementById("q").addEventListener("input", render);

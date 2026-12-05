@@ -15968,6 +15968,7 @@
     "tweak",
     "immersive",
     "popular",
+    "paid-api",
     "pre-v81"
    ],
    "kind": [
@@ -15975,7 +15976,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "paid_why": "voice cloning and real-time replies need an ElevenLabs subscription ($5 tier or better); the rest needs Gemini/Azure API keys"
   },
   {
    "id": "Snowlance/Rats",
@@ -25859,8 +25861,10 @@
    "tags": [
     "tweak",
     "popular",
+    "paid-api",
     "pre-v81"
-   ]
+   ],
+   "paid_why": "a framework for AI services (ElevenLabs, Azure, Gemini...); does nothing without their API keys (used by Wendigos Voice Cloning)"
   },
   {
    "id": "VirusTLNR/MaskedInvisFix",
