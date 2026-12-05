@@ -15,6 +15,7 @@ AUDITS = {   # key: (date, what was audited, where the notes are)
     "free-moons": ("2026-12-05", "Cheaper Fuel Company vs Free Moons (QUEUE 5cm)", "tools/supersede.py DECISIONS comment"),
     "brutal": ("2026-12-05", "Brutal Company section (QUEUE 5e)", "tools/supersede.py BORDERLINE, Brutal Company audit comments"),
     "apparatus": ("2026-12-05", "Facility Meltdown vs Lethal Radiation (QUEUE 5bl)", "../modpack-builder-firing-audit-2026-12-05.md (local)"),
+    "poweredlights": ("2026-12-05", "V70PoweredLights Fix vs the interior fixes on the list and in the friends pack (QUEUE 5bo)", "decompiled V72LightFix.dll 1.2.2; QUEUE 5bo status line"),
 }
 
 AUDITED = {   # id: (audit key, unique line)
@@ -105,6 +106,8 @@ AUDITED = {   # id: (audit key, unique line)
     "SoftDiamond/BCMERTwitch": ("brutal", "Add-on for Extra Reborn: Twitch chat can trigger events (host only)."),
     "PikaTeam/WeightedCategoryPatch": ("brutal", "Add-on for Extra Reborn: keeps event categories when custom weights are on."),
     "erockuli/BCMERMoreExitsLadderPatch": ("brutal", "Add-on for Extra Reborn: fits its More Exits ladders to the floor."),
+    # poweredlights (decompiled V72LightFix.dll 1.2.2)
+    "WaterGun/V70PoweredLights_Fix": ("poweredlights", "The only one that makes the lights in the Manor rooms added in v70 (kitchen, bedrooms, bathroom, pool, garage, birthday room) go dark, with the off/flicker sounds, when the breaker or the apparatus cuts the power; vanilla leaves them on."),
 }
 
 if __name__ == "__main__":

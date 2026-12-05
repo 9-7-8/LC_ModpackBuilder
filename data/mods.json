@@ -34042,7 +34042,9 @@
     "immersive",
     "popular"
    ],
-   "subsection": "interior-fixes-main"
+   "subsection": "interior-fixes-main",
+   "audited": "2026-12-05: V70PoweredLights Fix vs the interior fixes on the list and in the friends pack (QUEUE 5bo)",
+   "unique": "The only one that makes the lights in the Manor rooms added in v70 (kitchen, bedrooms, bathroom, pool, garage, birthday room) go dark, with the off/flicker sounds, when the breaker or the apparatus cuts the power; vanilla leaves them on."
   },
   {
    "id": "Dev1A3/LethalFixes",
