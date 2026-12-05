@@ -60,12 +60,13 @@ BLAME_RUNS = [
     ("friends-pack/group-logs/next-2026-12-05-blame.txt", "2026-12-05", "friends pack update"),
     ("friends-pack/group-logs/hands-2026-12-05-blame.txt", "2026-12-05", "friends pack update with Lethal Hands"),
     ("friends-pack/group-logs/ffe-2026-12-05-blame.txt", "2026-12-05", "friends pack update with Fairer Fire Exits"),
+    ("friends-pack/group-logs/5m-test-run2/BlameFinder-report.txt", "2026-12-05", "5m re-test: core set + Haunted Harpist, Rolling Chair, SCP-999, SCP-087-B, CreepyGirl"),
     ("modpack-harmonizer/test-logs/2026-12-05-MB-MHCasino2/BlameFinder-report.txt", "2026-12-05", "Modpack Harmonizer's Lethal Casino run"),
     ("modpack-harmonizer/test-logs/2026-12-05-MB-MHSymb-fix1/BlameFinder-report.txt", "2026-12-05", "Modpack Harmonizer's Symbiosis run"),
     ("modpack-builder/tests/runs/2026-12-05-MB-BCMinus/BlameFinder-report.txt", "2026-12-05", "Brutal Company Minus with its add-ons"),
     ("modpack-builder/tests/runs/2026-12-05-MB-BCMER/BlameFinder-report.txt", "2026-12-05", "Brutal Company Minus Extra Reborn with its add-ons"),
 ]
-NOT_CREDITED = {"AntlerShed/EnemySkinRegistry", "Lega/TheDoctor", "x753/Peepers"}
+NOT_CREDITED = {"AntlerShed/EnemySkinRegistry", "Lega/TheDoctor", "x753/Peepers", "ProjectSCP/SCP999"}   # SCP-999: its 5d error wasn't reproduced, not explained
 # solo runs: mod -> date (the mod + its own dependencies)
 SOLO = {
     "Pooble/LCBetterSaves": "2026-12-01", "FlipMods/HotbarPlus": "2026-12-01", "Yorimor/CustomStoryLogs": "2026-12-01",
@@ -125,6 +126,9 @@ FORKED["Mikusch/SkullEnemy"] = ("9_7_8/SkullEnemy_v81_Fork", "SkullEnemy_v81_For
     "2026-12-04: our v81 fork, automated one-player runs and two game copies on one PC, host and client")
 # originals that need our patch on top (auto_add): the patch comes along when the mod is picked
 PATCHED = {
+    "Bob123/Haunted_Harpist": ("V0id/HauntedHarpistFix",
+        "Needs V0id's HauntedHarpistFix on v81 (added automatically): a preloader that fixes the 4 game members v81 removed. Without it the ghosts throw MissingMethodException / MissingFieldException.",
+        "group", "2026-12-05 game run (MB-5mTest: the core set plus Haunted Harpist with V0id's fix, The Rolling Chair, EverythingCanDieAlternative, SCP-999, SCP-087-B Death Music and CreepyGirl, with Blame Finder; friends-pack/group-logs/5m-test-run2): each of its three ghosts (Harp, Bagpipe, Enforcer) spawned, ran its AI with a player near, was killed and removed; 0 errors"),
     "mattplays/HoarderBugUseItems": ("9_7_8/HoarderBugUseItems_v81_Patch",
         "Needs our HoarderBugUseItems v81 Patch on v81 (added automatically): without it a hoarding bug using a walkie-talkie throws (a game method it calls changed in v81), and its shotgun use throws every frame while it watches nobody. The patch is a GitHub release only.",
         "lan", "2026-12-04: with our HoarderBugUseItems v81 Patch, automated one-player runs and two game copies on one PC, host and client"),
@@ -172,7 +176,7 @@ FLAGS.update({
     "Orion/DontBlink": _5D + "calls the pre-v81 HasLineOfSightToPosition. CptDristyler/DontBlinkV81 is its v81 rebuild.",
     "ProjectSCP/SCP4666": _5D + "built against an older SnowyLib: MissingMethodException (NetworkHandler.ChangePlayerSizeRpc) in its KillPlayer postfix on every player death. Left out.",
     "ProjectSCP/SCP3199": _5D + "\"Tag: treat is not defined\" (UnityException) in its AI's Start when it spawns. Left out.",
-    "ProjectSCP/SCP999": _5D + "a NullReferenceException in SnowyLib's TargetClosestEnemy on every AI interval (7,605 in one run, after other enemies were removed). Left out.",
+    "ProjectSCP/SCP999": _5D + "a NullReferenceException in SnowyLib's TargetClosestEnemy on every AI interval (7,605 in one run, after other enemies were removed). Left out. 2026-12-05 re-test (MB-5mTest: the core set plus Haunted Harpist with V0id's fix, The Rolling Chair, EverythingCanDieAlternative, SCP-999, SCP-087-B Death Music and CreepyGirl, with Blame Finder; friends-pack/group-logs/5m-test-run2): it walked 90 m in 25 s after the other enemies were killed, with no error; not reproduced, so the cause is still open.",
     "Sconeys/AnomalousDucks": _5D + "its gnome AIs call 3 enemy/player methods with pre-v81 parameters. Left out.",
     "Bob123/Haunted_Harpist": _5D + "4 members gone in v81 (EnableEnemyMesh, ChooseFarthestNodeFromPosition, HasLineOfSightToPosition, EntranceTeleport.exitPoint). Left out.",
     "EliteMasterEric/CoronerMimics": _5D + "calls Coroner.API.SetCauseOfDeath(PlayerControllerB, AdvancedCauseOfDeath?), gone in Coroner 2.4.2: a MissingMethodException every frame (with the other Turkeysteaks standalones). Left out.",
@@ -182,7 +186,7 @@ FLAGS.update({
     "elmish/LCJailbird": _5D + "same asset bundle as ProjectSCP/SCPequipment's jailbird: \"another AssetBundle with the same files is already loaded\" and \"JAILBIRD BUNDLE IS NULL\". Don't use both.",
     "Inculta/SCP087B_Death_Music_Replacement": _5D + "ships its own CustomSounds.dll, which loads instead of the CustomSounds you installed (e.g. our v81 fork).",
     "mrgrm7/LethalCasino": "Friends pack 5d, 2026-12-04: with lethal_coder's Casino_v81_Patch the main-menu error is skipped, but the roulette still uses HUDManager.loadingDarkenScreen (gone in v81), so betting would throw. Left out.",
-    "Ccode_lang/The_Rolling_Chair": _5D + "after it died the log filled with \"Start coroutine B!!!\" (4,164 lines). That line is the vanilla game's own log (an enemy's search ending), and showed in a 5d run without the chair too, so the chair was wrongly blamed (broken-mods-plan.md #15). No errors of its own in run 3; a re-test on its own is still to do.",
+    "Ccode_lang/The_Rolling_Chair": _5D + "after it died the log filled with \"Start coroutine B!!!\" (4,164 lines). That line is the vanilla game's own log (an enemy's search ending), and showed in a 5d run without the chair too, so the chair was wrongly blamed (broken-mods-plan.md #15). No errors of its own in run 3. 2026-12-05 re-test (MB-5mTest: the core set plus Haunted Harpist with V0id's fix, The Rolling Chair, EverythingCanDieAlternative, SCP-999, SCP-087-B Death Music and CreepyGirl, with Blame Finder; friends-pack/group-logs/5m-test-run2): it lived 5 s with a player near, was killed, and in the 30 s after its death the log had no \"Start coroutine B!!!\" line and no errors.",
     "Snowlance/Rats": "Friends pack runs 2026-12-04/05 (with Blame Finder): a NullReferenceException in GrabbableObject.OnDestroy, twice, only while the game quits.",
     "slayer6409/Emergency_Dice_Updated": "Friends pack runs 2026-12-04/05 (with Blame Finder): a NullReferenceException in NetworkManager.ShutdownInternal, once, only while the game quits.",
     "SoftDiamond/RollingGiant": "Friends pack runs 2026-12-04/05 (with Blame Finder): a NullReferenceException in GameNetworkManager.StartDisconnect, once, only while the game quits.",
@@ -250,6 +254,8 @@ for mid, (patch, why, lvl, how) in PATCHED.items():
     if why not in m["test_flags"]: m["test_flags"].append(why)
     m["tested"] = {"level": lvl, "how": how}
 for mid, f in FLAGS.items():
+    if mid == "ProjectSCP/SCP999":   # the 2026-12-05 re-test line replaces the older text of the same flag
+        by[mid]["test_flags"] = [x for x in by[mid].get("test_flags", []) if "TargetClosestEnemy" not in x or x == f]
     if mid == "Ccode_lang/The_Rolling_Chair":
         by[mid]["test_flags"] = [x for x in by[mid].get("test_flags", []) if "Start coroutine B" not in x or x == f]
     if f not in by[mid].setdefault("test_flags", []): by[mid]["test_flags"].append(f)

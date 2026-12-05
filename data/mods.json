@@ -13697,17 +13697,16 @@
    ],
    "section": "new-monsters",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "test_flags": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): 4 members gone in v81 (EnableEnemyMesh, ChooseFarthestNodeFromPosition, HasLineOfSightToPosition, EntranceTeleport.exitPoint). Left out."
+    "Needs V0id's HauntedHarpistFix on v81 (added automatically): a preloader that fixes the 4 game members v81 removed. Without it the ghosts throw MissingMethodException / MissingFieldException."
    ],
    "tags": [
     "content",
     "immersive",
     "popular",
-    "errors",
     "pre-v81"
    ],
    "kind": [
@@ -13715,6 +13714,16 @@
    ],
    "vibe": [
     "immersive"
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-05 game run (MB-5mTest: the core set plus Haunted Harpist with V0id's fix, The Rolling Chair, EverythingCanDieAlternative, SCP-999, SCP-087-B Death Music and CreepyGirl, with Blame Finder; friends-pack/group-logs/5m-test-run2): each of its three ghosts (Harp, Bagpipe, Enforcer) spawned, ran its AI with a player near, was killed and removed; 0 errors"
+   },
+   "auto_add": [
+    "V0id/HauntedHarpistFix"
+   ],
+   "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): 4 members gone in v81 (EnableEnemyMesh, ChooseFarthestNodeFromPosition, HasLineOfSightToPosition, EntranceTeleport.exitPoint). Left out."
    ]
   },
   {
@@ -15114,7 +15123,7 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): a NullReferenceException in SnowyLib's TargetClosestEnemy on every AI interval (7,605 in one run, after other enemies were removed). Left out."
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): a NullReferenceException in SnowyLib's TargetClosestEnemy on every AI interval (7,605 in one run, after other enemies were removed). Left out. 2026-12-05 re-test (MB-5mTest: the core set plus Haunted Harpist with V0id's fix, The Rolling Chair, EverythingCanDieAlternative, SCP-999, SCP-087-B Death Music and CreepyGirl, with Blame Finder; friends-pack/group-logs/5m-test-run2): it walked 90 m in 25 s after the other enemies were killed, with no error; not reproduced, so the cause is still open."
    ],
    "tags": [
     "content",
@@ -37211,7 +37220,7 @@
    "notes": "",
    "pre_v81": false,
    "test_flags": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): after it died the log filled with \"Start coroutine B!!!\" (4,164 lines). That line is the vanilla game's own log (an enemy's search ending), and showed in a 5d run without the chair too, so the chair was wrongly blamed (broken-mods-plan.md #15). No errors of its own in run 3; a re-test on its own is still to do."
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): after it died the log filled with \"Start coroutine B!!!\" (4,164 lines). That line is the vanilla game's own log (an enemy's search ending), and showed in a 5d run without the chair too, so the chair was wrongly blamed (broken-mods-plan.md #15). No errors of its own in run 3. 2026-12-05 re-test (MB-5mTest: the core set plus Haunted Harpist with V0id's fix, The Rolling Chair, EverythingCanDieAlternative, SCP-999, SCP-087-B Death Music and CreepyGirl, with Blame Finder; friends-pack/group-logs/5m-test-run2): it lived 5 s with a player near, was killed, and in the 30 s after its death the log had no \"Start coroutine B!!!\" line and no errors."
    ],
    "kind": [
     "content"
@@ -42867,9 +42876,6 @@
    "status": "works",
    "notes": "",
    "pre_v81": true,
-   "test_flags": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): ships its own CustomSounds.dll, which loads instead of the CustomSounds you installed (e.g. our v81 fork)."
-   ],
    "kind": [
     "content"
    ],
@@ -42886,7 +42892,6 @@
     "immersive",
     "pop-culture",
     "popular",
-    "errors",
     "needs-deprecated",
     "pre-v81"
    ],
@@ -42894,7 +42899,10 @@
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
    },
-   "subsection": "fr-other"
+   "subsection": "fr-other",
+   "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): ships its own CustomSounds.dll, which loads instead of the CustomSounds you installed (e.g. our v81 fork)."
+   ]
   },
   {
    "id": "MemeSCP/53_Alketras",
