@@ -250,7 +250,8 @@ namespace ModpackBuilderSmokeTest
                 if (!sor.shipHasLanded) { Finish("INCOMPLETE"); yield break; }
 
                 phase = "on the moon";
-                yield return new WaitForSecondsRealtime(20f);
+                // --mb-stay=<seconds>: stay longer on the moon before dying (default 20), for test plugins that need the time
+                yield return new WaitForSecondsRealtime(float.TryParse(Arg("--mb-stay="), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var stay) && stay > 0 ? stay : 20f);
                 if (find != null)
                 {
                     var hits = Resources.FindObjectsOfTypeAll<GameObject>().Where(g => g.scene.IsValid() && g.name.IndexOf(find, StringComparison.OrdinalIgnoreCase) >= 0).ToList();
