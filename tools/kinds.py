@@ -46,7 +46,7 @@ EXCEPT = {
     "ZetaArcade/WeatherInjector": TWEAK, "MillieTheSilly/SuperEclipse": TWEAK, "stormytuna/EclipseOnly": TWEAK,
     "ironbean/MeteorShowerChance": TWEAK, "WhiteSpike/Weather_Probe": TWEAK, "RobuxTRex/Weather_Gains": TWEAK,
     "Ozzymods/DisableStormyWeather": TWEAK,
-    "RetrOxide/Cruiser_Radio_Classics": CONTENT, "MamboDancer/MobDrops": BOTH, "WhiteSpike/Lategame_Company_Cruiser_Upgrades": BOTH,
+    "RetrOxide/Cruiser_Radio_Classics": CONTENT, "MamboDancer/MobDrops": BOTH, "HQ_Team/abandonedcompanyassetsfork": CONTENT, "WhiteSpike/Lategame_Company_Cruiser_Upgrades": BOTH,
     # gear is tweaks by default (2026-12-02); these add new gear
     "9_7_8/PegasusInAJar": CONTENT, "Scoops/LethalPhones": CONTENT, "Flof/MemeSoundboard": CONTENT, "WhiteSpike/Shopping_Cart": CONTENT,
     "Jordo/BombCollar": CONTENT, "eXish/Batteries": CONTENT, "WhiteSpike/Wheelbarrow": CONTENT, "DuskWise/WiseWeapons": CONTENT,
