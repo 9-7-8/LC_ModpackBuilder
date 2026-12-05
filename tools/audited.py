@@ -9,6 +9,7 @@ import json
 AUDITS = {   # key: (date, what was audited, where the notes are)
     "firing": ("2026-12-05", "Fired / team wipe section (QUEUE 5bh)", "../modpack-builder-firing-audit-2026-12-05.md (local)"),
     "shotgun": ("2026-12-05", "Gear > Shotgun (QUEUE 5bn)", "tools/supersede.py DECISIONS/BORDERLINE, shotgun audit comments"),
+    "kill": ("2026-12-05", "Kill monsters section (QUEUE 5bp)", "tools/supersede.py DECISIONS/BORDERLINE, kill monsters audit comments"),
     "apparatus": ("2026-12-05", "Facility Meltdown vs Lethal Radiation (QUEUE 5bl)", "../modpack-builder-firing-audit-2026-12-05.md (local)"),
 }
 
@@ -42,6 +43,19 @@ AUDITED = {   # id: (audit key, unique line)
     "dopadream/HexiShotgunTweaks": ("shotgun", "An add-on for Hexi Better Shotgun: tracer colours, or no tracers."),
     "itekso/SlipperyShotgun": ("shotgun", "The only joke one: a chance to drop the gun after a shot, with silly extras (confetti, explosion)."),
     "DuskWise/DeadlyShotgun": ("shotgun", "Sound only: a deeper, heavier blast."),
+    # kill monsters
+    "Lutschlon/EverythingCanDieAlternative": ("kill", "Every enemy killable, with an in-game menu per enemy, health bars and corpse removal."),
+    "TheFluff/EverythingCanDie": ("kill", "Every enemy killable, with death explosions; the shotgun can set off mines and Boombas."),
+    "chillosopher/DeathAnimations": ("kill", "An add-on: real death animations for enemies that had none (Old Bird, Ghost Girl, Barber, Spore Lizard, Coilhead, Jester)."),
+    "Entity378/SellBodiesFixed": ("kill", "Dead enemies leave bodies you can sell (modded enemies too), plus a store easter egg."),
+    "9_7_8/SellBodiesFixed_v81_Fork": ("kill", "Our fork of Sell Bodies Fixed: the same gameplay with a much lighter asset bundle (less memory, faster start)."),
+    "VELD/Enhanced_Monsters": ("kill", "Sell dead enemies, plus danger ranks on scan and Nutcrackers/Masked dropping their shotgun/mask."),
+    "TheFluff/GetLootForKills": ("kill", "Configurable drops for every enemy, modded too: which item, how many, value and chance."),
+    "MamboDancer/MobDrops": ("kill", "Nothing beyond Get Loot For Kills: one random moon scrap from 11 vanilla enemies."),
+    "N4ghtwolf/EnemyLoot": ("kill", "The only one with its own drop items that do things: healing, teleport and speed orbs, a spoon for semi-invincibility."),
+    "Plotection/MoneyForKills": ("kill", "The only one that pays credits (to the bank and/or the quota) per kill."),
+    "doggosuki/Huntdown": ("kill", "The only one with missions: a daily target enemy (some special variants) with a reward."),
+    "Pandemonius/BodyRemover": ("kill", "Host-only: despawns dead enemies after a set time, against lag."),
 }
 
 if __name__ == "__main__":

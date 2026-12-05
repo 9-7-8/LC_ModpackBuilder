@@ -62,6 +62,10 @@ DECISIONS = [
     # shotgun audit 2026-12-05 (QUEUE 5bn, READMEs): BetterShotgun sells shells at the terminal AND spawns them as scrap on moons (all moons, rarity set in its config); BetterShotgunShells does only that (Rend, Dine, Titan)
     ("SalakStudios/BetterShotgunShells", "Hypick/BetterShotgun",
      "Same job (shells in the store and as scrap on moons); BetterShotgun is newer, more downloaded, works on any moon, and also improves the shotgun itself (no misfire, ammo count, reload options)."),
+    # kill monsters audit 2026-12-05 (QUEUE 5bp, decompiled): MobDrops patches KillEnemy on 11 vanilla enemy classes only, each dropping one random scrap of the moon worth 75-250;
+    # GetLootForKills patches EnemyAI.KillEnemyOnOwnerClient (every enemy, modded too) with per-enemy item, amount, value and chance settings
+    ("MamboDancer/MobDrops", "TheFluff/GetLootForKills",
+     "Same job (scrap drops when you kill an enemy); GetLootForKills is newer, more downloaded, covers modded enemies too (MobDrops only 11 vanilla ones, despite its page) and sets the item, amount, value and chance per enemy."),
 ]
 
 # Pairs that pass the rule but aren't clear enough to mark: for her to decide (not applied).
@@ -75,6 +79,13 @@ BORDERLINE = [   # verdicts from the 2026-12-04 code check (decompiled DLLs vs v
      "KEEP BOTH (her call, 2026-12-05; both in Interior fixes > Apparatus with their differences). PARTLY: both punish pulling the apparatus (QUEUE 5bl: \"may be redundant\"), differently: FacilityMeltdown = 2-minute meltdown, explosion, Geiger counter; LethalRadiation = hourly damage and blur inside, apparatus value. FacilityMeltdown is in the friends pack."),
     ("dopadream/BarberMaterialTweaks", "ButteryStancakes/BarberFixes",
      "NO: BarberFixes only fixes AI and sound; it never touches the Barber's material, which is all BarberMaterialTweaks changes. Use both."),
+    # kill monsters audit 2026-12-05 (QUEUE 5bp), READMEs + decompiled MobDrops 1.3.0 / GetLootForKills 1.2.5
+    ("TheFluff/EverythingCanDie", "Lutschlon/EverythingCanDieAlternative",
+     "PARTLY: both make every enemy killable with set health. EverythingCanDie adds death explosions and lets the shotgun set off mines; the Alternative adds an in-game menu, health bars and corpse removal. The Alternative is newer but less downloaded, so the rule fails (it's the one in the friends pack)."),
+    ("Pandemonius/BodyRemover", "Lutschlon/EverythingCanDieAlternative",
+     "PARTLY: the Alternative also removes dead enemies' bodies (configurable), but only as a side part of making everything killable; BodyRemover does only that, host-side."),
+    ("VELD/Enhanced_Monsters", "Entity378/SellBodiesFixed",
+     "PARTLY: both let you sell dead enemies (and say they can't run together). Enhanced Monsters adds danger ranks on scan, and Nutcrackers/Masked dropping their shotgun/mask; Sell Bodies Fixed covers more enemies' bodies and is newer and far more downloaded, but doesn't do the rest."),
     # shotgun audit 2026-12-05 (QUEUE 5bn), from each README/changelog
     ("Entity378/BuyableShotgunPlus", "MegaPiggy/BuyableShotgun",
      "PARTLY: both sell a shotgun at the terminal; Plus also sells ammo (MegaPiggy needs its BuyableShotgunShells for that) and its shotgun is a different item (own name and texture, fires twice as fast, never misfires). Plus is newer but far fewer downloads, so the rule fails."),
