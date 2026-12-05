@@ -1627,7 +1627,8 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-01: tested on its own (with only its dependencies)"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "TwinDimensionalProductions/CoilHeadStare",
@@ -3258,7 +3259,8 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-01: tested on its own (with only its dependencies)"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "Entity378/SellBodiesFixed",
@@ -4240,7 +4242,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "EladNLG/EladsHUD",
@@ -4277,7 +4280,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "DiFFoZ/BepInEx_Faster_Load_AssetBundles_Patcher",
@@ -5060,7 +5064,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "quackandcheese/MinecraftTaigaMoon",
@@ -23441,8 +23446,8 @@
    "sources": [
     "items-top100"
    ],
-   "section": "scrap",
-   "why_here": "",
+   "section": "moons",
+   "why_here": "Adds 4 new moons (was misfiled in Scrap; her call, 2026-12-05).",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -23457,7 +23462,8 @@
     "immersive",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "other"
   },
   {
    "id": "ViViKo/AllTheScrap",
@@ -23515,8 +23521,8 @@
    "sources": [
     "items-top100"
    ],
-   "section": "scrap",
-   "why_here": "",
+   "section": "moons",
+   "why_here": "Adds 12 moons (was misfiled in Scrap; her call, 2026-12-05).",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -23531,7 +23537,8 @@
     "immersive",
     "popular",
     "lll"
-   ]
+   ],
+   "subsection": "other"
   },
   {
    "id": "Scintesto/Scavenger_Plushie",
@@ -23826,7 +23833,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "Anubis/ExtraDaysToDeadline",
@@ -26944,7 +26952,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "Zehs/SellMyScrap",
@@ -26993,8 +27002,8 @@
    "sources": [
     "scrap-top100"
    ],
-   "section": "other",
-   "why_here": "Play in VR.",
+   "section": "hud",
+   "why_here": "Display: play in VR.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -27008,7 +27017,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "display"
   },
   {
    "id": "fivetoofive/DetailedScan",
@@ -27077,7 +27087,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "Swaggies/BetterPaycheck",
@@ -27109,7 +27120,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "Nebulaetrix/ScanFix",
@@ -27276,19 +27288,21 @@
    "sources": [
     "scrap-top100"
    ],
-   "section": "scrap",
-   "why_here": "",
+   "section": "kill-monsters",
+   "why_here": "Killed monsters drop scrap (her call, 2026-12-05).",
    "status": "works",
    "notes": "",
    "pre_v81": true,
    "kind": [
-    "content"
+    "content",
+    "tweak"
    ],
    "vibe": [
     "immersive"
    ],
    "tags": [
     "content",
+    "tweak",
     "immersive",
     "popular",
     "pre-v81"
@@ -27659,7 +27673,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "debit_card_debit/UniqueItemSounds",
@@ -28497,7 +28512,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "DuskWise/WiseWilderness",
@@ -28778,7 +28794,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "Zehs/ZombiesPlush",
@@ -30947,7 +30964,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "Fusition/BetterSpectate",
@@ -31357,7 +31375,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 54 mods, with no errors of its own"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "dopadream/HexiShotgunTweaks",
@@ -31447,8 +31466,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "other",
-   "why_here": "",
+   "section": "hud",
+   "why_here": "Loading screen: title and loading screen looks.",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -31466,7 +31485,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "loading-screen"
   },
   {
    "id": "itekso/SlipperyShotgun",
@@ -31543,7 +31563,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "Unyucord/TransmitPunctuation",
@@ -31997,7 +32018,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "baer1/CompatibleSaves",
@@ -32712,7 +32734,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "Entity378/Lethal_Doors_Fixed",
@@ -32796,8 +32819,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "other",
-   "why_here": "",
+   "section": "hud",
+   "why_here": "Loading screen: the start-up loading screen.",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -32812,7 +32835,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "loading-screen"
   },
   {
    "id": "Swaggies/NaturalHealthRegen",
@@ -33509,7 +33533,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "mattymatty/AdditionalNetworking",
@@ -33865,8 +33890,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "other",
-   "why_here": "",
+   "section": "hud",
+   "why_here": "Loading screen: who hasn't finished loading.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -33880,7 +33905,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "loading-screen"
   },
   {
    "id": "LethalCompanyModding/LCUltrawide_Community",
@@ -33896,8 +33922,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "other",
-   "why_here": "",
+   "section": "hud",
+   "why_here": "Display: ultrawide screens.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -33911,7 +33937,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "display"
   },
   {
    "id": "HQ_Team/ReservedSlotPositionsForInventory",
@@ -34032,7 +34059,8 @@
       ]
      }
     }
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "mrov/WeatherTweaks",
@@ -34278,7 +34306,8 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "Aspect/BetterSprayPaint_v80Fix",
@@ -34638,7 +34667,8 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "subsection": "loading-screen"
   },
   {
    "id": "seechela/CustomPosters",
@@ -35144,7 +35174,8 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "mr_hat/NicheTweaks",
@@ -35426,7 +35457,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "SimonTendo/LCLegDayMod",
@@ -35825,7 +35857,8 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "Azx/LethalCasinoAtmFix",
@@ -36934,7 +36967,8 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "subsection": "loading-screen"
   },
   {
    "id": "ZaboomafooW/CancelJoiningLobby",
@@ -38075,7 +38109,8 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "HQ_Team/FearOverhauledFORK",
@@ -38674,7 +38709,8 @@
     "immersive",
     "popular",
     "new"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "iyeq/Buyable_Kitchen_Knives",
@@ -39332,7 +39368,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "subsection": "hud-main"
   },
   {
    "id": "Crafty_Glitches/HSRBodypillows",
@@ -39652,7 +39689,8 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "PowerFull/Sludgeld",
@@ -45992,6 +46030,104 @@
     "new",
     "lll"
    ]
+  },
+  {
+   "id": "Rozebud/FOV_Adjust",
+   "namespace": "Rozebud",
+   "name": "FOV_Adjust",
+   "description": "Allows you adjust the game's FOV.",
+   "downloads": 1960265,
+   "last_updated": "2023-11-27",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Rozebud-FOV_Adjust-1.1.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "display-2026-12-05"
+   ],
+   "section": "hud",
+   "why_here": "Display: field of view.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "display",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Rumi/FixCameraResolution",
+   "namespace": "Rumi",
+   "name": "FixCameraResolution",
+   "description": "Modifies camera resolution (customizable). Supports fog/visor removal and UI aspect ratio unlock. Compatible with Lethal Config.",
+   "downloads": 126435,
+   "last_updated": "2026-04-19",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Rumi-FixCameraResolution-1.5.3.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "display-2026-12-05"
+   ],
+   "section": "hud",
+   "why_here": "Display: camera resolution.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "display",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "nodelll/kruumys_FixResolution",
+   "namespace": "nodelll",
+   "name": "kruumys_FixResolution",
+   "description": "(Reupload from Nexus) Changes the render resolution to your screens resolution rather than 520p.",
+   "downloads": 104360,
+   "last_updated": "2023-12-05",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/nodelll-kruumys_FixResolution-1.0.0.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "display-2026-12-05"
+   ],
+   "section": "hud",
+   "why_here": "Display: renders at your screen's resolution.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "display",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -46444,6 +46580,11 @@
   "interior-fixes": [
    "interior-fixes-main",
    "apparatus"
+  ],
+  "hud": [
+   "hud-main",
+   "display",
+   "loading-screen"
   ],
   "ship-looks": [
    "ship-looks-main",
