@@ -75,8 +75,7 @@ namespace ModpackBuilderSmokeTest
                 lock (errors)
                 {
                     if (type == LogType.Exception) exceptionCount++; else errorCount++;
-                    if (firstError == null) firstError = $"[{phase}] {type}: {(msg ?? "").Split('
-')[0]}";
+                    if (firstError == null) firstError = $"[{phase}] {type}: {(msg ?? "").Split('\n')[0]}";
                     if (errors.Length < 400000)
                         errors.AppendLine($"[{phase}] {type}: {msg}\n    {string.Join("\n    ", (stack ?? "").Split('\n').Where(l => l.Trim().Length > 0).Take(6))}");
                 }
