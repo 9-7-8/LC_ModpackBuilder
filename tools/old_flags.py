@@ -18,6 +18,12 @@ OLD = {
     "Flof/MemeSoundboard": [("null displayText", "Modpack Harmonizer's MemeSoundboard part fixes it")],
     "Caigan/Tokucade_Scrap": [("goldencheese", "Modpack Harmonizer's Tokucade Scrap part fixes it")],
     "flerouwu/LC_FastStartup": [("Failed to remove splash screen", "Modpack Harmonizer's Startup part fixes it")],
+    "ProjectSCP/SCP3199": [("Tag: treat is not defined", "Modpack Harmonizer's SCP-3199 part fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
+    "ProjectSCP/SCP966": [("NullReferenceException in its DoAIInterval", "Modpack Harmonizer's SCP-966 part fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
+    "ProjectSCP/SCP4666": [("ChangePlayerSizeRpc", "Modpack Harmonizer's SCP-4666 part fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
+    "necrowing/DramaMask": [("Undefined target method", "Modpack Harmonizer's v81 call fixer fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
+    "Sconeys/AnomalousDucks": [("pre-v81 parameters", "Modpack Harmonizer's v81 call fixer fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
+    "Goobius/Scary_Coil_Head": [("pre-v81 parameters", "Modpack Harmonizer's v81 call fixer fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
 }
 
 
