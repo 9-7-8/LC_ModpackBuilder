@@ -34028,7 +34028,7 @@
    ],
    "section": "interior-fixes",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "kind": [
@@ -34043,6 +34043,10 @@
     "popular"
    ],
    "subsection": "interior-fixes-main",
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-05: tested on its own (with only its dependencies)"
+   },
    "audited": "2026-12-05: V70PoweredLights Fix vs the interior fixes on the list and in the friends pack (QUEUE 5bo)",
    "unique": "The only one that makes the lights in the Manor rooms added in v70 (kitchen, bedrooms, bathroom, pool, garage, birthday room) go dark, with the off/flicker sounds, when the breaker or the apparatus cuts the power; vanilla leaves them on."
   },
@@ -47423,7 +47427,7 @@
    ],
    "section": "brutal-company",
    "why_here": "Its own Brutal-style mod: moon heat, a points system and its own UI.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "kind": [
@@ -47440,6 +47444,10 @@
     "popular",
     "pre-v81"
    ],
+   "tested": {
+    "level": "solo",
+    "how": "2026-12-05: tested on its own (with only its dependencies)"
+   },
    "audited": "2026-12-05: Brutal Company section (QUEUE 5e)",
    "unique": "The only one with moon heat, a points system and its own on-screen UI."
   },
