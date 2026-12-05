@@ -2324,7 +2324,9 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-01: tested on its own (with only its dependencies)"
-   }
+   },
+   "audited": "2026-12-05: Scan section (QUEUE 5ce)",
+   "unique": "Lists each scanned item's price, their total, and which items would meet the quota."
   },
   {
    "id": "LethalResonance/LETHALRESONANCE",
@@ -3913,7 +3915,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Scan section (QUEUE 5ce)",
+   "unique": "The only one that lets you hold the scan button instead of pressing it again and again."
   },
   {
    "id": "TeamXiaolan/DawnLib",
@@ -16164,7 +16168,9 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-01: tested on its own (with only its dependencies)"
-   }
+   },
+   "audited": "2026-12-05: Scan section (QUEUE 5ce)",
+   "unique": "The only enemy scan: a terminal command listing which enemies are on the moon and how many."
   },
   {
    "id": "ProjectSCP/SCP173",
@@ -27219,7 +27225,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Scan section (QUEUE 5ce)",
+   "unique": "A terminal command listing every scrap item still outside the ship, with its value."
   },
   {
    "id": "LethalCompanyModding/RuntimeIcons",
@@ -27323,7 +27331,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Scan section (QUEUE 5ce)",
+   "unique": "The terminal's scan shows true scrap values, and works in orbit for the ship's total."
   },
   {
    "id": "ThePotato/scanForItemsFix",
@@ -27357,7 +27367,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 36 mods, with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Scan section (QUEUE 5ce)",
+   "unique": "Only fixes the terminal scan printing [scanForItems] instead of results."
   },
   {
    "id": "RedCrowbar/BuffedPresents",
@@ -27553,9 +27565,9 @@
    ],
    "superseded_by": "TheFluff/GetLootForKills",
    "superseded_why": "Same job (scrap drops when you kill an enemy); GetLootForKills is newer, more downloaded, covers modded enemies too (MobDrops only 11 vanilla ones, despite its page) and sets the item, amount, value and chance per enemy.",
+   "needed_by": [],
    "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
-   "unique": "Nothing beyond Get Loot For Kills: one random moon scrap from 11 vanilla enemies.",
-   "needed_by": []
+   "unique": "Nothing beyond Get Loot For Kills: one random moon scrap from 11 vanilla enemies."
   },
   {
    "id": "ohotdog/LootableMusicTapes",
@@ -28792,7 +28804,9 @@
     "immersive",
     "popular",
     "pre-v81"
-   ]
+   ],
+   "audited": "2026-12-05: Scan section (QUEUE 5ce)",
+   "unique": "Just one popup with the ship's scrap total when you scan inside it."
   },
   {
    "id": "Konspat/TooManyItems",
@@ -31216,7 +31230,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Scan section (QUEUE 5ce)",
+   "unique": "The only one that lights up the dark around you with each scan."
   },
   {
    "id": "TestAccount666/PoisonPuffer",
@@ -32850,7 +32866,9 @@
     "immersive",
     "new",
     "pre-v81"
-   ]
+   ],
+   "audited": "2026-12-05: Scan section (QUEUE 5ce)",
+   "unique": "Shows a luck scan node on furniture that gives luck."
   },
   {
    "id": "WhiteSpike/Extend_Deadline",
@@ -34789,7 +34807,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Scan section (QUEUE 5ce)",
+   "unique": "Replaces the scan itself: up to 666 nodes, animations, colours, better performance."
   },
   {
    "id": "PowerFull/PowerSounds",
@@ -35846,7 +35866,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 48 mods, with no errors of its own"
-   }
+   },
+   "audited": "2026-12-05: Scan section (QUEUE 5ce)",
+   "unique": "The only one that makes tools (flashlights, shovels... modded too) scannable."
   },
   {
    "id": "dragonmcmx/AudibleHydraulics",

@@ -10,6 +10,7 @@ AUDITS = {   # key: (date, what was audited, where the notes are)
     "firing": ("2026-12-05", "Fired / team wipe section (QUEUE 5bh)", "../modpack-builder-firing-audit-2026-12-05.md (local)"),
     "shotgun": ("2026-12-05", "Gear > Shotgun (QUEUE 5bn)", "tools/supersede.py DECISIONS/BORDERLINE, shotgun audit comments"),
     "kill": ("2026-12-05", "Kill monsters section (QUEUE 5bp)", "tools/supersede.py DECISIONS/BORDERLINE, kill monsters audit comments"),
+    "scan": ("2026-12-05", "Scan section (QUEUE 5ce)", "tools/supersede.py BORDERLINE, scan audit comments"),
     "apparatus": ("2026-12-05", "Facility Meltdown vs Lethal Radiation (QUEUE 5bl)", "../modpack-builder-firing-audit-2026-12-05.md (local)"),
 }
 
@@ -56,6 +57,18 @@ AUDITED = {   # id: (audit key, unique line)
     "Plotection/MoneyForKills": ("kill", "The only one that pays credits (to the bank and/or the quota) per kill."),
     "doggosuki/Huntdown": ("kill", "The only one with missions: a daily target enemy (some special variants) with a reward."),
     "Pandemonius/BodyRemover": ("kill", "Host-only: despawns dead enemies after a set time, against lag."),
+    # scan
+    "PopleZoo/BetterItemScan": ("scan", "Lists each scanned item's price, their total, and which items would meet the quota."),
+    "FutureSavior/Hold_Scan_Button": ("scan", "The only one that lets you hold the scan button instead of pressing it again and again."),
+    "299792458/ScanForEnemies": ("scan", "The only enemy scan: a terminal command listing which enemies are on the moon and how many."),
+    "fivetoofive/DetailedScan": ("scan", "A terminal command listing every scrap item still outside the ship, with its value."),
+    "Nebulaetrix/ScanFix": ("scan", "The terminal's scan shows true scrap values, and works in orbit for the ship's total."),
+    "ThePotato/scanForItemsFix": ("scan", "Only fixes the terminal scan printing [scanForItems] instead of results."),
+    "DaanSmoki/ShipLootTotal": ("scan", "Just one popup with the ship's scrap total when you scan inside it."),
+    "DBJ/BetterScanVision": ("scan", "The only one that lights up the dark around you with each scan."),
+    "XuXiaolan/ScannableLuck": ("scan", "Shows a luck scan node on furniture that gives luck."),
+    "TestAccount666/GoodItemScan": ("scan", "Replaces the scan itself: up to 666 nodes, animations, colours, better performance."),
+    "TestAccount666/ScannableTools": ("scan", "The only one that makes tools (flashlights, shovels... modded too) scannable."),
 }
 
 if __name__ == "__main__":
