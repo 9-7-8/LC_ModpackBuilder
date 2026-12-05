@@ -210,6 +210,7 @@ const TAGS = {
   "new":     { label: "NEW",     color: "#9cf06b", title: "First published in the last 12 months." },
   "deprecated": { label: "DEPRECATED", color: "#8a8a8a", title: "Its author marked it deprecated on Thunderstore." },
   "superseded": { label: "SUPERSEDED", color: "#8a8a8a", title: "A newer, more downloaded mod does the same job (see the line under it)." },
+  "leave-out": { label: "LEAVE IT OUT", color: "#8a8a8a", title: "Our advice is to leave it out of a pack (the reason is in its notes)." },
   "needs-deprecated": { label: "NEEDS DEPRECATED", color: "#b0b0b0", title: "Depends on a package its author marked deprecated." },
   "needs-patch": { label: "NEEDS PATCH", color: "#ffd23f", title: "Works on v81 with a patch that's added automatically when you pick it." },
   "mine":    { label: "OUR MOD",  color: "#ffffff", title: "Made by us." },
@@ -228,8 +229,9 @@ const moonTitle = m => (m.game_names && m.game_names.length)
   ? (m.game_names.length > 4 ? m.game_names.slice(0, 4).join(", ") + ` +${m.game_names.length - 4} more` : m.game_names.join(", ")) : null;
 const sortName = m => (moonTitle(m) || m.name).replace(/^[\d\s\-_]+/, "").toLowerCase();
 
-let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, hideDeprecated = true, hideUntested = false, hideUntestedOld = false, hiddenTags = new Set(), visible = {};
+let data, pkgs = {}, shown = new Set(Object.keys(STATUS)), hideOld = false, hideBroken = true, hideDeprecated = true, hideLeaveOut = true, hideUntested = false, hideUntestedOld = false, hiddenTags = new Set(), visible = {};
 const isBroken = m => !!(m.broken_v81 || m.broken_via);
+const isLeaveOut = m => (m.tags || []).includes("leave-out");   // hidden by default (her ask, 2026-12-05)
 const isRetired = m => (m.tags || []).includes("deprecated") || (m.tags || []).includes("superseded");   // hidden by default (her rule, 2026-12-04)
 let closed = new Set(JSON.parse(localStorage.getItem("mb-closed") || "[]"));
 const seenGroups = new Set(JSON.parse(localStorage.getItem("mb-groups-seen") || "[]"));
@@ -507,7 +509,7 @@ function render() {
   for (const key of data.sections) {
     let html = "";
     const [label, blurb] = SECTION_INFO[key] || [key, ""];
-    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(m.tags || []).some(t => hiddenTags.has(t)) && !(hideBroken && isBroken(m)) && !(hideDeprecated && isRetired(m)) &&
+    const mods = data.mods.filter(m => m.section === key && shown.has(m.status) && !(hideOld && m.pre_v81) && !(hideUntested && m.status === "untested") && !(hideUntestedOld && m.status === "untested" && m.pre_v81) && !(m.tags || []).some(t => hiddenTags.has(t)) && !(hideBroken && isBroken(m)) && !(hideDeprecated && isRetired(m)) && !(hideLeaveOut && isLeaveOut(m)) &&
       (!q || [m.name, m.title || "", m.namespace, m.description, m.notes, ...(m.game_names || [])].join(" ").toLowerCase().includes(q)))
       .sort(key === "moons" ? (a, b) => sortName(a).localeCompare(sortName(b)) : (a, b) => b.downloads - a.downloads)
       .sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0));
@@ -566,7 +568,7 @@ function render() {
   }
   const inGroup = {};
   for (const [gk, g] of Object.entries(data.section_groups || {})) for (const k of g.sections) inGroup[k] = gk;
-  const filtering = hideDeprecated || hiddenTags.size || hideOld || hideUntested || hideUntestedOld || q || shown.size < Object.keys(STATUS).length;
+  const filtering = hideDeprecated || hideLeaveOut || hiddenTags.size || hideOld || hideUntested || hideUntestedOld || q || shown.size < Object.keys(STATUS).length;
   const keep = k => secCount[k] > 0 || !filtering;
   const entries = [];
   for (const key of data.sections) if (!inGroup[key]) entries.push([(SECTION_INFO[key] || [key])[0], key, null]);
@@ -718,6 +720,12 @@ Promise.all([
   dp.textContent = dpLabel();
   dp.onclick = () => { hideDeprecated = !hideDeprecated; dp.textContent = dpLabel(); render(); };
   f.appendChild(dp);
+  // mods we advise leaving out are hidden by default too (her ask, 2026-12-05)
+  const lo = document.createElement("button");
+  const loLabel = () => `${hideLeaveOut ? "Show" : "Hide"} "leave it out" (${d.mods.filter(isLeaveOut).length})`;
+  lo.textContent = loLabel();
+  lo.onclick = () => { hideLeaveOut = !hideLeaveOut; lo.textContent = loLabel(); render(); };
+  f.appendChild(lo);
   document.getElementById("foot").textContent =
     `${d.mods.length} mods listed. Download counts and dates from Thunderstore on ${d.updated}. Dates are when the mod was last updated, not proof it works on ${d.game_version}.`;
   document.getElementById("q").addEventListener("input", render);

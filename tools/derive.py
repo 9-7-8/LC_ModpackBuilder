@@ -1,7 +1,7 @@
 """python -I tools/derive.py
 Recomputes the fields in data/mods.json that come from other data. Run it after any fetch or test.
 - tags: "pre-v81" (pre_v81), "lll" (LethalLevelLoader anywhere in its dependencies, from data/packages.json),
-  "errors" (has test_flags), "superseded" (superseded_by, from tools/supersede.py). New tags also need an entry in TAGS in index.html.
+  "errors" (has test_flags), "superseded" (superseded_by, from tools/supersede.py), "leave-out" (notes start with "Leave it out"). New tags also need an entry in TAGS in index.html.
 - broken_via: listed mods it depends on (at any depth) that are broken_v81; the page turns those rows red too.
 - game_names: in-game moon names from data/moon-names.json (moons only)."""
 import json, os, datetime
@@ -40,6 +40,7 @@ for m in d["mods"]:
     dv = sorted(k for k in closure(key) - {key} if pk.get(k, {}).get("deprecated"))
     if dv: tags.append("needs-deprecated"); m["deprecated_via"] = dv
     else: m.pop("deprecated_via", None)
+    if str(m.get("notes", "")).startswith("Leave it out"): tags.append("leave-out")   # hidden by default (her ask, 2026-12-05)
     if m.get("pre_v81"): tags.append("pre-v81")
     if key != "IAmBatby-LethalLevelLoader" and "IAmBatby-LethalLevelLoader" in closure(key): tags.append("lll")
     m["tags"] = tags

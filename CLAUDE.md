@@ -62,3 +62,4 @@ The site should produce a code you paste into r2modman / Thunderstore Mod Manage
 ## House rules
 - Same as the top-level `CLAUDE.md`. Never name her in any file that goes to GitHub (`SPEC-raw.md` is gitignored for that reason); run the name check from memory (`no-name-in-github-files`) before each commit.
 - Push after every change (public repo 9-7-8/LC_ModpackBuilder, her standing rule); anonymous identity, name check first.
+- **Hide "leave it out" (her ask, 2026-12-05: "modpack builder should hide by default all the mods labeled \"leave it out\""):** `derive.py` tags a mod `leave-out` when its notes start with "Leave it out"; the page hides those by default under their own toggle, "Show \"leave it out\" (N)".
