@@ -20,6 +20,7 @@ OLD = {
     "flerouwu/LC_FastStartup": [("Failed to remove splash screen", "Modpack Harmonizer's Startup part fixes it")],
     "ProjectSCP/SCP3199": [("Tag: treat is not defined", "Modpack Harmonizer's SCP-3199 part fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
     "ProjectSCP/SCP966": [("NullReferenceException in its DoAIInterval", "Modpack Harmonizer's SCP-966 part fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
+    "MikuOreo/Fairer_Fire_Exits": [("GameNetworkManager.Disconnect prefix", "Modpack Harmonizer's Fairer Fire Exits part fixes it (game run 2026-12-05, MB-MHApparatus-value: closed while hosting, 0 errors; Harmonizer 0.1.7)")],
     "ProjectSCP/SCP4666": [("ChangePlayerSizeRpc", "Modpack Harmonizer's SCP-4666 part fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
     "necrowing/DramaMask": [("Undefined target method", "Modpack Harmonizer's v81 call fixer fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
     "Sconeys/AnomalousDucks": [("pre-v81 parameters", "Modpack Harmonizer's v81 call fixer fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
