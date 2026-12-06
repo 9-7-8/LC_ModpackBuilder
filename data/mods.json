@@ -46310,7 +46310,7 @@
    "section": "kill-monsters",
    "why_here": "",
    "status": "works",
-   "notes": "Friends pack, 2026-12-04: 1.4.4 with Progressive Deadline 2.0.0: the deadline never comes (\"1 day left\" three days running). Fixed in Modpack Harmonizer 0.1.4 (pre-release; checked in a simulation, not yet in game).",
+   "notes": "Deprecated here (2026-12-05): the kills it pays for are already paid by Sell Bodies, GetLootForKills and Huntdown in most packs, and its quota patch causes a stuck deadline with AutoFlyToCompany and a host/client 'quota so far' mismatch. Out of the friends pack; Modpack Harmonizer's MoneyForKills parts are kept as they are but no longer updated. Friends pack, 2026-12-04: 1.4.4 with Progressive Deadline 2.0.0: the deadline never comes (\"1 day left\" three days running). Fixed in Modpack Harmonizer 0.1.4 (pre-release; checked in a simulation, not yet in game).",
    "pre_v81": false,
    "patcher_note": "Modpack Harmonizer's kill enemies part: Its credits can be stopped for kills without a player (checked: Our game check). Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice (checked: Its decompiled code; the simulation below. Not in game). Modpack Harmonizer's Kill money part: MoneyForKills' bounties with the game's despawns: it pays only for real deaths, once per enemy (checked: Its decompiled code (the DLL in the friends pack is the same file as Thunderstore's...).",
    "patched_by": "9_7_8/Modpack_Harmonizer",
@@ -46323,7 +46323,8 @@
    "tags": [
     "tweak",
     "immersive",
-    "popular"
+    "popular",
+    "deprecated"
    ],
    "tested": {
     "level": "group",
@@ -46491,7 +46492,9 @@
     }
    ],
    "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
-   "unique": "The only one that pays credits (to the bank and/or the quota) per kill."
+   "unique": "The only one that pays credits (to the bank and/or the quota) per kill.",
+   "deprecated": true,
+   "needed_by": []
   },
   {
    "id": "TheFluff/EverythingCanDie",
