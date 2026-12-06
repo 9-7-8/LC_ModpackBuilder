@@ -14134,7 +14134,7 @@
    "section": "brutal-company",
    "why_here": "The base mod: random events each landing (40+); now kept up by new maintainers.",
    "status": "untested",
-   "notes": "Friends pack, 2026-12-04: 0.13.22 logs harmless errors (see the warning above), plus \"Enemy prefab is null\" when an event adds an enemy, and on a client in someone else's lobby one \"Write permissions (Server) for this client instance is not allowed\" from its event text. It still runs; a Modpack Harmonizer fix is planned.",
+   "notes": "Friends pack, 2026-12-04: 0.13.22 logs harmless errors (see the warning above), plus \"Enemy prefab is null\" when an event adds an enemy, and on a client in someone else's lobby one \"Write permissions (Server) for this client instance is not allowed\" from its event text. It still runs; a Modpack Harmonizer fix is planned. Friends pack, 2026-12-06 (update D7): dropped from the pack, its random events were often unfair in play (the players' call).",
    "pre_v81": false,
    "test_flags": [
     "Friends pack 5d, 2026-12-04 (with Blame Finder): (1) NullReferenceException at start-up: it reads Mimics' spawn-weight NetworkVariables as static fields (Mimics 2.7.4 has them per instance), so its compatibility events after Mimics are never added; (2) \"Failed to destroy network objects.\" twice per ship leave; (3) when it restores a moon's enemy list as the ship leaves, a vent already set to spawn an enemy it had added throws ArgumentOutOfRangeException every frame until the moon unloads (193 in one run). It still runs."
