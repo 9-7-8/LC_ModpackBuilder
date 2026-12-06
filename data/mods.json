@@ -4642,7 +4642,11 @@
    "section": "performance",
    "why_here": "",
    "status": "untested",
-   "notes": "",
+   "notes": "Friends pack D3, 2026-12-06: added with BaconMemory 1.1.0 after a two-copy LAN run (Outpost 31). LZ4 copies of bundles go in the game folder's Cache/AssetBundles (about 1.5 GB for the pack); copies unused for 7 days are deleted.",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: two-copy LAN run (host + client) with the Core essentials, BaconMemory, Enemy Sound Fixes and four moons, with Blame Finder: joined, landed on Outpost 31, same scrap on both sides, took off, no errors of its own"
+   },
    "pre_v81": false,
    "sources": [
     "top100"
