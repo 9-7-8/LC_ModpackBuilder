@@ -105,7 +105,7 @@ LIVE_DATE = "2026-12-04"
 NOBODY = " Nobody has played it with a second player yet."
 TESTED = {
     "9_7_8/Modpack_Harmonizer": ("lan", "2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run." + NOBODY),
-    "9_7_8/CompanyRnD": ("lan", "2026-12-02: 0.5.4 in an automated host + client run (two game copies on one PC). 0.5.3 passed its full in-game self-test (160 of 160, one player). 0.5.5 is 0.5.4 without the test code and hasn't been run in the game." + NOBODY),
+    "9_7_8/CompanyRnD": ("lan", "2026-12-06 (0.6.0): in-game self-test 174 of 174 with the Core essentials and Blame Finder, and an automated two-copy LAN run at the Company (a guest hands scrap to the robot and confirms the finished research; host 12 of 12, guest 10 of 10, 0 differences)." + NOBODY),
     "9_7_8/SuitTailor": ("lan", "2026-12-03: 0.3.0 in automated host + client runs (its own self-test, with and without MoreCompany); 0.3.1's menu checks and 0.3.2 in the friends pack run, one player." + NOBODY),
     "9_7_8/LazyMoons": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC) passed; 2026-11-28: memory and landing runs, one player." + NOBODY),
     "9_7_8/CrewExpendable": ("lan", "2026-12-03: 0.1.3 in an automated host + client run with our other mods; 0.1.4's in-game self-test passed (75 of 75, one player)." + NOBODY),
