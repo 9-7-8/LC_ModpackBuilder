@@ -48122,11 +48122,116 @@
      }
     }
    ],
-   "tags": [],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ],
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ]
+  },
+  {
+   "id": "SpookyBuddy/MapImprovements",
+   "namespace": "SpookyBuddy",
+   "name": "MapImprovements",
+   "description": "Improvements to the various Moons. Can be used as a tool to create improvements for custom moons too.",
+   "downloads": 131262,
+   "last_updated": "2025-04-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SpookyBuddy-MapImprovements-0.9.8.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "moons",
+    "hazards",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "ship-operator-2026-12-05"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Map/radar changes for the ship operator (her ask 2026-12-05: tools for ship guy)",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81",
+    "lll"
+   ],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ]
+  },
+  {
+   "id": "MrHydralisk/EnhancedRadarBooster",
+   "namespace": "MrHydralisk",
+   "name": "EnhancedRadarBooster",
+   "description": "Mod for Lethal Company, that enhance Radar Booster",
+   "downloads": 715051,
+   "last_updated": "2026-05-15",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MrHydralisk-EnhancedRadarBooster-1.8.2.png",
+   "thunderstore_tags": [
+    "clientside",
+    "equipment"
+   ],
+   "sources": [
+    "ship-operator-2026-12-05"
+   ],
+   "section": "gear",
+   "why_here": "Better radar boosters (her ask 2026-12-05: tools for ship guy)",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "subsection": "gear-tweaks",
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ],
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ]
+  },
+  {
+   "id": "V0id/HauntedHarpistFix",
+   "namespace": "V0id",
+   "name": "HauntedHarpistFix",
+   "description": "Preloader compatibility patch fixing MissingMethodException and MissingFieldException crashes in Bob123's Haunted Harpist for modern Lethal Company versions.",
+   "downloads": 1178,
+   "last_updated": "2026-09-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/V0id-HauntedHarpistFix-1.0.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -48563,8 +48668,7 @@
   "GooberTeam/PoppyPlaytimeSound",
   "funO/Chaotic_Company",
   "Bknibb/BrutalCompanyMinusCurrentEventsCommand",
-  "Nips/Brutal_Company_Plus",
-  "SEXO67/DinguPet"
+  "Nips/Brutal_Company_Plus"
  ],
  "subsections": {
   "cosmetics-suits": [
