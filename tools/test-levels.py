@@ -60,6 +60,7 @@ BLAME_RUNS = [
     ("friends-pack/group-logs/next-2026-12-05-blame.txt", "2026-12-05", "friends pack update"),
     ("friends-pack/group-logs/hands-2026-12-05-blame.txt", "2026-12-05", "friends pack update with Lethal Hands"),
     ("friends-pack/group-logs/ffe-2026-12-05-blame.txt", "2026-12-05", "friends pack update with Fairer Fire Exits"),
+    ("friends-pack/group-logs/D2-2026-12-06-blame.txt", "2026-12-06", "friends pack D2: landed on and took off from each of ten new moons"),
     ("friends-pack/group-logs/5m-test-run2/BlameFinder-report.txt", "2026-12-05", "5m re-test: core set + Haunted Harpist, Rolling Chair, SCP-999, SCP-087-B, CreepyGirl"),
     ("modpack-harmonizer/test-logs/2026-12-05-MB-MHCasino2/BlameFinder-report.txt", "2026-12-05", "Modpack Harmonizer's Lethal Casino run"),
     ("modpack-harmonizer/test-logs/2026-12-05-MB-MHSymb-fix1/BlameFinder-report.txt", "2026-12-05", "Modpack Harmonizer's Symbiosis run"),
@@ -224,6 +225,19 @@ for s, date, label in _reports:
     for mid in loaded - own - NOT_CREDITED:
         give(mid, "group", f"{date}: loaded in a group of {len(loaded)} mods ({label}), with no errors of its own")
         if by.get(mid, {}).get("status") == "untested": by[mid]["status"] = "works"
+# moon tours: moons with no plugin of their own (pure LethalLevelLoader bundles) never show in a Blame Finder plugin list,
+# so the tour credits them by hand: mod -> (date, note). friends-pack/group-logs/D2-2026-12-06-smoke.txt (+ -blame.txt).
+MOON_TOURS = {
+    m: ("2026-12-06", "in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again, no errors of its own")
+    for m in ("Magic_Wesley/Junic", "DemonMae/Halation_moon", "DemonMae/Amantia_Moon", "DemonMae/Makron_moon",
+              "TheWildSkelaah/81Deadlock", "Magic_Wesley/Asteroid13", "Magic_Wesley/Dreck", "Nikki/130_Gorgonzola")}
+MOON_TOURS["Beaniebe/5_Halcyon"] = ("2026-12-06", "in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again. "
+                                    "One Baboon hawk from Brutal Company Minus' Baboon Horde event logged \"eliminated all possible nodes\" 150 times (stood still); not seen on other moons")
+MOON_TOURS["Tolian/Crystallum"] = ("2026-12-06", "in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again. "
+                                   "One harmless error of its own on landing (its LavaEmissionMove: the lava material has no _EmissionMap)")
+for mid, (date, note) in MOON_TOURS.items():
+    give(mid, "group", f"{date}: {note}")
+    if by.get(mid, {}).get("status") == "untested": by[mid]["status"] = "works"
 for mid, date in SOLO.items():
     give(mid, "solo", f"{date}: tested on its own (with only its dependencies)")
 for mid, note in LAN.items():

@@ -57,7 +57,7 @@ namespace ModpackBuilderSmokeTest
         internal partial class Driver : MonoBehaviour
         {
             const string SaveName = "MBSmokeTest";
-            static float GiveUpAfter => KillTestsWanted ? 2400f : 900f;
+            static float GiveUpAfter => KillTestsWanted ? 2400f : Arg("--mb-moons=") != null ? 1750f : 900f;
             readonly StringBuilder steps = new StringBuilder(), errors = new StringBuilder();
             string phase = "loading";
             int errorCount, exceptionCount;
@@ -223,6 +223,10 @@ namespace ModpackBuilderSmokeTest
                 if (sor == null || sor.localPlayerController == null) { Finish("INCOMPLETE"); yield break; }
                 yield return new WaitForSecondsRealtime(15f);
 
+                // --mb-moons=A,B,C: a moon tour instead of the one landing (2026-12-06, friends pack D2: land on each new moon)
+                string tour = Arg("--mb-moons=");
+                if (tour != null) { yield return MoonTour(sor, tour.Split(',').Select(s => s.Trim()).Where(s => s.Length > 0).ToArray()); yield break; }
+
                 string moon = Arg("--mb-moon="), find = Arg("--mb-find=");
                 if (moon != null)
                 {
@@ -272,6 +276,62 @@ namespace ModpackBuilderSmokeTest
                 yield return new WaitForSecondsRealtime(20f);
                 Step(sor.localPlayerController != null && !sor.localPlayerController.isPlayerDead, "alive again in orbit");
                 Finish(sor.inShipPhase ? "DONE" : "INCOMPLETE");
+            }
+
+            static string Commit() { try { return $"{System.Diagnostics.Process.GetCurrentProcess().PrivateMemorySize64 / 1048576:N0} MB"; } catch { return "?"; } }
+
+            /// <summary>--mb-moons: for each moon, route there, land, check the interior was built, stay a few seconds
+            /// (--mb-stay=, default 12), pull the lever (EndGameServerRpc as host) and wait until the ship is back in orbit.
+            /// Nobody dies. The throwaway save's deadline is pushed back before each landing so the crew is never fired
+            /// mid-tour. Each step line gives the game's commit (private bytes) at that moment.</summary>
+            IEnumerator MoonTour(StartOfRound sor, string[] names)
+            {
+                int ok = 0;
+                float stay = float.TryParse(Arg("--mb-stay="), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var s) && s > 0 ? s : 12f;
+                foreach (var moon in names)
+                {
+                    phase = $"routing to {moon}";
+                    if (TimeOfDay.Instance != null) TimeOfDay.Instance.timeUntilDeadline = TimeOfDay.Instance.totalTime * 3f;
+                    int id = Array.FindIndex(sor.levels, l => l != null && l.sceneName == moon);
+                    if (id < 0) id = Array.FindIndex(sor.levels, l => l != null && l.PlanetName != null && l.PlanetName.IndexOf(moon, StringComparison.OrdinalIgnoreCase) >= 0);
+                    if (id < 0) { Step(false, $"{moon}: no moon by that name"); continue; }
+                    var term = FindObjectOfType<Terminal>();
+                    sor.ChangeLevelServerRpc(id, term != null ? term.groupCredits : 0);
+                    yield return new WaitForSecondsRealtime(2f);
+                    for (float t = 0; t < 30 && sor.travellingToNewLevel; t += 0.5f) yield return new WaitForSecondsRealtime(0.5f);
+                    yield return new WaitForSecondsRealtime(3f);
+                    string planet = sor.currentLevel?.PlanetName ?? moon;
+                    if (sor.currentLevel == null || sor.currentLevel.levelID != sor.levels[id].levelID) { Step(false, $"{moon}: routing didn't reach it (now at {planet})"); continue; }
+
+                    phase = $"landing on {planet}";
+                    sor.StartGameServerRpc();
+                    for (float t = 0; t < 240 && !(sor.shipHasLanded && RoundManager.Instance.dungeonCompletedGenerating); t += 1f) yield return new WaitForSecondsRealtime(1f);
+                    bool built = RoundManager.Instance.dungeonCompletedGenerating;
+                    string flow = "?";
+                    try   // by reflection: DunGen isn't referenced
+                    {
+                        object g = typeof(RoundManager).GetField("dungeonGenerator")?.GetValue(RoundManager.Instance);
+                        object gen = g?.GetType().GetProperty("Generator")?.GetValue(g);
+                        object fl = gen?.GetType().GetProperty("DungeonFlow")?.GetValue(gen) ?? gen?.GetType().GetField("DungeonFlow")?.GetValue(gen);
+                        flow = (fl as UnityEngine.Object)?.name ?? "?";
+                    }
+                    catch { }
+                    Step(sor.shipHasLanded && built, $"landed on {planet} (interior built: {built}, {flow}); commit {Commit()}");
+                    if (!sor.shipHasLanded) { Finish("INCOMPLETE"); yield break; }
+
+                    phase = $"on {planet}";
+                    yield return new WaitForSecondsRealtime(stay);
+                    phase = $"taking off from {planet}";
+                    sor.EndGameServerRpc(0);
+                    for (float t = 0; t < 180 && !sor.inShipPhase; t += 1f) yield return new WaitForSecondsRealtime(1f);
+                    yield return new WaitForSecondsRealtime(12f);
+                    bool orbit = sor.inShipPhase && sor.localPlayerController != null && !sor.localPlayerController.isPlayerDead;
+                    Step(orbit, $"took off from {planet}, back in orbit; commit {Commit()}");
+                    if (!orbit) { Finish("INCOMPLETE"); yield break; }
+                    if (built) ok++;
+                }
+                phase = "in orbit";
+                Finish(ok == names.Length ? "DONE" : "INCOMPLETE");
             }
 
             void Finish(string how)

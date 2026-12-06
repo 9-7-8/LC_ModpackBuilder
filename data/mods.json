@@ -5669,7 +5669,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "tags": [
@@ -5687,7 +5687,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again, no errors of its own"
+   }
   },
   {
    "id": "RealeStudios/CastleGrounds",
@@ -6507,7 +6511,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "tags": [
@@ -6525,7 +6529,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again, no errors of its own"
+   }
   },
   {
    "id": "luakite/Vacuity_Moon",
@@ -7331,7 +7339,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "tags": [
@@ -7349,7 +7357,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again. One harmless error of its own on landing (its LavaEmissionMove: the lava material has no _EmissionMap)"
+   }
   },
   {
    "id": "Crafty/LunarConfig",
@@ -7563,7 +7575,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "tags": [
@@ -7581,7 +7593,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again, no errors of its own"
+   }
   },
   {
    "id": "WaterGun/57_Harbringer",
@@ -7800,7 +7816,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "tags": [
@@ -7818,7 +7834,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again, no errors of its own"
+   }
   },
   {
    "id": "SillySquad/Selenes_Choice",
@@ -8678,7 +8698,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "tags": [
@@ -8696,7 +8716,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again, no errors of its own"
+   }
   },
   {
    "id": "Magic_Wesley/Core",
@@ -9853,7 +9877,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "tags": [
@@ -9871,7 +9895,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again, no errors of its own"
+   }
   },
   {
    "id": "DemonMae/Calypso_moon",
@@ -10322,7 +10350,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "tags": [
@@ -10341,7 +10369,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again, no errors of its own"
+   }
   },
   {
    "id": "DemonMae/Scald_moon",
@@ -12371,7 +12403,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "tags": [
@@ -12389,7 +12421,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again, no errors of its own"
+   }
   },
   {
    "id": "TheWildSkelaah/28Terra",
@@ -12924,7 +12960,7 @@
    ],
    "section": "moons",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "tags": [
@@ -12942,7 +12978,11 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: in the ~222-mod friends pack (D2 moon tour, with Blame Finder): landed, interior built, took off again. One Baboon hawk from Brutal Company Minus' Baboon Horde event logged \"eliminated all possible nodes\" 150 times (stood still); not seen on other moons"
+   }
   },
   {
    "id": "Beaniebe/42_Nephrite",
@@ -23184,7 +23224,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "kind": [
@@ -23198,7 +23238,11 @@
     "immersive",
     "popular"
    ],
-   "subsection": "scrap-content"
+   "subsection": "scrap-content",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: loaded in a group of 187 mods (friends pack D2: landed on and took off from each of ten new moons), with no errors of its own"
+   }
   },
   {
    "id": "AinaVT/YippeeScrap",
@@ -23329,7 +23373,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "kind": [
@@ -23343,7 +23387,11 @@
     "meme",
     "popular"
    ],
-   "subsection": "scrap-content"
+   "subsection": "scrap-content",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: loaded in a group of 187 mods (friends pack D2: landed on and took off from each of ten new moons), with no errors of its own"
+   }
   },
   {
    "id": "Zigzag/PremiumScraps",
@@ -23432,7 +23480,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "kind": [
@@ -23448,7 +23496,11 @@
     "pop-culture",
     "popular"
    ],
-   "subsection": "scrap-content"
+   "subsection": "scrap-content",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: loaded in a group of 187 mods (friends pack D2: landed on and took off from each of ten new moons), with no errors of its own"
+   }
   },
   {
    "id": "WhiteSpike/Custom_Item_Behaviour_Library",
@@ -28751,7 +28803,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "kind": [
@@ -28766,7 +28818,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "scrap-content"
+   "subsection": "scrap-content",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: loaded in a group of 187 mods (friends pack D2: landed on and took off from each of ten new moons), with no errors of its own"
+   }
   },
   {
    "id": "lvnqa/GojoScrap",
@@ -29422,7 +29478,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": true,
    "kind": [
@@ -29437,7 +29493,11 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "scrap-content"
+   "subsection": "scrap-content",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: loaded in a group of 187 mods (friends pack D2: landed on and took off from each of ten new moons), with no errors of its own"
+   }
   },
   {
    "id": "Zehs/BlahajPlush",
@@ -29715,7 +29775,7 @@
    ],
    "section": "scrap",
    "why_here": "",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "kind": [
@@ -29729,7 +29789,11 @@
     "meme",
     "popular"
    ],
-   "subsection": "scrap-content"
+   "subsection": "scrap-content",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: loaded in a group of 187 mods (friends pack D2: landed on and took off from each of ten new moons), with no errors of its own"
+   }
   },
   {
    "id": "Pineguys/SillyScrap",

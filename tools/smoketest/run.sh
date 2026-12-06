@@ -32,7 +32,7 @@ echo "Starting Lethal Company ($PROFILE)..."
 
 for i in $(seq 1 90); do running && break; sleep 2; done
 running || { echo "The game didn't start."; exit 1; }
-for i in $(seq 1 600); do
+for i in $(seq 1 "${MB_WAIT_STEPS:-600}"); do   # 2 s each; MB_WAIT_STEPS=900 for a --mb-moons tour
   if [ -f "$OUT" ] && ! grep -q '^RUNNING' "$OUT"; then break; fi
   running || break
   sleep 2
