@@ -5,7 +5,7 @@ derive.py turns `kind` into the first tags. Libraries count as tweaks: they add 
 import json
 
 DEFAULT = {
-    "core": ["tweak"], "weather": ["content"], "ship-tweaks": ["tweak"], "brutal-company": ["tweak"],
+    "core": ["tweak"], "weather": ["content"], "ship-tweaks": ["tweak"], "scrap-storage": ["tweak"], "brutal-company": ["tweak"],
     "moons": ["content"], "interiors": ["content"], "new-monsters": ["content"], "scp": ["content"], "mascot-horror": ["content"], "unreal": ["content"], "oneshot-deltarune": ["content"], "minecraft": ["content"],
     "model-replacers": ["content"], "enemy-reskins": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "ship-looks": ["content"], "scrap": ["content"],
     "gear": ["tweak"], "sounds": ["content"], "emotes": ["content"],
@@ -21,6 +21,7 @@ EXCEPT = {
     "9_7_8/SellBodiesFixed_v81_Fork": BOTH, "9_7_8/CrewExpendable": BOTH, "doggosuki/Huntdown": BOTH, "Zehs/ToilHead": BOTH, "IntegrityChaos/Diversity": BOTH,
     "notnotnotswipez/MoreCompany": BOTH, "slayer6409/Emergency_Dice_Updated": BOTH, "DrinkableWater/Brutal_Company_Minus": BOTH, "SoftDiamond/BrutalCompanyMinusExtraReborn": BOTH, "DerplingDevelopments/SavageCompany": BOTH, "funO/Chaotic_Company": BOTH, "Sculas/BrutalCompanyAdditions": BOTH, "mr_hat/BCMERMoreEvents": BOTH, "SoftDiamond/BCMERDice": BOTH,
     "Skeleton_Studios/Welcome_To_Ooblterra": CONTENT, "NiceHairs/Symbiosis": TWEAK, "slayer6409/NightOfTheLivingMimic": BOTH,
+    "ScienceBird/MoreCupboards": CONTENT,   # storage furniture in scrap-storage (2026-12-06)
     # tweak-only in content sections
     "MegaPiggy/BuyableShotgun": TWEAK, "MegaPiggy/BuyableShotgunShells": TWEAK, "Renegades/FlashlightToggle": TWEAK,
     "Renegades/WalkieUse": TWEAK, "Hardy/LCMaxSoundsFix": TWEAK, "Steven/Custom_Boombox_Music": TWEAK,

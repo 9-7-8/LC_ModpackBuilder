@@ -24,6 +24,7 @@
   "cosmetics-suits",
   "ship-looks",
   "ship-tweaks",
+  "scrap-storage",
   "game-modes",
   "fired-team-wipe",
   "after-death",
@@ -22639,8 +22640,8 @@
     "firing-patcher",
     "scrap-top100"
    ],
-   "section": "other",
-   "why_here": "",
+   "section": "scrap-storage",
+   "why_here": "A buyable storage container that sorts what you put in it.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -22742,8 +22743,8 @@
    "sources": [
     "firing-patcher"
    ],
-   "section": "ship-tweaks",
-   "why_here": "A storage inventory in the ship.",
+   "section": "scrap-storage",
+   "why_here": "A storage inventory in the ship: store items and take them back out.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -33188,8 +33189,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "ship-looks",
-   "why_here": "More cupboards in the ship.",
+   "section": "scrap-storage",
+   "why_here": "More storage cupboards to buy for the ship.",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -33204,8 +33205,7 @@
     "immersive",
     "popular",
     "pre-v81"
-   ],
-   "subsection": "furniture"
+   ]
   },
   {
    "id": "super_fucking_cool_and_badass_team/MPLCPP",
@@ -48615,8 +48615,8 @@
    "sources": [
     "scrap-storage-2026-12-05"
    ],
-   "section": "ship-tweaks",
-   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "section": "scrap-storage",
+   "why_here": "Organises (and sells) the ship's items with chat commands.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -48650,8 +48650,8 @@
    "sources": [
     "scrap-storage-2026-12-05"
    ],
-   "section": "ship-tweaks",
-   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "section": "scrap-storage",
+   "why_here": "Banks ship scrap with /bank to cut lag (plus a tournament mode).",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -48683,8 +48683,8 @@
    "sources": [
     "scrap-storage-2026-12-05"
    ],
-   "section": "ship-tweaks",
-   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "section": "scrap-storage",
+   "why_here": "Banks ship scrap as Scrap Money in the terminal, so fewer items lie around.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -48716,8 +48716,8 @@
    "sources": [
     "scrap-storage-2026-12-05"
    ],
-   "section": "ship-tweaks",
-   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "section": "scrap-storage",
+   "why_here": "Add-on for ShipSort: bulk-pull scrap and tools into place, keeping their spots.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -48751,8 +48751,8 @@
    "sources": [
     "scrap-storage-2026-12-05"
    ],
-   "section": "ship-tweaks",
-   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "section": "scrap-storage",
+   "why_here": "Sorts and lines up every item on the ship.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -48787,8 +48787,8 @@
    "sources": [
     "scrap-storage-2026-12-05"
    ],
-   "section": "ship-tweaks",
-   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "section": "scrap-storage",
+   "why_here": "Banks loot instead of keeping it on the ship floor; autobank at the end of the round.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
