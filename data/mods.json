@@ -36922,7 +36922,7 @@
    "section": "scrap",
    "why_here": "",
    "status": "untested",
-   "notes": "",
+   "notes": "Unstable on v81 (friends pack, 2026-12-05): 1.2.2 can leave a joining player on a black screen, unable to move. On the host, each button listens for players joining and only stops when the first one joins; if the button is gone first (the crew left that moon), every later join throws an error, and after the host quits to the menu and hosts again it runs before the game's own join step, so the joiner never gets a player. Only a full game restart clears it. Taken out of the friends pack.",
    "pre_v81": true,
    "kind": [
     "content"
@@ -36934,9 +36934,13 @@
     "content",
     "meme",
     "popular",
+    "errors",
     "pre-v81"
    ],
-   "subsection": "scrap-content"
+   "subsection": "scrap-content",
+   "test_flags": [
+    "Friends pack live play 2026-12-05 (two players): 1.2.2 MysteryButtonAI never unsubscribes its join handler when the button despawns; every later join throws in InitNetworkVariables, and after a re-host it blocks the game's own join handler, so the joiner sits on a black screen with no player."
+   ]
   },
   {
    "id": "MINE9289/BetterSprayPaintForkColors",
