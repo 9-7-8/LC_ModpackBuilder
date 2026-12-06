@@ -2342,7 +2342,36 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Its slot check gets the same answer without reading past the end (checked: Not run in a game by us: the user tests it live (2026-12-06)).",
+   "harmonizer_parts": [
+    {
+     "part": "Boombox Controller belt slot",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#boombox-controller-belt-slot",
+     "problem": [
+      "Its prefix `BoomboxController.Vision.VisionManager.SetHoverTipAndCurrentInteractTrigger_PlayerControllerB` replaces the game's pick-up tip, and to show \"Inventory full!\" it calls its own copy of the game's old `FirstEmptyItemSlot`, which starts with `ItemSlots[currentItemSlot]`. While you hold the item on your v81 belt slot, `currentItemSlot` is 50, so that throws `IndexOutOfRangeException` every frame you look at an item, and the tip stops updating (the host's log on 2026-12-06 had hundreds)."
+     ],
+     "broken": "Its prefix replaces the game's pick-up tip (`SetHoverTipAndCurrentInteractTrigger`) and calls its own pre-v81 copy of `FirstEmptyItemSlot`, which reads `ItemSlots[currentItemSlot]`; with an item on the v81 belt slot (slot 50) that throws `IndexOutOfRangeException` every frame you look at an item (host log, 2026-12-06: hundreds)",
+     "does": "Its slot check gets the same answer without reading past the end",
+     "fix": [
+      "Setting Boombox Controller belt slot - General / Enabled, on by default; nothing without Boombox Controller. A prefix on `VisionManager.FirstEmptyItemSlot(PlayerControllerB)` gives the same answer without reading past the end: the selected slot if it's a normal slot and empty, else the first empty slot, else -1 (Boombox Controller then shows \"Inventory full!\" as before)."
+     ],
+     "checked": "Not run in a game by us: the user tests it live (2026-12-06). Code read: decompiled mod and the game's v81 `PlayerControllerB`; its decompiled `VisionManager`",
+     "clashes_with": [],
+     "methods": {
+      "own": [
+       [
+        "`BoomboxController.Vision.VisionManager.FirstEmptyItemSlot` (Boombox Controller)",
+        "Prefix",
+        "The same answer without reading `ItemSlots[50]`"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    }
+   ]
   },
   {
    "id": "ButteryStancakes/EnemySoundFixes",
@@ -17770,7 +17799,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 405,
+   "downloads": 406,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -17821,7 +17850,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 462,
+   "downloads": 470,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -22760,7 +22789,7 @@
     "popular"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's firing and team wipes part: What's kept in its storage after a team wipe. It always loses everything in it when you're fired (checked: Code and scan).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: The chute removes the slot the stored item is really in (checked: Not run in a game by us: the user tests it live (2026-12-06)).",
    "harmonizer_parts": [
     {
      "part": "Firing and team wipes",
@@ -22768,6 +22797,8 @@
      "problem": [
       "Mods that change what's kept or lost when everyone dies or you're fired"
      ],
+     "broken": "Not a v81 break as such: the chute (`ChuteStore.StoreHeldItem`) stores the held item, then removes `player.currentItemSlot`, trusting that the selected slot holds it; with the v81 belt slot and mods that add or change slots, they can differ (a friend's game crashed right after the host stored a belt item, 2026-12-06)",
+     "does": "The chute removes the slot the stored item is really in",
      "rows": [
       [
        "Other lines",
@@ -22819,6 +22850,36 @@
         "Makes HarmonyX rebuild the method, so other mods' transpilers read the new setting (when: a setting read in a transpiler is changed)"
        ]
       ]
+     }
+    },
+    {
+     "part": "ShipInventory chute",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#shipinventory-chute",
+     "problem": [
+      "`ShipInventoryUpdated.Scripts.ChuteStore.StoreHeldItem(PlayerControllerB)` (run on the storing player's game) adds `player.currentlyHeldObjectServer` to the ship's inventory, then calls `player.DestroyItemInSlotAndSync(player.currentItemSlot)`: it trusts that the selected slot is the one the held item is in. v81 added the belt slot (`PlayerControllerB.ItemOnlySlot`, slot number 50: a tool you pick up goes there first, \"Equip to belt\"), and mods add slots (ReservedItemSlotCore) or change what's selected (LethalHands' fists). In the friends pack on 2026-12-06 the host stored belt items (Rat Poison, then a Pickle On A Stick) from slot 50; the friend's game closed without an error line right after `Destroying item in slot 50` (that log ends there). Slot 50 was the right slot in that log, so this part alone may not be the whole fix; see Item slot guard and Boombox Controller belt slot, which fix the two other errors in those logs."
+     ],
+     "broken": "Not a v81 break as such: the chute (`ChuteStore.StoreHeldItem`) stores the held item, then removes `player.currentItemSlot`, trusting that the selected slot holds it; with the v81 belt slot and mods that add or change slots, they can differ (a friend's game crashed right after the host stored a belt item, 2026-12-06)",
+     "does": "The chute removes the slot the stored item is really in",
+     "fix": [
+      "Setting ShipInventory chute - General / Enabled, on by default; nothing without ShipInventoryUpdated. A transpiler on `ChuteStore.StoreHeldItem` swaps its one `DestroyItemInSlotAndSync` call for ours, which removes the slot the stored item is really in: 50 when it's on the belt (`ItemOnlySlot`), else its place in `ItemSlots`. Usually that is the selected slot and nothing changes. If the item is in no slot at all, nothing is removed and a warning is logged (the item then stays in your hands as well as in the ship's inventory, rather than another item being lost). If `StoreHeldItem` doesn't call `DestroyItemInSlotAndSync` exactly once (another version), the part turns itself off with one error line and patches nothing."
+     ],
+     "checked": "Not run in a game by us: the user tests it live (2026-12-06). Code read: decompiled mod and the game's v81 `PlayerControllerB`; its source (`Scripts/ChuteStore.cs`) and the IL of its DLL (one `callvirt DestroyItemInSlotAndSync`)",
+     "clashes_with": [
+      "Boombox Controller",
+      "LethalHands",
+      "ReservedItemSlotCore",
+      "ShipInventory"
+     ],
+     "methods": {
+      "own": [
+       [
+        "`ShipInventoryUpdated.Scripts.ChuteStore.StoreHeldItem` (ShipInventoryUpdated)",
+        "Transpiler",
+        "Its one `DestroyItemInSlotAndSync(currentItemSlot)` call removes the slot the stored item is really in (50 for the belt)"
+       ]
+      ],
+      "clashing": [],
+      "game": []
      }
     }
    ]
@@ -46208,13 +46269,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.12",
+   "version": "0.1.13",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.12",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.12",
+   "github_tag": "v0.1.13",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.13",
    "prerelease": true,
    "last_updated": "2026-12-06",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.12/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.13/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -46225,7 +46286,7 @@
    "status": "testing",
    "tested": {
     "level": "lan",
-    "how": "2026-12-06 (0.1.12): automated two-copy LAN runs (off and on) checked its join and leave handlers, terminal after a leaver and LethalHands tulip snakes parts; 2026-12-05: its dropship, fines window, moon filter, SCP-427-1 and sea mine parts in automated one-player runs (off and on). 2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run. Nobody has played it with a second player yet."
+    "how": "0.1.13 (2026-12-06: ShipInventory chute, item slot guard, Boombox Controller belt slot) was not run in a game by us before release; the user tests it live. 2026-12-06 (0.1.12): automated two-copy LAN runs (off and on) checked its join and leave handlers, terminal after a leaver and LethalHands tulip snakes parts; 2026-12-05: its dropship, fines window, moon filter, SCP-427-1 and sea mine parts in automated one-player runs (off and on). 2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run. Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
