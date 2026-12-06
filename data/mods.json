@@ -48232,6 +48232,288 @@
     "tweak",
     "new"
    ]
+  },
+  {
+   "id": "KyleTheScientist/Scrap_Magic",
+   "namespace": "KyleTheScientist",
+   "name": "Scrap_Magic",
+   "description": "Configurable utility mod for organizing and selling items with chat commands",
+   "downloads": 9621,
+   "last_updated": "2026-04-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/KyleTheScientist-Scrap_Magic-1.0.4.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside",
+    "items",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "scrap-storage-2026-12-05"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "Chonkzilla/SimpleHQ",
+   "namespace": "Chonkzilla",
+   "name": "SimpleHQ",
+   "description": "Scrap bank for long runs plus tournament mode. Bank ship scrap with /bank to cut lag, see it in the terminal, sell it at the Company. Kit codes set the moon, seed, weather and gear for set-seed tournaments. Written by Claude & Chonk.",
+   "downloads": 577,
+   "last_updated": "2026-10-31",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Chonkzilla-SimpleHQ-0.4.20.png",
+   "thunderstore_tags": [
+    "tools",
+    "clientside",
+    "serverside",
+    "performance",
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "scrap-storage-2026-12-05"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "GyeongJi/ScrapBank",
+   "namespace": "GyeongJi",
+   "name": "ScrapBank",
+   "description": "Store ship scrap as Scrap Money in the terminal to help reduce FPS drops caused by excessive physical items.",
+   "downloads": 1373,
+   "last_updated": "2026-11-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/GyeongJi-ScrapBank-0.0.4.png",
+   "thunderstore_tags": [
+    "performance",
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "scrap-storage-2026-12-05"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "frostsama/ShipSortNexus",
+   "namespace": "frostsama",
+   "name": "ShipSortNexus",
+   "description": "by shuanghuasama1145 // Frost sama — F8 orbital console, feet anchors, tool/scrap bulk suction with scrap coordinate preservation, same-type follow, sequential all-item placement and orbit/surface ship-range soul camera for ShipSort 5.2.1.",
+   "downloads": 53,
+   "last_updated": "2026-11-21",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/frostsama-ShipSortNexus-1.4.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "scrap-storage-2026-12-05"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "baer1/ShipSort",
+   "namespace": "baer1",
+   "name": "ShipSort",
+   "description": "Highly customizable mod that organizes all items on your ship",
+   "downloads": 23690,
+   "last_updated": "2026-10-17",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/baer1-ShipSort-5.2.1.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside",
+    "items",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "scrap-storage-2026-12-05"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Um_no/LethalCredit",
+   "namespace": "Um_no",
+   "name": "LethalCredit",
+   "description": "[BETA] Lethal Credit Union is here for your banking needs. Bank loot freely. Autobank option at end of round. All players require this mod.",
+   "downloads": 3289,
+   "last_updated": "2026-04-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Um_no-LethalCredit-0.1.5.png",
+   "thunderstore_tags": [
+    "tools",
+    "clientside",
+    "serverside",
+    "items",
+    "furniture",
+    "bug-fixes"
+   ],
+   "sources": [
+    "scrap-storage-2026-12-05"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Scrap storage on the ship (her ask 2026-12-05: a better way to store scrap)",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive"
+   ]
+  },
+  {
+   "id": "SylviBlossom/SmartItemSaving",
+   "namespace": "SylviBlossom",
+   "name": "SmartItemSaving",
+   "description": "Improves how items on the ship save, helping against ID changes and properly keeping positions/rotations",
+   "downloads": 426536,
+   "last_updated": "2024-08-29",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/SylviBlossom-SmartItemSaving-1.2.4.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "baer1/ChatCommandAPI",
+   "namespace": "baer1",
+   "name": "ChatCommandAPI",
+   "description": "A Lethal Company modding API for easy creation of Minecraft-style Chat Commands",
+   "downloads": 55575,
+   "last_updated": "2026-11-11",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/baer1-ChatCommandAPI-1.3.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
+  },
+  {
+   "id": "baer1/LethalModUtils",
+   "namespace": "baer1",
+   "name": "LethalModUtils",
+   "description": "A collection of useful modding utilities",
+   "downloads": 67205,
+   "last_updated": "2026-06-08",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/baer1-LethalModUtils-1.0.1.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "dependency"
+   ],
+   "section": "library",
+   "why_here": "Needed by mods on this list.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "popular"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -48668,7 +48950,9 @@
   "GooberTeam/PoppyPlaytimeSound",
   "funO/Chaotic_Company",
   "Bknibb/BrutalCompanyMinusCurrentEventsCommand",
-  "Nips/Brutal_Company_Plus"
+  "Nips/Brutal_Company_Plus",
+  "KyleTheScientist/Scrap_Magic",
+  "Um_no/LethalCredit"
  ],
  "subsections": {
   "cosmetics-suits": [
