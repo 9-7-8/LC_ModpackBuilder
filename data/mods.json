@@ -17850,7 +17850,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 470,
+   "downloads": 472,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -46269,13 +46269,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.13",
+   "version": "0.1.14",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.13",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.13",
+   "github_tag": "v0.1.14",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.14",
    "prerelease": true,
    "last_updated": "2026-12-06",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.13/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.14/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -46286,7 +46286,7 @@
    "status": "testing",
    "tested": {
     "level": "lan",
-    "how": "0.1.13 (2026-12-06: ShipInventory chute, item slot guard, Boombox Controller belt slot) was not run in a game by us before release; the user tests it live. 2026-12-06 (0.1.12): automated two-copy LAN runs (off and on) checked its join and leave handlers, terminal after a leaver and LethalHands tulip snakes parts; 2026-12-05: its dropship, fines window, moon filter, SCP-427-1 and sea mine parts in automated one-player runs (off and on). 2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run. Nobody has played it with a second player yet."
+    "how": "0.1.14 (2026-12-06: the Boombox Controller belt slot part now really patches its slot check) and 0.1.13 (2026-12-06: ShipInventory chute, item slot guard, Boombox Controller belt slot) were not run in a game by us before release; the user tests them live. 2026-12-06 (0.1.12): automated two-copy LAN runs (off and on) checked its join and leave handlers, terminal after a leaver and LethalHands tulip snakes parts; 2026-12-05: its dropship, fines window, moon filter, SCP-427-1 and sea mine parts in automated one-player runs (off and on). 2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run. Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
