@@ -347,8 +347,8 @@
     "suits"
    ],
    "rank": 8,
-   "section": "cosmetics-suits",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials (her call, 2026-12-06): the mod that lets packs add new suits.",
    "status": "works",
    "notes": "",
    "pre_v81": false,
@@ -415,8 +415,7 @@
       ]
      }
     }
-   ],
-   "subsection": "suit-tools"
+   ]
   },
   {
    "id": "FlipMods/ReservedFlashlightSlot",
@@ -1257,8 +1256,8 @@
     "cosmetics"
    ],
    "rank": 21,
-   "section": "cosmetics-suits",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials (her call, 2026-12-06): adds pages to the suit rack for More Suits.",
    "status": "works",
    "notes": "",
    "pre_v81": false,
@@ -1320,8 +1319,7 @@
       ]
      }
     }
-   ],
-   "subsection": "suit-tools"
+   ]
   },
   {
    "id": "Gemumoddo/LethalEmotesAPI",
@@ -4639,8 +4637,8 @@
     "performance"
    ],
    "rank": 98,
-   "section": "performance",
-   "why_here": "",
+   "section": "core",
+   "why_here": "Core essentials (her call, 2026-12-06: the memory fixes passed a two-copy LAN run). Faster start.",
    "status": "untested",
    "notes": "Friends pack D3, 2026-12-06: added with BaconMemory 1.1.0 after a two-copy LAN run (Outpost 31). LZ4 copies of bundles go in the game folder's Cache/AssetBundles (about 1.5 GB for the pack); copies unused for 7 days are deleted.",
    "tested": {
@@ -48879,6 +48877,39 @@
    "tags": [
     "tweak",
     "popular"
+   ]
+  },
+  {
+   "id": "baconya/BaconMemory",
+   "namespace": "baconya",
+   "name": "BaconMemory",
+   "description": "Less RAM, same game: about 1.7 GB less in a round of a 100+ mod pack. Long sounds stay compressed or stream, short ones load on first play, the game's own are freed until they play, and shaders stay mostly packed. Mod files untouched.",
+   "downloads": 4862,
+   "last_updated": "2026-11-22",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/baconya-BaconMemory-1.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "performance",
+    "ai-generated"
+   ],
+   "sources": [
+    "d5-core"
+   ],
+   "section": "core",
+   "why_here": "Core essentials (her call, 2026-12-06: the memory fixes passed a two-copy LAN run). Less RAM.",
+   "status": "untested",
+   "notes": "Friends pack D3, 2026-12-06: added with Faster Load AssetBundles Patcher after a two-copy LAN run (Outpost 31). Its sound-bundle copies go in each profile's BepInEx/cache/BaconMemory (about 1.7 GB for the pack).",
+   "pre_v81": false,
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: two-copy LAN run (host + client) with the Core essentials, Faster Load AssetBundles Patcher, Enemy Sound Fixes and four moons, with Blame Finder: joined, landed on Outpost 31, same scrap on both sides, took off, no errors of its own"
+   },
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new"
    ]
   }
  ],

@@ -2,6 +2,8 @@
 # Usage: sh tools/smoketest/run.sh <profile>   (only profiles called MB- or KEH-something, so it can never touch a real pack)
 # One run: main menu, new save, land, die, ship leaves, quit. Results: <profile>/BepInEx/mb-smoke.txt and LogOutput.log.
 # Never runs while the game is open, or with less than 5.5 GB of memory free.
+# Core essentials cache (2026-12-06): BaconMemory fills <profile>/BepInEx/cache/BaconMemory (goes when the test profile is deleted);
+# Faster Load AssetBundles Patcher fills the game folder's Cache/AssetBundles, shared with her own packs: never delete it. See lan.py.
 PROFILE="$1"; shift; EXTRA="$*"   # extra args go to the game, e.g. --mb-moon=CompanyBuilding --mb-find=Casino
 case "$PROFILE" in MB-*|KEH-*) ;; *) echo "Only profiles called MB- or KEH-something"; exit 2;; esac
 BASE="$APPDATA/Thunderstore Mod Manager/DataFolder/LethalCompany/profiles/$PROFILE"

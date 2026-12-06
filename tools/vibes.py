@@ -6,6 +6,8 @@ import json
 
 UNSEEN_SECTIONS = {"library", "performance"}
 UNSEEN = {"mrov/WeatherRegistry", "BepInEx/BepInExPack", "AinaVT/LethalConfig",
+          # performance mods moved to Core essentials (2026-12-06; were in performance, which has no vibe)
+          "baconya/BaconMemory", "DiFFoZ/BepInEx_Faster_Load_AssetBundles_Patcher",
           # libraries in Core essentials (2026-12-05)
           "Evaisa/LethalLib", "Rune580/LethalCompany_InputUtils", "IAmBatby/LethalLevelLoader", "Evaisa/HookGenPatcher", "MonoDetour/MonoDetour_BepInEx_5",
           "Evaisa/FixPluginTypesSerialization", "Sigurd/CSync", "WhiteSpike/Interactive_Terminal_API", "V0id/CoronerFix", "Zaggy1024/DunGenReferenceFixer", "9_7_8/ColliderFix", "9_7_8/Modpack_Harmonizer", "9_7_8/BlameFinder", "AudioKnight/StarlancerAIFix",

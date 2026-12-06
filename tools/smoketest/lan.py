@@ -3,6 +3,8 @@
   python -I tools/smoketest/lan.py build MP-<Mod> <release.zip> [more.zip ...] [--also Ns-Name ...]
       Builds a fresh profile: the BepInExPack base and the zips' Thunderstore dependencies (latest, via
       lethal-company/tools/build_profile.py), then the local release zips themselves, and any --also mods from Thunderstore.
+      --core adds Modpack Builder's Core essentials (section core in data/mods.json; every test of our mods runs with them,
+      her rule 2026-12-05); Modpack Harmonizer is GitHub-only, so pass its release zip too.
   python -I tools/smoketest/lan.py run MP-<Mod> <output dir> [game args, e.g. --mb-moon=Vow --mb-find=Jar]
       Copies MP-<Mod> to MP-<Mod>-Client (so logs and configs don't collide), starts two copies of
       "Lethal Company.exe" directly (not through Steam, which allows only one) with doorstop arguments, one with
@@ -11,7 +13,16 @@
 
 How two clients work: LAN mode needs no Steam, so the exe can be started twice. Each copy loads BepInEx from its own
 profile (--doorstop-target-assembly), so each writes its own LogOutput.log, config and mb-smoke.txt. The host listens on
-127.0.0.1:7777 and the client joins it. Saves (LocalLow) are shared, but the client never writes one."""
+127.0.0.1:7777 and the client joins it. Saves (LocalLow) are shared, but the client never writes one.
+
+Disk caches of two Core mods (added to core 2026-12-06; the laptop's disk is tight):
+- BaconMemory copies sound bundles into <profile>/BepInEx/cache/BaconMemory on first launch (up to about 1.7 GB for the friends pack, less for
+  a small profile; made in the background from the main menu). It lives inside the test profile, so deleting the MP-/MB- profile
+  (and its -Client copy) at clean-up removes it. The client copy never copies it (copy_ignore).
+- Faster Load AssetBundles Patcher writes LZ4 copies of bundles to the GAME folder's Cache/AssetBundles
+  (Steam/steamapps/common/Lethal Company/Cache), shared by every profile, her own packs too, keyed by the bundle's hash
+  (metadata.json); copies unused for 7 days are deleted by the mod. Test runs of mods she also plays reuse her copies, and a
+  test-only mod's copies age out. Never delete that folder at clean-up: it is her cache too."""
 import json, os, re, shutil, subprocess, sys, time, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -62,10 +73,24 @@ def install_zip(profile, zpath):
     return man
 
 
+def core_ids():
+    """Modpack Builder's Core essentials (data/mods.json section core), as Ns-Name. BepInExPack comes with every profile;
+    our own mods there (Modpack Harmonizer) come from GitHub, so pass their release zip."""
+    d = json.load(open(os.path.join(REPO, "data", "mods.json"), encoding="utf-8"))
+    ids = []
+    for m in d["mods"]:
+        if m["section"] != "core" or m["id"] == "BepInEx/BepInExPack": continue
+        if m.get("github_repo"): print("core: give the release zip of", m["id"], "(GitHub only)"); continue
+        ids.append(m["id"].replace("/", "-", 1))
+    print("core:", len(ids), "mods from Thunderstore")
+    return ids
+
+
 def build(profile, args):
     check_name(profile)
     zips = [a for a in args if a.lower().endswith(".zip")]
-    also = args[args.index("--also") + 1:] if "--also" in args else []
+    also = [a for a in (args[args.index("--also") + 1:] if "--also" in args else []) if a != "--core"]
+    if "--core" in args: also += core_ids()
     mans = [json.load(zipfile.ZipFile(z).open("manifest.json")) for z in zips]
     ours = {m["name"] for m in mans}
     deps = []
@@ -111,6 +136,15 @@ def compare(out):
     return len(bad)
 
 
+def copy_ignore(d, names):
+    """What the client copy leaves out: the host's logs, and BaconMemory's bundle copies (BepInEx/cache/BaconMemory, up to
+    ~1.7 GB; the client makes its own in the background, so copying them only costs disk)."""
+    skip = {n for n in names if n.startswith("LogOutput.log") or n == "mb-smoke.txt"}
+    if os.path.basename(d).lower() == "cache" and os.path.basename(os.path.dirname(d)).lower() == "bepinex" and "BaconMemory" in names:
+        skip.add("BaconMemory")
+    return skip
+
+
 def run(profile, out, extra):
     check_name(profile)
     host_dir, client = os.path.join(ROOT, profile), profile + "-Client"
@@ -128,7 +162,7 @@ def run(profile, out, extra):
         print("client profile:", client)
     else:
         shutil.rmtree(client_dir, ignore_errors=True)
-        shutil.copytree(host_dir, client_dir, ignore=shutil.ignore_patterns("LogOutput.log*", "mb-smoke.txt"))
+        shutil.copytree(host_dir, client_dir, ignore=copy_ignore)
     # MB_LAN_CLIENT_EXTRA=<folder>: its subfolders go into the client's plugins only (to give the two sides different mods)
     extra_dir = os.environ.get("MB_LAN_CLIENT_EXTRA")
     if extra_dir:
