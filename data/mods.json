@@ -45890,14 +45890,14 @@
    ],
    "thunderstore_tags": [],
    "title": "Ship Painter",
-   "description": "Paint the ship inside and out: colours for walls, floor, ceiling, hull, lights and parts; patterns and your own pictures as wallpaper. The host's paint job shows for everyone. Share codes. Works with ShipWindows.",
-   "version": "0.1.0",
+   "description": "Paint the ship inside and out: colours for walls, floor, ceiling, hull, lights and parts; patterns and your own pictures as wallpaper. One paint job for the whole lobby: anyone can repaint it for everyone. Share codes.",
+   "version": "0.2.0",
    "github_repo": "9-7-8/LC_ShipPainter",
-   "github_tag": "v0.1.0",
-   "github_url": "https://github.com/9-7-8/LC_ShipPainter/releases/tag/v0.1.0",
+   "github_tag": "v0.2.0",
+   "github_url": "https://github.com/9-7-8/LC_ShipPainter/releases/tag/v0.2.0",
    "prerelease": true,
-   "last_updated": "2026-12-04",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ShipPainter/v0.1.0/release/icon.png",
+   "last_updated": "2026-12-06",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ShipPainter/v0.2.0/release/icon.png",
    "section": "ship-looks",
    "kind": [
     "content"
@@ -45908,7 +45908,7 @@
    "status": "testing",
    "tested": {
     "level": "lan",
-    "how": "2026-12-03: in-game self-tests (66 of 66, one player, also with ShipWindows, Wider Ship and 2 Story Ship) and an automated host + client run. Nobody has played it with a second player yet."
+    "how": "2026-12-06 (0.2.0): in-game self-test 78 of 78 with the Core essentials and Blame Finder, and an automated two-copy LAN run (a guest's paint job and picture reach the host, the host's reach the guest; 0 differences). Earlier: self-tests also with ShipWindows, Wider Ship and 2 Story Ship. Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
