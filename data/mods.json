@@ -238,6 +238,7 @@
      "checked": "Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is)",
      "clashes_with": [
       "Brutal Company Minus",
+      "LethalHands",
       "Company R&D",
       "Pegasus in a Jar",
       "Lategame Upgrades",
@@ -248,8 +249,7 @@
       "LethalEmotesAPI",
       "ReservedWeaponSlot",
       "Don't Blink",
-      "DinguPet",
-      "LethalHands"
+      "DinguPet"
      ],
      "methods": {
       "own": [],
@@ -480,6 +480,7 @@
      "checked": "Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is)",
      "clashes_with": [
       "Brutal Company Minus",
+      "LethalHands",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
@@ -490,8 +491,7 @@
       "LethalEmotesAPI",
       "ReservedWeaponSlot",
       "Don't Blink",
-      "DinguPet",
-      "LethalHands"
+      "DinguPet"
      ],
      "methods": {
       "own": [],
@@ -588,7 +588,44 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Moon filter part: LethalLevelLoader's `filter weather` and `filter price` with DawnLib's `filter` command and moons page (checked: Its decompiled TerminalManager (filter words and rules) and Settings).",
+   "harmonizer_parts": [
+    {
+     "part": "Moon filter",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#moon-filter",
+     "problem": [
+      "LethalLevelLoader's `filter weather` and `filter price` with DawnLib's `filter` command and moons page"
+     ],
+     "fix": [
+      "Setting Moon filter - General / Enabled, on by default; only when both are installed. Everything is found by name; neither mod is referenced.",
+      "A transpiler on `MainGroupAlgorithm.Group` puts one call at its start that drops, from DawnLib's own moon list (`MoonRegistrationHandler.MoonGroupAlgorithm` only), the moons LethalLevelLoader's rule would hide: weather not `None`, or `RouteNode.itemCost` above the crew's credits. So the moons page shows the filtered list.",
+      "LethalLevelLoader's own `Settings.levelPreviewFilterType` is set too (the last one chosen; `None` on reset), so its page filters the same way when it is the one drawn (DawnLib's Vanilla Compatibility setting on). If that setting isn't found, only DawnLib's page is filtered (logged).",
+      "Like DawnLib's tag filters, `weather` and `price` add up (both = no weather and affordable) until `filter none`. They are read when the page is drawn, so the list follows the day's weather and the credits. Each player's terminal has its own filter (as in both mods); nothing is sent. Not changed: with LethalConstellations installed, it draws the moons page itself, and neither filter shows there. No new filter: both words are LethalLevelLoader's own, with its rules."
+     ],
+     "checked": "Its decompiled `TerminalManager` (filter words and rules) and `Settings`. Run in the same automated games (2026-12-05-B solo runs): `filter weather`, then `moons`: only moons with no weather; `filter none`: all again",
+     "clashes_with": [
+      "DawnLib"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [
+       [
+        "DawnLib's `Dawn.DawnCommands:FilterCommand`",
+        "Prefix + Postfix",
+        "`filter weather` / `filter price` are LethalLevelLoader's filters (no weather; affordable); `none`/`reset` clears them; the \"valid tag\" answer names them"
+       ],
+       [
+        "DawnLib's `Dawn.MainGroupAlgorithm:Group`",
+        "Transpiler",
+        "DawnLib's own moon list (the moons page) without the moons LethalLevelLoader's weather/price filter hides"
+       ]
+      ],
+      "game": []
+     }
+    }
+   ]
   },
   {
    "id": "FlipMods/ReservedWalkieSlot",
@@ -653,6 +690,7 @@
      "checked": "Core: kept Left Alt, Right Alt, F and X (X shares build mode's store key, left as it is)",
      "clashes_with": [
       "Brutal Company Minus",
+      "LethalHands",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
@@ -663,8 +701,7 @@
       "LethalEmotesAPI",
       "ReservedWeaponSlot",
       "Don't Blink",
-      "DinguPet",
-      "LethalHands"
+      "DinguPet"
      ],
      "methods": {
       "own": [],
@@ -925,6 +962,7 @@
      "checked": "Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is (her answer)",
      "clashes_with": [
       "Brutal Company Minus",
+      "LethalHands",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
@@ -935,8 +973,7 @@
       "LethalEmotesAPI",
       "ReservedWeaponSlot",
       "Don't Blink",
-      "DinguPet",
-      "LethalHands"
+      "DinguPet"
      ],
      "methods": {
       "own": [],
@@ -1344,6 +1381,7 @@
      "clashes_with": [
       "Brutal Company Minus",
       "Emergency Dice Updated",
+      "LethalHands",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
@@ -1354,8 +1392,7 @@
       "ReservedWalkieSlot",
       "ReservedWeaponSlot",
       "Don't Blink",
-      "DinguPet",
-      "LethalHands"
+      "DinguPet"
      ],
      "methods": {
       "own": [],
@@ -4187,6 +4224,45 @@
    "test_flags_old": [
     "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Cause found 2026-12-04: it calls Trim() on every info page's text, and a mod whose info page has none (MemeSoundboard) makes it throw.",
     "Oldest batch I 2026-12-02: with 52 mods it logged a NullReferenceException while ordering terminal commands, and failed to parent one object (PC(Clone)). Not seen in other runs; landing, dying and leaving were fine."
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Moon filter part: LethalLevelLoader's `filter weather` and `filter price` with DawnLib's `filter` command and moons page (checked: Its decompiled DawnCommands, MainGroupAlgorithm, MoonRegistrationHandler, DawnMoonInfo).",
+   "harmonizer_parts": [
+    {
+     "part": "Moon filter",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#moon-filter",
+     "problem": [
+      "LethalLevelLoader's `filter weather` and `filter price` with DawnLib's `filter` command and moons page"
+     ],
+     "fix": [
+      "Setting Moon filter - General / Enabled, on by default; only when both are installed. Everything is found by name; neither mod is referenced.",
+      "A prefix on DawnLib's `DawnCommands.FilterCommand` takes `weather` and `price` (the whole word, any case) and answers \"Filtering for moons with no weather\" / \"Filtering for moons you can afford\"; every other word goes to DawnLib as before.",
+      "A transpiler on `MainGroupAlgorithm.Group` puts one call at its start that drops, from DawnLib's own moon list (`MoonRegistrationHandler.MoonGroupAlgorithm` only), the moons LethalLevelLoader's rule would hide: weather not `None`, or `RouteNode.itemCost` above the crew's credits. So the moons page shows the filtered list.",
+      "LethalLevelLoader's own `Settings.levelPreviewFilterType` is set too (the last one chosen; `None` on reset), so its page filters the same way when it is the one drawn (DawnLib's Vanilla Compatibility setting on). If that setting isn't found, only DawnLib's page is filtered (logged).",
+      "A postfix clears both on `filter none` / `filter reset`, and adds the two words to DawnLib's \"Please enter a valid tag\" answer.",
+      "Like DawnLib's tag filters, `weather` and `price` add up (both = no weather and affordable) until `filter none`. They are read when the page is drawn, so the list follows the day's weather and the credits. Each player's terminal has its own filter (as in both mods); nothing is sent. Not changed: with LethalConstellations installed, it draws the moons page itself, and neither filter shows there. No new filter: both words are LethalLevelLoader's own, with its rules."
+     ],
+     "checked": "Its decompiled `DawnCommands`, `MainGroupAlgorithm`, `MoonRegistrationHandler`, `DawnMoonInfo`. Automated one-player game runs (2026-12-05-B solo runs): with the part off, `filter weather` got DawnLib's \"valid tag\" error and the moons page didn't change; with it on, 12 -> 10 moons (none with weather), `filter none` back to 12; in the whole friends pack 19 -> 9",
+     "clashes_with": [
+      "LethalLevelLoader"
+     ],
+     "methods": {
+      "own": [
+       [
+        "DawnLib's `Dawn.DawnCommands:FilterCommand`",
+        "Prefix + Postfix",
+        "`filter weather` / `filter price` are LethalLevelLoader's filters (no weather; affordable); `none`/`reset` clears them; the \"valid tag\" answer names them"
+       ],
+       [
+        "DawnLib's `Dawn.MainGroupAlgorithm:Group`",
+        "Transpiler",
+        "DawnLib's own moon list (the moons page) without the moons LethalLevelLoader's weather/price filter hides"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    }
    ]
   },
   {
@@ -5967,7 +6043,32 @@
    "tested": {
     "level": "solo",
     "how": "2026-12-04: tested on its own (with only its dependencies)"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Gives that dropship a hidden stand-in rope (any moon with this problem, not only these two) (checked: Automated one-player game runs (2026-12-05-B solo runs): with the part off, 10,830...).",
+   "harmonizer_parts": [
+    {
+     "part": "Older moons' dropship",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#older-moons-dropship",
+     "problem": [
+      "Every moon scene has its own copy of the item dropship (`ItemDropship`). The Company Cruiser update (v55) gave the dropship two new fields, `ropes` (`LineRenderer[]`) and `ropeDestinations` (`Transform[]`), for the cables that hold the Cruiser. Moons saved before that update have neither, so on v81 both are null. v81's `ItemDropship.Update` starts with `if (ropes[0].gameObject.activeInHierarchy)` on every game, before its host check, so it throws a `NullReferenceException` every frame for the whole time you're on the moon. Logging an exception with its stack every frame is the lag. And because it throws first, the rest of `Update` (the host's delivery timer) never runs: items bought there never arrive (read from the code). In a friends session (2026-12-05) that was 22,007 and 18,713 errors on Outpost 31 (two landings) and 10,233 on Crest; none on vanilla moons or on newer modded ones. No mod is in the stack: the game's own code reads the moon's incomplete dropship. Reading both moons' scene files (UnityPy) shows their `ItemDropship` has `shipAnimator`, `itemSpawnPositions` and `triggerScript`, and no `ropes`, `ropeDestinations` or `deliverVehiclePoint`."
+     ],
+     "broken": "Its moon's item dropship was made before the Company Cruiser update and has no ropes, which v81's `ItemDropship.Update` reads every frame: a `NullReferenceException` every frame on the moon (10,233 in one landing, lag), and bought items never arrive there",
+     "does": "Gives that dropship a hidden stand-in rope (any moon with this problem, not only these two)",
+     "fix": [
+      "Setting Older moons dropship - General / Enabled, on by default; any moon: a postfix on `ItemDropship.Start` (every game, once per landing). If the dropship's `ropes` is null or empty, or has a missing entry, it gets one stand-in: a `LineRenderer` on a new child object that is inactive. The game's rope code then sees `ropes[0].gameObject.activeInHierarchy == false` and skips it, as it does on a vanilla moon whose ropes are hidden, and the rest of `Update` runs again. A missing rope destination gets the dropship's own transform (only read for an active rope). A dropship whose ropes are there is never touched. Nothing is shown and nothing new is added: the stand-in is never active. It logs one line per fixed dropship."
+     ],
+     "checked": "Its scene file read (`crestscene.lethalbundle`); the same log and code. Run in the same automated games (2026-12-05-B solo runs)",
+     "clashes_with": [
+      "Outpost 31"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": []
+     }
+    }
+   ]
   },
   {
    "id": "s1ckboy/Seichi",
@@ -6361,7 +6462,32 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: The same: a hidden stand-in rope (checked: Automated one-player game runs (2026-12-05-B solo runs): with the part off, 10,830...).",
+   "harmonizer_parts": [
+    {
+     "part": "Older moons' dropship",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#older-moons-dropship",
+     "problem": [
+      "Every moon scene has its own copy of the item dropship (`ItemDropship`). The Company Cruiser update (v55) gave the dropship two new fields, `ropes` (`LineRenderer[]`) and `ropeDestinations` (`Transform[]`), for the cables that hold the Cruiser. Moons saved before that update have neither, so on v81 both are null. v81's `ItemDropship.Update` starts with `if (ropes[0].gameObject.activeInHierarchy)` on every game, before its host check, so it throws a `NullReferenceException` every frame for the whole time you're on the moon. Logging an exception with its stack every frame is the lag. And because it throws first, the rest of `Update` (the host's delivery timer) never runs: items bought there never arrive (read from the code). In a friends session (2026-12-05) that was 22,007 and 18,713 errors on Outpost 31 (two landings) and 10,233 on Crest; none on vanilla moons or on newer modded ones. No mod is in the stack: the game's own code reads the moon's incomplete dropship. Reading both moons' scene files (UnityPy) shows their `ItemDropship` has `shipAnimator`, `itemSpawnPositions` and `triggerScript`, and no `ropes`, `ropeDestinations` or `deliverVehiclePoint`."
+     ],
+     "broken": "The same as Crest: its dropship has no ropes, so a `NullReferenceException` every frame on the moon (22,007 and 18,713 in two landings, lag), and bought items never arrive there",
+     "does": "The same: a hidden stand-in rope",
+     "fix": [
+      "Setting Older moons dropship - General / Enabled, on by default; any moon: a postfix on `ItemDropship.Start` (every game, once per landing). If the dropship's `ropes` is null or empty, or has a missing entry, it gets one stand-in: a `LineRenderer` on a new child object that is inactive. The game's rope code then sees `ropes[0].gameObject.activeInHierarchy == false` and skips it, as it does on a vanilla moon whose ropes are hidden, and the rest of `Update` runs again. A missing rope destination gets the dropship's own transform (only read for an active rope). A dropship whose ropes are there is never touched. Nothing is shown and nothing new is added: the stand-in is never active. It logs one line per fixed dropship."
+     ],
+     "checked": "Its scene file read (`outpost31_scene.lethalbundle`); the friends session's log (no mod in the stack); the game's decompiled `ItemDropship`. Automated one-player game runs (2026-12-05-B solo runs): with the part off, 10,830 (Outpost 31) and 9,559 (Crest) `ItemDropship.Update` errors and an order never delivered; with it on, 0 errors and the order delivered after 28 s, on both moons and in the whole friends pack.",
+     "clashes_with": [
+      "Crest"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": []
+     }
+    }
+   ]
   },
   {
    "id": "Magic_Wesley/Junic",
@@ -14001,8 +14127,8 @@
      "checked": "Its code (and LethalLevelLoader's, TerminalConflictFix's). The 2026-12-05 game run (log) found the part turned itself off: Brutal Company Minus binds its two settings after its Awake, so they were still null at our start-up; now read when the page is drawn. Rerun 2026-12-05 (log): the line is on the moons page",
      "clashes_with": [
       "Emergency Dice Updated",
-      "Moonswept",
-      "LethalLevelLoader"
+      "LethalLevelLoader",
+      "Moonswept"
      ],
      "methods": {
       "own": [],
@@ -14343,7 +14469,7 @@
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer fixes it on v81: Takes back exactly what each effect added, when the fish goes or the round ends (checked: one-player automated game run 2026-12-05 (log)).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: A monster sets off a sea mine the way HazardControl's landmines go off, while HazardControl's setting is on (checked: Automated one-player game runs (2026-12-05-B solo runs): a sea mine and a Hoarding bug...).",
    "harmonizer_parts": [
     {
      "part": "Surfaced clownfish",
@@ -14351,8 +14477,8 @@
      "problem": [
       "Surfaced 1.7.1's clownfish (`NemoAI`) gives a player effects with coroutines (`DoIncreaseMovementSpeed`, `DoIncreaseJumpHeight`, `DoIncreaseReach`, `DoMassiveSpeedIncrease`, `DoDecreaseJumpHeight`, `DoSensitivityDecrease`, `DoStopMoving`, and `DoFishDeathBoost` when it dies): each adds to the player's `movementSpeed`, `jumpForce` or `grabDistance` (or locks look/move input), waits, then takes it back. If the fish is destroyed while one runs (EverythingCanDieAlternative despawns a dead Nemo; the round ending), the coroutine never finishes. Its `NemoAI.OnDisable` is meant to undo them, but it changes its own lists inside a `foreach`, so it throws `InvalidOperationException` after the first undo and the rest stay; and the death boost (+10 speed, +8 jump for 30 s) isn't in those lists at all. In a friends session a player kept the speed for the rest of the night."
      ],
-     "broken": "A clownfish's effects (speed, jump, reach) stayed for good when the fish was destroyed while they ran (its `OnDisable` undo throws after the first effect, and the death boost was never undone)",
-     "does": "Takes back exactly what each effect added, when the fish goes or the round ends",
+     "broken": "Not a v81 break: with HazardControl 1.0.1 (its `EnemiesTriggerMines`, on by default) the game's landmines go off when a monster walks onto them, but Surfaced's sea mine has its own copy of the landmine's trigger code (players, bodies and held items only), so HazardControl never reaches it: monsters walked over sea mines (live play, 2026-12-05)",
+     "does": "A monster sets off a sea mine the way HazardControl's landmines go off, while HazardControl's setting is on",
      "fix": [
       "Only with Surfaced, plugin `Surfaced`; setting Surfaced clownfish - General / Enabled, on by default:",
       "On each of those coroutines' `MoveNext`, a prefix (first step) notes the player's values and a postfix records exactly what the effect changed, until the coroutine ends.",
@@ -14361,6 +14487,7 @@
      ],
      "checked": "Its code; one-player automated game run 2026-12-05 (log): with the part off, speed/jump stayed after the fish was destroyed (as in the friends session); with it on, they went back to the start values, and the reach boost was taken back at the end of the round. No two-player test",
      "clashes_with": [
+      "HazardControl",
       "EverythingCanDieAlternative"
      ],
      "methods": {
@@ -14369,6 +14496,33 @@
         "`Surfaced.NemoAI` coroutines `DoIncreaseMovementSpeed`, `DoIncreaseJumpHeight`, `DoIncreaseReach`, `DoMassiveSpeedIncrease`, `DoDecreaseJumpHeight`, `DoSensitivityDecrease`, `DoStopMoving`, `DoFishDeathBoost` (their state machines' `MoveNext`); `NemoAI.OnDisable`",
         "Prefix + Postfix; Prefix (replaces it)",
         "Records what each effect changed; takes it back when the fish goes"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    },
+    {
+     "part": "Surfaced sea mines",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#surfaced-sea-mines",
+     "problem": [
+      "The game's own landmine (`Landmine.OnTriggerEnter` / `OnTriggerExit`, v81) only reacts to the local player, a dead body or an item someone holds; monsters walk over it. HazardControl's setting `General / EnemiesTriggerMines` (on by default) adds postfixes on both: on the host, a collider on layer 19 (Enemies) that isn't a player, item or body presses the mine (`PressMineServerRpc`) and sets it off when it steps off (`TriggerMineOnLocalClientByExiting`). Surfaced's sea mine is a separate class with its own copy of the landmine's `OnTriggerEnter` (it goes off on entering, not on leaving), so HazardControl's patches never reach it: in the same pack landmines blew up under monsters and sea mines didn't. Its prefab is set up like the landmine (layer 21 MapHazards, a kinematic Rigidbody and a trigger sphere), so monsters' colliders do reach its trigger; it just ignores them. Without HazardControl, landmines ignore monsters too, and there's nothing to line up."
+     ],
+     "broken": "Not a v81 break: with HazardControl 1.0.1 (its `EnemiesTriggerMines`, on by default) the game's landmines go off when a monster walks onto them, but Surfaced's sea mine has its own copy of the landmine's trigger code (players, bodies and held items only), so HazardControl never reaches it: monsters walked over sea mines (live play, 2026-12-05)",
+     "does": "A monster sets off a sea mine the way HazardControl's landmines go off, while HazardControl's setting is on",
+     "fix": [
+      "Setting Surfaced sea mines - General / Enabled, on by default; nothing unless Surfaced and HazardControl are both installed. A postfix on `Seamine.OnTriggerEnter` does for the sea mine what HazardControl does for landmines, reading HazardControl's own `EnemiesTriggerMines` entry each time (its config sync writes the host's value there): on the host only, a collider on layer 19 that isn't tagged `Player`, `PhysicsProp` or `PlayerRagdoll*`, and isn't a dead monster's, calls the mine's own `TriggerMineOnLocalClientByExiting` when it hasn't gone off yet and is active. That is the same call a player stepping on it makes: it plays the trigger sound, marks it exploded and sends `ExplodeMineServerRpc`, whose ClientRpc sets it off on every game (blast, damage, the 0.5 s delay and removal unchanged). If another mod's prefix kept the original from running (Biodiversity's Aloe carrying a player, with its `LandminesBlowUpAloe` off), the postfix does nothing either. Found by name from Surfaced's own assembly; if a member is missing (another Surfaced version), the part turns itself off with one error line and patches nothing."
+     ],
+     "checked": "Automated one-player game runs (2026-12-05-B solo runs): off the mine stayed, on it went off for a monster; its decompiled `Seamine`; the sea mine prefab in its `seamineassets` bundle (layer 21, kinematic Rigidbody, trigger sphere)",
+     "clashes_with": [
+      "HazardControl"
+     ],
+     "methods": {
+      "own": [
+       [
+        "`Seamine.OnTriggerEnter` (Surfaced)",
+        "Postfix",
+        "Host, with HazardControl's `EnemiesTriggerMines` on: a monster's collider (layer 19) calls the mine's own `TriggerMineOnLocalClientByExiting`"
        ]
       ],
       "clashing": [],
@@ -15327,7 +15481,36 @@
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
    },
-   "subsection": "fr-monsters"
+   "subsection": "fr-monsters",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: When SCP-427-1 is killed or removed, the player it was still holding still is unfrozen (only if the flags are still set) (checked: Automated one-player game runs (2026-12-05-B solo runs): SCP-427-1 spawned, its...).",
+   "harmonizer_parts": [
+    {
+     "part": "SCP-427-1",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#scp-427-1",
+     "problem": [
+      "When SCP-427-1 runs into the local player fast enough to throw them, `OnCollideWithPlayer` calls `FreezePlayer(player, 2f)`. That starts a coroutine which sets the player's `disableInteract`, `disableLookInput` and `disableMoveInput`, waits 2 seconds, then clears them. `SCP4271AI.KillEnemy` calls `StopAllCoroutines()`, so if it's killed inside those 2 seconds the coroutine stops before the clearing step: the player can't move, look around or use anything until the game revives them at the end of the day (`StartOfRound`'s revive resets those flags). In live play (2026-12-05) a player shovel-killed it right after being thrown and stayed frozen, then could not move the spectator camera either; \"Respawning fixed it\"."
+     ],
+     "broken": "Not a v81 break: when SCP-427-1 throws a player it freezes them for 2 seconds with a coroutine (`SCP4271AI.FreezePlayer`), and its `KillEnemy` calls `StopAllCoroutines`. Killed inside those 2 seconds, the unfreeze never runs: the player can't move, look or interact until revived at the end of the day (live play, 2026-12-05: a shovel kill; even the spectator camera stayed stuck)",
+     "does": "When SCP-427-1 is killed or removed, the player it was still holding still is unfrozen (only if the flags are still set)",
+     "fix": [
+      "Setting SCP-427-1 - General / Enabled, on by default; nothing without HeavyItemSCPs, found by its plugin GUID; HeavyItemSCPs is a soft dependency, so it always loads first. A postfix on `SCP4271AI.FreezePlayer` notes the player and when their freeze ends. Postfixes on `SCP4271AI.KillEnemy` and `SCP4271AI.OnDestroy` (destroying also stops the coroutine) clear the three flags for each player whose freeze from that SCP-427-1 was still running, only if one of them is still set, and only if no other SCP-427-1's freeze on that player is still running (that one clears them itself). A freeze that already ended is never touched, so other code that sets those flags isn't undone. It runs where the freeze ran: the thrown player's own game. Only `SCP4271AI`'s own methods are patched (never `EnemyAI`'s); if any is missing (another HeavyItemSCPs version), the part turns itself off with one error line and patches nothing."
+     ],
+     "checked": "Automated one-player game runs (2026-12-05-B solo runs): off still frozen after the kill, on unfrozen; its decompiled `SCP4271AI`; the session's log (frozen after the kill)",
+     "clashes_with": [],
+     "methods": {
+      "own": [
+       [
+        "`HeavyItemSCPs.SCP.SCP427.SCP4271AI.FreezePlayer`, `.KillEnemy`, `.OnDestroy` (HeavyItemSCPs)",
+        "Postfix, Postfix, Postfix",
+        "Notes who it froze; when it's killed or removed, unfreezes a player whose freeze it cut short"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    }
+   ]
   },
   {
    "id": "Cabinet_crew/TheCabinet",
@@ -17288,6 +17471,7 @@
      "clashes_with": [
       "Brutal Company Minus",
       "Emergency Dice Updated",
+      "LethalHands",
       "ReservedItemSlotCore",
       "Company R&D",
       "Lategame Upgrades",
@@ -17298,8 +17482,7 @@
       "LethalEmotesAPI",
       "ReservedWeaponSlot",
       "Don't Blink",
-      "DinguPet",
-      "LethalHands"
+      "DinguPet"
      ],
      "methods": {
       "own": [],
@@ -17449,6 +17632,7 @@
      "clashes_with": [
       "Brutal Company Minus",
       "Emergency Dice Updated",
+      "LethalHands",
       "ReservedItemSlotCore",
       "Pegasus in a Jar",
       "Lategame Upgrades",
@@ -17459,8 +17643,7 @@
       "LethalEmotesAPI",
       "ReservedWeaponSlot",
       "Don't Blink",
-      "DinguPet",
-      "LethalHands"
+      "DinguPet"
      ],
      "methods": {
       "own": [],
@@ -17544,7 +17727,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 364,
+   "downloads": 405,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -17570,7 +17753,7 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-06 (0.4.0): automated two-copy LAN self-test with the Core essentials and Blame Finder, 32 of 32 each side, 0 differences (putting the Tailored Suit back on with one click; Masked wear the copied player's own paint); main-menu test 17 of 17. Earlier: 0.3.0 host + client runs with and without MoreCompany. Nobody has played it with a second player yet."
+    "how": "2026-12-03: 0.3.0 in automated host + client runs (its own self-test, with and without MoreCompany); 0.3.1's menu checks and 0.3.2 in the friends pack run, one player. Nobody has played it with a second player yet."
    },
    "title": "Suit Tailor",
    "version": "0.4.0",
@@ -17595,7 +17778,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 410,
+   "downloads": 462,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -28770,7 +28953,7 @@
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only). Modpack Harmonizer's Death fines part: CustomDeathPenalty's fines with Lategame Upgrades' Life Insurance: its fine until Life Insurance is bought, then Life Insurance on top (checked: Its decompiled code; the simulation below; one-player automated game run 2026-12-05 (log)...).",
+   "patcher_note": "Modpack Harmonizer's tweaks part: one setting for each tweak that several of your mods can do, so it doesn't happen twice (checked: code only). Modpack Harmonizer's Death fines part: CustomDeathPenalty's fines with Lategame Upgrades' Life Insurance: its fine until Life Insurance is bought, then Life Insurance on top (checked: Its decompiled code; the simulation below; one-player automated game run 2026-12-05 (log)...). Modpack Harmonizer's Fines window part: CustomDeathPenalty's fines (and Life Insurance) with the game's end-of-day penalty window: no \"DUE: $0\" window when nothing is taken (checked: Its decompiled code and v81's decompiled StartOfRound.EndOfGame, ShipHasLeft and...).",
    "harmonizer_parts": [
     {
      "part": "Tweaks",
@@ -28844,6 +29027,34 @@
         "`HUDManager::ApplyPenalty`",
         "Transpiler (last)",
         "The fine for each dead player: CustomDeathPenalty's, then Life Insurance on top (the lower of its two ways); Lategame Upgrades' own call there is taken out (when: CustomDeathPenalty + Lategame Upgrades)"
+       ]
+      ]
+     }
+    },
+    {
+     "part": "Fines window",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#fines-window",
+     "problem": [
+      "CustomDeathPenalty's fines (and Life Insurance) with the game's end-of-day penalty window: no \"DUE: $0\" window when nothing is taken"
+     ],
+     "fix": [
+      "Setting Fines window - General / Enabled, on by default; only with CustomDeathPenalty installed: a prefix on `StartOfRound.ShipHasLeft` (first, before CustomDeathPenalty's quota raise) notes the quota; a prefix on `HUDManager.ApplyPenalty` (first) notes the credits, and a postfix (last, after CustomDeathPenalty's and the Death fines part's changes) compares. If no credits were taken and the quota is what it was when the ship left, it calls `endgameStatsAnimator.ResetTrigger(\"displayPenalty\")`. The trigger was set in the same coroutine step, before the Animator could use it, so the window never comes up: the same as the game's own path for a day with no deaths. Whenever any credits are taken or the quota goes up, the window shows as before, with CustomDeathPenalty's quota line. The fine and the quota are worked out exactly as before (nothing in `ApplyPenalty` or CustomDeathPenalty changes), and the 4-second wait stays, so every game keeps the same timing. Nothing is sent: `ApplyPenalty` and `ShipHasLeft` run on every game (the host and each guest), and each game only decides whether to show its own window. If `ApplyPenalty` throws, the postfix doesn't run and the window shows."
+     ],
+     "checked": "Its decompiled code and v81's decompiled `StartOfRound.EndOfGame`, `ShipHasLeft` and `HUDManager.ApplyPenalty`. Automated one-player game runs (2026-12-05-B solo runs): with the part off and fines at 0, the window came up saying \"DUE: $0\"; with it on and fines at 0, no window; with a 10% fine and 1,000 credits, the window came up with \"DUE: $40\"; with a 10% fine and 60 credits (nothing taken), no window",
+     "clashes_with": [],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": [
+       [
+        "`HUDManager::ApplyPenalty`",
+        "Prefix (first), Postfix (last)",
+        "Notes the credits; afterwards, if no credits were taken and the quota didn't go up, resets the `displayPenalty` trigger so the window doesn't come up. The fine isn't changed"
+       ],
+       [
+        "`StartOfRound::ShipHasLeft`",
+        "Prefix (first)",
+        "Notes the quota before CustomDeathPenalty can raise it. Changes nothing"
        ]
       ]
      }
@@ -36934,11 +37145,37 @@
     "content",
     "meme",
     "popular",
-    "errors",
     "pre-v81"
    ],
    "subsection": "scrap-content",
-   "test_flags": [
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Calls each join and leave handler on its own, the game's first; a handler whose object was destroyed is taken off the... (checked: Automated two-copy LAN runs, 2026-12-06 (log): a button despawned, the host quit and...).",
+   "harmonizer_parts": [
+    {
+     "part": "Join and leave handlers",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#join-and-leave-handlers",
+     "problem": [
+      "Mods (and the game) learn that a player joined or left by subscribing to Netcode's `NetworkManager.OnClientConnectedCallback` and `OnClientDisconnectCallback`. v81's Netcode raises each one in `NetworkConnectionManager.InvokeOnClientConnectedCallback` / `InvokeOnClientDisconnectCallback` as one multicast delegate inside one `try`/`catch`: the first handler that throws is logged, and every handler after it is skipped. One of those handlers is the game's own, `GameNetworkManager.Singleton_OnClientConnectedCallback` (it calls `StartOfRound.OnClientConnect`, which gives the joining player their body). In live play (2026-12-05), Mystery Button 1.2.2's `MysteryButtonAI` subscribed on the host in `OnNetworkSpawn` and only unsubscribed in its first-join code, never in `OnNetworkDespawn`. A button gone before anyone joined left a dead handler that threw a `NullReferenceException` (`InitNetworkVariables`) on every later join. Netcode's manager outlives quit-to-menu, so after the host quit and hosted again, the game re-subscribed its own handler after the dead one: the joiner got a black screen with the HUD, could talk, couldn't move (the host's log had no `Client connected callback in gamenetworkmanager` for clients 2 and 3). Any mod with the same mistake does the same."
+     ],
+     "broken": "Not a v81 break: on the host, each button subscribes to Netcode's `OnClientConnectedCallback` and only unsubscribes when the first player joins, never on despawn. A button gone before anyone joined leaves a dead handler that throws `NullReferenceException` on every later join, and Netcode then skips every join handler after it. After the host quit to menu and re-hosted, the game's own (which gives the joiner their body) was one of those: the joiner got a black screen and couldn't move (live play, 2026-12-05)",
+     "does": "Calls each join and leave handler on its own, the game's first; a handler whose object was destroyed is taken off the event (any mod)",
+     "fix": [
+      "Setting Join and leave handlers - General / Enabled, on by default; any mod: a transpiler on those two Netcode methods swaps the one `Invoke` call for a call that runs each handler on its own, in its own `try`/`catch`:",
+      "the game's handlers first (Assembly-CSharp, Assembly-CSharp-firstpass and Netcode itself), then every other handler in the order it subscribed. That's the order of a fresh host, where the game subscribes as it starts hosting, before any mod's object spawns;",
+      "a handler whose object is a destroyed Unity object is taken off the event and not called, with one error line naming its type, method and DLL (and an `at` line, so Blame Finder blames that mod);",
+      "any other handler that throws is logged as an error with its type, DLL and the full exception, and the next handler still runs.",
+      "The rest of both methods (Netcode's `OnConnectionEvent`) is unchanged. Nothing changes while no handler throws, apart from the game's handlers going first. Nothing is hidden: every failing handler is still in the log."
+     ],
+     "checked": "Its decompiled `MysteryButtonAI`; the host's and the joiner's logs from the 2026-12-05 session; Netcode's decompiled `NetworkConnectionManager` (IL of both methods). Automated two-copy LAN runs, 2026-12-06 (log): a Mystery Button spawned and despawned, the host quit to the menu and hosted again. On: the dead handler was taken off when the host started (one error line naming it) and the client got its player and moved. Off: the game's join handler never ran and the client never got a player",
+     "clashes_with": [],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": []
+     }
+    }
+   ],
+   "test_flags_old": [
     "Friends pack live play 2026-12-05 (two players): 1.2.2 MysteryButtonAI never unsubscribes its join handler when the button despawns; every later join throws in InitNetworkVariables, and after a re-host it blocks the game's own join handler, so the joiner sits on a black screen with no player."
    ]
   },
@@ -38450,6 +38687,7 @@
      "clashes_with": [
       "Brutal Company Minus",
       "Emergency Dice Updated",
+      "LethalHands",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
@@ -38460,8 +38698,7 @@
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
       "Don't Blink",
-      "DinguPet",
-      "LethalHands"
+      "DinguPet"
      ],
      "methods": {
       "own": [],
@@ -39576,7 +39813,36 @@
     "level": "group",
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
    },
-   "subsection": "interior-fixes-main"
+   "subsection": "interior-fixes-main",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Surfaced sea mines part: Surfaced's sea mines with HazardControl: monsters set them off, like HazardControl's landmines (checked: Its decompiled LandminePatch and settings).",
+   "harmonizer_parts": [
+    {
+     "part": "Surfaced sea mines",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#surfaced-sea-mines",
+     "problem": [
+      "The game's own landmine (`Landmine.OnTriggerEnter` / `OnTriggerExit`, v81) only reacts to the local player, a dead body or an item someone holds; monsters walk over it. HazardControl's setting `General / EnemiesTriggerMines` (on by default) adds postfixes on both: on the host, a collider on layer 19 (Enemies) that isn't a player, item or body presses the mine (`PressMineServerRpc`) and sets it off when it steps off (`TriggerMineOnLocalClientByExiting`). Surfaced's sea mine is a separate class with its own copy of the landmine's `OnTriggerEnter` (it goes off on entering, not on leaving), so HazardControl's patches never reach it: in the same pack landmines blew up under monsters and sea mines didn't. Its prefab is set up like the landmine (layer 21 MapHazards, a kinematic Rigidbody and a trigger sphere), so monsters' colliders do reach its trigger; it just ignores them. Without HazardControl, landmines ignore monsters too, and there's nothing to line up."
+     ],
+     "fix": [
+      "Setting Surfaced sea mines - General / Enabled, on by default; nothing unless Surfaced and HazardControl are both installed. A postfix on `Seamine.OnTriggerEnter` does for the sea mine what HazardControl does for landmines, reading HazardControl's own `EnemiesTriggerMines` entry each time (its config sync writes the host's value there): on the host only, a collider on layer 19 that isn't tagged `Player`, `PhysicsProp` or `PlayerRagdoll*`, and isn't a dead monster's, calls the mine's own `TriggerMineOnLocalClientByExiting` when it hasn't gone off yet and is active. That is the same call a player stepping on it makes: it plays the trigger sound, marks it exploded and sends `ExplodeMineServerRpc`, whose ClientRpc sets it off on every game (blast, damage, the 0.5 s delay and removal unchanged). If another mod's prefix kept the original from running (Biodiversity's Aloe carrying a player, with its `LandminesBlowUpAloe` off), the postfix does nothing either. Found by name from Surfaced's own assembly; if a member is missing (another Surfaced version), the part turns itself off with one error line and patches nothing."
+     ],
+     "checked": "Its decompiled `LandminePatch` and settings",
+     "clashes_with": [
+      "Surfaced"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [
+       [
+        "`Seamine.OnTriggerEnter` (Surfaced)",
+        "Postfix",
+        "Host, with HazardControl's `EnemiesTriggerMines` on: a monster's collider (layer 19) calls the mine's own `TriggerMineOnLocalClientByExiting`"
+       ]
+      ],
+      "game": []
+     }
+    }
+   ]
   },
   {
    "id": "UBJ/Role_Suits",
@@ -40965,8 +41231,35 @@
     "how": "2026-12-05: loaded in a group of 175 mods (friends pack update with Lethal Hands), with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: DinguPet keeps J (seen first); LethalHands' square up J -> 7).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: A punch that didn't hit a Tulip Snake also hits the nearest one a shovel swing would reach, with LethalHands' own punch (checked: Automated two-copy LAN runs, 2026-12-06 (log): one punch at a snake only a shovel reached...).",
    "harmonizer_parts": [
+    {
+     "part": "LethalHands tulip snakes",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#lethalhands-tulip-snakes",
+     "problem": [
+      "A punch (`LethalHands.LethalHands.PunchThrow`, run on the puncher's game) sweeps a 0.8 m sphere straight ahead from the camera for its `PunchRange` (1.2 m by default), with the game's shovel layer mask, and hits only the first thing it can hit. The vanilla shovel (`Shovel.HitShovel`, v81) sweeps the same sphere from 0.35 m left of the camera for 1.5 m and hits everything in it. The Tulip Snake (`FlowerSnakeEnemy`) has one small hitbox: its child `Collider` (layer 19, a 0.69 x 0.60 x 0.69 m trigger box centred 0.19 m above the ground), the smallest and lowest of any monster. With the camera about 2.36 m up, a punch only reaches a snake on the ground right at your feet while looking almost straight down; a shovel reaches it about 1.6 m away. A snake riding a friend's head sits behind the friend, whom the punch hits first and stops at. Once a punch lands, it works: the snake dies on any hit (`FlowerSnakeEnemy.HitEnemy` kills it on its owner's game), so the problem is only reaching it. A snake on your own head was already hit (LethalHands' `PunchOffClingersChance`, 100% by default)."
+     ],
+     "broken": "Not a v81 break: its punch (`PunchThrow`) sweeps a 0.8 m sphere straight ahead of the camera for `PunchRange` (1.2 m) and stops at the first thing it can hit; the Tulip Snake's only hitbox is a 0.7 m box on the ground, so a punch only reached it right at your feet, looking straight down, and never behind a friend it rides (live play, 2026-12-05: \"should let you hit tulip snakes\")",
+     "does": "A punch that didn't hit a Tulip Snake also hits the nearest one a shovel swing would reach, with LethalHands' own punch",
+     "fix": [
+      "Setting LethalHands tulip snakes - General / Enabled, on by default; nothing without LethalHands. A prefix (first) on `EnemyAI.HitEnemyOnLocalClient` notes when the punch itself hit a Tulip Snake. A postfix on `PunchThrow`: if it didn't, it sweeps the shovel's shape (origin 0.35 m left of the camera, radius 0.8 m, 1.5 m, the shovel's layer mask, and the shovel's own checks: nothing solid in between, not through the closed ship doors) and hits the nearest living Tulip Snake in it (not one clinging to you: LethalHands' own setting decides those) through its `EnemyAICollisionDetect` with LethalHands' own punch force (-22), the same call LethalHands' punch makes. So the damage, the sync to the other players and other mods' handling of a punch (EverythingCanDie's health, its LethalHands support) stay LethalHands' own. At most one extra snake per punch; other monsters, players and items are punched exactly as before, with LethalHands' reach. If `PunchThrow` is missing (another LethalHands version), the part turns itself off with one error line and patches nothing."
+     ],
+     "checked": "Automated two-copy LAN runs, 2026-12-06 (log): a test plugin put a Tulip Snake 0.6 m ahead with the camera 50 degrees down, where LethalHands' own sweep misses and a shovel's reaches, and called `PunchThrow` once: the snake died with the part on and stayed alive with it off. Not punched by a person yet. Its decompiled `PunchThrow`, `EnemyAIPatch` and settings; the game's `Shovel.HitShovel`, `EnemyAICollisionDetect` and the Tulip Snake prefab",
+     "clashes_with": [
+      "EverythingCanDie"
+     ],
+     "methods": {
+      "own": [
+       [
+        "`LethalHands.LethalHands.PunchThrow` (LethalHands); `EnemyAI.HitEnemyOnLocalClient`",
+        "Prefix, Postfix, Finalizer; Prefix (first)",
+        "A punch that didn't hit a Tulip Snake hits the nearest one in the shovel's sweep, with LethalHands' punch force; the prefix on `HitEnemyOnLocalClient` only notes a punched snake"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    },
     {
      "part": "Keybinds",
      "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#keybinds",
@@ -40985,6 +41278,8 @@
       "All in one-player game runs on 2026-12-05 with Blame Finder (log, with the remembered picks `nine78.modpackharmonizer.keybinds.json`): no error from this part (the 4 errors were Brutal Company Minus' own \"Failed to destroy network objects\"), and each moved key checked in the log and in the mods' configs. Two earlier runs found two bugs, fixed before this one: config keys weren't read when BepInEx's manager object is destroyed (`HideManagerGameObject = false`; log), and text key settings weren't read, so LethalHands moved onto Company R&D's H (log).",
       "Settings Keybinds - General: `Enabled`, `Core mods`, `Mods left alone`. Files: `src/ModpackHarmonizer/Keybinds/`."
      ],
+     "broken": "Not a v81 break: its punch (`PunchThrow`) sweeps a 0.8 m sphere straight ahead of the camera for `PunchRange` (1.2 m) and stops at the first thing it can hit; the Tulip Snake's only hitbox is a 0.7 m box on the ground, so a punch only reached it right at your feet, looking straight down, and never behind a friend it rides (live play, 2026-12-05: \"should let you hit tulip snakes\")",
+     "does": "A punch that didn't hit a Tulip Snake also hits the nearest one a shovel swing would reach, with LethalHands' own punch",
      "rows": [
       [
        "Supported mods",
@@ -44175,6 +44470,7 @@
      "clashes_with": [
       "Brutal Company Minus",
       "Emergency Dice Updated",
+      "LethalHands",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
@@ -44185,8 +44481,7 @@
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
       "ReservedWeaponSlot",
-      "DinguPet",
-      "LethalHands"
+      "DinguPet"
      ],
      "methods": {
       "own": [],
@@ -45847,13 +46142,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.11",
+   "version": "0.1.12",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.11",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.11",
+   "github_tag": "v0.1.12",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.12",
    "prerelease": true,
-   "last_updated": "2026-12-05",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.11/release/icon.png",
+   "last_updated": "2026-12-06",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.12/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -45864,7 +46159,7 @@
    "status": "testing",
    "tested": {
     "level": "lan",
-    "how": "2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run. Nobody has played it with a second player yet."
+    "how": "2026-12-06 (0.1.12): automated two-copy LAN runs (off and on) checked its join and leave handlers, terminal after a leaver and LethalHands tulip snakes parts; 2026-12-05: its dropship, fines window, moon filter, SCP-427-1 and sea mine parts in automated one-player runs (off and on). 2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run. Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
@@ -45908,7 +46203,7 @@
    "status": "testing",
    "tested": {
     "level": "lan",
-    "how": "2026-12-06 (0.2.0): in-game self-test 78 of 78 with the Core essentials and Blame Finder, and an automated two-copy LAN run (a guest's paint job and picture reach the host, the host's reach the guest; 0 differences). Earlier: self-tests also with ShipWindows, Wider Ship and 2 Story Ship. Nobody has played it with a second player yet."
+    "how": "2026-12-03: in-game self-tests (66 of 66, one player, also with ShipWindows, Wider Ship and 2 Story Ship) and an automated host + client run. Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
@@ -48099,6 +48394,7 @@
      "clashes_with": [
       "Brutal Company Minus",
       "Emergency Dice Updated",
+      "LethalHands",
       "ReservedItemSlotCore",
       "Company R&D",
       "Pegasus in a Jar",
@@ -48109,8 +48405,7 @@
       "ReservedWalkieSlot",
       "LethalEmotesAPI",
       "ReservedWeaponSlot",
-      "Don't Blink",
-      "LethalHands"
+      "Don't Blink"
      ],
      "methods": {
       "own": [],

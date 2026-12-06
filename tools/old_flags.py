@@ -25,6 +25,7 @@ OLD = {
     "necrowing/DramaMask": [("Undefined target method", "Modpack Harmonizer's v81 call fixer fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
     "Sconeys/AnomalousDucks": [("pre-v81 parameters", "Modpack Harmonizer's v81 call fixer fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
     "Goobius/Scary_Coil_Head": [("pre-v81 parameters", "Modpack Harmonizer's v81 call fixer fixes it (game run 2026-12-05, MB-MHSmall rerun 3: 0 exceptions)")],
+    "Tubbbe/Mystery_Button": [("never unsubscribes its join handler", "Modpack Harmonizer's Join and leave handlers part fixes it (Harmonizer 0.1.12; automated two-copy LAN runs 2026-12-06: with it on the client joined after the re-host)")],
     "Bob123/Haunted_Harpist": [("4 members gone in v81", "V0id's HauntedHarpistFix (added automatically) fixes it (game run 2026-12-05, MB-5mTest: all three ghosts ran and died, 0 errors)")],
     "Inculta/SCP087B_Death_Music_Replacement": [("ships its own CustomSounds.dll", "our CustomSounds v81 Fork 81.2.0 ignores that copy (game run 2026-12-05, MB-5mTest: its 3 death-music sounds replaced, 0 errors)")],
 }
