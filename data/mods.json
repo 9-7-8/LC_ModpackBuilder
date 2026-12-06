@@ -17545,7 +17545,7 @@
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
    "downloads": 364,
-   "last_updated": "2026-12-04",
+   "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
     "suits",
@@ -17570,13 +17570,13 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-03: 0.3.0 in automated host + client runs (its own self-test, with and without MoreCompany); 0.3.1's menu checks and 0.3.2 in the friends pack run, one player. Nobody has played it with a second player yet."
+    "how": "2026-12-06 (0.4.0): automated two-copy LAN self-test with the Core essentials and Blame Finder, 32 of 32 each side, 0 differences (putting the Tailored Suit back on with one click; Masked wear the copied player's own paint); main-menu test 17 of 17. Earlier: 0.3.0 host + client runs with and without MoreCompany. Nobody has played it with a second player yet."
    },
    "title": "Suit Tailor",
-   "version": "0.3.2",
+   "version": "0.4.0",
    "github_repo": "9-7-8/LC_SuitTailor",
-   "github_tag": "v0.3.2",
-   "github_url": "https://github.com/9-7-8/LC_SuitTailor/releases/tag/v0.3.2",
+   "github_tag": "v0.4.0",
+   "github_url": "https://github.com/9-7-8/LC_SuitTailor/releases/tag/v0.4.0",
    "prerelease": true,
    "on_thunderstore": "https://thunderstore.io/c/lethal-company/p/9_7_8/SuitTailor/",
    "live_tested": {
