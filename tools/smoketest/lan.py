@@ -4,7 +4,9 @@
       Builds a fresh profile: the BepInExPack base and the zips' Thunderstore dependencies (latest, via
       lethal-company/tools/build_profile.py), then the local release zips themselves, and any --also mods from Thunderstore.
       --core adds Modpack Builder's Core essentials (section core in data/mods.json; every test of our mods runs with them,
-      her rule 2026-12-05); Modpack Harmonizer is GitHub-only, so pass its release zip too.
+      her rule 2026-12-05); Modpack Harmonizer is GitHub-only, so pass its release zip too. ShipInventoryUpdated is core since
+      2026-12-07: use Modpack Harmonizer 0.1.13 or newer with it (its ShipInventory chute part removes the item from the slot
+      it is really in, the belt slot 50 included).
   python -I tools/smoketest/lan.py run MP-<Mod> <output dir> [game args, e.g. --mb-moon=Vow --mb-find=Jar]
       Copies MP-<Mod> to MP-<Mod>-Client (so logs and configs don't collide), starts two copies of
       "Lethal Company.exe" directly (not through Steam, which allows only one) with doorstop arguments, one with

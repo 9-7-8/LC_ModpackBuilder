@@ -17191,11 +17191,11 @@
      }
     }
    ],
-   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
-   "unique": "Sell dead enemies, plus danger ranks on scan and Nutcrackers/Masked dropping their shotgun/mask.",
    "broken_via": [
     "score/MiscFixes"
-   ]
+   ],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "Sell dead enemies, plus danger ranks on scan and Nutcrackers/Masked dropping their shotgun/mask."
   },
   {
    "id": "Astanpaeus/CreepyGirl",
@@ -22963,8 +22963,8 @@
    "sources": [
     "firing-patcher"
    ],
-   "section": "scrap-storage",
-   "why_here": "A storage inventory in the ship: store items and take them back out.",
+   "section": "core",
+   "why_here": "Core essentials (her call, 2026-12-06: so nice for clearing out the ship late in a run). A storage inventory in the ship: store items and take them back out. Modpack Harmonizer's ShipInventory chute part goes with it.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -49410,13 +49410,13 @@
    "vibe": [
     "immersive"
    ],
-   "audited": "2026-12-06: Enemy escape mods (enemies leaving / entering the facility)",
-   "unique": "Not an alternate: an add-on that makes LethalEscapeUpdated's enemies stop re-searching for an exit every frame when none is reachable (adaptive cooldown). Logs a summary every 30 s unless turned off.",
    "tags": [
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "audited": "2026-12-06: Enemy escape mods (enemies leaving / entering the facility)",
+   "unique": "Not an alternate: an add-on that makes LethalEscapeUpdated's enemies stop re-searching for an exit every frame when none is reachable (adaptive cooldown). Logs a summary every 30 s unless turned off."
   },
   {
    "id": "TheDevNate/Lethal_Difficulty",
@@ -49444,13 +49444,13 @@
    "vibe": [
     "immersive"
    ],
-   "audited": "2026-12-06: Enemy escape mods (enemies leaving / entering the facility)",
-   "unique": "The only one with difficulty levels (Easy to Extreme, or rising through the day) that decide which enemies may escape, plus vent modifiers and optional enemy waves. A 2025 fork of the original LethalEscape, older than v81.",
    "tags": [
     "tweak",
     "immersive",
     "pre-v81"
-   ]
+   ],
+   "audited": "2026-12-06: Enemy escape mods (enemies leaving / entering the facility)",
+   "unique": "The only one with difficulty levels (Easy to Extreme, or rising through the day) that decide which enemies may escape, plus vent modifiers and optional enemy waves. A 2025 fork of the original LethalEscape, older than v81."
   },
   {
    "id": "9_7_8/Trail_Lines",
@@ -49492,7 +49492,8 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "subsection": "hud-main"
   },
   {
    "id": "Tweenz/LateLanding",
