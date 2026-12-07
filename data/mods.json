@@ -2372,7 +2372,7 @@
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer fixes it on v81: Its slot check gets the same answer without reading past the end (checked: Not run in a game by us: the user tests it live (2026-12-06)).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Its slot check gets the same answer without reading past the end (checked: Test tools/boomboxbelt/sim (2026-12-07): the real Boombox Controller 1.2.7 DLL, the...).",
    "harmonizer_parts": [
     {
      "part": "Boombox Controller belt slot",
@@ -2385,7 +2385,7 @@
      "fix": [
       "Setting Boombox Controller belt slot - General / Enabled, on by default; nothing without Boombox Controller. A prefix on `VisionManager.FirstEmptyItemSlot(PlayerControllerB)` gives the same answer without reading past the end: the selected slot if it's a normal slot and empty, else the first empty slot, else -1 (Boombox Controller then shows \"Inventory full!\" as before). Every index is bounds-checked, so any number of slots (ReservedItemSlotCore's extra ones too) and any selected slot are safe. The method is static and its parameter is named `__instance`, so the prefix takes the player by position (`__0`): a Harmony parameter named `__instance` gets null on a static method, which is why 0.1.13 logged \"Patched\" yet the error went on."
      ],
-     "checked": "Not run in a game by us: the user tests it live (2026-12-06). Code read: decompiled mod and the game's v81 `PlayerControllerB`; its decompiled `VisionManager`",
+     "checked": "Test `tools/boomboxbelt/sim` (2026-12-07): the real Boombox Controller 1.2.7 DLL, the game's `PlayerControllerB` and this part's built prefix under the pack's HarmonyX: 18/18 pass; without the part (unpatched, switched off, or the 0.1.13 `__instance` prefix) the belt slot throws the logged `IndexOutOfRangeException`. Play logs: 0 of these errors in every log on 0.1.14 or newer (the user's host log and a friend's log from 2026-12-06 16:23-16:28, and 15 later test runs), against 163 in the friend's 0.1.13 log and 203 in the host's 0.1.12 log. Code read: decompiled mod and the game's v81 `PlayerControllerB`; its decompiled `VisionManager`",
      "clashes_with": [
       "ReservedItemSlotCore"
      ],
@@ -17991,7 +17991,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 420,
+   "downloads": 421,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -22981,7 +22981,7 @@
     "popular"
    ],
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer fixes it on v81: The chute removes the slot the stored item is really in (checked: Not run in a game by us: the user tests it live (2026-12-06)).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: The chute removes the slot the stored item is really in (checked: Automated two-copy LAN runs, 2026-12-07 (log): host and client each stored a belt-slot...).",
    "harmonizer_parts": [
     {
      "part": "Firing and team wipes",
@@ -23055,7 +23055,7 @@
      "fix": [
       "Setting ShipInventory chute - General / Enabled, on by default; nothing without ShipInventoryUpdated. A transpiler on `ChuteStore.StoreHeldItem` swaps its one `DestroyItemInSlotAndSync` call for ours, which removes the slot the stored item is really in: 50 when it's on the belt (`ItemOnlySlot`), else its place in `ItemSlots`. Usually that is the selected slot and nothing changes. If the item is in no slot at all, nothing is removed and a warning is logged (the item then stays in your hands as well as in the ship's inventory, rather than another item being lost). If `StoreHeldItem` doesn't call `DestroyItemInSlotAndSync` exactly once (another version), the part turns itself off with one error line and patches nothing."
      ],
-     "checked": "Not run in a game by us: the user tests it live (2026-12-06). Code read: decompiled mod and the game's v81 `PlayerControllerB`; its source (`Scripts/ChuteStore.cs`) and the IL of its DLL (one `callvirt DestroyItemInSlotAndSync`)",
+     "checked": "Automated two-copy LAN runs, 2026-12-07 (log): host and client each stored a belt-slot tool, and the host a normal-slot item; each was removed and nothing else. With the selected slot and the held item disagreeing, on: the held item stored and removed, the other kept; off: the other item destroyed and the held one kept as well (a copy). Not checked: an item in ReservedItemSlotCore's reserved slot. Code read: decompiled mod and the game's v81 `PlayerControllerB`; its source (`Scripts/ChuteStore.cs`) and the IL of its DLL (one `callvirt DestroyItemInSlotAndSync`)",
      "clashes_with": [
       "Boombox Controller",
       "LethalHands",
@@ -36175,7 +36175,36 @@
     "immersive",
     "popular"
    ],
-   "subsection": "ship-looks-main"
+   "subsection": "ship-looks-main",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's LethalPosters with CustomPosters part: LethalPosters leaves the ship alone when CustomPosters has replaced its poster board (without it the ship never landed) (checked: Its decompiled PosterService (pack discovery), PosterManager (CreateCustomPostersAsync...).",
+   "harmonizer_parts": [
+    {
+     "part": "LethalPosters with CustomPosters",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#lethalposters-with-customposters",
+     "problem": [
+      "Both read the same poster packs (a `LethalPosters` folder with `posters/` and `tips/`; CustomPosters also takes any child folder that has them, so one pack feeds both). CustomPosters builds its own posters in the ship and then destroys the game's poster board, `HangarShip/Plane.001` (`PosterManager.FinalizeRender`). LethalPosters only paints that board: its postfixes on `StartOfRound.Start` and `RoundManager.GenerateNewLevelClientRpc` call `LethalPosters.Patches.UpdateMaterials`, which does `GameObject.Find(\"HangarShip/Plane.001\").GetComponent<MeshRenderer>()` with no check. Once the board is gone that throws a `NullReferenceException` on every landing, on every player's game, and the other mods' `GenerateNewLevelClientRpc` postfixes after it don't run."
+     ],
+     "fix": [
+      "Setting LethalPosters with CustomPosters - General / Enabled, on by default; nothing unless both are installed. A prefix on `LethalPosters.Patches.UpdateMaterials(int)` skips it while the board isn't there (one log line the first time). CustomPosters' posters show, which is what a player who installed it expects. When CustomPosters has nothing to show it puts the board back, and LethalPosters paints it as before. Each player's game does its own; nothing is sent."
+     ],
+     "checked": "Its decompiled `PosterService` (pack discovery), `PosterManager` (`CreateCustomPostersAsync`, `FinalizeRender`) and `Constants`. Run in the same games",
+     "clashes_with": [
+      "LethalPosters"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [
+       [
+        "`LethalPosters.Patches.UpdateMaterials(int)` (LethalPosters)",
+        "Prefix",
+        "Skipped while the game's poster board `HangarShip/Plane.001` isn't there (CustomPosters removed it)"
+       ]
+      ],
+      "game": []
+     }
+    }
+   ]
   },
   {
    "id": "rectorado/Kenjis_Weathers",
@@ -44304,7 +44333,7 @@
    },
    "subsection": "fr-scrap",
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer fixes it on v81: Mutes its alarm sources on every player's game; it stays scrap and snoozable, its other effects unchanged (checked: Not run in a game by us: the user tests it live (2026-12-06)).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Mutes its alarm sources on every player's game; it stays scrap and snoozable, its other effects unchanged (checked: Automated two-copy LAN runs, 2026-12-07 (log): with its alarm started, on: playing and...).",
    "harmonizer_parts": [
     {
      "part": "SCP-498 mute",
@@ -44317,7 +44346,7 @@
      "fix": [
       "Setting SCP-498 mute - General / Enabled, on by default; nothing without ItemSCPs. A postfix on `SCP498Behavior.Update` sets `mute` on `audioSource` and on every portal source (ItemSCPs never touches `mute`, so its own volume changes don't undo it). Each player's game mutes its own copy, so every player needs the Harmonizer (the friends pack has it). Nothing else changes: it's still scrap, its clock still shows the time, it can still be snoozed (E, or use it), and its other effects still run: near it at high intensity the screen shakes, you get a little drunk and take small damage, and at full intensity the ship leaves early. If its fields or `Update` aren't there (another version), the part turns itself off with one error line."
      ],
-     "checked": "Not run in a game by us: the user tests it live (2026-12-06). Code read: its decompiled `SCP498Behavior` (`Update`, `CalculateVolumes`, `CreateAudioSources`, `SnoozeRpc`, `InitConfigs`)",
+     "checked": "Automated two-copy LAN runs, 2026-12-07 (log): with its alarm started, on: playing and muted (and its 4 door sources) on host and client, still \"Snooze [E]\"; off: playing, not muted. Code read: its decompiled `SCP498Behavior` (`Update`, `CalculateVolumes`, `CreateAudioSources`, `SnoozeRpc`, `InitConfigs`)",
      "clashes_with": [],
      "methods": {
       "own": [
@@ -45835,7 +45864,36 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's LethalPosters with CustomPosters part: LethalPosters leaves the ship alone when CustomPosters has replaced its poster board (without it the ship never landed) (checked: Automated two-copy LAN runs, 2026-12-07 (log), with a made-up pack both mods read: off...).",
+   "harmonizer_parts": [
+    {
+     "part": "LethalPosters with CustomPosters",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#lethalposters-with-customposters",
+     "problem": [
+      "Both read the same poster packs (a `LethalPosters` folder with `posters/` and `tips/`; CustomPosters also takes any child folder that has them, so one pack feeds both). CustomPosters builds its own posters in the ship and then destroys the game's poster board, `HangarShip/Plane.001` (`PosterManager.FinalizeRender`). LethalPosters only paints that board: its postfixes on `StartOfRound.Start` and `RoundManager.GenerateNewLevelClientRpc` call `LethalPosters.Patches.UpdateMaterials`, which does `GameObject.Find(\"HangarShip/Plane.001\").GetComponent<MeshRenderer>()` with no check. Once the board is gone that throws a `NullReferenceException` on every landing, on every player's game, and the other mods' `GenerateNewLevelClientRpc` postfixes after it don't run."
+     ],
+     "fix": [
+      "Setting LethalPosters with CustomPosters - General / Enabled, on by default; nothing unless both are installed. A prefix on `LethalPosters.Patches.UpdateMaterials(int)` skips it while the board isn't there (one log line the first time). CustomPosters' posters show, which is what a player who installed it expects. When CustomPosters has nothing to show it puts the board back, and LethalPosters paints it as before. Each player's game does its own; nothing is sent."
+     ],
+     "checked": "Automated two-copy LAN runs, 2026-12-07 (log), with a made-up pack both mods read: off, the ship never landed (LethalPosters' `NullReferenceException` in `GenerateNewLevelClientRpc` stopped the host's `LoadNewLevelWait`); on, it landed with no LethalPosters error on either game and CustomPosters' 6 posters up. Code read: decompiled LethalPosters (`Plugin`, `Patches`)",
+     "clashes_with": [
+      "CustomPosters"
+     ],
+     "methods": {
+      "own": [
+       [
+        "`LethalPosters.Patches.UpdateMaterials(int)` (LethalPosters)",
+        "Prefix",
+        "Skipped while the game's poster board `HangarShip/Plane.001` isn't there (CustomPosters removed it)"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    }
+   ]
   },
   {
    "id": "Nuclear_Fox/SmilingCritters",
@@ -46547,13 +46605,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.18",
+   "version": "0.1.19",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.18",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.18",
+   "github_tag": "v0.1.19",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.19",
    "prerelease": true,
    "last_updated": "2026-12-07",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.18/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.19/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
