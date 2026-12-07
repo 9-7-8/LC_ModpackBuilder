@@ -52,6 +52,8 @@ DECISIONS = [
      "Its F key works without the reserved slot; both on F would toggle twice", "her"),
     ("PixL/KeepFurniture", "ButteryStancakes/KeepUnlocks",
      "Covers it with KeepFurniture and KeepUpgrades on; lets the game's fired reset run (safer)", "her"),
+    ("TheFluff/EverythingCanDie", "Lutschlon/EverythingCanDieAlternative",
+     "Both make every enemy killable with set health; the Alternative (in the friends pack) adds an in-game menu, health bars and corpse removal. EverythingCanDie adds death explosions and lets the shotgun set off mines", "her"),   # her call, 2026-12-06: "set EverythingCanDie as an alternate to EverythingCanDieAlternative"
     # fired/team-wipe audit 2026-12-05 (her ask: "there's no way none of those mods are alternates for the others"); code checked
     ("guy7cc/LCNoPropsLost", "Dammsugare/KeepScrap",
      "Same fix (skips the all-dead despawn in RoundManager.DespawnPropsAtEndOfRound); KeepScrap is newer, more downloaded, and also fixes the end-of-round stats and the game-over text."),
@@ -106,8 +108,6 @@ BORDERLINE = [   # verdicts from the 2026-12-04 code check (decompiled DLLs vs v
     ("PopleZoo/BetterItemScan", "TestAccount666/GoodItemScan",
      "NO: both replace the scan, but for different things: BetterItemScan lists each scanned item's price, the total and which items meet the quota; GoodItemScan raises the node limit to 666, with animations, colours and better performance."),
     # kill monsters audit 2026-12-05 (QUEUE 5bp), READMEs + decompiled MobDrops 1.3.0 / GetLootForKills 1.2.5
-    ("TheFluff/EverythingCanDie", "Lutschlon/EverythingCanDieAlternative",
-     "PARTLY: both make every enemy killable with set health. EverythingCanDie adds death explosions and lets the shotgun set off mines; the Alternative adds an in-game menu, health bars and corpse removal. The Alternative is newer but less downloaded, so the rule fails (it's the one in the friends pack)."),
     ("Pandemonius/BodyRemover", "Lutschlon/EverythingCanDieAlternative",
      "PARTLY: the Alternative also removes dead enemies' bodies (configurable), but only as a side part of making everything killable; BodyRemover does only that, host-side."),
     ("VELD/Enhanced_Monsters", "Entity378/SellBodiesFixed",
