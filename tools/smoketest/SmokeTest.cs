@@ -57,7 +57,7 @@ namespace ModpackBuilderSmokeTest
         internal partial class Driver : MonoBehaviour
         {
             const string SaveName = "MBSmokeTest";
-            static float GiveUpAfter => KillTestsWanted ? 2400f : Arg("--mb-moons=") != null ? 1750f : 900f;
+            static float GiveUpAfter => KillTestsWanted ? 2400f : Arg("--mb-moons=") != null ? 1750f : Environment.GetCommandLineArgs().Contains("--mb-late-join") ? 1500f : 900f;
             readonly StringBuilder steps = new StringBuilder(), errors = new StringBuilder();
             string phase = "loading";
             int errorCount, exceptionCount;
@@ -74,6 +74,7 @@ namespace ModpackBuilderSmokeTest
             // read back from BepInEx's LogOutput.log.
             void Awake()
             {
+                OwnHarmonyLog();
                 Application.logMessageReceivedThreaded += OnLog;
                 BepInEx.Logging.Logger.Listeners.Add(new BepListener(this));
                 try { ReadEarlyErrors(); } catch (Exception e) { early.AppendLine($"couldn't read the errors logged before the smoke test loaded: {e.GetType().Name}: {e.Message}"); }

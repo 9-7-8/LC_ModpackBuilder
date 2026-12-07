@@ -10,6 +10,13 @@
       "Lethal Company.exe" directly (not through Steam, which allows only one) with doorstop arguments, one with
       --mb-lan-host and one with --mb-lan-join, waits for both to finish, closes only the processes it started (by PID),
       copies host-/client- LogOutput.log and mb-smoke.txt to the output dir, and compares the two sides' FACT lines.
+      --mb-late-join (2026-12-06; the profile needs a late-join mod, e.g. VeryLateCompany): the client copy is started only once
+      the host has landed and its heartbeat says "waiting for the late joiner"; the client joins mid-round, checks it is in the
+      round (same seed, scrap, weather, quota, ship landed) and takes off with the host.
+      MB_LAN_BUDGET=<seconds>: return after that long even if the games are still running (they keep running; their PIDs are in
+      <output dir>/lan-state.json), so each call stays short (LAN runs go in foreground calls under 10 minutes, her pick 2026-12-06).
+  python -I tools/smoketest/lan.py resume <output dir>
+      Carries on a run that returned on MB_LAN_BUDGET: starts the late joiner if it is still due, waits, collects, compares.
 
 How two clients work: LAN mode needs no Steam, so the exe can be started twice. Each copy loads BepInEx from its own
 profile (--doorstop-target-assembly), so each writes its own LogOutput.log, config and mb-smoke.txt. The host listens on
@@ -120,11 +127,17 @@ def facts(path):
     return d
 
 
+def done_file(path):
+    try: return not open(path, encoding="utf-8", errors="replace").read().startswith("RUNNING")
+    except FileNotFoundError: return False
+
+
 def compare(out):
     h, c = facts(os.path.join(out, "host-mb-smoke.txt")), facts(os.path.join(out, "client-mb-smoke.txt"))
     lines = []
     # what both sides must agree on; enemies and credits can legitimately lag on a client, so they're listed, not judged
-    must = [k for k in h if k in c and re.search(r"\.(moon|seed|players|scrap_on_moon|scrap_on_moon_value|scrap_in_ship|items_total|item_names)$|\.objects\[", k)]
+    # (ship state is listed too: a late joiner records its moments later, so the lever may fall between the two records)
+    must = [k for k in h if k in c and re.search(r"\.(moon|seed|players|scrap_on_moon|scrap_on_moon_value|scrap_in_ship|items_total|item_names|weather|quota)$|\.objects\[", k)]
     for k in sorted(h.keys() | c.keys()):
         hv, cv = h.get(k, "-"), c.get(k, "-")
         verdict = ("SAME" if hv == cv else "DIFFERENT") if k in must else "info"
@@ -176,7 +189,7 @@ def run(profile, out, extra):
         if os.path.isdir(target): shutil.rmtree(target)
         elif os.path.exists(target): os.remove(target)
         print("client without:", rel)
-    procs, results = [], {}
+    results = {}
     for side, d in (("host", host_dir), ("client", client_dir)):
         pdir = os.path.join(d, "BepInEx", "plugins", "ModpackBuilderSmokeTest"); os.makedirs(pdir, exist_ok=True)
         shutil.copy2(DLL, pdir)
@@ -193,47 +206,100 @@ def run(profile, out, extra):
         if os.path.exists(res): os.remove(res)
         hb = os.path.join(d, "BepInEx", "mb-heartbeat.txt")
         if os.path.exists(hb): os.remove(hb)
+        for f in [f for f in os.listdir(os.path.join(d, "BepInEx")) if f.startswith("mb-prefabs-")]: os.remove(os.path.join(d, "BepInEx", f))
         results[side] = res
     os.makedirs(out, exist_ok=True)
-    for side, d in (("host", host_dir), ("client", client_dir)):
-        args = [GAME, "--doorstop-enabled", "true", "--doorstop-target-assembly", os.path.join(d, "BepInEx", "core", "BepInEx.Preloader.dll"),
-                "--mb-smoke", "--mb-lan-" + ("host" if side == "host" else "join"),
-                "-screen-fullscreen", "0", "-screen-width", "960", "-screen-height", "540"] + extra
-        p = subprocess.Popen(args, cwd=os.path.dirname(GAME), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        procs.append((side, p)); print(f"started {side} (PID {p.pid})")
-        if side == "host": time.sleep(25)
+    state = {"profile": profile, "host_dir": host_dir, "client_dir": client_dir, "results": results, "extra": extra,
+             "late": "--mb-late-join" in extra, "pids": {}, "t0": time.time(), "host_end": None, "frozen": {}}
+    start_side(state, "host")
+    if not state["late"]:
+        time.sleep(25); start_side(state, "client")
+    save_state(out, state)
+    wait_and_collect(out, state)
 
-    def done(side):
-        try: return not open(results[side], encoding="utf-8", errors="replace").read().startswith("RUNNING")
-        except FileNotFoundError: return False
+
+def start_side(state, side):
+    d = state["host_dir"] if side == "host" else state["client_dir"]
+    args = [GAME, "--doorstop-enabled", "true", "--doorstop-target-assembly", os.path.join(d, "BepInEx", "core", "BepInEx.Preloader.dll"),
+            "--mb-smoke", "--mb-lan-" + ("host" if side == "host" else "join"),
+            "-screen-fullscreen", "0", "-screen-width", "960", "-screen-height", "540"] + state["extra"]
+    p = subprocess.Popen(args, cwd=os.path.dirname(GAME), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    state["pids"][side] = p.pid; print(f"started {side} (PID {p.pid})", flush=True)
+
+
+def save_state(out, state):
+    json.dump(state, open(os.path.join(out, "lan-state.json"), "w", encoding="utf-8"), indent=1)
+
+
+def alive(pid):
+    return pid is not None and pid in lc_pids()
+
+
+def resume(out):
+    state = json.load(open(os.path.join(out, "lan-state.json"), encoding="utf-8"))
+    wait_and_collect(out, state)
+
+
+def wait_and_collect(out, state):
+    """Waits for both sides (starting a late joiner when the host asks for it), then collects and compares. Returns early,
+    leaving the games running, once MB_LAN_BUDGET seconds have passed in this call (carry on with lan.py resume)."""
+    budget = int(os.environ.get("MB_LAN_BUDGET", "0")); call_start = time.time()
+    results, host_dir, client_dir = state["results"], state["host_dir"], state["client_dir"]
+    def out_of_budget():
+        if budget and time.time() - call_start > budget:
+            save_state(out, state)
+            print(f"STILL RUNNING after {time.time() - state['t0']:.0f} s (this call's budget is {budget} s): carry on with lan.py resume {out}")
+            return True
+        return False
+    if state["late"] and "client" not in state["pids"]:
+        hb = os.path.join(host_dir, "BepInEx", "mb-heartbeat.txt")
+        while True:
+            try: last = open(hb, encoding="utf-8", errors="replace").read()
+            except OSError: last = ""
+            if "waiting for the late joiner" in last: break
+            if not alive(state["pids"]["host"]) or done_file(results["host"]):
+                print("the host stopped before it was ready for the late joiner"); break
+            if time.time() - state["t0"] > 1200: print("the host never got ready for the late joiner (20 min)"); break
+            if out_of_budget(): return
+            time.sleep(3)
+        if "waiting for the late joiner" in last:
+            print(f"host landed and waiting ({time.time() - state['t0']:.0f} s): starting the late joiner", flush=True)
+            free = free_mb(); print("Memory available:", free, "MB")
+            start_side(state, "client"); save_state(out, state)
+    procs = [(side, state["pids"].get(side)) for side in ("host", "client")]
+
+    def done(side): return done_file(results[side])
     # FROZE: a running side whose heartbeat (written every 2 s from the test plugin's Update) is older than MB_FROZE_AFTER seconds
     # has a stuck main thread: record it and close only that PID (2026-12-04, storage closet freeze)
     froze_after = int(os.environ.get("MB_FROZE_AFTER", "60"))
-    frozen = {}
+    frozen = state["frozen"]
     def heartbeat(side):
         f = os.path.join(host_dir if side == "host" else client_dir, "BepInEx", "mb-heartbeat.txt")
         try: return time.time() - os.path.getmtime(f), open(f, encoding="utf-8", errors="replace").read().strip()
         except (FileNotFoundError, OSError): return None, ""
-    t0, host_end = time.time(), None
-    while time.time() - t0 < 1500:
-        for side, p in procs:
-            if side in frozen or p.poll() is not None or done(side): continue
+    t0 = state["t0"]
+    while time.time() - t0 < 1500 + (900 if state["late"] else 0):
+        for side, pid in procs:
+            if side in frozen or not alive(pid) or done(side): continue
             age, last = heartbeat(side)
             if age is not None and age > froze_after:
                 frozen[side] = last
-                print(f"FROZE: {side} (PID {p.pid}) has not ticked for {age:.0f} s; last heartbeat: {last}; closing PID {p.pid}")
-                subprocess.run(["taskkill", "/PID", str(p.pid), "/T", "/F"], capture_output=True)
-        if all(done(s) or p.poll() is not None for s, p in procs): break
-        if host_end is None and (done("host") or procs[0][1].poll() is not None): host_end = time.time()
-        if host_end and time.time() - host_end > 120: print("the host finished 2 minutes ago: stopping the wait"); break
+                print(f"FROZE: {side} (PID {pid}) has not ticked for {age:.0f} s; last heartbeat: {last}; closing PID {pid}")
+                subprocess.run(["taskkill", "/PID", str(pid), "/T", "/F"], capture_output=True)
+        if all(done(s) or not alive(pid) for s, pid in procs): break
+        if state["host_end"] is None and (done("host") or not alive(procs[0][1])): state["host_end"] = time.time()
+        if state["host_end"] and time.time() - state["host_end"] > 120: print("the host finished 2 minutes ago: stopping the wait"); break
+        if out_of_budget(): return
         time.sleep(5)
     time.sleep(20)
-    for side, p in procs:
-        if p.poll() is None:
-            print(f"{side} still open: closing PID {p.pid}")
-            subprocess.run(["taskkill", "/PID", str(p.pid), "/T", "/F"], capture_output=True)
+    for side, pid in procs:
+        if alive(pid):
+            print(f"{side} still open: closing PID {pid}")
+            subprocess.run(["taskkill", "/PID", str(pid), "/T", "/F"], capture_output=True)
     time.sleep(3)
     for side, d in (("host", host_dir), ("client", client_dir)):
+        for f in [f for f in os.listdir(os.path.join(d, "BepInEx")) if f.startswith("mb-prefabs-")]:
+            shutil.copy2(os.path.join(d, "BepInEx", f), os.path.join(out, f))
         for f, name in (("LogOutput.log", "LogOutput.log"), ("mb-smoke.txt", "mb-smoke.txt"), ("BlameFinder-report.txt", "BlameFinder-report.txt")):
             src = os.path.join(d, "BepInEx", f)
             if os.path.exists(src): shutil.copy2(src, os.path.join(out, f"{side}-{name}"))
@@ -249,6 +315,7 @@ if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "build": build(sys.argv[2], sys.argv[3:])
     elif cmd == "run": run(sys.argv[2], sys.argv[3], sys.argv[4:])
+    elif cmd == "resume": resume(sys.argv[2])
     elif cmd == "compare": compare(sys.argv[2])
     elif cmd == "add":   # lan.py add MP-<Mod> <zip or Ns-Name> ...: one more local zip, or a Thunderstore mod (latest; its dependencies must be there)
         check_name(sys.argv[2])
