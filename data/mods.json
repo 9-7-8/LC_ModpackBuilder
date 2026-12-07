@@ -785,7 +785,7 @@
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: whether its upgrades are kept. Team wipe: Scrap Keeper (checked: Partly in game). Modpack Harmonizer's kill enemies part: Its Hunter sample can be stopped by the menu (checked: Our game check). Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice (checked: Its decompiled code; the simulation. Not in game). Modpack Harmonizer's Death fines part: CustomDeathPenalty's fines with Lategame Upgrades' Life Insurance: its fine until Life Insurance is bought, then Life Insurance on top (checked: Its decompiled code; the simulation below; one-player automated game run 2026-12-05 (log)...). Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is...).",
+   "patcher_note": "Modpack Harmonizer's firing and team wipes part: Fired: whether its upgrades are kept. Team wipe: Scrap Keeper (checked: Partly in game). Modpack Harmonizer's kill enemies part: Its Hunter sample can be stopped by the menu (checked: Our game check). Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice; its carried-over quota sent to guests; its last day no longer looping at the Company (checked: Its decompiled code; the simulation. Not in game). Modpack Harmonizer's Death fines part: CustomDeathPenalty's fines with Lategame Upgrades' Life Insurance: its fine until Life Insurance is bought, then Life Insurance on top (checked: Its decompiled code; the simulation below; one-player automated game run 2026-12-05 (log)...). Modpack Harmonizer's Keybinds part: Every mod's keys with the game's and the core mods': a clashing key moves to a free key near S, left hand first; the flashlight stays on F (checked: Core: night vision Left Alt -> C (her answer); currency counter Left Shift left as it is...).",
    "harmonizer_parts": [
     {
      "part": "Firing and team wipes",
@@ -919,7 +919,7 @@
       "Lategame Upgrades 3.14.3 (malco): its prefix `TimeOfDayPatcher.SetNewProfitQuotaPrefix` gives the quota's Player Credits (`CurrencyManager.AddCurrencyAmountFromQuotaClientRpc(quotaFulfilled)`) and, with alternative item progression, an upgrade (`ItemProgressionManager.CheckNewQuota`). Every day the met quota is kept, it gives them again, for the whole amount sold so far."
      ],
      "fix": [
-      "Only when MoneyForKills and at least one of the three are installed; each mod found by its plugin GUID:",
+      "Only with MoneyForKills installed; each piece below only when its mod is installed, each found by its plugin GUID; the two 0.1.20 fixes further down with MoneyForKills alone:",
       "Lategame Upgrades acts in a prefix, before the game's method, so the count can't tell yet. Instead the part asks MoneyForKills itself: it calls MoneyForKills' `ResetQuota(ref quotaFulfilled, ref profitQuota, out state)` on copies of the two numbers (it only reads them and `timeUntilDeadline`) and skips Lategame Upgrades' prefix only when MoneyForKills is about to skip the game's method. So Lategame Upgrades gives the Player Credits once, at the deadline, for what was sold for that quota."
      ],
      "checked": "Its decompiled code; the simulation. Not in game",
@@ -14112,7 +14112,7 @@
      "broken": "Not a v81 break: leaving a game, `Networker.OnNetworkDespawn` clears its `Instance` before its reset uses it: a `NullReferenceException`, and the rest of the reset (flying, meteors, lever shake, ...) never runs",
      "does": "Runs the reset first, then clears `Instance`",
      "fix": [
-      "Only when MoneyForKills and at least one of the three are installed; each mod found by its plugin GUID:",
+      "Only with MoneyForKills installed; each piece below only when its mod is installed, each found by its plugin GUID; the two 0.1.20 fixes further down with MoneyForKills alone:",
       "A prefix on ProgressiveDeadline's `ProgressiveDeadline` and on Emergency Dice's `OnNewProfitQuota` returns false (skips them for this call) when `timesFulfilledQuota` hasn't changed, i.e. no new quota started. When the deadline comes, MoneyForKills lets the game's method run, the count goes up, and both run as before: ProgressiveDeadline sets the new deadline, the dice effect ends.",
       "Its patches on the three mods' methods are added before its own patch on `SetNewProfitQuota`, so Harmony builds that method's replacement after them. Done the other way round, the simulation below showed Emergency Dice's tiny method inlined unpatched."
      ],
@@ -17991,7 +17991,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 421,
+   "downloads": 422,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -39964,7 +39964,59 @@
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
    },
    "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
-   "unique": "The only one that flies the ship to the Company by itself on the last day."
+   "unique": "The only one that flies the ship to the Company by itself on the last day.",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice; its carried-over quota sent to guests; its last day no longer looping at the Company (checked: Its decompiled code (0.1.20)).",
+   "harmonizer_parts": [
+    {
+     "part": "Quota",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#quota",
+     "problem": [
+      "MoneyForKills 1.4.4 (Plotection) has a prefix on `TimeOfDay.SetNewProfitQuota`, `MoneyPatch.ResetQuota`, that returns false (skips the game's method) while `timeUntilDeadline > 0`. That's on purpose: it keeps the quota until the deadline, instead of the game's early new quota (on v81, `StartOfRound.EndOfGame` calls `SetNewProfitQuota` at the end of every day on which `quotaFulfilled >= profitQuota`). But HarmonyX still runs every other prefix and every postfix on that call, so mods that act on \"a new quota started\" act although none did, every day the quota is met:",
+      "ProgressiveDeadline 2.0.0 (LethalOrg): its postfix `ProfitQuotaPatch.ProgressiveDeadline` sets `timeUntilDeadline = totalTime * newDays` and sends it to everyone (`SyncTimeClientRpc`). With the quota met early, the deadline is set back every day and never comes (seen in a real four-day session, 2026-12-04: \"1 day left to meet quota\" three days in a row; its log line `[Progressive Deadline] You're host, new deadline: 2` after every day, while the quota never changed).",
+      "Lategame Upgrades 3.14.3 (malco): its prefix `TimeOfDayPatcher.SetNewProfitQuotaPrefix` gives the quota's Player Credits (`CurrencyManager.AddCurrencyAmountFromQuotaClientRpc(quotaFulfilled)`) and, with alternative item progression, an upgrade (`ItemProgressionManager.CheckNewQuota`). Every day the met quota is kept, it gives them again, for the whole amount sold so far.",
+      "Emergency Dice Updated 1.14.2 (slayer6409): its postfix `TimeOfDayPatch.OnNewProfitQuota` ends the \"Increased Rate\" dice effect (described as \"Increased company buying rate for this quota\") while the quota goes on."
+     ],
+     "fix": [
+      "Only with MoneyForKills installed; each piece below only when its mod is installed, each found by its plugin GUID; the two 0.1.20 fixes further down with MoneyForKills alone:",
+      "A prefix on `TimeOfDay.SetNewProfitQuota` at `Priority.First` (and `HarmonyBefore` the four mods) notes `timesFulfilledQuota`, which the game's method adds one to whenever it runs on the host; a finalizer clears the note."
+     ],
+     "checked": "Its decompiled code (0.1.20). Not in game; the fix doesn't patch it, it only ends the loop it caused",
+     "clashes_with": [
+      "Emergency Dice Updated",
+      "Lategame Upgrades",
+      "MoneyForKills",
+      "ProgressiveDeadline"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [
+       [
+        "`ProgressiveDeadlineMod.Patches.ProfitQuotaPatch:ProgressiveDeadline` (ProgressiveDeadline, its postfix on `SetNewProfitQuota`)",
+        "Prefix (first)",
+        "Skipped when no new quota started (MoneyForKills skipped the game's method), so the deadline isn't set back"
+       ],
+       [
+        "`MysteryDice.Patches.TimeOfDayPatch:OnNewProfitQuota` (Emergency Dice, its postfix on `SetNewProfitQuota`)",
+        "Prefix (first)",
+        "Skipped when no new quota started, so \"Increased Rate\" lasts the quota"
+       ],
+       [
+        "`MoreShipUpgrades.Patches.RoundComponents.TimeOfDayPatcher:SetNewProfitQuotaPrefix` (Lategame Upgrades, its prefix on `SetNewProfitQuota`)",
+        "Prefix (first)",
+        "Skipped when MoneyForKills' `MoneyPatch:ResetQuota` (called, not patched) says it keeps the quota, so the quota's Player Credits come once"
+       ]
+      ],
+      "game": [
+       [
+        "`TimeOfDay::SetNewProfitQuota`",
+        "Prefix (first), Finalizer",
+        "Notes `timesFulfilledQuota` on the host (and clears the note). Changes nothing (when: MoneyForKills + ProgressiveDeadline, Lategame Upgrades or Emergency Dice)"
+       ]
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "LethalOrg/ProgressiveDeadline",
@@ -40002,7 +40054,7 @@
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice (checked: Its decompiled code; a player's log from the session where the deadline never came; the...). Modpack Harmonizer's Deadline part: Deadline mods with each other: ExtraDaysToDeadline steps aside, Configurable Quota and ProgressiveDeadline's longer deadline wins, one buy-days command (checked: one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log)...).",
+   "patcher_note": "Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice; its carried-over quota sent to guests; its last day no longer looping at the Company (checked: Its decompiled code; a player's log from the session where the deadline never came; the...). Modpack Harmonizer's Deadline part: Deadline mods with each other: ExtraDaysToDeadline steps aside, Configurable Quota and ProgressiveDeadline's longer deadline wins, one buy-days command (checked: one-player game run 2026-12-05 with the other 13 quota mods and Blame Finder (log)...).",
    "harmonizer_parts": [
     {
      "part": "Quota",
@@ -40012,7 +40064,7 @@
       "ProgressiveDeadline 2.0.0 (LethalOrg): its postfix `ProfitQuotaPatch.ProgressiveDeadline` sets `timeUntilDeadline = totalTime * newDays` and sends it to everyone (`SyncTimeClientRpc`). With the quota met early, the deadline is set back every day and never comes (seen in a real four-day session, 2026-12-04: \"1 day left to meet quota\" three days in a row; its log line `[Progressive Deadline] You're host, new deadline: 2` after every day, while the quota never changed)."
      ],
      "fix": [
-      "Only when MoneyForKills and at least one of the three are installed; each mod found by its plugin GUID:",
+      "Only with MoneyForKills installed; each piece below only when its mod is installed, each found by its plugin GUID; the two 0.1.20 fixes further down with MoneyForKills alone:",
       "A prefix on ProgressiveDeadline's `ProgressiveDeadline` and on Emergency Dice's `OnNewProfitQuota` returns false (skips them for this call) when `timesFulfilledQuota` hasn't changed, i.e. no new quota started. When the deadline comes, MoneyForKills lets the game's method run, the count goes up, and both run as before: ProgressiveDeadline sets the new deadline, the dice effect ends.",
       "Nothing else changes: MoneyForKills still keeps the quota, ProgressiveDeadline still picks its own deadline length, and on a guest nothing is touched (the game's method only runs on the host). Any error of ours lets the other mod's code run as before."
      ],
@@ -46605,13 +46657,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.19",
+   "version": "0.1.20",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.19",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.19",
+   "github_tag": "v0.1.20",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.20",
    "prerelease": true,
    "last_updated": "2026-12-07",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.19/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.20/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -47099,7 +47151,7 @@
    "status": "works",
    "notes": "Deprecated here (2026-12-05): the kills it pays for are already paid by Sell Bodies, GetLootForKills and Huntdown in most packs, and its quota patch causes a stuck deadline with AutoFlyToCompany and a host/client 'quota so far' mismatch. Out of the friends pack; Modpack Harmonizer's MoneyForKills parts are kept as they are but no longer updated. Friends pack, 2026-12-04: 1.4.4 with Progressive Deadline 2.0.0: the deadline never comes (\"1 day left\" three days running). Fixed in Modpack Harmonizer 0.1.4 (pre-release; checked in a simulation, not yet in game).",
    "pre_v81": false,
-   "patcher_note": "Modpack Harmonizer's kill enemies part: Its credits can be stopped for kills without a player (checked: Our game check). Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice (checked: Its decompiled code; the simulation below. Not in game). Modpack Harmonizer's Kill money part: MoneyForKills' bounties with the game's despawns: it pays only for real deaths, once per enemy (checked: Its decompiled code (the DLL in the friends pack is the same file as Thunderstore's...).",
+   "patcher_note": "Modpack Harmonizer's kill enemies part: Its credits can be stopped for kills without a player (checked: Our game check). Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice; its carried-over quota sent to guests; its last day no longer looping at the Company (checked: Its decompiled code; the simulation below. Not in game). Modpack Harmonizer's Kill money part: MoneyForKills' bounties with the game's despawns: it pays only for real deaths, once per enemy (checked: Its decompiled code (the DLL in the friends pack is the same file as Thunderstore's...).",
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "kind": [
     "tweak"
@@ -47193,7 +47245,7 @@
       "Emergency Dice Updated 1.14.2 (slayer6409): its postfix `TimeOfDayPatch.OnNewProfitQuota` ends the \"Increased Rate\" dice effect (described as \"Increased company buying rate for this quota\") while the quota goes on."
      ],
      "fix": [
-      "Only when MoneyForKills and at least one of the three are installed; each mod found by its plugin GUID:",
+      "Only with MoneyForKills installed; each piece below only when its mod is installed, each found by its plugin GUID; the two 0.1.20 fixes further down with MoneyForKills alone:",
       "A prefix on ProgressiveDeadline's `ProgressiveDeadline` and on Emergency Dice's `OnNewProfitQuota` returns false (skips them for this call) when `timesFulfilledQuota` hasn't changed, i.e. no new quota started. When the deadline comes, MoneyForKills lets the game's method run, the count goes up, and both run as before: ProgressiveDeadline sets the new deadline, the dice effect ends.",
       "Lategame Upgrades acts in a prefix, before the game's method, so the count can't tell yet. Instead the part asks MoneyForKills itself: it calls MoneyForKills' `ResetQuota(ref quotaFulfilled, ref profitQuota, out state)` on copies of the two numbers (it only reads them and `timeUntilDeadline`) and skips Lategame Upgrades' prefix only when MoneyForKills is about to skip the game's method. So Lategame Upgrades gives the Player Credits once, at the deadline, for what was sold for that quota.",
       "Nothing else changes: MoneyForKills still keeps the quota, ProgressiveDeadline still picks its own deadline length, and on a guest nothing is touched (the game's method only runs on the host). Any error of ours lets the other mod's code run as before."
