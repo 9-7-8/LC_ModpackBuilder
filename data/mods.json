@@ -15964,7 +15964,7 @@
     "how": "2026-12-02: loaded in a group of 53 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's kill enemies part: Its loot drop can be stopped by the menu (checked: Our game check).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: The host sends each loot item's value to the guests (checked: Automated two-copy LAN runs (2026-12-06): on, the guest's loot was worth $77 like the...).",
    "harmonizer_parts": [
     {
      "part": "Kill enemies",
@@ -15972,6 +15972,8 @@
      "problem": [
       "Mods that change what happens when an enemy dies (drops, bodies, corpse removers, death animations)"
      ],
+     "broken": "Not a v81 break: the loot a killed enemy drops gets its value only on the host's game; its `SyncScrapValuesClientRpc` is a plain static method (the DLL was never run through Netcode's patcher), so guests see that loot as $0 (scan, \"collected\" box, the round's total)",
+     "does": "The host sends each loot item's value to the guests",
      "rows": [
       [
        "Supported mods",
@@ -16029,6 +16031,31 @@
         "Moves an item spawning at a hidden corpse to where the enemy died (when: Enhanced Monsters + an item-dropping mod)"
        ]
       ]
+     }
+    },
+    {
+     "part": "GetLootForKills values for guests",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#getlootforkills-values-for-guests",
+     "problem": [
+      "`GetLootForKills.Patches.KillPatch.DropItemHost` (on the host) spawns the loot item, sets its value, then calls `KillPatch.SyncScrapValuesClientRpc(PlayerControllerB, NetworkObjectReference[], int[])`. That method (and `DropItemServerRpc`) is a static method that only carries the `[ClientRpc]` attribute: the DLL was never run through Netcode's patcher (no `__rpc_handler`, no `__beginSendClientRpc`), so it is an ordinary local call on the host. Guests get the item but not its value: its scan node, the \"collected\" box when it's put in the ship and the round's total show $0. The host log of 2026-12-06 has 127 \"clientRPC scrap values length\" lines; every log of the guest has none."
+     ],
+     "broken": "Not a v81 break: the loot a killed enemy drops gets its value only on the host's game; its `SyncScrapValuesClientRpc` is a plain static method (the DLL was never run through Netcode's patcher), so guests see that loot as $0 (scan, \"collected\" box, the round's total)",
+     "does": "The host sends each loot item's value to the guests",
+     "fix": [
+      "Setting GetLootForKills values for guests - General / Enabled, on by default; every player needs it on. A postfix on `SyncScrapValuesClientRpc`, on the host, sends each item's network id and value to every guest (named message `ModpackHarmonizer.LootValues`). Each guest's game sets them as that method would have: `itemProperties.isScrap`, `SetScrapValue` (scan node text) and `RoundManager.totalScrapValueInLevel`. An item that hasn't arrived yet gets its value when it starts (`GrabbableObject.Start` postfix). Messages that don't come from the host are ignored. Nothing changes on the host. The random mesh/material variant GetLootForKills picks is not sent (looks only). Not fixed: when a guest's game owns the dying enemy, GetLootForKills runs `DropItemHost` there and the spawn fails (\"Problem Dropping Item\"); not seen in the logs."
+     ],
+     "checked": "Automated two-copy LAN runs (2026-12-06): the host dropped an Old phone through `DropItemHost` with value 77; on, the guest's copy was worth 77 (scan node `Value: $77`); off, 0. Code read: decompiled mod (`KillPatch`)",
+     "clashes_with": [],
+     "methods": {
+      "own": [
+       [
+        "`GetLootForKills.Patches.KillPatch.SyncScrapValuesClientRpc` (GetLootForKills)",
+        "Postfix",
+        "Host: sends the loot values to the guests"
+       ]
+      ],
+      "clashing": [],
+      "game": []
      }
     }
    ],
@@ -17809,7 +17836,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 407,
+   "downloads": 411,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -17860,7 +17887,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 474,
+   "downloads": 475,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -22886,6 +22913,33 @@
         "`ShipInventoryUpdated.Scripts.ChuteStore.StoreHeldItem` (ShipInventoryUpdated)",
         "Transpiler",
         "Its one `DestroyItemInSlotAndSync(currentItemSlot)` call removes the slot the stored item is really in (50 for the belt)"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    },
+    {
+     "part": "ShipInventory chute blocked tip",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#shipinventory-chute-blocked-tip",
+     "problem": [
+      "`ShipInventoryUpdated.Scripts.ChuteRetrieve.FixedUpdate` looks for anything on the Props layer in a box at the chute's tray (`Physics.OverlapBoxNonAlloc` into its one-slot `_buffer`) and, while there is something, moves the store trigger to the \"Ignore Raycast\" layer, so your look ray passes through it (the item in the tray can be grabbed) and the chute shows nothing at all. The box is bigger than the tray looks, so the blocker can be an item that doesn't seem to touch the chute."
+     ],
+     "broken": "Not a v81 break as such: the chute (`ChuteStore.StoreHeldItem`) stores the held item, then removes `player.currentItemSlot`, trusting that the selected slot holds it; with the v81 belt slot and mods that add or change slots, they can differ (a friend's game crashed right after the host stored a belt item, 2026-12-06)",
+     "does": "The chute removes the slot the stored item is really in",
+     "fix": [
+      "Setting ShipInventory chute blocked tip - General / Enabled, on by default; nothing without ShipInventoryUpdated. Nothing in the chute changes. A postfix on `ChuteRetrieve.FixedUpdate` notes which chute is blocked and by what (the item's name from `_buffer`, else the object's name). A postfix (last) on `PlayerControllerB.SetHoverTipAndCurrentInteractTrigger`, for your own player only, when the game found nothing to show (no trigger, empty tip): if your look ray (`interactRay`, within `grabDistance`) meets a blocked chute's trigger and nothing in `interactableObjectsMask` is nearer (no tip through a wall), it shows the game's own crosshair tip `[Chute blocked: take out the Soccer ball]` (the stylebook's state form, no icon). Looking at the blocking item itself still shows `Grab : [E]`. Each player's game does its own; nothing is sent."
+     ],
+     "checked": "Automated runs (2026-12-06, one player, two-copy LAN): chute bought, a Soccer ball put in its tray; from where the game's own ray hovers the chute: `[Nothing to store]` before, `[Chute blocked: take out the Soccer ball]` while blocked, `[Nothing to store]` again once it was taken out; from behind the ship wall: no tip. Code read: its source (`ChuteRetrieve.cs`, `ChuteTrigger.cs`, `InteractionHelper.cs`)",
+     "clashes_with": [
+      "ShipInventory"
+     ],
+     "methods": {
+      "own": [
+       [
+        "`ShipInventoryUpdated.Scripts.ChuteRetrieve.FixedUpdate` (ShipInventoryUpdated)",
+        "Postfix",
+        "Notes whether the chute is blocked and by what"
        ]
       ],
       "clashing": [],
@@ -41013,7 +41067,9 @@
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
    },
-   "subsection": "fr-monsters"
+   "subsection": "fr-monsters",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Such a request gets \"no path\" straight away, the game's own answer, without the error (checked: Automated runs (2026-12-06): SCP-939 near the ship for 25 s in a two-copy LAN run: the...)."
   },
   {
    "id": "ProjectSCP/SCP053",
@@ -46313,13 +46369,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.15",
+   "version": "0.1.16",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.15",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.15",
+   "github_tag": "v0.1.16",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.16",
    "prerelease": true,
    "last_updated": "2026-12-07",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.15/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.16/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -46330,7 +46386,7 @@
    "status": "testing",
    "tested": {
     "level": "lan",
-    "how": "0.1.15 (2026-12-06: SCP-498 mute, Loudness cap), 0.1.14 (2026-12-06: the Boombox Controller belt slot part now really patches its slot check) and 0.1.13 (2026-12-06: ShipInventory chute, item slot guard, Boombox Controller belt slot) were not run in a game by us before release; the user tests them live. 2026-12-06 (0.1.12): automated two-copy LAN runs (off and on) checked its join and leave handlers, terminal after a leaver and LethalHands tulip snakes parts; 2026-12-05: its dropship, fines window, moon filter, SCP-427-1 and sea mine parts in automated one-player runs (off and on). 2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run. Nobody has played it with a second player yet."
+    "how": "0.1.16 (2026-12-06: ShipInventory chute blocked tip, light cookie overflow, GetLootForKills values for guests, SCP-939 path requests): automated one-player and two-copy LAN runs, parts off and on. 0.1.15 (2026-12-06: SCP-498 mute, Loudness cap), 0.1.14 (2026-12-06: the Boombox Controller belt slot part now really patches its slot check) and 0.1.13 (2026-12-06: ShipInventory chute, item slot guard, Boombox Controller belt slot) were not run in a game by us before release; the user tests them live. 2026-12-06 (0.1.12): automated two-copy LAN runs (off and on) checked its join and leave handlers, terminal after a leaver and LethalHands tulip snakes parts; 2026-12-05: its dropship, fines window, moon filter, SCP-427-1 and sea mine parts in automated one-player runs (off and on). 2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run. Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
@@ -49487,6 +49543,16 @@
    "why": "Removed 2026-12-05, her call: \"remove femboytv (nsfw, we don't need nsfw)\" (LethalPaintings: only those packs needed it)."
   },
   {
+   "id": "xCeezy/LethalEscape",
+   "why": "The original LethalEscape (0.8.5, 2024-01-08), deprecated on Thunderstore; LethalEscapeUpdated is its maintained fork for v81 (her call, 2026-12-06).",
+   "replaced_by": "woah25/LethalEscapeUpdated"
+  },
+  {
+   "id": "woah25/UpdatedEscape",
+   "why": "The first upload of the LethalEscape fork by the same author (0.8.6, 2024-09-02), deprecated on Thunderstore; LethalEscapeUpdated is the maintained one.",
+   "replaced_by": "woah25/LethalEscapeUpdated"
+  },
+  {
    "id": "9_7_8/No_Turrets",
    "why": "Renamed 2026-12-04 to No Unfair Traps (same GitHub repo, now LC_NoUnfairTraps).",
    "replaced_by": "9_7_8/No_Unfair_Traps",
@@ -49497,16 +49563,6 @@
    "why": "Deprecated 2026-12-03: merged into our Modpack Harmonizer (its firing and team wipes part); its GitHub repo is archived.",
    "replaced_by": "9_7_8/Modpack_Harmonizer",
    "github_repo": "9-7-8/LC_FiringAndTeamWipePatcher"
-  },
-  {
-   "id": "xCeezy/LethalEscape",
-   "why": "The original LethalEscape (0.8.5, 2024-01-08), deprecated on Thunderstore; LethalEscapeUpdated is its maintained fork for v81 (her call, 2026-12-06).",
-   "replaced_by": "woah25/LethalEscapeUpdated"
-  },
-  {
-   "id": "woah25/UpdatedEscape",
-   "why": "The first upload of the LethalEscape fork by the same author (0.8.6, 2024-09-02), deprecated on Thunderstore; LethalEscapeUpdated is the maintained one.",
-   "replaced_by": "woah25/LethalEscapeUpdated"
   }
  ],
  "section_rules": {
