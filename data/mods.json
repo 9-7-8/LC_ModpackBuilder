@@ -14767,9 +14767,9 @@
      "checked": "Our game check",
      "clashes_with": [
       "Emergency Dice Updated",
+      "EnemyLoot",
       "Enhanced Monsters",
-      "MobDrops",
-      "EnemyLoot"
+      "MobDrops"
      ],
      "methods": {
       "own": [
@@ -15356,6 +15356,42 @@
    ],
    "vibe": [
     "meme"
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: The v81 call fixer loads a fixed copy (checked: Automated one-player run (2026-12-06): a spawned gnome ran its AI with no error).",
+   "harmonizer_parts": [
+    {
+     "part": "v81 call fixer",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#v81-call-fixer",
+     "problem": [
+      "Some older mods call game methods whose parameters v81 changed. C# fills in optional parameters when a mod is compiled, so an old DLL asks for the old signature, which no longer exists: that code can't run (`MissingMethodException`), and Harmony can't patch it (it has to copy the broken call first; tried for Voodoo Enemy, 2026-12-04). Her answer: \"In Modpack Harmonizer\".",
+      "What it does (setting v81 call fixer - General / Enabled; the fix is in `ModpackHarmonizer.Preloader.dll`, BepInEx/patchers, `CallFixer.cs`, made from our tested VoodooEnemy v81 Patch loader): before mods load, for each mod it knows (`ScarySpringMan.dll`, `DramaMask.dll`, `AnomalousDucks.dll`, `Gnomes.dll`, `PjonkGoose.dll`) it makes a fixed copy in `BepInEx/cache/ModpackHarmonizer-v81CallFixer/` (once; rebuilt when the mod, the fixer or the game changes) and points BepInEx's `Assembly.LoadFile`/`LoadFrom` and FixPluginTypesSerialization's list at it. The mod's own folder is never written to. The changes (Mono.Cecil, each one found by scanning those DLLs against v81's Assembly-CSharp for references that don't resolve):",
+      "`PlayerControllerB.DropAllHeldItemsServerRpc()` (gone in v81; it dropped the player's items on every game) → `DropAllHeldItemsAndSyncNonexact()`, which does that (Gnomes: a held gnome's teleport)",
+      "| Mod | Version | Changes | How it was checked | |---|---|---|---| | Scary Coil Head | 1.0.1 | 3 × `PlayerIsTargetable`, 2 × `HasLineOfSightToPosition` | Rewritten copy rescanned: no unresolved game reference; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Stealthy Masks (DramaMask) | 2.1.4 | `DunGen.CoroutineHelper`, the `ActivateItemRpc` patch, the host skip, the Clay Surgeon transpiler's call, its loop checks' counters, its NetworkHandler's RPC list | Rewritten copy rescanned and decompiled, its transpilers run offline on v81's code; the fixed copies load in the one-player game run 2026-12-04 (log); the 2026-12-05 rerun (log) confirmed the Clay Surgeon and RPC fixes load, and found the loop counters (fixed the same day, checked offline, not run again yet) | | Anomalous Ducks | 1.1.5 | 6 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 8 × `HasLineOfSightToPosition`, the duck's RPC list | Rewritten copy rescanned and decompiled; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Gnomes | 2.1.21 | 5 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 7 × `HasLineOfSightToPosition`, `DropAllHeldItemsServerRpc`, the gnome item's RPC list | Automated one-player run on a copy of the friends pack (log, 2026-12-06): the fixed copy loaded, Blame Finder's scan of it found no missing game member, a spawned gnome ran its AI for 15 s (moved 15 m, targeted the player) with no error, and dropped its loot when killed; two-copy LAN run (log): the gnome ran on host and guest with no error; the test tool's kill call (owner only) didn't remove it there, so killing it with two players is not checked | | PjonkGoose | 2.0.1 | 3 × `EntranceTeleport.exitPoint`, 1 × `DropAllHeldItems(bool, bool)` | Same run: the fixed copy loaded with no missing game member, a spawned goose ran 20 s (moved 54 m) with no error, its `GoThroughEntrance` ran without error, the added method gave each of the moon's four doors the other side's position, and it dropped its loot when killed; two-copy LAN run (log): goose ran and died on host and guest with no error, the guest got its loot's value; at the end of that round the guest's game no longer listed Christmas Pjonk and the Golden Egg (cause not found) |"
+     ],
+     "broken": "Its gnome AIs call `EnemyAI.PlayerIsTargetable`, `TargetClosestPlayer` and `PlayerControllerB.HasLineOfSightToPosition` with pre-v81 parameters and `DropAllHeldItemsServerRpc`, which v81 removed, so that code can't run (`MissingMethodException`); its gnome item's RPCs use the old NetcodePatcher table",
+     "does": "The v81 call fixer loads a fixed copy",
+     "checked": "Automated one-player run on a copy of the friends pack (log, 2026-12-06): the fixed copy loaded, Blame Finder's scan of it found no missing game member, a spawned gnome ran its AI for 15 s (moved 15 m, targeted the player) with no error, and dropped its loot when killed; two-copy LAN run (log): the gnome ran on host and guest with no error; the test tool's kill call (owner only) didn't remove it there, so killing it with two players is not checked",
+     "clashes_with": [
+      "Anomalous Ducks",
+      "PjonkGoose",
+      "Scary Coil Head",
+      "Stealthy Masks",
+      "Voodoo Enemy",
+      "FixPluginTypesSerialization"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [
+       [
+        "`DramaMask.Patches.Enemies.ModifyPlayerArrayPatchBase.AddOobCheckToLoopPredicate` (Stealthy Masks)",
+        "Prefix (from the preloader, when DramaMask loads)",
+        "Its loop check loads v81's loop counter"
+       ]
+      ],
+      "game": []
+     }
+    }
    ]
   },
   {
@@ -15798,6 +15834,64 @@
    ],
    "vibe": [
     "meme"
+   ],
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: The v81 call fixer loads a fixed copy; PjonkGoose for guests registers the helper (checked: Automated one-player run (2026-12-06): a spawned goose ran with no error, its door code...).",
+   "harmonizer_parts": [
+    {
+     "part": "PjonkGoose for guests",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#pjonkgoose-for-guests",
+     "problem": [
+      "The host spawns PjonkGoose's network helper (`PjonkGooseEnemyUtils`, from `StartOfRoundPatch.CreateNetworkManager` when the round starts), but the mod never registers it as a network prefab. A guest can't create it: \"[Netcode] Failed to create object locally ... NetworkPrefab could not be found\" while joining (hash 794407476, the helper's), and everything the goose sends through it (its scrap's scan values) never reached the guest."
+     ],
+     "broken": "It reads `EntranceTeleport.exitPoint`, which v81 removed (at spawn, and to go through doors), and calls `DropAllHeldItems(bool, bool)` with pre-v81 parameters (moving a body): `MissingFieldException` / `MissingMethodException`. Also (not a v81 break) its network helper was never registered, so a guest couldn't create it when joining",
+     "does": "The v81 call fixer loads a fixed copy; PjonkGoose for guests registers the helper",
+     "fix": [
+      "Setting PjonkGoose for guests - General / Enabled, on by default; everyone needs it. A prefix on `GameNetworkManager.Start` (where the game and LethalLib fill the network prefab list) adds the helper (`PjonkGooseEnemy.Plugin.UtilsPrefab`) to `NetworkManager`'s prefab list, once, unless it's already there. Nothing else of the mod is touched."
+     ],
+     "checked": "Two-copy LAN run on one PC (2026-12-06): without it the guest logged \"Failed to create object locally [globalObjectIdHash=794407476]\" when joining (log); with it the host and the guest each logged the helper registered (hash 794407476) and the guest logged no such error (log). Code read: decompiled mod (`Plugin.Awake`, `StartOfRoundPatch.CreateNetworkManager`, `PjonkGooseEnemyUtils`)",
+     "clashes_with": [
+      "LethalLib"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [],
+      "game": []
+     }
+    },
+    {
+     "part": "v81 call fixer",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#v81-call-fixer",
+     "problem": [
+      "Some older mods call game methods whose parameters v81 changed. C# fills in optional parameters when a mod is compiled, so an old DLL asks for the old signature, which no longer exists: that code can't run (`MissingMethodException`), and Harmony can't patch it (it has to copy the broken call first; tried for Voodoo Enemy, 2026-12-04). Her answer: \"In Modpack Harmonizer\".",
+      "What it does (setting v81 call fixer - General / Enabled; the fix is in `ModpackHarmonizer.Preloader.dll`, BepInEx/patchers, `CallFixer.cs`, made from our tested VoodooEnemy v81 Patch loader): before mods load, for each mod it knows (`ScarySpringMan.dll`, `DramaMask.dll`, `AnomalousDucks.dll`, `Gnomes.dll`, `PjonkGoose.dll`) it makes a fixed copy in `BepInEx/cache/ModpackHarmonizer-v81CallFixer/` (once; rebuilt when the mod, the fixer or the game changes) and points BepInEx's `Assembly.LoadFile`/`LoadFrom` and FixPluginTypesSerialization's list at it. The mod's own folder is never written to. The changes (Mono.Cecil, each one found by scanning those DLLs against v81's Assembly-CSharp for references that don't resolve):",
+      "`PlayerControllerB.DropAllHeldItems(bool, bool)` → v81's 9-parameter version (`setInShip = false, setInElevator = false`, the five synced positions `Vector3.zero`, v81's defaults) (PjonkGoose: moving a body)",
+      "`EntranceTeleport.exitPoint` (a field v81 removed: the other side's `entrancePoint`, which `FindExitPoint` used to set) → a small method added to the copy, `ModpackHarmonizerV81.CallFixes.MH_v81ExitPoint(EntranceTeleport)`: calls `FindExitPoint()` if the exit isn't known yet and gives `exitScript.entrancePoint`, or null (PjonkGoose: going through doors, and its list of doors in `Start`)",
+      "| Mod | Version | Changes | How it was checked | |---|---|---|---| | Scary Coil Head | 1.0.1 | 3 × `PlayerIsTargetable`, 2 × `HasLineOfSightToPosition` | Rewritten copy rescanned: no unresolved game reference; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Stealthy Masks (DramaMask) | 2.1.4 | `DunGen.CoroutineHelper`, the `ActivateItemRpc` patch, the host skip, the Clay Surgeon transpiler's call, its loop checks' counters, its NetworkHandler's RPC list | Rewritten copy rescanned and decompiled, its transpilers run offline on v81's code; the fixed copies load in the one-player game run 2026-12-04 (log); the 2026-12-05 rerun (log) confirmed the Clay Surgeon and RPC fixes load, and found the loop counters (fixed the same day, checked offline, not run again yet) | | Anomalous Ducks | 1.1.5 | 6 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 8 × `HasLineOfSightToPosition`, the duck's RPC list | Rewritten copy rescanned and decompiled; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Gnomes | 2.1.21 | 5 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 7 × `HasLineOfSightToPosition`, `DropAllHeldItemsServerRpc`, the gnome item's RPC list | Automated one-player run on a copy of the friends pack (log, 2026-12-06): the fixed copy loaded, Blame Finder's scan of it found no missing game member, a spawned gnome ran its AI for 15 s (moved 15 m, targeted the player) with no error, and dropped its loot when killed; two-copy LAN run (log): the gnome ran on host and guest with no error; the test tool's kill call (owner only) didn't remove it there, so killing it with two players is not checked | | PjonkGoose | 2.0.1 | 3 × `EntranceTeleport.exitPoint`, 1 × `DropAllHeldItems(bool, bool)` | Same run: the fixed copy loaded with no missing game member, a spawned goose ran 20 s (moved 54 m) with no error, its `GoThroughEntrance` ran without error, the added method gave each of the moon's four doors the other side's position, and it dropped its loot when killed; two-copy LAN run (log): goose ran and died on host and guest with no error, the guest got its loot's value; at the end of that round the guest's game no longer listed Christmas Pjonk and the Golden Egg (cause not found) |"
+     ],
+     "broken": "It reads `EntranceTeleport.exitPoint`, which v81 removed (at spawn, and to go through doors), and calls `DropAllHeldItems(bool, bool)` with pre-v81 parameters (moving a body): `MissingFieldException` / `MissingMethodException`. Also (not a v81 break) its network helper was never registered, so a guest couldn't create it when joining",
+     "does": "The v81 call fixer loads a fixed copy; PjonkGoose for guests registers the helper",
+     "checked": "Same run: the fixed copy loaded with no missing game member, a spawned goose ran 20 s (moved 54 m) with no error, its `GoThroughEntrance` ran without error, the added method gave each of the moon's four doors the other side's position, and it dropped its loot when killed; two-copy LAN run (log): goose ran and died on host and guest with no error, the guest got its loot's value; at the end of that round the guest's game no longer listed Christmas Pjonk and the Golden Egg (cause not found)",
+     "clashes_with": [
+      "Anomalous Ducks",
+      "Gnomes",
+      "Scary Coil Head",
+      "Stealthy Masks",
+      "Voodoo Enemy",
+      "FixPluginTypesSerialization"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [
+       [
+        "`DramaMask.Patches.Enemies.ModifyPlayerArrayPatchBase.AddOobCheckToLoopPredicate` (Stealthy Masks)",
+        "Prefix (from the preloader, when DramaMask loads)",
+        "Its loop check loads v81's loop counter"
+       ]
+      ],
+      "game": []
+     }
+    }
    ]
   },
   {
@@ -16082,6 +16176,33 @@
        ]
       ],
       "clashing": [],
+      "game": []
+     }
+    },
+    {
+     "part": "EnemyLoot with GetLootForKills",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#enemyloot-with-getlootforkills",
+     "problem": [
+      "Both drop loot when an enemy dies. EnemyLoot has eleven postfixes on vanilla enemies' `KillEnemy` (Butler spoon, Eyeless dog eye, Maneater, Tulip snake, Bracken black orb, Baboon hawk, Hoarding bug Guilty Gear case, Masked mask, Snare flea white orb, Bunker spider egg, Thumper orange orb); GetLootForKills drops what its `[Mobs]` table says. A killed Thumper dropped a Thumper Sample and an Orange Orb (2026-12-06 run). EnemyLoot's own settings can't turn its drops off per enemy: its \"Drop ...\" switches are shared between enemies (the Eyeless dog's eye follows \"Drop Spider Egg\") and \"Drop Mask\" works backwards."
+     ],
+     "broken": "Not a v81 break: the loot a killed enemy drops gets its value only on the host's game; its `SyncScrapValuesClientRpc` is a plain static method (the DLL was never run through Netcode's patcher), so guests see that loot as $0 (scan, \"collected\" box, the round's total)",
+     "does": "The host sends each loot item's value to the guests",
+     "fix": [
+      "Setting EnemyLoot with GetLootForKills - General / Enabled, on by default; only the host's counts, both mods drop on the host. A prefix on each of EnemyLoot's drop postfixes (`EnemyLoot.Patches.ButlerDrop.Patch`, `EyelessDogDrop`, `ManeaterDrop`, `SnakeDrop`, `BrakenDrop`, `HawkDrop`, `HoarderBugDrop`, `MaskedDrop`, `SnareFleaDrop`, `SpiderDrop`, `ThumperDrop`) skips it when GetLootForKills gives that enemy its own unique drop: an item in the enemy's `[Mobs]` entry, with a chance above 0, that no other enemy's entry has. Read live from GetLootForKills' settings and matched the way it matches (the enemy's name, letters and digits only, any case). An enemy with no such drop (a \"None\" entry, no entry, or only items other enemies share) still gets EnemyLoot's. In the friends pack every one of EnemyLoot's eleven enemies has its own GetLootForKills drop, so EnemyLoot drops nothing there; its items still exist (shop, other spawns). Without GetLootForKills installed the part does nothing."
+     ],
+     "checked": "Its settings read, not patched. Code read: decompiled mod (`Plugin.GetMobItems`, `KillPatch`)",
+     "clashes_with": [
+      "EnemyLoot"
+     ],
+     "methods": {
+      "own": [],
+      "clashing": [
+       [
+        "`EnemyLoot.Patches.ButlerDrop.Patch`, `EyelessDogDrop.Patch`, `ManeaterDrop.Patch`, `SnakeDrop.Patch`, `BrakenDrop.Patch`, `HawkDrop.Patch`, `HoarderBugDrop.Patch`, `MaskedDrop.Patch`, `SnareFleaDrop.Patch`, `SpiderDrop.Patch`, `ThumperDrop.Patch` (EnemyLoot)",
+        "Prefix",
+        "Skipped when GetLootForKills gives that enemy its own unique drop"
+       ]
+      ],
       "game": []
      }
     }
@@ -16802,20 +16923,22 @@
      "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#v81-call-fixer",
      "problem": [
       "Some older mods call game methods whose parameters v81 changed. C# fills in optional parameters when a mod is compiled, so an old DLL asks for the old signature, which no longer exists: that code can't run (`MissingMethodException`), and Harmony can't patch it (it has to copy the broken call first; tried for Voodoo Enemy, 2026-12-04). Her answer: \"In Modpack Harmonizer\".",
-      "What it does (setting v81 call fixer - General / Enabled; the fix is in `ModpackHarmonizer.Preloader.dll`, BepInEx/patchers, `CallFixer.cs`, made from our tested VoodooEnemy v81 Patch loader): before mods load, for each mod it knows (`ScarySpringMan.dll`, `DramaMask.dll`, `AnomalousDucks.dll`) it makes a fixed copy in `BepInEx/cache/ModpackHarmonizer-v81CallFixer/` (once; rebuilt when the mod, the fixer or the game changes) and points BepInEx's `Assembly.LoadFile`/`LoadFrom` and FixPluginTypesSerialization's list at it. The mod's own folder is never written to. The changes (Mono.Cecil, each one found by scanning those DLLs against v81's Assembly-CSharp for references that don't resolve):",
+      "What it does (setting v81 call fixer - General / Enabled; the fix is in `ModpackHarmonizer.Preloader.dll`, BepInEx/patchers, `CallFixer.cs`, made from our tested VoodooEnemy v81 Patch loader): before mods load, for each mod it knows (`ScarySpringMan.dll`, `DramaMask.dll`, `AnomalousDucks.dll`, `Gnomes.dll`, `PjonkGoose.dll`) it makes a fixed copy in `BepInEx/cache/ModpackHarmonizer-v81CallFixer/` (once; rebuilt when the mod, the fixer or the game changes) and points BepInEx's `Assembly.LoadFile`/`LoadFrom` and FixPluginTypesSerialization's list at it. The mod's own folder is never written to. The changes (Mono.Cecil, each one found by scanning those DLLs against v81's Assembly-CSharp for references that don't resolve):",
       "`EnemyAI.PlayerIsTargetable(player, bool, bool)` → v81's 4-parameter version (`checkForMineshaftStartTile = true`)",
       "`EnemyAI.TargetClosestPlayer(float, bool, float)` → v81's 6-parameter version (`false, false, true`)",
       "`PlayerControllerB.HasLineOfSightToPosition(Vector3, float, int, float)` → v81's 5-parameter version (`layerMask = -1`)",
-      "`RoundManager.PlayRandomClip` (5 → 6 parameters) and `DropAllHeldItemsAndSync()` → `DropAllHeldItemsAndSyncNonexact()`, as in our VoodooEnemy patch (none of the three uses them today)",
+      "`RoundManager.PlayRandomClip` (5 → 6 parameters) and `DropAllHeldItemsAndSync()` → `DropAllHeldItemsAndSyncNonexact()`, as in our VoodooEnemy patch",
       "DunGen types the mod expects in Assembly-CSharp (`DunGen.CoroutineHelper`) → DunGen.dll, where v81 moved them",
       "`Assembly.Location` in the mod → the original DLL's path, so it finds its own files next to it",
-      "| Mod | Version | Changes | How it was checked | |---|---|---|---| | Scary Coil Head | 1.0.1 | 3 × `PlayerIsTargetable`, 2 × `HasLineOfSightToPosition` | Rewritten copy rescanned: no unresolved game reference; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Stealthy Masks (DramaMask) | 2.1.4 | `DunGen.CoroutineHelper`, the `ActivateItemRpc` patch, the host skip, the Clay Surgeon transpiler's call, its loop checks' counters, its NetworkHandler's RPC list | Rewritten copy rescanned and decompiled, its transpilers run offline on v81's code; the fixed copies load in the one-player game run 2026-12-04 (log); the 2026-12-05 rerun (log) confirmed the Clay Surgeon and RPC fixes load, and found the loop counters (fixed the same day, checked offline, not run again yet) | | Anomalous Ducks | 1.1.5 | 6 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 8 × `HasLineOfSightToPosition`, the duck's RPC list | Rewritten copy rescanned and decompiled; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet |"
+      "| Mod | Version | Changes | How it was checked | |---|---|---|---| | Scary Coil Head | 1.0.1 | 3 × `PlayerIsTargetable`, 2 × `HasLineOfSightToPosition` | Rewritten copy rescanned: no unresolved game reference; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Stealthy Masks (DramaMask) | 2.1.4 | `DunGen.CoroutineHelper`, the `ActivateItemRpc` patch, the host skip, the Clay Surgeon transpiler's call, its loop checks' counters, its NetworkHandler's RPC list | Rewritten copy rescanned and decompiled, its transpilers run offline on v81's code; the fixed copies load in the one-player game run 2026-12-04 (log); the 2026-12-05 rerun (log) confirmed the Clay Surgeon and RPC fixes load, and found the loop counters (fixed the same day, checked offline, not run again yet) | | Anomalous Ducks | 1.1.5 | 6 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 8 × `HasLineOfSightToPosition`, the duck's RPC list | Rewritten copy rescanned and decompiled; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Gnomes | 2.1.21 | 5 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 7 × `HasLineOfSightToPosition`, `DropAllHeldItemsServerRpc`, the gnome item's RPC list | Automated one-player run on a copy of the friends pack (log, 2026-12-06): the fixed copy loaded, Blame Finder's scan of it found no missing game member, a spawned gnome ran its AI for 15 s (moved 15 m, targeted the player) with no error, and dropped its loot when killed; two-copy LAN run (log): the gnome ran on host and guest with no error; the test tool's kill call (owner only) didn't remove it there, so killing it with two players is not checked | | PjonkGoose | 2.0.1 | 3 × `EntranceTeleport.exitPoint`, 1 × `DropAllHeldItems(bool, bool)` | Same run: the fixed copy loaded with no missing game member, a spawned goose ran 20 s (moved 54 m) with no error, its `GoThroughEntrance` ran without error, the added method gave each of the moon's four doors the other side's position, and it dropped its loot when killed; two-copy LAN run (log): goose ran and died on host and guest with no error, the guest got its loot's value; at the end of that round the guest's game no longer listed Christmas Pjonk and the Golden Egg (cause not found) |"
      ],
      "broken": "Calls `EnemyAI.PlayerIsTargetable` and `PlayerControllerB.HasLineOfSightToPosition` with their pre-v81 parameters, so its \"moves while you watch\" code can't run",
      "does": "The v81 call fixer loads a fixed copy",
      "checked": "Rewritten copy rescanned: no unresolved game reference; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet",
      "clashes_with": [
       "Anomalous Ducks",
+      "Gnomes",
+      "PjonkGoose",
       "Stealthy Masks",
       "Voodoo Enemy",
       "FixPluginTypesSerialization"
@@ -17010,9 +17133,9 @@
      ],
      "checked": "Our game check",
      "clashes_with": [
+      "EnemyLoot",
       "Huntdown",
       "MobDrops",
-      "EnemyLoot",
       "Lategame Upgrades",
       "SellBodiesFixed",
       "GetLootForKills",
@@ -25031,7 +25154,7 @@
    "section": "interior-fixes",
    "why_here": "Turn off turrets and landmines remotely (trap).",
    "status": "works",
-   "notes": "",
+   "notes": "Removed from the friends pack 2026-12-06 (her call: \"remove it\"): its landmine and turret switching calls UseItemBatteries() the pre-v81 way (Blame Finder scan), so the remote fails when used. Unmaintained since 2023.",
    "pre_v81": true,
    "kind": [
     "tweak"
@@ -25224,18 +25347,20 @@
      "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#v81-call-fixer",
      "problem": [
       "Some older mods call game methods whose parameters v81 changed. C# fills in optional parameters when a mod is compiled, so an old DLL asks for the old signature, which no longer exists: that code can't run (`MissingMethodException`), and Harmony can't patch it (it has to copy the broken call first; tried for Voodoo Enemy, 2026-12-04). Her answer: \"In Modpack Harmonizer\".",
-      "What it does (setting v81 call fixer - General / Enabled; the fix is in `ModpackHarmonizer.Preloader.dll`, BepInEx/patchers, `CallFixer.cs`, made from our tested VoodooEnemy v81 Patch loader): before mods load, for each mod it knows (`ScarySpringMan.dll`, `DramaMask.dll`, `AnomalousDucks.dll`) it makes a fixed copy in `BepInEx/cache/ModpackHarmonizer-v81CallFixer/` (once; rebuilt when the mod, the fixer or the game changes) and points BepInEx's `Assembly.LoadFile`/`LoadFrom` and FixPluginTypesSerialization's list at it. The mod's own folder is never written to. The changes (Mono.Cecil, each one found by scanning those DLLs against v81's Assembly-CSharp for references that don't resolve):",
+      "What it does (setting v81 call fixer - General / Enabled; the fix is in `ModpackHarmonizer.Preloader.dll`, BepInEx/patchers, `CallFixer.cs`, made from our tested VoodooEnemy v81 Patch loader): before mods load, for each mod it knows (`ScarySpringMan.dll`, `DramaMask.dll`, `AnomalousDucks.dll`, `Gnomes.dll`, `PjonkGoose.dll`) it makes a fixed copy in `BepInEx/cache/ModpackHarmonizer-v81CallFixer/` (once; rebuilt when the mod, the fixer or the game changes) and points BepInEx's `Assembly.LoadFile`/`LoadFrom` and FixPluginTypesSerialization's list at it. The mod's own folder is never written to. The changes (Mono.Cecil, each one found by scanning those DLLs against v81's Assembly-CSharp for references that don't resolve):",
       "DramaMask: its `[HarmonyPatch(typeof(GrabbableObject), \"ActivateItemServerRpc\")]` → `\"ActivateItemRpc\"` (v81's name, same parameters), and its `ItemActivatePatch.Postfix` no longer skips every other use on the host (the old server RPC ran twice on the host, v81's `SendTo.NotMe` RPC runs once there)",
       "RPCs from an old NetcodePatcher (`NetworkManager.__rpc_func_table.Add` in an `InitializeRPCS_X` method): v81's Netcode never reads that table, it looks in the type's own list, filled by its `__initializeRpcs()` override, which these mods don't have; so every RPC of theirs throws `KeyNotFoundException` where it arrives. The type gets that override (the same handlers through `__registerRpc`, then the base class's `__initializeRpcs`, so the game's own EnemyAI RPCs still register). Anomalous Ducks' duck (6 RPCs) and DramaMask's NetworkHandler (3).",
       "DramaMask's Clay Surgeon transpiler (`ClaySurgeonAIPatch.DoAIIntervalPatch`) writes a call to `PlayerIsTargetable` found by name with three arguments; on v81 that's the 4-parameter method, so the patched method is invalid and Harmony throws. DramaMask patches its classes one by one with nothing to catch that, so everything after it was never patched: the Baboon hawk patch and the one that makes its NetworkHandler. Then its `PlayerControllerB.Update` postfix threw every frame (49,943 times in 15 minutes) and its `DropAllHeldItems` prefix threw inside `KillPlayer`, so a death never finished. The transpiler's list gets a `Ldc_I4_1` before that call (v81's default `true`).",
       "DramaMask's \"stop out of bounds\" transpilers (on nine player loops: EnemyAI's `CheckLineOfSightForPlayer`, `CheckLineOfSightForClosestPlayer`, `GetAllPlayersInLineOfSight`, `GetClosestPlayer`, `TargetClosestPlayer`, and the Bunker Spider, Old Bird, Ghost Girl and Butler) each give `ModifyPlayerArrayPatchBase.AddOobCheckToLoopPredicate` a hard-coded \"load the loop counter\" instruction. v81 renumbered those methods' locals: in `CheckLineOfSightForPlayer` local 1 is now a `Vector3`, in `CheckLineOfSightForClosestPlayer` local 4 a `bool`, so the patched methods are invalid and Mono throws `InvalidProgramException` while DramaMask patches (found in Unity's Player.log on the 2026-12-05 rerun, after the Clay Surgeon fix). Same result as above: its patching stops, no NetworkHandler. When DramaMask loads, a prefix on `AddOobCheckToLoopPredicate` (from the preloader) swaps that instruction for the one the loop's own condition loads (the nearest labelled instruction before the loop's `blt`). Every DramaMask transpiler was then run offline on v81's code, with and without these fixes: each result checked for a balanced stack, and every local the transpilers load checked for the right type (without the loop fix, the two above fail; with it, none). A mod version that needs none of these loads as it is. What it did is in the log and the `harmonize` menu.",
-      "| Mod | Version | Changes | How it was checked | |---|---|---|---| | Scary Coil Head | 1.0.1 | 3 × `PlayerIsTargetable`, 2 × `HasLineOfSightToPosition` | Rewritten copy rescanned: no unresolved game reference; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Stealthy Masks (DramaMask) | 2.1.4 | `DunGen.CoroutineHelper`, the `ActivateItemRpc` patch, the host skip, the Clay Surgeon transpiler's call, its loop checks' counters, its NetworkHandler's RPC list | Rewritten copy rescanned and decompiled, its transpilers run offline on v81's code; the fixed copies load in the one-player game run 2026-12-04 (log); the 2026-12-05 rerun (log) confirmed the Clay Surgeon and RPC fixes load, and found the loop counters (fixed the same day, checked offline, not run again yet) | | Anomalous Ducks | 1.1.5 | 6 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 8 × `HasLineOfSightToPosition`, the duck's RPC list | Rewritten copy rescanned and decompiled; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet |"
+      "| Mod | Version | Changes | How it was checked | |---|---|---|---| | Scary Coil Head | 1.0.1 | 3 × `PlayerIsTargetable`, 2 × `HasLineOfSightToPosition` | Rewritten copy rescanned: no unresolved game reference; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Stealthy Masks (DramaMask) | 2.1.4 | `DunGen.CoroutineHelper`, the `ActivateItemRpc` patch, the host skip, the Clay Surgeon transpiler's call, its loop checks' counters, its NetworkHandler's RPC list | Rewritten copy rescanned and decompiled, its transpilers run offline on v81's code; the fixed copies load in the one-player game run 2026-12-04 (log); the 2026-12-05 rerun (log) confirmed the Clay Surgeon and RPC fixes load, and found the loop counters (fixed the same day, checked offline, not run again yet) | | Anomalous Ducks | 1.1.5 | 6 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 8 × `HasLineOfSightToPosition`, the duck's RPC list | Rewritten copy rescanned and decompiled; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Gnomes | 2.1.21 | 5 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 7 × `HasLineOfSightToPosition`, `DropAllHeldItemsServerRpc`, the gnome item's RPC list | Automated one-player run on a copy of the friends pack (log, 2026-12-06): the fixed copy loaded, Blame Finder's scan of it found no missing game member, a spawned gnome ran its AI for 15 s (moved 15 m, targeted the player) with no error, and dropped its loot when killed; two-copy LAN run (log): the gnome ran on host and guest with no error; the test tool's kill call (owner only) didn't remove it there, so killing it with two players is not checked | | PjonkGoose | 2.0.1 | 3 × `EntranceTeleport.exitPoint`, 1 × `DropAllHeldItems(bool, bool)` | Same run: the fixed copy loaded with no missing game member, a spawned goose ran 20 s (moved 54 m) with no error, its `GoThroughEntrance` ran without error, the added method gave each of the moon's four doors the other side's position, and it dropped its loot when killed; two-copy LAN run (log): goose ran and died on host and guest with no error, the guest got its loot's value; at the end of that round the guest's game no longer listed Christmas Pjonk and the Golden Egg (cause not found) |"
      ],
      "broken": "\"Undefined target method\" for its mask-use patch (`GrabbableObject.ActivateItemServerRpc` is `ActivateItemRpc` in v81) and a `TypeLoadException` for `DunGen.CoroutineHelper` (moved to DunGen.dll) in `HUDManager.Start`, so the stealth meter breaks; and its Clay Surgeon patch is invalid on v81, which stops the rest of its patching: a `NullReferenceException` every frame and deaths that never finish",
      "does": "The v81 call fixer loads a fixed copy: the patch aimed at `ActivateItemRpc`, the type pointed at DunGen.dll, its \"every other use on the host\" skip taken out (v81's call runs once there, not twice), the Clay Surgeon patch's call given v81's 4th argument, its RPCs registered the v81 way",
      "checked": "Rewritten copy rescanned and decompiled, its transpilers run offline on v81's code; the fixed copies load in the one-player game run 2026-12-04 (log); the 2026-12-05 rerun (log) confirmed the Clay Surgeon and RPC fixes load, and found the loop counters (fixed the same day, checked offline, not run again yet)",
      "clashes_with": [
       "Anomalous Ducks",
+      "Gnomes",
+      "PjonkGoose",
       "Scary Coil Head",
       "Voodoo Enemy",
       "FixPluginTypesSerialization"
@@ -28494,9 +28619,9 @@
      ],
      "checked": "Our game check",
      "clashes_with": [
+      "EnemyLoot",
       "Huntdown",
       "Enhanced Monsters",
-      "EnemyLoot",
       "Lategame Upgrades",
       "SellBodiesFixed",
       "GetLootForKills",
@@ -42675,14 +42800,16 @@
      "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#v81-call-fixer",
      "problem": [
       "Some older mods call game methods whose parameters v81 changed. C# fills in optional parameters when a mod is compiled, so an old DLL asks for the old signature, which no longer exists: that code can't run (`MissingMethodException`), and Harmony can't patch it (it has to copy the broken call first; tried for Voodoo Enemy, 2026-12-04). Her answer: \"In Modpack Harmonizer\".",
-      "What it does (setting v81 call fixer - General / Enabled; the fix is in `ModpackHarmonizer.Preloader.dll`, BepInEx/patchers, `CallFixer.cs`, made from our tested VoodooEnemy v81 Patch loader): before mods load, for each mod it knows (`ScarySpringMan.dll`, `DramaMask.dll`, `AnomalousDucks.dll`) it makes a fixed copy in `BepInEx/cache/ModpackHarmonizer-v81CallFixer/` (once; rebuilt when the mod, the fixer or the game changes) and points BepInEx's `Assembly.LoadFile`/`LoadFrom` and FixPluginTypesSerialization's list at it. The mod's own folder is never written to. The changes (Mono.Cecil, each one found by scanning those DLLs against v81's Assembly-CSharp for references that don't resolve):",
+      "What it does (setting v81 call fixer - General / Enabled; the fix is in `ModpackHarmonizer.Preloader.dll`, BepInEx/patchers, `CallFixer.cs`, made from our tested VoodooEnemy v81 Patch loader): before mods load, for each mod it knows (`ScarySpringMan.dll`, `DramaMask.dll`, `AnomalousDucks.dll`, `Gnomes.dll`, `PjonkGoose.dll`) it makes a fixed copy in `BepInEx/cache/ModpackHarmonizer-v81CallFixer/` (once; rebuilt when the mod, the fixer or the game changes) and points BepInEx's `Assembly.LoadFile`/`LoadFrom` and FixPluginTypesSerialization's list at it. The mod's own folder is never written to. The changes (Mono.Cecil, each one found by scanning those DLLs against v81's Assembly-CSharp for references that don't resolve):",
       "RPCs from an old NetcodePatcher (`NetworkManager.__rpc_func_table.Add` in an `InitializeRPCS_X` method): v81's Netcode never reads that table, it looks in the type's own list, filled by its `__initializeRpcs()` override, which these mods don't have; so every RPC of theirs throws `KeyNotFoundException` where it arrives. The type gets that override (the same handlers through `__registerRpc`, then the base class's `__initializeRpcs`, so the game's own EnemyAI RPCs still register). Anomalous Ducks' duck (6 RPCs) and DramaMask's NetworkHandler (3).",
-      "| Mod | Version | Changes | How it was checked | |---|---|---|---| | Scary Coil Head | 1.0.1 | 3 × `PlayerIsTargetable`, 2 × `HasLineOfSightToPosition` | Rewritten copy rescanned: no unresolved game reference; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Stealthy Masks (DramaMask) | 2.1.4 | `DunGen.CoroutineHelper`, the `ActivateItemRpc` patch, the host skip, the Clay Surgeon transpiler's call, its loop checks' counters, its NetworkHandler's RPC list | Rewritten copy rescanned and decompiled, its transpilers run offline on v81's code; the fixed copies load in the one-player game run 2026-12-04 (log); the 2026-12-05 rerun (log) confirmed the Clay Surgeon and RPC fixes load, and found the loop counters (fixed the same day, checked offline, not run again yet) | | Anomalous Ducks | 1.1.5 | 6 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 8 × `HasLineOfSightToPosition`, the duck's RPC list | Rewritten copy rescanned and decompiled; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet |"
+      "| Mod | Version | Changes | How it was checked | |---|---|---|---| | Scary Coil Head | 1.0.1 | 3 × `PlayerIsTargetable`, 2 × `HasLineOfSightToPosition` | Rewritten copy rescanned: no unresolved game reference; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Stealthy Masks (DramaMask) | 2.1.4 | `DunGen.CoroutineHelper`, the `ActivateItemRpc` patch, the host skip, the Clay Surgeon transpiler's call, its loop checks' counters, its NetworkHandler's RPC list | Rewritten copy rescanned and decompiled, its transpilers run offline on v81's code; the fixed copies load in the one-player game run 2026-12-04 (log); the 2026-12-05 rerun (log) confirmed the Clay Surgeon and RPC fixes load, and found the loop counters (fixed the same day, checked offline, not run again yet) | | Anomalous Ducks | 1.1.5 | 6 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 8 × `HasLineOfSightToPosition`, the duck's RPC list | Rewritten copy rescanned and decompiled; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet | | Gnomes | 2.1.21 | 5 × `PlayerIsTargetable`, 6 × `TargetClosestPlayer`, 7 × `HasLineOfSightToPosition`, `DropAllHeldItemsServerRpc`, the gnome item's RPC list | Automated one-player run on a copy of the friends pack (log, 2026-12-06): the fixed copy loaded, Blame Finder's scan of it found no missing game member, a spawned gnome ran its AI for 15 s (moved 15 m, targeted the player) with no error, and dropped its loot when killed; two-copy LAN run (log): the gnome ran on host and guest with no error; the test tool's kill call (owner only) didn't remove it there, so killing it with two players is not checked | | PjonkGoose | 2.0.1 | 3 × `EntranceTeleport.exitPoint`, 1 × `DropAllHeldItems(bool, bool)` | Same run: the fixed copy loaded with no missing game member, a spawned goose ran 20 s (moved 54 m) with no error, its `GoThroughEntrance` ran without error, the added method gave each of the moon's four doors the other side's position, and it dropped its loot when killed; two-copy LAN run (log): goose ran and died on host and guest with no error, the guest got its loot's value; at the end of that round the guest's game no longer listed Christmas Pjonk and the Golden Egg (cause not found) |"
      ],
      "broken": "Its gnome and duck AIs call `EnemyAI.PlayerIsTargetable`, `EnemyAI.TargetClosestPlayer` and `PlayerControllerB.HasLineOfSightToPosition` with their pre-v81 parameters (20 call sites), so that code can't run (`MissingMethodException`); and every duck RPC throws `KeyNotFoundException` (old NetcodePatcher)",
      "does": "The v81 call fixer loads a fixed copy with those calls swapped for v81's and the duck's RPCs registered the v81 way",
      "checked": "Rewritten copy rescanned and decompiled; the fixed copies load in the one-player game run 2026-12-04 (log); the two problems that run found were fixed 2026-12-05 and checked offline, not run again yet",
      "clashes_with": [
+      "Gnomes",
+      "PjonkGoose",
       "Scary Coil Head",
       "Stealthy Masks",
       "Voodoo Enemy",
@@ -46413,13 +46540,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.17",
+   "version": "0.1.18",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.17",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.17",
+   "github_tag": "v0.1.18",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.18",
    "prerelease": true,
    "last_updated": "2026-12-07",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.17/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.18/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -46644,7 +46771,7 @@
    "status": "untested",
    "notes": "",
    "pre_v81": true,
-   "patcher_note": "Modpack Harmonizer's kill enemies part: Its items land where the enemy died, not under the map. Its item can be stopped by the menu (checked: Our game check).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: EnemyLoot drops only for enemies without their own unique GetLootForKills drop (checked: Automated one-player run (2026-12-06): four killed enemies dropped only GetLootForKills'...).",
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "kind": [
     "tweak"
@@ -46665,6 +46792,8 @@
      "problem": [
       "Drops lost under the map. Enhanced Monsters hides a dead enemy far below the map the moment it dies, so it can be picked up as scrap. MobDrops, EnemyLoot and Huntdown's mission reward then spawn their items where the enemy *is*, and they end up down there too. They now land where the enemy died."
      ],
+     "broken": "Not a v81 break: both drop loot when an enemy dies, so a killed Thumper dropped a Thumper Sample and an Orange Orb; EnemyLoot's settings can't turn its drops off per enemy",
+     "does": "EnemyLoot drops only for enemies without their own unique GetLootForKills drop",
      "rows": [
       [
        "Supported mods",
@@ -46673,12 +46802,12 @@
      ],
      "checked": "Our game check",
      "clashes_with": [
+      "GetLootForKills",
       "Huntdown",
       "Enhanced Monsters",
       "MobDrops",
       "Lategame Upgrades",
       "SellBodiesFixed",
-      "GetLootForKills",
       "MoneyForKills"
      ],
      "methods": {
@@ -46728,6 +46857,33 @@
         "Moves an item spawning at a hidden corpse to where the enemy died (when: Enhanced Monsters + an item-dropping mod)"
        ]
       ]
+     }
+    },
+    {
+     "part": "EnemyLoot with GetLootForKills",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#enemyloot-with-getlootforkills",
+     "problem": [
+      "Both drop loot when an enemy dies. EnemyLoot has eleven postfixes on vanilla enemies' `KillEnemy` (Butler spoon, Eyeless dog eye, Maneater, Tulip snake, Bracken black orb, Baboon hawk, Hoarding bug Guilty Gear case, Masked mask, Snare flea white orb, Bunker spider egg, Thumper orange orb); GetLootForKills drops what its `[Mobs]` table says. A killed Thumper dropped a Thumper Sample and an Orange Orb (2026-12-06 run). EnemyLoot's own settings can't turn its drops off per enemy: its \"Drop ...\" switches are shared between enemies (the Eyeless dog's eye follows \"Drop Spider Egg\") and \"Drop Mask\" works backwards."
+     ],
+     "broken": "Not a v81 break: both drop loot when an enemy dies, so a killed Thumper dropped a Thumper Sample and an Orange Orb; EnemyLoot's settings can't turn its drops off per enemy",
+     "does": "EnemyLoot drops only for enemies without their own unique GetLootForKills drop",
+     "fix": [
+      "Setting EnemyLoot with GetLootForKills - General / Enabled, on by default; only the host's counts, both mods drop on the host. A prefix on each of EnemyLoot's drop postfixes (`EnemyLoot.Patches.ButlerDrop.Patch`, `EyelessDogDrop`, `ManeaterDrop`, `SnakeDrop`, `BrakenDrop`, `HawkDrop`, `HoarderBugDrop`, `MaskedDrop`, `SnareFleaDrop`, `SpiderDrop`, `ThumperDrop`) skips it when GetLootForKills gives that enemy its own unique drop: an item in the enemy's `[Mobs]` entry, with a chance above 0, that no other enemy's entry has. Read live from GetLootForKills' settings and matched the way it matches (the enemy's name, letters and digits only, any case). An enemy with no such drop (a \"None\" entry, no entry, or only items other enemies share) still gets EnemyLoot's. In the friends pack every one of EnemyLoot's eleven enemies has its own GetLootForKills drop, so EnemyLoot drops nothing there; its items still exist (shop, other spawns). Without GetLootForKills installed the part does nothing."
+     ],
+     "checked": "Automated one-player run on a copy of the friends pack (log, 2026-12-06): a killed Thumper, Hoarding bug, Bunker spider and Masked each dropped only GetLootForKills' items (Thumper Sample, Hoarding Bug Sample, Bunker Spider Sample, Comedy and Tragedy), no Orange Orb, Guilty Gear case, egg or mask; two-copy LAN run (log): the same skips on host and guest; there a Thumper's and a Hoarding bug's unique GetLootForKills items are mod items that profile doesn't have, which first made EnemyLoot drop nothing for them, so since then only an item the game has counts. Code read: decompiled mod (its drop patches, `MyConfig`)",
+     "clashes_with": [
+      "GetLootForKills"
+     ],
+     "methods": {
+      "own": [
+       [
+        "`EnemyLoot.Patches.ButlerDrop.Patch`, `EyelessDogDrop.Patch`, `ManeaterDrop.Patch`, `SnakeDrop.Patch`, `BrakenDrop.Patch`, `HawkDrop.Patch`, `HoarderBugDrop.Patch`, `MaskedDrop.Patch`, `SnareFleaDrop.Patch`, `SpiderDrop.Patch`, `ThumperDrop.Patch` (EnemyLoot)",
+        "Prefix",
+        "Skipped when GetLootForKills gives that enemy its own unique drop"
+       ]
+      ],
+      "clashing": [],
+      "game": []
      }
     }
    ],
