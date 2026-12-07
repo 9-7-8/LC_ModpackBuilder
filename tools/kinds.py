@@ -8,7 +8,7 @@ DEFAULT = {
     "core": ["tweak"], "weather": ["content"], "ship-tweaks": ["tweak"], "scrap-storage": ["tweak"], "brutal-company": ["tweak"],
     "moons": ["content"], "interiors": ["content"], "new-monsters": ["content"], "scp": ["content"], "mascot-horror": ["content"], "unreal": ["content"], "oneshot-deltarune": ["content"], "minecraft": ["content"],
     "model-replacers": ["content"], "enemy-reskins": ["content"], "cosmetics-3d": ["content"], "cosmetics-suits": ["content"], "ship-looks": ["content"], "scrap": ["content"],
-    "gear": ["tweak"], "sounds": ["content"], "emotes": ["content"],
+    "gear": ["tweak"], "sounds": ["content"], "boombox": ["content"], "emotes": ["content"],
     "moon-fixes": ["tweak"], "random-route": ["tweak"], "interior-fixes": ["tweak"], "monster-fixes": ["tweak"], "masked": ["tweak"],
     "kill-monsters": ["tweak"], "fired-team-wipe": ["tweak"], "game-modes": ["tweak"], "after-death": ["tweak"], "coroner": ["tweak"], "quota": ["tweak"],
     "hud": ["tweak"], "scan": ["tweak"], "performance": ["tweak"], "library": ["tweak"], "other": ["tweak"],
@@ -22,6 +22,8 @@ EXCEPT = {
     "notnotnotswipez/MoreCompany": BOTH, "slayer6409/Emergency_Dice_Updated": BOTH, "DrinkableWater/Brutal_Company_Minus": BOTH, "SoftDiamond/BrutalCompanyMinusExtraReborn": BOTH, "DerplingDevelopments/SavageCompany": BOTH, "funO/Chaotic_Company": BOTH, "Sculas/BrutalCompanyAdditions": BOTH, "mr_hat/BCMERMoreEvents": BOTH, "SoftDiamond/BCMERDice": BOTH,
     "Skeleton_Studios/Welcome_To_Ooblterra": CONTENT, "NiceHairs/Symbiosis": TWEAK, "slayer6409/NightOfTheLivingMimic": BOTH,
     "ScienceBird/MoreCupboards": CONTENT,   # storage furniture in scrap-storage (2026-12-06)
+    "Luck/LuckReservedBoombox": TWEAK, "Luck/LuckReservedPersonalBoombox": TWEAK, "DeathWrench/ReservedBoomboxSlot": TWEAK,  # boombox (2026-12-07)
+    "CodeEnder/Custom_Boombox_Fix": TWEAK, "FutureSavior/Boombox_Sync_Fix": TWEAK,  # boombox libraries/fixes (2026-12-07)
     "Dio93/DuckMod": CONTENT,   # a pet duck (friends pack row, 2026-12-06)
     # tweak-only in content sections
     "MegaPiggy/BuyableShotgun": TWEAK, "MegaPiggy/BuyableShotgunShells": TWEAK, "Renegades/FlashlightToggle": TWEAK,

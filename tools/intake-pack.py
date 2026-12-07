@@ -7,7 +7,7 @@ UA = {"User-Agent": "mod-list-script"}
 pack = sys.argv[1]; ver = sys.argv[2] if len(sys.argv) > 3 else None; label = sys.argv[-1]
 ORDER = [("modpacks", None), ("libraries", "library"), ("moons", "moons"), ("interiors", "interiors"), ("suits", "cosmetics-suits"),
          ("emotes", "emotes"), ("asset-replacements", "model-replacers"), ("monsters", "new-monsters"), ("weather", "moon-fixes"),
-         ("boombox", "sounds"), ("audio", "sounds"), ("cosmetics", "cosmetics-3d"), ("posters", "cosmetics-3d"), ("furniture", "cosmetics-3d"),
+         ("boombox", "boombox"), ("audio", "sounds"), ("cosmetics", "cosmetics-3d"), ("posters", "cosmetics-3d"), ("furniture", "cosmetics-3d"),
          ("vehicles", "gear"), ("equipment", "gear"), ("items", "scrap"), ("hazards", "interior-fixes"), ("performance", "performance"),
          ("bug-fixes", "other"), ("tweaks-and-quality-of-life", "other"), ("tools", "library"), ("misc", "other")]
 SCP = re.compile(r"\bscp|secret ?lab", re.I)

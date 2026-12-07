@@ -36,6 +36,7 @@
   "scan",
   "late-game",
   "sounds",
+  "boombox",
   "emotes",
   "performance",
   "broad",
@@ -2346,8 +2347,8 @@
     "audio"
    ],
    "rank": 47,
-   "section": "sounds",
-   "why_here": "",
+   "section": "boombox",
+   "why_here": "Play a track on the boombox from a link.",
    "status": "works",
    "notes": "Friends pack, 2026-12-04: 1.2.7: an IndexOutOfRangeException in its hover-tip patch (FirstEmptyItemSlot), 217 times in one session. No visible effect reported.",
    "pre_v81": true,
@@ -24170,8 +24171,8 @@
    "sources": [
     "items-top100"
    ],
-   "section": "sounds",
-   "why_here": "Boombox music.",
+   "section": "boombox",
+   "why_here": "All-in-one custom boombox: download songs, load your own, stream in real time.",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -24514,8 +24515,8 @@
    "sources": [
     "items-top100"
    ],
-   "section": "sounds",
-   "why_here": "Boombox music.",
+   "section": "boombox",
+   "why_here": "YouTube audio on the boombox (and the cruiser) for everyone in the lobby.",
    "status": "untested",
    "notes": "",
    "pre_v81": false,
@@ -24944,8 +24945,8 @@
    "sources": [
     "items-top100"
    ],
-   "section": "sounds",
-   "why_here": "Boombox music.",
+   "section": "boombox",
+   "why_here": "A second, personal boombox to order, with your own songs.",
    "status": "works",
    "notes": "",
    "pre_v81": false,
@@ -39201,8 +39202,8 @@
    "sources": [
     "reserved-slots"
    ],
-   "section": "gear",
-   "why_here": "",
+   "section": "boombox",
+   "why_here": "A reserved hotbar slot for the boombox.",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -39221,8 +39222,7 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   },
-   "subsection": "reserved-slots"
+   }
   },
   {
    "id": "Luck/LuckReservedPersonalBoombox",
@@ -39240,8 +39240,8 @@
    "sources": [
     "reserved-slots"
    ],
-   "section": "gear",
-   "why_here": "",
+   "section": "boombox",
+   "why_here": "A reserved hotbar slot for the personal boombox.",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -39260,8 +39260,7 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   },
-   "subsection": "reserved-slots"
+   }
   },
   {
    "id": "DeathWrench/ReservedBoomboxSlot",
@@ -39275,8 +39274,8 @@
    "sources": [
     "reserved-slots"
    ],
-   "section": "gear",
-   "why_here": "",
+   "section": "boombox",
+   "why_here": "A reserved hotbar slot for the boombox (updated for the new ReservedItemSlotCore).",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -39295,8 +39294,7 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 50 mods, with no errors of its own"
-   },
-   "subsection": "reserved-slots"
+   }
   },
   {
    "id": "DeathWrench/ReservedTZPSlot",
@@ -44584,8 +44582,8 @@
    "sources": [
     "scp-search"
    ],
-   "section": "sounds",
-   "why_here": "Matched only by the author's name; boombox music.",
+   "section": "boombox",
+   "why_here": "Extra boombox music (10+ tracks). The SCP in its name is the author's, not the franchise.",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -45657,8 +45655,8 @@
    "sources": [
     "dependency"
    ],
-   "section": "library",
-   "why_here": "Needed by mods on this list.",
+   "section": "boombox",
+   "why_here": "Library: lets content mods add songs to Custom Boombox Music.",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -45687,8 +45685,8 @@
    "sources": [
     "dependency"
    ],
-   "section": "library",
-   "why_here": "Needed by mods on this list.",
+   "section": "boombox",
+   "why_here": "Fixes a game bug: a boombox already spawned plays a different song for host and clients.",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -45746,8 +45744,8 @@
    "sources": [
     "dependency"
    ],
-   "section": "library",
-   "why_here": "Needed by mods on this list.",
+   "section": "boombox",
+   "why_here": "Library and loader: put your own music on the boombox.",
    "status": "works",
    "notes": "",
    "pre_v81": true,
