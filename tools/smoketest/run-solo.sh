@@ -12,7 +12,7 @@ for MOD in "$@"; do
     python -I "$REPO/../lethal-company/tools/build_profile.py" "$P" "$HERE/solo.txt" "$DL" | grep -E "^(RESOLVED|DONE|FAIL)"
   fi
   echo "== $MOD"
-  sh "$HERE/run.sh" "$P"
+  MB_NO_CORE=1 sh "$HERE/run.sh" "$P"   # a broken-on-v81 check is the mod + its dependencies only (no Core essentials)
   OUT="$REPO/tests/runs/$(date +%Y-%m-%d)-$NAME"; mkdir -p "$OUT"
   cp "$ROOT/$P/BepInEx/mb-smoke.txt" "$ROOT/$P/BepInEx/LogOutput.log" "$ROOT/$P/mods.yml" "$OUT/" 2>/dev/null
   rm -rf "$ROOT/$P" "$DL"   # the laptop has little disk: never leave test profiles or downloads behind

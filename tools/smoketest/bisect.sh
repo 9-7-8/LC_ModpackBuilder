@@ -12,7 +12,7 @@ while [ "$(wc -l < "$HERE/bisect-cur.txt")" -gt 1 ]; do
   head -n $h "$HERE/bisect-cur.txt" > "$HERE/bisect-a.txt"; tail -n +$((h + 1)) "$HERE/bisect-cur.txt" > "$HERE/bisect-b.txt"
   rm -rf "$ROOT/MB-Bisect"
   python -I "$REPO/../lethal-company/tools/build_profile.py" MB-Bisect "$HERE/bisect-a.txt" "$DL" | grep -E "^(DONE|FAIL)"
-  MB_MIN_FREE=${MB_MIN_FREE:-4800} sh "$HERE/run.sh" MB-Bisect | sed -n 3p
+  MB_NO_CORE=1 MB_MIN_FREE=${MB_MIN_FREE:-4800} sh "$HERE/run.sh" MB-Bisect | sed -n 3p
   c=$(grep -c "$PAT" "$ROOT/MB-Bisect/BepInEx/LogOutput.log")
   echo "first $h of $n: $c matches"
   if [ "$c" -gt 0 ]; then cp "$HERE/bisect-a.txt" "$HERE/bisect-cur.txt"; else cp "$HERE/bisect-b.txt" "$HERE/bisect-cur.txt"; fi

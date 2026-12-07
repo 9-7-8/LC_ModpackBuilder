@@ -1,6 +1,7 @@
 #!/bin/sh
 # Usage: sh tools/smoketest/run.sh <profile>   (only profiles called MB- or KEH-something, so it can never touch a real pack)
 # One run: main menu, new save, land, die, ship leaves, quit. Results: <profile>/BepInEx/mb-smoke.txt and LogOutput.log.
+# Core essentials are added to the profile before each run (core.py ensure; her rule 2026-12-05); MB_NO_CORE=1 skips them.
 # Never runs while the game is open, or with less than 5.5 GB of memory free.
 # Core essentials cache (2026-12-06): BaconMemory fills <profile>/BepInEx/cache/BaconMemory (goes when the test profile is deleted);
 # Faster Load AssetBundles Patcher fills the game folder's Cache/AssetBundles, shared with her own packs: never delete it. See lan.py.
@@ -27,6 +28,9 @@ rm -rf "$BASE/BepInEx/plugins/BlameFinderTest"
 if [ -z "$MB_NO_BLAME" ] && [ "$NMODS" -ge 1 ] && [ -f "$BF" ] && ! find "$BASE/BepInEx/plugins" -name BlameFinder.dll | grep -q .; then
   mkdir -p "$BASE/BepInEx/plugins/BlameFinderTest" && cp "$BF" "$BASE/BepInEx/plugins/BlameFinderTest/" && echo "Blame Finder added for this run"
 fi
+# Core essentials in every test (her rule, 2026-12-05): core.py adds whatever the profile is missing. MB_NO_CORE=1 skips it, only for
+# runs that must isolate one mod (run-solo.sh and bisect.sh set it: "that mod + its dependencies only").
+python -I "$HERE/core.py" ensure "$PROFILE" || { echo "Core essentials missing: not starting."; exit 2; }
 rm -f "$OUT" "$BASE/BepInEx/BlameFinder-report.txt"
 PRELOADER="$(cygpath -w "$BASE/BepInEx/core/BepInEx.Preloader.dll")"
 echo "Starting Lethal Company ($PROFILE)..."

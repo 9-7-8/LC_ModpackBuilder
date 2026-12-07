@@ -3,8 +3,10 @@
   python -I tools/smoketest/lan.py build MP-<Mod> <release.zip> [more.zip ...] [--also Ns-Name ...]
       Builds a fresh profile: the BepInExPack base and the zips' Thunderstore dependencies (latest, via
       lethal-company/tools/build_profile.py), then the local release zips themselves, and any --also mods from Thunderstore.
-      --core adds Modpack Builder's Core essentials (section core in data/mods.json; every test of our mods runs with them,
-      her rule 2026-12-05); Modpack Harmonizer is GitHub-only, so pass its release zip too. ShipInventoryUpdated is core since
+      The Core essentials (section core in data/mods.json; every test of our mods runs with them, her rule 2026-12-05) are
+      always added (since 2026-12-07; --core is still accepted); --no-core leaves them out, only for a bare control run.
+      Modpack Harmonizer is GitHub-only: pass its release zip, or tools/smoketest/core.py adds the newest one from
+      ../modpack-harmonizer/release. `run` checks the host profile with core.py ensure too (MB_NO_CORE=1 skips). ShipInventoryUpdated is core since
       2026-12-07: use Modpack Harmonizer 0.1.13 or newer with it (its ShipInventory chute part removes the item from the slot
       it is really in, the belt slot 50 included).
   python -I tools/smoketest/lan.py run MP-<Mod> <output dir> [game args, e.g. --mb-moon=Vow --mb-find=Jar]
@@ -98,8 +100,9 @@ def core_ids():
 def build(profile, args):
     check_name(profile)
     zips = [a for a in args if a.lower().endswith(".zip")]
-    also = [a for a in (args[args.index("--also") + 1:] if "--also" in args else []) if a != "--core"]
-    if "--core" in args: also += core_ids()
+    also = [a for a in (args[args.index("--also") + 1:] if "--also" in args else []) if a not in ("--core", "--no-core")]
+    use_core = "--no-core" not in args
+    if use_core: also += [c for c in core_ids() if c not in also]
     mans = [json.load(zipfile.ZipFile(z).open("manifest.json")) for z in zips]
     ours = {m["name"] for m in mans}
     deps = []
@@ -116,6 +119,14 @@ def build(profile, args):
     print(r.stdout.strip()); print(r.stderr.strip()[-500:])
     if r.returncode != 0: sys.exit("build_profile failed")
     for z in zips: install_zip(os.path.join(ROOT, profile), z)
+    if use_core: ensure_core(profile)
+    else: print("*** --no-core: this profile has NO Core essentials (bare control run only) ***")
+
+
+def ensure_core(profile):
+    """Core essentials in every test profile (tools/smoketest/core.py); MB_NO_CORE=1 skips it, loudly."""
+    r = subprocess.run([sys.executable, "-I", os.path.join(HERE, "core.py"), "ensure", profile])
+    if r.returncode != 0: sys.exit("Core essentials missing and could not be added: not starting.")
 
 
 def facts(path):
@@ -172,8 +183,10 @@ def run(profile, out, extra):
     if lc_pids(): sys.exit("Lethal Company is already running: not starting.")
     free = free_mb(); print("Memory available:", free, "MB")
     if free < MIN_FREE_MB: sys.exit(f"Not enough memory ({MIN_FREE_MB} MB needed): not starting.")
+    ensure_core(profile)
     if own_client:
         if not os.path.isdir(client_dir): sys.exit(f"No {client} profile")
+        ensure_core(client)
         print("client profile:", client)
     else:
         shutil.rmtree(client_dir, ignore_errors=True)
