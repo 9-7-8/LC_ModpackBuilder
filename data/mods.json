@@ -590,7 +590,7 @@
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
    },
    "patched_by": "9_7_8/Modpack_Harmonizer",
-   "patcher_note": "Modpack Harmonizer's Moon filter part: LethalLevelLoader's `filter weather` and `filter price` with DawnLib's `filter` command and moons page (checked: Its decompiled TerminalManager (filter words and rules) and Settings).",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Takes the deleted copies off the list right after they are deleted (checked: Automated one-player runs of the full friends pack (2026-12-06): without it no ship...).",
    "harmonizer_parts": [
     {
      "part": "Moon filter",
@@ -598,6 +598,8 @@
      "problem": [
       "LethalLevelLoader's `filter weather` and `filter price` with DawnLib's `filter` command and moons page"
      ],
+     "broken": "Not a v81 break: with interiors or moons that bring their own copies of the game's traps (Tomb, LiminalPools, Liminal House, the FNAF moon), its `ContentRestorer` deletes those copies but leaves them on the network prefab list; Mirage's `StartOfRound.Awake` hook then throws a `NullReferenceException` and the host loads into fog with no ship, every time",
+     "does": "Takes the deleted copies off the list right after they are deleted",
      "fix": [
       "Setting Moon filter - General / Enabled, on by default; only when both are installed. Everything is found by name; neither mod is referenced.",
       "A transpiler on `MainGroupAlgorithm.Group` puts one call at its start that drops, from DawnLib's own moon list (`MoonRegistrationHandler.MoonGroupAlgorithm` only), the moons LethalLevelLoader's rule would hide: weather not `None`, or `RouteNode.itemCost` above the crew's credits. So the moons page shows the filtered list.",
@@ -622,6 +624,31 @@
         "DawnLib's own moon list (the moons page) without the moons LethalLevelLoader's weather/price filter hides"
        ]
       ],
+      "game": []
+     }
+    },
+    {
+     "part": "LethalLevelLoader restored traps",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#lethallevelloader-restored-traps",
+     "problem": [
+      "An interior's `IndoorMapHazards` can point at its own copies of `Landmine`, `SpikeRoofTrapHazard` and `TurretContainer` (Tomb's bundle has all three; LiminalPools', Liminal House's and the FNAF moon's have some). LethalLevelLoader registers them as network prefabs (`AssetBundleLoader.NetworkRegisterDungeonContent`, then `LethalLevelLoaderNetworkManager.RegisterPrefabs` from its `GameNetworkManager.Start` prefix; the \"duplicate GlobalObjectIdHash source entry value of: 0\" errors at the menu). In its `StartOfRound.Awake` prefix, `ContentRestorer.DestroyRestoredAssets` swaps those copies for the game's own traps and deletes them (`Object.DestroyImmediate`), but their entries stay in `NetworkManager.NetworkConfig.Prefabs`, now pointing at deleted objects. Mirage's `StartOfRound.Awake` hook (`Mirage.Hook.Config.syncConfig`) calls `GetComponent<EnemyAI>()` on every entry and throws a `NullReferenceException`, which ends `StartOfRound.Awake` for the hooks around it: the local player is never set up, and the log repeats `soumdmanager: True; False` every frame. Found with a local probe plugin that logged each registration and deletion with its stack trace."
+     ],
+     "broken": "Not a v81 break: with interiors or moons that bring their own copies of the game's traps (Tomb, LiminalPools, Liminal House, the FNAF moon), its `ContentRestorer` deletes those copies but leaves them on the network prefab list; Mirage's `StartOfRound.Awake` hook then throws a `NullReferenceException` and the host loads into fog with no ship, every time",
+     "does": "Takes the deleted copies off the list right after they are deleted",
+     "fix": [
+      "Setting LethalLevelLoader restored traps - General / Enabled, on by default. A postfix on `LethalLevelLoader.Tools.ContentRestorer.DestroyRestoredAssets` removes every entry of `NetworkConfig.Prefabs` (no override) whose prefab has been deleted, with `NetworkPrefabs.Remove`. That method takes the entry off its lists, then reads the deleted prefab's hash for its override maps and throws `InvalidOperationException`, which the part catches (the entry is already off the list, checked; those copies were registered with hash 0, so no real prefab's override is touched). The copies are never spawned (the game's own traps are used instead), so nothing that worked is lost. The menu-time \"duplicate GlobalObjectIdHash\" errors still show (they come before the deletion). Each player's game does its own; nothing is sent."
+     ],
+     "checked": "Automated one-player runs of the full friends pack (2026-12-06, 277 mods, Blame Finder 0.2.0): without the part \"new save, in the ship\" FAILED (Mirage's NullReferenceException, `soumdmanager` every frame); with it one deleted entry (Landmine) was taken off and every step passed (in the ship, landed on 41 Experimentation, died, took off, alive in orbit). Code read: decompiled LethalLevelLoader 1.7.13 and Unity Netcode's `NetworkPrefabs.Remove`",
+     "clashes_with": [],
+     "methods": {
+      "own": [
+       [
+        "`LethalLevelLoader.Tools.ContentRestorer.DestroyRestoredAssets` (LethalLevelLoader)",
+        "Postfix",
+        "Takes the prefabs it just deleted off the network prefab list"
+       ]
+      ],
+      "clashing": [],
       "game": []
      }
     }
@@ -16957,7 +16984,8 @@
    "tags": [
     "tweak",
     "immersive",
-    "popular"
+    "popular",
+    "broken"
    ],
    "kind": [
     "tweak"
@@ -17041,7 +17069,10 @@
     }
    ],
    "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
-   "unique": "Sell dead enemies, plus danger ranks on scan and Nutcrackers/Masked dropping their shotgun/mask."
+   "unique": "Sell dead enemies, plus danger ranks on scan and Nutcrackers/Masked dropping their shotgun/mask.",
+   "broken_via": [
+    "score/MiscFixes"
+   ]
   },
   {
    "id": "Astanpaeus/CreepyGirl",
@@ -17836,7 +17867,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 412,
+   "downloads": 415,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -17887,7 +17918,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 476,
+   "downloads": 477,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -26993,7 +27024,11 @@
     "tweak"
    ],
    "tags": [
-    "tweak"
+    "tweak",
+    "broken"
+   ],
+   "broken_via": [
+    "score/MiscFixes"
    ]
   },
   {
@@ -27554,7 +27589,7 @@
    ],
    "section": "other",
    "why_here": "Small fixes.",
-   "status": "untested",
+   "status": "broken",
    "notes": "",
    "pre_v81": false,
    "kind": [
@@ -27565,8 +27600,17 @@
    ],
    "tags": [
     "tweak",
-    "immersive"
-   ]
+    "immersive",
+    "broken"
+   ],
+   "broken_v81": true,
+   "test_flags": [
+    "Friends pack smoke run 2026-12-06 (D12): BepInEx won't load it: \"missing dependencies: ___riskofthunder.RoR2BepInExPack\". It is a Risk of Rain 2 mod (its code needs Risk of Rain 2's BepInEx pack), so it does nothing in Lethal Company. Leave it out."
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-06: in the full friends pack (277 mods), one player, automated"
+   }
   },
   {
    "id": "sfDesat/ViewExtension",
@@ -46369,13 +46413,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.16",
+   "version": "0.1.17",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.16",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.16",
+   "github_tag": "v0.1.17",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.17",
    "prerelease": true,
    "last_updated": "2026-12-07",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.16/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.17/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -49248,7 +49292,6 @@
    "namespace": "9_7_8",
    "name": "Trail_Lines",
    "notes": "",
-   "test_flags": [],
    "sources": [
     "ours"
    ],
@@ -49275,6 +49318,11 @@
    "on_thunderstore": "",
    "kind": [
     "content"
+   ],
+   "tags": [
+    "content",
+    "new",
+    "mine"
    ]
   }
  ],
