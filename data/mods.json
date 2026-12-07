@@ -2355,10 +2355,12 @@
      "broken": "Its prefix replaces the game's pick-up tip (`SetHoverTipAndCurrentInteractTrigger`) and calls its own pre-v81 copy of `FirstEmptyItemSlot`, which reads `ItemSlots[currentItemSlot]`; with an item on the v81 belt slot (slot 50) that throws `IndexOutOfRangeException` every frame you look at an item (host log, 2026-12-06: hundreds)",
      "does": "Its slot check gets the same answer without reading past the end",
      "fix": [
-      "Setting Boombox Controller belt slot - General / Enabled, on by default; nothing without Boombox Controller. A prefix on `VisionManager.FirstEmptyItemSlot(PlayerControllerB)` gives the same answer without reading past the end: the selected slot if it's a normal slot and empty, else the first empty slot, else -1 (Boombox Controller then shows \"Inventory full!\" as before)."
+      "Setting Boombox Controller belt slot - General / Enabled, on by default; nothing without Boombox Controller. A prefix on `VisionManager.FirstEmptyItemSlot(PlayerControllerB)` gives the same answer without reading past the end: the selected slot if it's a normal slot and empty, else the first empty slot, else -1 (Boombox Controller then shows \"Inventory full!\" as before). Every index is bounds-checked, so any number of slots (ReservedItemSlotCore's extra ones too) and any selected slot are safe. The method is static and its parameter is named `__instance`, so the prefix takes the player by position (`__0`): a Harmony parameter named `__instance` gets null on a static method, which is why 0.1.13 logged \"Patched\" yet the error went on."
      ],
      "checked": "Not run in a game by us: the user tests it live (2026-12-06). Code read: decompiled mod and the game's v81 `PlayerControllerB`; its decompiled `VisionManager`",
-     "clashes_with": [],
+     "clashes_with": [
+      "ReservedItemSlotCore"
+     ],
      "methods": {
       "own": [
        [
@@ -17799,7 +17801,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 406,
+   "downloads": 407,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -17850,7 +17852,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 472,
+   "downloads": 474,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -44053,7 +44055,36 @@
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
    },
-   "subsection": "fr-scrap"
+   "subsection": "fr-scrap",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: Mutes its alarm sources on every player's game; it stays scrap and snoozable, its other effects unchanged (checked: Not run in a game by us: the user tests it live (2026-12-06)).",
+   "harmonizer_parts": [
+    {
+     "part": "SCP-498 mute",
+     "url": "https://github.com/9-7-8/LC_ModpackHarmonizer#scp-498-mute",
+     "problem": [
+      "`ItemSCPs.SCP.SCP498Behavior` is the alarm clock. Two minutes (`SCP-498 | Snooze Time`, 120) after it's snoozed, its `Update` plays `audioSource` (the clip `ExtraLoudAlarm`, -1.3 dBFS for its loudest 0.4 s; vanilla's loudest sound of any kind is -6.25) and one \"audio portal\" source behind each entrance (the private `audioSources` dictionary, made in `CreateAudioSources`), all at volume 0; `CalculateVolumes` raises them every second to the alarm's intensity, which reaches 1 after `SCP-498 | Time To Max Volume` (300 s), and the range grows with it. Its only settings are those two numbers: nothing silences it."
+     ],
+     "broken": "Not a v81 break: SCP-498, the alarm clock, rings two minutes after every snooze and its `CalculateVolumes` raises it to full volume over five minutes (its clip `ExtraLoudAlarm` is -1.3 dBFS for its loudest 0.4 s, louder than any vanilla sound, -6.25); ItemSCPs has no setting to silence it (only `Snooze Time` and `Time To Max Volume`)",
+     "does": "Mutes its alarm sources on every player's game; it stays scrap and snoozable, its other effects unchanged",
+     "fix": [
+      "Setting SCP-498 mute - General / Enabled, on by default; nothing without ItemSCPs. A postfix on `SCP498Behavior.Update` sets `mute` on `audioSource` and on every portal source (ItemSCPs never touches `mute`, so its own volume changes don't undo it). Each player's game mutes its own copy, so every player needs the Harmonizer (the friends pack has it). Nothing else changes: it's still scrap, its clock still shows the time, it can still be snoozed (E, or use it), and its other effects still run: near it at high intensity the screen shakes, you get a little drunk and take small damage, and at full intensity the ship leaves early. If its fields or `Update` aren't there (another version), the part turns itself off with one error line."
+     ],
+     "checked": "Not run in a game by us: the user tests it live (2026-12-06). Code read: its decompiled `SCP498Behavior` (`Update`, `CalculateVolumes`, `CreateAudioSources`, `SnoozeRpc`, `InitConfigs`)",
+     "clashes_with": [],
+     "methods": {
+      "own": [
+       [
+        "`ItemSCPs.SCP.SCP498Behavior.Update` (ItemSCPs)",
+        "Postfix",
+        "Sets `mute` on its alarm source and its entrance portal sources"
+       ]
+      ],
+      "clashing": [],
+      "game": []
+     }
+    }
+   ]
   },
   {
    "id": "TrashRamen/Trashramens_Random_Models",
@@ -46269,13 +46300,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.14",
+   "version": "0.1.15",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.14",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.14",
+   "github_tag": "v0.1.15",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.15",
    "prerelease": true,
-   "last_updated": "2026-12-06",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.14/release/icon.png",
+   "last_updated": "2026-12-07",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.15/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -46286,7 +46317,7 @@
    "status": "testing",
    "tested": {
     "level": "lan",
-    "how": "0.1.14 (2026-12-06: the Boombox Controller belt slot part now really patches its slot check) and 0.1.13 (2026-12-06: ShipInventory chute, item slot guard, Boombox Controller belt slot) were not run in a game by us before release; the user tests them live. 2026-12-06 (0.1.12): automated two-copy LAN runs (off and on) checked its join and leave handlers, terminal after a leaver and LethalHands tulip snakes parts; 2026-12-05: its dropship, fines window, moon filter, SCP-427-1 and sea mine parts in automated one-player runs (off and on). 2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run. Nobody has played it with a second player yet."
+    "how": "0.1.15 (2026-12-06: SCP-498 mute, Loudness cap), 0.1.14 (2026-12-06: the Boombox Controller belt slot part now really patches its slot check) and 0.1.13 (2026-12-06: ShipInventory chute, item slot guard, Boombox Controller belt slot) were not run in a game by us before release; the user tests them live. 2026-12-06 (0.1.12): automated two-copy LAN runs (off and on) checked its join and leave handlers, terminal after a leaver and LethalHands tulip snakes parts; 2026-12-05: its dropship, fines window, moon filter, SCP-427-1 and sea mine parts in automated one-player runs (off and on). 2026-12-03: two automated host + client runs (two game copies on one PC) checked its suits part; 2026-12-04: 0.1.2's startup, MemeSoundboard and MirrorDecor fixes in automated one-player runs of a ~125-mod pack. The firing and kill parts were tested as the older separate mods; the tweaks part has never been run. Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
