@@ -32346,8 +32346,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "cosmetics-3d",
-   "why_here": "",
+   "section": "ship-looks",
+   "why_here": "Ship looks (her words, 2026-12-06: \"custom paintings shouldn't go with the cosmetics, because it goes in the ship\").",
    "status": "works",
    "notes": "",
    "pre_v81": true,
@@ -32366,7 +32366,8 @@
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 44 mods, with no errors of its own"
-   }
+   },
+   "subsection": "ship-looks-main"
   },
   {
    "id": "WhiteSpike/Moon_Scrap_Limits_Patch",
@@ -33284,8 +33285,8 @@
    "sources": [
     "morebrutal-pack"
    ],
-   "section": "scrap",
-   "why_here": "",
+   "section": "ship-looks",
+   "why_here": "Ship looks with CustomPaintings, the mod it adds paintings to (her words, 2026-12-06: \"custom paintings [...] goes in the ship\").",
    "status": "untested",
    "notes": "",
    "pre_v81": true,
@@ -33301,7 +33302,7 @@
     "popular",
     "pre-v81"
    ],
-   "subsection": "scrap-content"
+   "subsection": "ship-looks-main"
   },
   {
    "id": "riveren/TurretSounds",
@@ -46944,10 +46945,10 @@
      }
     }
    ],
-   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
-   "unique": "The only one that pays credits (to the bank and/or the quota) per kill.",
    "deprecated": true,
-   "needed_by": []
+   "needed_by": [],
+   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
+   "unique": "The only one that pays credits (to the bank and/or the quota) per kill."
   },
   {
    "id": "TheFluff/EverythingCanDie",
@@ -49002,6 +49003,103 @@
    "tags": [
     "tweak",
     "new"
+   ]
+  },
+  {
+   "id": "gugger/ExitLineFromEnteredDoor",
+   "namespace": "gugger",
+   "name": "ExitLineFromEnteredDoor",
+   "description": "Scan to drop a trail of tiny pixels leading to the facility door you entered through. Green for the main entrance, red for a fire exit, denser the closer you get. Everyone in the lobby needs this mod.",
+   "downloads": 1056,
+   "last_updated": "2026-08-28",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/gugger-ExitLineFromEnteredDoor-1.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "serverside"
+   ],
+   "sources": [
+    "friends-pack-2026-12-06"
+   ],
+   "section": "hud",
+   "why_here": "Scan shows a trail to the exit; with LeadMeOut in HUD (Claude's guess).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "subsection": "hud-main",
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "TestAccount666/ScanShipEverywhere",
+   "namespace": "TestAccount666",
+   "name": "ScanShipEverywhere",
+   "description": "Improves scan nodes for you",
+   "downloads": 117166,
+   "last_updated": "2024-12-14",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TestAccount666-ScanShipEverywhere-2.0.2.png",
+   "thunderstore_tags": [
+    "tools",
+    "misc",
+    "clientside"
+   ],
+   "sources": [
+    "friends-pack-2026-12-06"
+   ],
+   "section": "scan",
+   "why_here": "",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "Dio93/DuckMod",
+   "namespace": "Dio93",
+   "name": "DuckMod",
+   "description": "This mod adds a pet duck to your game.",
+   "downloads": 53156,
+   "last_updated": "2024-12-01",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Dio93-DuckMod-1.6.0.png",
+   "thunderstore_tags": [],
+   "sources": [
+    "friends-pack-2026-12-06"
+   ],
+   "section": "other",
+   "why_here": "A pet duck, like DinguPet (Claude's guess).",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "content"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "content",
+    "immersive",
+    "popular",
+    "pre-v81"
    ]
   }
  ],

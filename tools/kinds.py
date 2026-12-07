@@ -22,6 +22,7 @@ EXCEPT = {
     "notnotnotswipez/MoreCompany": BOTH, "slayer6409/Emergency_Dice_Updated": BOTH, "DrinkableWater/Brutal_Company_Minus": BOTH, "SoftDiamond/BrutalCompanyMinusExtraReborn": BOTH, "DerplingDevelopments/SavageCompany": BOTH, "funO/Chaotic_Company": BOTH, "Sculas/BrutalCompanyAdditions": BOTH, "mr_hat/BCMERMoreEvents": BOTH, "SoftDiamond/BCMERDice": BOTH,
     "Skeleton_Studios/Welcome_To_Ooblterra": CONTENT, "NiceHairs/Symbiosis": TWEAK, "slayer6409/NightOfTheLivingMimic": BOTH,
     "ScienceBird/MoreCupboards": CONTENT,   # storage furniture in scrap-storage (2026-12-06)
+    "Dio93/DuckMod": CONTENT,   # a pet duck (friends pack row, 2026-12-06)
     # tweak-only in content sections
     "MegaPiggy/BuyableShotgun": TWEAK, "MegaPiggy/BuyableShotgunShells": TWEAK, "Renegades/FlashlightToggle": TWEAK,
     "Renegades/WalkieUse": TWEAK, "Hardy/LCMaxSoundsFix": TWEAK, "Steven/Custom_Boombox_Music": TWEAK,
