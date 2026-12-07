@@ -17836,7 +17836,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 411,
+   "downloads": 412,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -17887,7 +17887,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 475,
+   "downloads": 476,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -49241,6 +49241,40 @@
     "tweak",
     "immersive",
     "pre-v81"
+   ]
+  },
+  {
+   "id": "9_7_8/Trail_Lines",
+   "namespace": "9_7_8",
+   "name": "Trail_Lines",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Trail Lines",
+   "description": "Scan to see glowing dotted lines on the ground: ship to the main entrance and fire exits, you to the entrance outside, you to the door you came in inside. Lines go around quicksand and deep water. Everyone needs it.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_TrailLines",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_TrailLines/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-07",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_TrailLines/v0.1.0/release/icon.png",
+   "section": "hud",
+   "why_here": "Scan to see glowing lines to the main entrance, fire exits and the door you came in; replaces exit-line mods.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-06 (0.1.0): in-game self-tests with the Core essentials and Blame Finder, solo on March and Vow in rain and on Experimentation (all checks passed; plain paths' metres in hazards cut from 2,677 to 653 on March and 440 to 21 on Vow), and an automated two-copy LAN run on Vow (15 of 15 each side, 0 differences); a client without it was refused. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "content"
    ]
   }
  ],
