@@ -29,8 +29,10 @@ DECISIONS = [
      "A v81 fork of SpectateEnemies; the original has since been updated for v81 (same version, 2.9.1) and is newer."),
     ("pacoito/LethalLevelLoaderUpdated", "IAmBatby/LethalLevelLoader",
      "Deprecated stop-gap LethalLevelLoader build; the original is updated for v81."),
-    ("Mugen/FreeJesterPlus", "AriDev/JesterFree",
-     "Both turn the Jester's music into Free Bird with the guitar solo when it pops; JesterFree is newer and more downloaded."),
+    ("Mugen/FreeJesterPlus", "atg/FreeJester",
+     "Same Free Bird Jester music swap; FreeJester is the most downloaded of the three, so it's the main one", "her"),   # her call, 2026-12-06: "pick the one with the most downloads, that's the main"
+    ("AriDev/JesterFree", "atg/FreeJester",
+     "Same Free Bird Jester music swap (JesterFree: intro while cranking, solo when it pops); FreeJester is the most downloaded, so it's the main one", "her"),   # her call, 2026-12-06
     ("Badham_Mods/SCPFoundationDungeon", "TamTeam/SCPFoundationDungeonFork",
      "Same SCP Foundation dungeon; the original is broken on v81, TamTeam's fork works on v81 and is newer."),
     ("ButteryStancakes/VentSpawnFix", "ButteryStancakes/SpawnCycleFixes",

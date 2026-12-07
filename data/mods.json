@@ -14996,6 +14996,7 @@
     "meme",
     "pop-culture",
     "popular",
+    "superseded",
     "needs-deprecated",
     "pre-v81"
    ],
@@ -15012,7 +15013,10 @@
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "atg/FreeJester",
+   "superseded_why": "Same Free Bird Jester music swap (JesterFree: intro while cranking, solo when it pops); FreeJester is the most downloaded, so it's the main one",
+   "needed_by": []
   },
   {
    "id": "Crazybloglog/Horrifying_Bracken",
@@ -17095,8 +17099,8 @@
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
    },
-   "superseded_by": "AriDev/JesterFree",
-   "superseded_why": "Both turn the Jester's music into Free Bird with the guitar solo when it pops; JesterFree is newer and more downloaded.",
+   "superseded_by": "atg/FreeJester",
+   "superseded_why": "Same Free Bird Jester music swap; FreeJester is the most downloaded of the three, so it's the main one",
    "needed_by": []
   },
   {
