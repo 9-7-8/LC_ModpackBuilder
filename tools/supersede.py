@@ -77,6 +77,8 @@ DECISIONS = [
 
 # Pairs that pass the rule but aren't clear enough to mark: for her to decide (not applied).
 BORDERLINE = [   # verdicts from the 2026-12-04 code check (decompiled DLLs vs v81); her call: leave unmarked
+    ("N4ghtwolf/EnemyLoot", "TheFluff/GetLootForKills",
+     "KEEP BOTH (her call, 2026-12-06). PARTLY: both drop loot from killed enemies, but GetLootForKills drops normal scrap set per enemy (modded too), while EnemyLoot drops its own power-up items (healing, teleport and speed orbs, a spoon)."),
     # fired/team-wipe audit 2026-12-05 (../modpack-builder-firing-audit-2026-12-05.md, local)
     ("ascendtv/ScrapLossBalancer", "MrHydralisk/SaveOurLoot",
      "KEEP BOTH (her call, 2026-12-05). PARTLY: SaveOurLoot's value-percent saving matches ScrapLossBalancer's TotalPercent mode, but not its per-player scaling (12.5% per player)."),

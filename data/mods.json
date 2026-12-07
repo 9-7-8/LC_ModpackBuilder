@@ -47078,9 +47078,9 @@
    ],
    "superseded_by": "Lutschlon/EverythingCanDieAlternative",
    "superseded_why": "Both make every enemy killable with set health; the Alternative (in the friends pack) adds an in-game menu, health bars and corpse removal. EverythingCanDie adds death explosions and lets the shotgun set off mines",
+   "needed_by": [],
    "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
-   "unique": "Every enemy killable, with death explosions; the shotgun can set off mines and Boombas.",
-   "needed_by": []
+   "unique": "Every enemy killable, with death explosions; the shotgun can set off mines and Boombas."
   },
   {
    "id": "9_7_8/VoodooEnemy_v81_Patch",
