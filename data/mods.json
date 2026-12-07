@@ -42205,13 +42205,17 @@
     "immersive",
     "pop-culture",
     "popular",
+    "superseded",
     "errors",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 29 mods, with no errors of its own"
-   }
+   },
+   "superseded_by": "CptDristyler/DontBlinkV81",
+   "superseded_why": "Same blinking mechanic; DontBlinkV81 is an unofficial rebuild for v81 (2026-05) and the one in the friends pack",
+   "needed_by": []
   },
   {
    "id": "FEB/SCP_Suits",

@@ -52,6 +52,8 @@ DECISIONS = [
      "Its F key works without the reserved slot; both on F would toggle twice", "her"),
     ("PixL/KeepFurniture", "ButteryStancakes/KeepUnlocks",
      "Covers it with KeepFurniture and KeepUpgrades on; lets the game's fired reset run (safer)", "her"),
+    ("Orion/DontBlink", "CptDristyler/DontBlinkV81",
+     "Same blinking mechanic; DontBlinkV81 is an unofficial rebuild for v81 (2026-05) and the one in the friends pack", "her"),   # her call, 2026-12-06
     ("TheFluff/EverythingCanDie", "Lutschlon/EverythingCanDieAlternative",
      "Both make every enemy killable with set health; the Alternative (in the friends pack) adds an in-game menu, health bars and corpse removal. EverythingCanDie adds death explosions and lets the shotgun set off mines", "her"),   # her call, 2026-12-06: "set EverythingCanDie as an alternate to EverythingCanDieAlternative"
     # fired/team-wipe audit 2026-12-05 (her ask: "there's no way none of those mods are alternates for the others"); code checked
