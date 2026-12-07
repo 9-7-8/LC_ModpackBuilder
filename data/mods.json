@@ -49420,6 +49420,11 @@
    "why": "Deprecated 2026-12-03: merged into our Modpack Harmonizer (its firing and team wipes part); its GitHub repo is archived.",
    "replaced_by": "9_7_8/Modpack_Harmonizer",
    "github_repo": "9-7-8/LC_FiringAndTeamWipePatcher"
+  },
+  {
+   "id": "xCeezy/LethalEscape",
+   "why": "The original LethalEscape (0.8.5, 2024-01-08), deprecated on Thunderstore; LethalEscapeUpdated is its maintained fork for v81 (her call, 2026-12-06).",
+   "replaced_by": "woah25/LethalEscapeUpdated"
   }
  ],
  "section_rules": {
