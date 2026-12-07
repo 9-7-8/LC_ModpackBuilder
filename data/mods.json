@@ -17990,7 +17990,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 415,
+   "downloads": 420,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18041,7 +18041,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 477,
+   "downloads": 484,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -49532,6 +49532,44 @@
     "level": "group",
     "how": "2026-12-06: in the full friends pack (276 mods), two players on LAN, automated late join"
    }
+  },
+  {
+   "id": "9_7_8/LazyCosmetics",
+   "namespace": "9_7_8",
+   "name": "LazyCosmetics",
+   "notes": "",
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Lazy Cosmetics",
+   "description": "Big MoreCompany cosmetic packs without the long launch and the memory: cosmetics load only when someone wears or previews one. Faster startup, less RAM. Client-side.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_LazyCosmetics",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_LazyCosmetics/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-07",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_LazyCosmetics/v0.1.0/release/icon.png",
+   "section": "performance",
+   "why_here": "MoreCompany cosmetics load only when worn: faster launch, less RAM with big cosmetic packs.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-06 (0.1.0): measured one-player runs with the Core essentials, Sluka-CosmeticMegapack and Blame Finder (about 475 MB less at the menu, 390 MB less in orbit; menu preview, Masked and dead body checks passed with and without it), and two automated two-copy LAN runs (both with it, and a client without it: each saw the other's cosmetics, on the body and a Masked; 0 differences). Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
