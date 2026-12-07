@@ -131,6 +131,15 @@ BORDERLINE = [   # verdicts from the 2026-12-04 code check (decompiled DLLs vs v
      "NO: CompanyCruiserFix fixes the drop ship on pre-v56 custom moons; CruiserImproved never patches the drop ship. Different fixes."),
     ("Fudoki/SCPSL_ESCAPE_MELTDOWN", "sapphlre/SCPSecretLaboratoryEscapeMusic",
      "NO: two different PizzaTowerEscapeMusic packs that conflict (Fudoki's overwrites PTEM and FacilityMeltdown configs, has per-place alarms); pick one."),
+    # enemy escape audit 2026-12-06 (her words: "audit then combine the other Like enemy escape mods"); decompiled LethalEscape.dll 2.5.0,
+    # StarlancerEnemyEscape.dll 3.0.0, LethalDifficulty.dll 0.2.0, LethalEscapeThrottle.dll 1.1.0 + READMEs/changelogs. Same-job alternates of
+    # LethalEscapeUpdated (all in `removed`): xCeezy/LethalEscape (the original) and woah25/UpdatedEscape (its own deprecated first upload).
+    # pierre67/LethalEscapeThrottle is an add-on (patches LethalEscapeUpdated's FindClosestReachableEntrance), not an alternate.
+    # Left out: Frozendevv/Modpack and ModpackUpdate (modpacks bundling LethalEscape 0.8.5, same DLL hash).
+    ("AudioKnight/StarlancerEnemyEscape", "woah25/LethalEscapeUpdated",
+     "PARTLY: both send enemies through the doors both ways. Starlancer is generic (prefix on EnemyAI.SetDestinationToPosition): one chance per enemy, modded enemies too, plus Eyeless Dogs, Giants, Snare Fleas, Leviathans and Tulip Snakes, presets, needs StarlancerAIFix. LethalEscapeUpdated is hand-tuned per vanilla enemy (Harmony on 17 enemy classes): spawn-outside chances, follow-the-player delays, Bracken nests outside, Hoarding Bug nests by the ship, Jester outside speed, Sapsucker eggs and Baboon scrap carried in and out; no modded enemies. The rule ties if she calls it the same job: Starlancer more downloaded, LethalEscapeUpdated newer, so Starlancer would be the main one."),
+    ("TheDevNate/Lethal_Difficulty", "woah25/LethalEscapeUpdated",
+     "PARTLY: Lethal Difficulty is a 2025 fork of the original LethalEscape (same per-enemy escapes for 11 inside enemies, which LethalEscapeUpdated also does, with more), but gates them behind a difficulty level (Easy to Extreme, or Gradual through the day) and adds vent modifiers (every vent holds an enemy, vents spawn at once) and optional enemy waves, which LethalEscapeUpdated doesn't do. LethalEscapeUpdated is newer and far more downloaded."),
 ]
 
 # Content variants of the same thing, by what they change (her rule: "Yes, all variants"). Reviewed by hand, 2026-12-04.
@@ -167,6 +176,7 @@ GROUPS = [
     ["gugger/LegacyDunGenFix", "Zaggy1024/DunGenReferenceFixer"],
     ["Hamunii/JetpackWarning", "ButteryStancakes/JetpackFixes"],
     ["ButteryStancakes/VentSpawnFix", "ButteryStancakes/SpawnCycleFixes"],
+    ["woah25/LethalEscapeUpdated", "AudioKnight/StarlancerEnemyEscape", "TheDevNate/Lethal_Difficulty"],
 ]
 
 HERS = {"in-pack", "partial"}

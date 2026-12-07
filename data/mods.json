@@ -15732,7 +15732,9 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "audited": "2026-12-06: Enemy escape mods (enemies leaving / entering the facility)",
+   "unique": "The only generic one: every enemy, modded ones too, can go in or out (Eyeless Dogs, Giants, Snare Fleas, Leviathans and Tulip Snakes included), one chance per enemy plus presets. Needs StarlancerAIFix."
   },
   {
    "id": "XuXiaolan/PjonkGoose",
@@ -16364,7 +16366,9 @@
    ],
    "vibe": [
     "immersive"
-   ]
+   ],
+   "audited": "2026-12-06: Enemy escape mods (enemies leaving / entering the facility)",
+   "unique": "Hand-tuned escapes per vanilla enemy: spawn-outside chances, enemies following you out after a delay, Bracken nests outside, Hoarding Bug nests by the ship, a faster Jester outside, Sapsuckers carrying eggs and Baboon Hawks carrying scrap in and out. Vanilla enemies only. Add-on: LethalEscapeThrottle (performance fix)."
   },
   {
    "id": "mattplays/HoarderBugUseItems",
@@ -49113,6 +49117,75 @@
     "popular",
     "pre-v81"
    ]
+  },
+  {
+   "id": "pierre67/LethalEscapeThrottle",
+   "namespace": "pierre67",
+   "name": "LethalEscapeThrottle",
+   "description": "A performance fix for LethalEscapeUpdated. Enemies that cannot reach an exit stop re-pathing and spamming the log every frame. On tricky navmesh moons this cuts the lag and thousands of log lines.",
+   "downloads": 1760,
+   "last_updated": "2026-09-12",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/pierre67-LethalEscapeThrottle-1.1.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "escape-audit"
+   ],
+   "section": "monster-fixes",
+   "why_here": "Add-on for LethalEscapeUpdated (needs it): a performance fix, not an alternate.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": false,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "audited": "2026-12-06: Enemy escape mods (enemies leaving / entering the facility)",
+   "unique": "Not an alternate: an add-on that makes LethalEscapeUpdated's enemies stop re-searching for an exit every frame when none is reachable (adaptive cooldown). Logs a summary every 30 s unless turned off.",
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "TheDevNate/Lethal_Difficulty",
+   "namespace": "TheDevNate",
+   "name": "Lethal_Difficulty",
+   "description": "A mod that aims to allow almost every inside creature to escape to the outside so that nowhere is safe, a fork that is getting updated by me, xCeezyx is the king.",
+   "downloads": 5426,
+   "last_updated": "2025-02-18",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/TheDevNate-Lethal_Difficulty-0.2.0.png",
+   "thunderstore_tags": [
+    "serverside",
+    "hazards"
+   ],
+   "sources": [
+    "escape-audit"
+   ],
+   "section": "monster-fixes",
+   "why_here": "A fork of the original LethalEscape with difficulty levels; next to the other escape mods.",
+   "status": "untested",
+   "notes": "",
+   "pre_v81": true,
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "audited": "2026-12-06: Enemy escape mods (enemies leaving / entering the facility)",
+   "unique": "The only one with difficulty levels (Easy to Extreme, or rising through the day) that decide which enemies may escape, plus vent modifiers and optional enemy waves. A 2025 fork of the original LethalEscape, older than v81.",
+   "tags": [
+    "tweak",
+    "immersive",
+    "pre-v81"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
@@ -49429,6 +49502,11 @@
    "id": "xCeezy/LethalEscape",
    "why": "The original LethalEscape (0.8.5, 2024-01-08), deprecated on Thunderstore; LethalEscapeUpdated is its maintained fork for v81 (her call, 2026-12-06).",
    "replaced_by": "woah25/LethalEscapeUpdated"
+  },
+  {
+   "id": "woah25/UpdatedEscape",
+   "why": "The first upload of the LethalEscape fork by the same author (0.8.6, 2024-09-02), deprecated on Thunderstore; LethalEscapeUpdated is the maintained one.",
+   "replaced_by": "woah25/LethalEscapeUpdated"
   }
  ],
  "section_rules": {
@@ -49556,7 +49634,8 @@
   "Bknibb/BrutalCompanyMinusCurrentEventsCommand",
   "Nips/Brutal_Company_Plus",
   "KyleTheScientist/Scrap_Magic",
-  "Um_no/LethalCredit"
+  "Um_no/LethalCredit",
+  "TheDevNate/Lethal_Difficulty"
  ],
  "subsections": {
   "cosmetics-suits": [

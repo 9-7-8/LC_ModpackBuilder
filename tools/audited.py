@@ -16,6 +16,7 @@ AUDITS = {   # key: (date, what was audited, where the notes are)
     "brutal": ("2026-12-05", "Brutal Company section (QUEUE 5e)", "tools/supersede.py BORDERLINE, Brutal Company audit comments"),
     "apparatus": ("2026-12-05", "Facility Meltdown vs Lethal Radiation (QUEUE 5bl)", "../modpack-builder-firing-audit-2026-12-05.md (local)"),
     "poweredlights": ("2026-12-05", "V70PoweredLights Fix vs the interior fixes on the list and in the friends pack (QUEUE 5bo)", "decompiled V72LightFix.dll 1.2.2; QUEUE 5bo status line"),
+    "escape": ("2026-12-06", "Enemy escape mods (enemies leaving / entering the facility)", "tools/supersede.py BORDERLINE, enemy escape audit comments; decompiled DLLs"),
 }
 
 AUDITED = {   # id: (audit key, unique line)
@@ -108,6 +109,11 @@ AUDITED = {   # id: (audit key, unique line)
     "erockuli/BCMERMoreExitsLadderPatch": ("brutal", "Add-on for Extra Reborn: fits its More Exits ladders to the floor."),
     # poweredlights (decompiled V72LightFix.dll 1.2.2)
     "WaterGun/V70PoweredLights_Fix": ("poweredlights", "The only one that makes the lights in the Manor rooms added in v70 (kitchen, bedrooms, bathroom, pool, garage, birthday room) go dark, with the off/flicker sounds, when the breaker or the apparatus cuts the power; vanilla leaves them on."),
+    # enemy escape (monster-fixes; decompiled LethalEscape.dll 2.5.0, StarlancerEnemyEscape.dll 3.0.0, LethalDifficulty.dll 0.2.0, LethalEscapeThrottle.dll 1.1.0)
+    "woah25/LethalEscapeUpdated": ("escape", "Hand-tuned escapes per vanilla enemy: spawn-outside chances, enemies following you out after a delay, Bracken nests outside, Hoarding Bug nests by the ship, a faster Jester outside, Sapsuckers carrying eggs and Baboon Hawks carrying scrap in and out. Vanilla enemies only. Add-on: LethalEscapeThrottle (performance fix)."),
+    "AudioKnight/StarlancerEnemyEscape": ("escape", "The only generic one: every enemy, modded ones too, can go in or out (Eyeless Dogs, Giants, Snare Fleas, Leviathans and Tulip Snakes included), one chance per enemy plus presets. Needs StarlancerAIFix."),
+    "TheDevNate/Lethal_Difficulty": ("escape", "The only one with difficulty levels (Easy to Extreme, or rising through the day) that decide which enemies may escape, plus vent modifiers and optional enemy waves. A 2025 fork of the original LethalEscape, older than v81."),
+    "pierre67/LethalEscapeThrottle": ("escape", "Not an alternate: an add-on that makes LethalEscapeUpdated's enemies stop re-searching for an exit every frame when none is reachable (adaptive cooldown). Logs a summary every 30 s unless turned off."),
 }
 
 if __name__ == "__main__":
