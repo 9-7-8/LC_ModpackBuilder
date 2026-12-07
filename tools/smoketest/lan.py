@@ -25,6 +25,9 @@
 How two clients work: LAN mode needs no Steam, so the exe can be started twice. Each copy loads BepInEx from its own
 profile (--doorstop-target-assembly), so each writes its own LogOutput.log, config and mb-smoke.txt. The host listens on
 127.0.0.1:7777 and the client joins it. Saves (LocalLow) are shared, but the client never writes one.
+Her settings (LCGeneralSaveData) and saves: `run` snapshots the LocalLow folder (save_guard.py) and the end of the run (also after
+`resume`) puts back every file that changed (2026-12-07: after LAN runs her look sensitivity, volume, mic and online mode were wrong).
+A run stopped before its end leaves the snapshot; the next guarded run restores it once the game is closed. MB_NO_GUARD=1 skips it.
 
 Disk caches of two Core mods (added to core 2026-12-06; the laptop's disk is tight):
 - BaconMemory copies sound bundles into <profile>/BepInEx/cache/BaconMemory on first launch (up to about 1.7 GB for the friends pack, less for
@@ -35,6 +38,8 @@ Disk caches of two Core mods (added to core 2026-12-06; the laptop's disk is tig
   (metadata.json); copies unused for 7 days are deleted by the mod. Test runs of mods she also plays reuse her copies, and a
   test-only mod's copies age out. Never delete that folder at clean-up: it is her cache too."""
 import json, os, re, shutil, subprocess, sys, time, zipfile
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # python -I leaves the script's folder off sys.path
+import save_guard  # her settings + saves are shared by every profile: snapshot before, put back after (2026-12-07)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
@@ -224,7 +229,11 @@ def run(profile, out, extra):
         for f in [f for f in os.listdir(os.path.join(d, "BepInEx")) if f.startswith("mb-prefabs-")]: os.remove(os.path.join(d, "BepInEx", f))
         results[side] = res
     os.makedirs(out, exist_ok=True)
-    state = {"profile": profile, "host_dir": host_dir, "client_dir": client_dir, "results": results, "extra": extra,
+    guard = None
+    if os.environ.get("MB_NO_GUARD") != "1":
+        guard, problem = save_guard.begin(os.getpid())
+        if problem: sys.exit("save_guard: " + problem + ": not starting.")
+    state = {"guard": guard, "profile": profile, "host_dir": host_dir, "client_dir": client_dir, "results": results, "extra": extra,
              "late": "--mb-late-join" in extra, "pids": {}, "t0": time.time(), "host_end": None, "frozen": {}}
     start_side(state, "host")
     if not state["late"]:
@@ -323,6 +332,13 @@ def wait_and_collect(out, state):
     with open(os.path.join(out, "frozen.txt"), "w", encoding="utf-8") as f:
         for side, last in frozen.items(): f.write(f"FROZE {side}: last heartbeat {last}\n")
     print("FROZEN:", ", ".join(f"{k} ({v})" for k, v in frozen.items()) if frozen else "none")
+    guard = state.get("guard")
+    if guard and guard != "nested":
+        if os.path.isdir(guard):
+            problem = save_guard.end(guard)
+            print("save_guard:", problem or "her settings and saves are as before the run")
+        else:
+            print("save_guard: snapshot already restored by another guarded run")
     compare(out)
 
 
