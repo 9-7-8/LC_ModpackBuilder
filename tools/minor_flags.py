@@ -8,6 +8,7 @@ one-off error at start-up or on leaving, errors that don't stop anything working
 Each entry is the mod id with why it's harmless (Claude's reading of the flag, 2026-12-05)."""
 
 MINOR = {
+    "Tweenz/LateLanding": "no error of its own in the late-join run; the only note is the joiner's quota screen showing one day less until take-off",
     "DrinkableWater/Brutal_Company_Minus": "4 log lines when the ship leaves after its Warzone event; the round played through",
     "Bknibb/BrutalCompanyMinusCurrentEventsCommand": "2 errors while events were chosen and stale event descriptions; the round played through",
     "MaxWasUnavailable/LethalModDataLib": "one error at start-up registering compatibility types; everything else loaded",
