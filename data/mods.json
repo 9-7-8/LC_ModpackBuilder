@@ -49144,6 +49144,9 @@
    "tags": [
     "tweak",
     "immersive"
+   ],
+   "test_flags": [
+    "2026-12-08, in a copy of the friends pack: its dependency SmartItemSaving 1.2.4 fails an IL hook on v81 (\"Failed IL hook for GameNetworkManager.SaveItemsInShip @ Get item position\"); the run also had 52 HDRP decal errors (no mod in the stack) that a run without it didn't."
    ]
   },
   {
@@ -49167,7 +49170,7 @@
    ],
    "section": "scrap-storage",
    "why_here": "Banks ship scrap with /bank to cut lag (plus a tournament mode).",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "kind": [
@@ -49180,7 +49183,11 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-08: an automated one-player run (menu, new save, land, die, orbit) in a copy of the friends pack with SimpleHQ, Blame Finder and the Core essentials: no errors from it. Commands not exercised."
+   }
   },
   {
    "id": "GyeongJi/ScrapBank",
@@ -49200,7 +49207,7 @@
    ],
    "section": "scrap-storage",
    "why_here": "Banks ship scrap as Scrap Money in the terminal, so fewer items lie around.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "kind": [
@@ -49213,7 +49220,11 @@
     "tweak",
     "immersive",
     "new"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-08: an automated one-player run (menu, new save, land, die, orbit) in a copy of the friends pack with ScrapBank + ShipSort, Blame Finder and the Core essentials: no errors from these mods. Commands not exercised."
+   }
   },
   {
    "id": "frostsama/ShipSortNexus",
@@ -49268,7 +49279,7 @@
    ],
    "section": "scrap-storage",
    "why_here": "Sorts and lines up every item on the ship.",
-   "status": "untested",
+   "status": "works",
    "notes": "",
    "pre_v81": false,
    "kind": [
@@ -49281,7 +49292,11 @@
     "tweak",
     "immersive",
     "popular"
-   ]
+   ],
+   "tested": {
+    "level": "group",
+    "how": "2026-12-08: an automated one-player run (menu, new save, land, die, orbit) in a copy of the friends pack with ScrapBank + ShipSort, Blame Finder and the Core essentials: no errors from these mods. Commands not exercised."
+   }
   },
   {
    "id": "Um_no/LethalCredit",
