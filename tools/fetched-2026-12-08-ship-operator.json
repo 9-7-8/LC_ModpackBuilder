@@ -1,0 +1,79 @@
+[
+ {
+  "namespace": "Tomatobird",
+  "name": "NoLostSignal",
+  "description": "Enables monitoring players that are in mineshaft caves.",
+  "downloads": -1,
+  "categories": [
+   "Mods",
+   "BepInEx",
+   "Tweaks & Quality Of Life"
+  ],
+  "modpack": false,
+  "deprecated": false,
+  "last_updated": "2026-06-07T10:06:37.797691Z",
+  "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tomatobird-NoLostSignal-1.0.2.png"
+ },
+ {
+  "namespace": "Legoman",
+  "name": "Monitor_Label_Continued",
+  "description": "Adds a label to the icons on the monitor for players, radar boosters, enemies and items",
+  "downloads": -1,
+  "categories": [
+   "Mods",
+   "Misc",
+   "BepInEx",
+   "Client-side",
+   "Tweaks & Quality Of Life"
+  ],
+  "modpack": false,
+  "deprecated": false,
+  "last_updated": "2026-06-23T09:24:46.206289Z",
+  "icon": "https://ccdn.thunderstore.io/live/repository/icons/Legoman-Monitor_Label_Continued-3.2.1.png"
+ },
+ {
+  "namespace": "kRYstall9",
+  "name": "FastSwitchPlayerViewInRadar",
+  "description": "The FastSwitchPlayerCamInRadar mod let's you switch each player's cam,while using the radar built in the in-game Terminal, by pressing LeftArrow, RightArrow keys. Players can change the hotkeys through the in-game keybindings menu to suit their preferences",
+  "downloads": -1,
+  "categories": [
+   "Mods",
+   "Tweaks & Quality Of Life"
+  ],
+  "modpack": false,
+  "deprecated": false,
+  "last_updated": "2025-02-10T11:46:20.625774Z",
+  "icon": "https://ccdn.thunderstore.io/live/repository/icons/kRYstall9-FastSwitchPlayerViewInRadar-1.3.4.png"
+ },
+ {
+  "namespace": "MrGlim",
+  "name": "CrewMonitors",
+  "description": "4-panel crew OpenBodyCams stack: body/map/external cycle, click-to-focus radar, OBC-matched screens.",
+  "downloads": -1,
+  "categories": [
+   "Mods",
+   "Tweaks & Quality Of Life",
+   "AI Generated"
+  ],
+  "modpack": false,
+  "deprecated": false,
+  "last_updated": "2026-10-04T01:45:22.609501Z",
+  "icon": "https://ccdn.thunderstore.io/live/repository/icons/MrGlim-CrewMonitors-1.0.33.png"
+ },
+ {
+  "namespace": "Tweenz",
+  "name": "CrackedTerminal",
+  "description": "A clickable terminal: moons, a store with a cart that orders everything at once, bestiary, monsters in the facility, radar and more. Several players can use it at once, live.",
+  "downloads": -1,
+  "categories": [
+   "Mods",
+   "Client-side",
+   "Tweaks & Quality Of Life",
+   "AI Generated"
+  ],
+  "modpack": false,
+  "deprecated": false,
+  "last_updated": "2026-11-02T08:16:39.453939Z",
+  "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tweenz-CrackedTerminal-1.1.0.png"
+ }
+]

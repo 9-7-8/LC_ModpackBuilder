@@ -3265,7 +3265,8 @@
    "tags": [
     "tweak",
     "immersive",
-    "popular"
+    "popular",
+    "errors"
    ],
    "kind": [
     "tweak"
@@ -3426,6 +3427,9 @@
       ]
      }
     }
+   ],
+   "test_flags": [
+    "2026-12-08, in a copy of the friends pack: DawnLib's patch of PlayerControllerB.DestroyItemInSlot fails with it installed (\"Couldn't match ... IL\"; GeneralImprovements patches that method too)."
    ]
   },
   {
@@ -33440,9 +33444,11 @@
     "tweak",
     "immersive",
     "popular",
+    "deprecated",
     "pre-v81"
    ],
-   "subsection": "hud-main"
+   "subsection": "hud-main",
+   "needed_by": []
   },
   {
    "id": "baer1/CompatibleSaves",
@@ -34615,7 +34621,11 @@
    "tags": [
     "tweak",
     "immersive",
-    "popular"
+    "popular",
+    "errors"
+   ],
+   "test_flags": [
+    "2026-12-08, in a copy of the friends pack: Buttery Fixes' order-capacity patch fails with it installed (12x \"Order capacity transpiler failed\")."
    ]
   },
   {
@@ -39971,8 +39981,6 @@
     "level": "group",
     "how": "2026-12-02: loaded in a group of 34 mods, with no errors of its own"
    },
-   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
-   "unique": "The only one that flies the ship to the Company by itself on the last day.",
    "patched_by": "9_7_8/Modpack_Harmonizer",
    "patcher_note": "Modpack Harmonizer's Quota part: MoneyForKills keeping the quota until the deadline, with ProgressiveDeadline, Lategame Upgrades and Emergency Dice; its carried-over quota sent to guests; its last day no longer looping at the Company (checked: Its decompiled code (0.1.20)).",
    "harmonizer_parts": [
@@ -40025,7 +40033,9 @@
       ]
      }
     }
-   ]
+   ],
+   "audited": "2026-12-05: Quota section (QUEUE 5cb part 1)",
+   "unique": "The only one that flies the ship to the Company by itself on the last day."
   },
   {
    "id": "LethalOrg/ProgressiveDeadline",
@@ -45756,13 +45766,17 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "popular",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "vibe": [
+    "immersive"
+   ]
   },
   {
    "id": "FutureSavior/Boombox_Sync_Fix",
@@ -45786,13 +45800,17 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "popular",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-02: loaded in a group of 39 mods, with no errors of its own"
-   }
+   },
+   "vibe": [
+    "immersive"
+   ]
   },
   {
    "id": "Rattenbonkers/TVLoader",
@@ -45845,13 +45863,17 @@
    ],
    "tags": [
     "tweak",
+    "immersive",
     "popular",
     "pre-v81"
    ],
    "tested": {
     "level": "group",
     "how": "2026-12-01: loaded in a group of 71 mods, with no errors of its own"
-   }
+   },
+   "vibe": [
+    "immersive"
+   ]
   },
   {
    "id": "TheWeavers/LethalBestiary",
@@ -49643,7 +49665,8 @@
    ],
    "tags": [
     "tweak",
-    "immersive"
+    "immersive",
+    "new"
    ],
    "test_flags": [
     "Friends pack late-join run 2026-12-06 (D15, two copies on LAN, full pack, Blame Finder): joined while landed, the interior was rebuilt from the host's seed (same 15 scrap worth 618, 3 monsters, 13 doors), died and spectated, took off with the host, alive in orbit. Small: the joiner's quota screen shows one day less until take-off."
@@ -49689,6 +49712,187 @@
     "tweak",
     "new",
     "mine"
+   ]
+  },
+  {
+   "id": "Tomatobird/NoLostSignal",
+   "namespace": "Tomatobird",
+   "name": "NoLostSignal",
+   "description": "Enables monitoring players that are in mineshaft caves.",
+   "downloads": 26286,
+   "last_updated": "2026-06-07",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tomatobird-NoLostSignal-1.0.2.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "ship-operator-2026-12-08"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Ship operator (her pick 2026-12-08, 5ee): the radar keeps showing players in the Mineshaft caves instead of \"No signal\".",
+   "status": "works",
+   "notes": "",
+   "pre_v81": false,
+   "tested": {
+    "level": "group",
+    "how": "2026-12-08: an automated one-player run (menu, new save, land, die, orbit) in a copy of the friends pack with all five ship-operator picks, Blame Finder and the Core essentials: no errors from these mods."
+   },
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular"
+   ]
+  },
+  {
+   "id": "Legoman/Monitor_Label_Continued",
+   "namespace": "Legoman",
+   "name": "Monitor_Label_Continued",
+   "description": "Adds a label to the icons on the monitor for players, radar boosters, enemies and items",
+   "downloads": 3776,
+   "last_updated": "2026-06-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Legoman-Monitor_Label_Continued-3.2.1.png",
+   "thunderstore_tags": [
+    "misc",
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "ship-operator-2026-12-08"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Ship operator (her pick 2026-12-08, 5ee): names on the radar icons (players, radar boosters, enemies, scrap).",
+   "status": "works",
+   "notes": "",
+   "pre_v81": false,
+   "tested": {
+    "level": "group",
+    "how": "2026-12-08: an automated one-player run (menu, new save, land, die, orbit) in a copy of the friends pack with all five ship-operator picks, Blame Finder and the Core essentials: no errors from these mods."
+   },
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "kRYstall9/FastSwitchPlayerViewInRadar",
+   "namespace": "kRYstall9",
+   "name": "FastSwitchPlayerViewInRadar",
+   "description": "The FastSwitchPlayerCamInRadar mod let's you switch each player's cam,while using the radar built in the in-game Terminal, by pressing LeftArrow, RightArrow keys. Players can change the hotkeys through the in-game keybindings menu to suit their preferences",
+   "downloads": 1313982,
+   "last_updated": "2025-02-10",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/kRYstall9-FastSwitchPlayerViewInRadar-1.3.4.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "ship-operator-2026-12-08"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Ship operator (her pick 2026-12-08, 5ee): left/right arrows at the terminal switch who the radar follows.",
+   "status": "works",
+   "notes": "",
+   "pre_v81": true,
+   "tested": {
+    "level": "group",
+    "how": "2026-12-08: an automated one-player run (menu, new save, land, die, orbit) in a copy of the friends pack with all five ship-operator picks, Blame Finder and the Core essentials: no errors from these mods."
+   },
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
+  },
+  {
+   "id": "MrGlim/CrewMonitors",
+   "namespace": "MrGlim",
+   "name": "CrewMonitors",
+   "description": "4-panel crew OpenBodyCams stack: body/map/external cycle, click-to-focus radar, OBC-matched screens.",
+   "downloads": 2209,
+   "last_updated": "2026-10-04",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/MrGlim-CrewMonitors-1.0.33.png",
+   "thunderstore_tags": [
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "ship-operator-2026-12-08"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Ship operator (her pick 2026-12-08, 5ee): four OpenBodyCams panels on the ship wall; click one to make the big radar follow that player.",
+   "status": "works",
+   "notes": "",
+   "pre_v81": false,
+   "tested": {
+    "level": "group",
+    "how": "2026-12-08: an automated one-player run (menu, new save, land, die, orbit) in a copy of the friends pack with all five ship-operator picks, Blame Finder and the Core essentials: no errors from these mods."
+   },
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
+   ]
+  },
+  {
+   "id": "Tweenz/CrackedTerminal",
+   "namespace": "Tweenz",
+   "name": "CrackedTerminal",
+   "description": "A clickable terminal: moons, a store with a cart that orders everything at once, bestiary, monsters in the facility, radar and more. Several players can use it at once, live.",
+   "downloads": 1641,
+   "last_updated": "2026-11-02",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Tweenz-CrackedTerminal-1.1.0.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life",
+    "ai-generated"
+   ],
+   "sources": [
+    "ship-operator-2026-12-08"
+   ],
+   "section": "ship-tweaks",
+   "why_here": "Ship operator (her pick 2026-12-08, 5ee): a clickable terminal (moons, store cart, bestiary, radar with player switching).",
+   "status": "works",
+   "notes": "",
+   "pre_v81": false,
+   "tested": {
+    "level": "group",
+    "how": "2026-12-08: an automated one-player run (menu, new save, land, die, orbit) in a copy of the friends pack with all five ship-operator picks, Blame Finder and the Core essentials: no errors from these mods."
+   },
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "new"
    ]
   }
  ],
@@ -50139,8 +50343,7 @@
   "Nips/Brutal_Company_Plus",
   "KyleTheScientist/Scrap_Magic",
   "Um_no/LethalCredit",
-  "TheDevNate/Lethal_Difficulty",
-  "Tweenz/LateLanding"
+  "TheDevNate/Lethal_Difficulty"
  ],
  "subsections": {
   "cosmetics-suits": [
