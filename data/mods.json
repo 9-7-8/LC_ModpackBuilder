@@ -18001,7 +18001,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 440,
+   "downloads": 447,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18052,7 +18052,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 538,
+   "downloads": 542,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -49945,6 +49945,44 @@
     "immersive",
     "popular",
     "pre-v81"
+   ]
+  },
+  {
+   "id": "9_7_8/Death_Notice",
+   "namespace": "9_7_8",
+   "name": "Death_Notice",
+   "notes": "",
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Death Notice",
+   "description": "A pop-up when anyone in the crew dies: who died and how, with Coroner's cause of death. Shows to spectators too. Optional: only once you own the Signal Translator. Client-side.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_DeathNotice",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_DeathNotice/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-08",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_DeathNotice/v0.1.0/release/icon.png",
+   "section": "hud",
+   "why_here": "A pop-up when anyone in the crew dies: who died and how, with Coroner's cause; spectators see it too; optional Signal Translator lock.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-08 (0.1.0): automated two-copy LAN runs on Experimentation with Coroner, the Core essentials and Blame Finder: the living host and the spectating dead client both showed the pop-up with the same Coroner line (pictures checked); with NeedsSignalTranslator on, no pop-up without the translator and a pop-up once it was bought; 0 differences, nothing from it in Blame Finder's report. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
    ]
   }
  ],
