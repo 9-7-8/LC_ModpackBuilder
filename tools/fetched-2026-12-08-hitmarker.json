@@ -1,0 +1,17 @@
+[
+ {
+  "namespace": "Zehs",
+  "name": "Hitmarker",
+  "description": "Shows a hitmarker when you successfully hit an enemy. With additional features. (Client-side)",
+  "downloads": 357541,
+  "categories": [
+   "mods",
+   "clientside",
+   "tweaks-and-quality-of-life"
+  ],
+  "modpack": false,
+  "deprecated": false,
+  "last_updated": "2024-06-23T08:00:47.510155Z",
+  "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zehs-Hitmarker-1.2.3.png"
+ }
+]

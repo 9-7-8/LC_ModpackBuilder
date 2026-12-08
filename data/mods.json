@@ -49909,6 +49909,43 @@
     "immersive",
     "new"
    ]
+  },
+  {
+   "id": "Zehs/Hitmarker",
+   "namespace": "Zehs",
+   "name": "Hitmarker",
+   "description": "Shows a hitmarker when you successfully hit an enemy. With additional features. (Client-side)",
+   "downloads": 357541,
+   "last_updated": "2024-06-23",
+   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Zehs-Hitmarker-1.2.3.png",
+   "thunderstore_tags": [
+    "clientside",
+    "tweaks-and-quality-of-life"
+   ],
+   "sources": [
+    "5dt hit feedback 2026-12-08"
+   ],
+   "section": "kill-monsters",
+   "why_here": "Hit feedback (her pick 2026-12-08, 5dt): a hitmarker and hit sound on each hit, a damage line, kill messages. EverythingCanDieAlternative supports it.",
+   "status": "works",
+   "notes": "",
+   "pre_v81": true,
+   "tested": {
+    "level": "group",
+    "how": "2026-12-08: an automated one-player run (menu, new save, land, three kills by the player, die, orbit) in a copy of the friends pack with Blame Finder and the Core essentials: no errors from it; EverythingCanDieAlternative passed each kill to it."
+   },
+   "kind": [
+    "tweak"
+   ],
+   "vibe": [
+    "immersive"
+   ],
+   "tags": [
+    "tweak",
+    "immersive",
+    "popular",
+    "pre-v81"
+   ]
   }
  ],
  "v81_cutoff": "2026-04-08",
