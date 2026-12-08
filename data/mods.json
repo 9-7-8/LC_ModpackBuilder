@@ -609,7 +609,8 @@
      ],
      "checked": "Its decompiled `TerminalManager` (filter words and rules) and `Settings`. Run in the same automated games (2026-12-05-B solo runs): `filter weather`, then `moons`: only moons with no weather; `filter none`: all again",
      "clashes_with": [
-      "DawnLib"
+      "DawnLib",
+      "Liminal Pools"
      ],
      "methods": {
       "own": [],
@@ -640,7 +641,9 @@
       "Setting LethalLevelLoader restored traps - General / Enabled, on by default. A postfix on `LethalLevelLoader.Tools.ContentRestorer.DestroyRestoredAssets` removes every entry of `NetworkConfig.Prefabs` (no override) whose prefab has been deleted, with `NetworkPrefabs.Remove`. That method takes the entry off its lists, then reads the deleted prefab's hash for its override maps and throws `InvalidOperationException`, which the part catches (the entry is already off the list, checked; those copies were registered with hash 0, so no real prefab's override is touched). The copies are never spawned (the game's own traps are used instead), so nothing that worked is lost. The menu-time \"duplicate GlobalObjectIdHash\" errors still show (they come before the deletion). Each player's game does its own; nothing is sent."
      ],
      "checked": "Automated one-player runs of the full friends pack (2026-12-06, 277 mods, Blame Finder 0.2.0): without the part \"new save, in the ship\" FAILED (Mirage's NullReferenceException, `soumdmanager` every frame); with it one deleted entry (Landmine) was taken off and every step passed (in the ship, landed on 41 Experimentation, died, took off, alive in orbit). Code read: decompiled LethalLevelLoader 1.7.13 and Unity Netcode's `NetworkPrefabs.Remove`",
-     "clashes_with": [],
+     "clashes_with": [
+      "Liminal Pools"
+     ],
      "methods": {
       "own": [
        [
@@ -920,7 +923,8 @@
      ],
      "fix": [
       "Only with MoneyForKills installed; each piece below only when its mod is installed, each found by its plugin GUID; the two 0.1.20 fixes further down with MoneyForKills alone:",
-      "Lategame Upgrades acts in a prefix, before the game's method, so the count can't tell yet. Instead the part asks MoneyForKills itself: it calls MoneyForKills' `ResetQuota(ref quotaFulfilled, ref profitQuota, out state)` on copies of the two numbers (it only reads them and `timeUntilDeadline`) and skips Lategame Upgrades' prefix only when MoneyForKills is about to skip the game's method. So Lategame Upgrades gives the Player Credits once, at the deadline, for what was sold for that quota."
+      "Lategame Upgrades acts in a prefix, before the game's method, so the count can't tell yet. Instead the part asks MoneyForKills itself: it calls MoneyForKills' `ResetQuota(ref quotaFulfilled, ref profitQuota, out state)` on copies of the two numbers (it only reads them and `timeUntilDeadline`) and skips Lategame Upgrades' prefix only when MoneyForKills is about to skip the game's method. So Lategame Upgrades gives the Player Credits once, at the deadline, for what was sold for that quota.",
+      "0.1.21 fix: in 0.1.20 the whole Quota part never started: the setting `Leaving the Company ends a met quota's last day` has an apostrophe, which BepInEx refuses in setting names (`ConfigDefinition.CheckInvalidConfigChars`, ArgumentException at game start), so the part turned itself off. 0.1.21 renames it `Leaving the Company ends a met quota on its last day`; a solo game run confirmed the part starts. `tools/check_config_names.py` (also run by `package_release.py`) now fails the release if any setting key has a character BepInEx refuses (sections already go through `Part.SectionName`)."
      ],
      "checked": "Its decompiled code; the simulation. Not in game",
      "clashes_with": [
@@ -14114,7 +14118,8 @@
      "fix": [
       "Only with MoneyForKills installed; each piece below only when its mod is installed, each found by its plugin GUID; the two 0.1.20 fixes further down with MoneyForKills alone:",
       "A prefix on ProgressiveDeadline's `ProgressiveDeadline` and on Emergency Dice's `OnNewProfitQuota` returns false (skips them for this call) when `timesFulfilledQuota` hasn't changed, i.e. no new quota started. When the deadline comes, MoneyForKills lets the game's method run, the count goes up, and both run as before: ProgressiveDeadline sets the new deadline, the dice effect ends.",
-      "Its patches on the three mods' methods are added before its own patch on `SetNewProfitQuota`, so Harmony builds that method's replacement after them. Done the other way round, the simulation below showed Emergency Dice's tiny method inlined unpatched."
+      "Its patches on the three mods' methods are added before its own patch on `SetNewProfitQuota`, so Harmony builds that method's replacement after them. Done the other way round, the simulation below showed Emergency Dice's tiny method inlined unpatched.",
+      "0.1.21 fix: in 0.1.20 the whole Quota part never started: the setting `Leaving the Company ends a met quota's last day` has an apostrophe, which BepInEx refuses in setting names (`ConfigDefinition.CheckInvalidConfigChars`, ArgumentException at game start), so the part turned itself off. 0.1.21 renames it `Leaving the Company ends a met quota on its last day`; a solo game run confirmed the part starts. `tools/check_config_names.py` (also run by `package_release.py`) now fails the release if any setting key has a character BepInEx refuses (sections already go through `Part.SectionName`)."
      ],
      "checked": "Its decompiled code; the simulation. Not in game",
      "clashes_with": [
@@ -17699,10 +17704,10 @@
     "how": "2026-12-07 (0.3.0): in-game self-tests with the Core essentials and Blame Finder (Crystallum 13 of 13, basics 55 of 55, features 169 of 169, hazards 40 of 40, leaving 36 of 36, with Company R&D 87 of 87), a copy of a real 0.2.0 save loading cleanly, and the release zip in an automated two-copy LAN run (0 differences). 0.2.0 was played by two people on 2026-12-06 (taming and the figurine worked; the Crystallum bug they found is fixed in 0.3.0)."
    },
    "title": "Pegasus",
-   "version": "0.3.0",
+   "version": "0.3.1",
    "github_repo": "9-7-8/LC_Pegasus",
-   "github_tag": "v0.3.0",
-   "github_url": "https://github.com/9-7-8/LC_Pegasus/releases/tag/v0.3.0",
+   "github_tag": "v0.3.1",
+   "github_url": "https://github.com/9-7-8/LC_Pegasus/releases/tag/v0.3.1",
    "prerelease": true,
    "on_thunderstore": "",
    "live_tested": {
@@ -17804,10 +17809,10 @@
     "how": "2026-12-06 (0.6.0): in-game self-test 174 of 174 with the Core essentials and Blame Finder, and an automated two-copy LAN run at the Company (a guest hands scrap to the robot and confirms the finished research; host 12 of 12, guest 10 of 10, 0 differences). Nobody has played it with a second player yet."
    },
    "title": "Company R&D",
-   "version": "0.6.1",
+   "version": "0.6.2",
    "github_repo": "9-7-8/company-rnd",
-   "github_tag": "v0.6.1",
-   "github_url": "https://github.com/9-7-8/company-rnd/releases/tag/v0.6.1",
+   "github_tag": "v0.6.2",
+   "github_url": "https://github.com/9-7-8/company-rnd/releases/tag/v0.6.2",
    "prerelease": true,
    "on_thunderstore": "",
    "patched_by": "9_7_8/Modpack_Harmonizer",
@@ -17991,7 +17996,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 422,
+   "downloads": 438,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18042,7 +18047,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 490,
+   "downloads": 512,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -39979,7 +39984,8 @@
      ],
      "fix": [
       "Only with MoneyForKills installed; each piece below only when its mod is installed, each found by its plugin GUID; the two 0.1.20 fixes further down with MoneyForKills alone:",
-      "A prefix on `TimeOfDay.SetNewProfitQuota` at `Priority.First` (and `HarmonyBefore` the four mods) notes `timesFulfilledQuota`, which the game's method adds one to whenever it runs on the host; a finalizer clears the note."
+      "A prefix on `TimeOfDay.SetNewProfitQuota` at `Priority.First` (and `HarmonyBefore` the four mods) notes `timesFulfilledQuota`, which the game's method adds one to whenever it runs on the host; a finalizer clears the note.",
+      "0.1.21 fix: in 0.1.20 the whole Quota part never started: the setting `Leaving the Company ends a met quota's last day` has an apostrophe, which BepInEx refuses in setting names (`ConfigDefinition.CheckInvalidConfigChars`, ArgumentException at game start), so the part turned itself off. 0.1.21 renames it `Leaving the Company ends a met quota on its last day`; a solo game run confirmed the part starts. `tools/check_config_names.py` (also run by `package_release.py`) now fails the release if any setting key has a character BepInEx refuses (sections already go through `Part.SectionName`)."
      ],
      "checked": "Its decompiled code (0.1.20). Not in game; the fix doesn't patch it, it only ends the loop it caused",
      "clashes_with": [
@@ -40066,7 +40072,8 @@
      "fix": [
       "Only with MoneyForKills installed; each piece below only when its mod is installed, each found by its plugin GUID; the two 0.1.20 fixes further down with MoneyForKills alone:",
       "A prefix on ProgressiveDeadline's `ProgressiveDeadline` and on Emergency Dice's `OnNewProfitQuota` returns false (skips them for this call) when `timesFulfilledQuota` hasn't changed, i.e. no new quota started. When the deadline comes, MoneyForKills lets the game's method run, the count goes up, and both run as before: ProgressiveDeadline sets the new deadline, the dice effect ends.",
-      "Nothing else changes: MoneyForKills still keeps the quota, ProgressiveDeadline still picks its own deadline length, and on a guest nothing is touched (the game's method only runs on the host). Any error of ours lets the other mod's code run as before."
+      "Nothing else changes: MoneyForKills still keeps the quota, ProgressiveDeadline still picks its own deadline length, and on a guest nothing is touched (the game's method only runs on the host). Any error of ours lets the other mod's code run as before.",
+      "0.1.21 fix: in 0.1.20 the whole Quota part never started: the setting `Leaving the Company ends a met quota's last day` has an apostrophe, which BepInEx refuses in setting names (`ConfigDefinition.CheckInvalidConfigChars`, ArgumentException at game start), so the part turned itself off. 0.1.21 renames it `Leaving the Company ends a met quota on its last day`; a solo game run confirmed the part starts. `tools/check_config_names.py` (also run by `package_release.py`) now fails the release if any setting key has a character BepInEx refuses (sections already go through `Part.SectionName`)."
      ],
      "checked": "Its decompiled code; a player's log from the session where the deadline never came; the simulation. Not in game",
      "clashes_with": [
@@ -43630,7 +43637,7 @@
    "section": "scp",
    "why_here": "",
    "status": "works",
-   "notes": "",
+   "notes": "Too loud (her words, 2026-12-05: \"those are SUPER loud\"; out of her pack). Swaps the game's three fear stings (what plays when you see a death or a monster up close) for one 7.8 s clip mastered to the maximum (peak 0 dBFS, about 27-30 dB louder than the stings it replaces). No volume setting.",
    "pre_v81": true,
    "kind": [
     "content"
@@ -46657,13 +46664,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.20",
+   "version": "0.1.22",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.20",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.20",
+   "github_tag": "v0.1.22",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.22",
    "prerelease": true,
-   "last_updated": "2026-12-07",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.20/release/icon.png",
+   "last_updated": "2026-12-08",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.22/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -46748,13 +46755,13 @@
    "thunderstore_tags": [],
    "title": "Blame Finder",
    "description": "Which mod is causing the red errors? Names the likely mod for every error, finds mods calling methods v81 removed, shows slow-to-load and memory-heavy mods, and writes a report for bug reports. Hides nothing.",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "github_repo": "9-7-8/LC_BlameFinder",
-   "github_tag": "v0.2.0",
-   "github_url": "https://github.com/9-7-8/LC_BlameFinder/releases/tag/v0.2.0",
+   "github_tag": "v0.2.1",
+   "github_url": "https://github.com/9-7-8/LC_BlameFinder/releases/tag/v0.2.1",
    "prerelease": true,
-   "last_updated": "2026-12-05",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_BlameFinder/v0.2.0/release/icon.png",
+   "last_updated": "2026-12-08",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_BlameFinder/v0.2.1/release/icon.png",
    "section": "other",
    "kind": [
     "tweak"
@@ -47248,7 +47255,8 @@
       "Only with MoneyForKills installed; each piece below only when its mod is installed, each found by its plugin GUID; the two 0.1.20 fixes further down with MoneyForKills alone:",
       "A prefix on ProgressiveDeadline's `ProgressiveDeadline` and on Emergency Dice's `OnNewProfitQuota` returns false (skips them for this call) when `timesFulfilledQuota` hasn't changed, i.e. no new quota started. When the deadline comes, MoneyForKills lets the game's method run, the count goes up, and both run as before: ProgressiveDeadline sets the new deadline, the dice effect ends.",
       "Lategame Upgrades acts in a prefix, before the game's method, so the count can't tell yet. Instead the part asks MoneyForKills itself: it calls MoneyForKills' `ResetQuota(ref quotaFulfilled, ref profitQuota, out state)` on copies of the two numbers (it only reads them and `timeUntilDeadline`) and skips Lategame Upgrades' prefix only when MoneyForKills is about to skip the game's method. So Lategame Upgrades gives the Player Credits once, at the deadline, for what was sold for that quota.",
-      "Nothing else changes: MoneyForKills still keeps the quota, ProgressiveDeadline still picks its own deadline length, and on a guest nothing is touched (the game's method only runs on the host). Any error of ours lets the other mod's code run as before."
+      "Nothing else changes: MoneyForKills still keeps the quota, ProgressiveDeadline still picks its own deadline length, and on a guest nothing is touched (the game's method only runs on the host). Any error of ours lets the other mod's code run as before.",
+      "0.1.21 fix: in 0.1.20 the whole Quota part never started: the setting `Leaving the Company ends a met quota's last day` has an apostrophe, which BepInEx refuses in setting names (`ConfigDefinition.CheckInvalidConfigChars`, ArgumentException at game start), so the part turned itself off. 0.1.21 renames it `Leaving the Company ends a met quota on its last day`; a solo game run confirmed the part starts. `tools/check_config_names.py` (also run by `package_release.py`) now fails the release if any setting key has a character BepInEx refuses (sections already go through `Part.SectionName`)."
      ],
      "checked": "Its decompiled code; the simulation below. Not in game",
      "clashes_with": [
