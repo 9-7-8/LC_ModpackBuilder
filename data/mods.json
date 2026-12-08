@@ -15423,15 +15423,11 @@
    "status": "untested",
    "notes": "",
    "pre_v81": false,
-   "test_flags": [
-    "Friends pack 5d, 2026-12-04 (with Blame Finder): a NullReferenceException in SnowyLib's TargetClosestEnemy on every AI interval (7,605 in one run, after other enemies were removed). Left out. 2026-12-05 re-test (MB-5mTest: the core set plus Haunted Harpist with V0id's fix, The Rolling Chair, EverythingCanDieAlternative, SCP-999, SCP-087-B Death Music and CreepyGirl, with Blame Finder; friends-pack/group-logs/5m-test-run2): it walked 90 m in 25 s after the other enemies were killed, with no error; not reproduced, so the cause is still open."
-   ],
    "tags": [
     "content",
     "immersive",
     "pop-culture",
-    "popular",
-    "errors"
+    "popular"
    ],
    "kind": [
     "content"
@@ -15440,7 +15436,12 @@
     "immersive",
     "pop-culture"
    ],
-   "subsection": "fr-monsters"
+   "subsection": "fr-monsters",
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: An enemy with no eye is looked at by its body (its transform) (checked: Automated one-player runs (2026-12-08), a copy of the friends pack + SCP-999, SCP-999...).",
+   "test_flags_old": [
+    "Friends pack 5d, 2026-12-04 (with Blame Finder): a NullReferenceException in SnowyLib's TargetClosestEnemy on every AI interval (7,605 in one run, after other enemies were removed). Left out. 2026-12-05 re-test (MB-5mTest: the core set plus Haunted Harpist with V0id's fix, The Rolling Chair, EverythingCanDieAlternative, SCP-999, SCP-087-B Death Music and CreepyGirl, with Blame Finder; friends-pack/group-logs/5m-test-run2): it walked 90 m in 25 s after the other enemies were killed, with no error; not reproduced, so the cause is still open."
+   ]
   },
   {
    "id": "ProjectSCP/SCP3199",
@@ -17996,7 +17997,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 438,
+   "downloads": 439,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18047,7 +18048,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 512,
+   "downloads": 531,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -26776,7 +26777,9 @@
    "tested": {
     "level": "group",
     "how": "2026-12-04: loaded in a group of 236 mods, with no errors of its own"
-   }
+   },
+   "patched_by": "9_7_8/Modpack_Harmonizer",
+   "patcher_note": "Modpack Harmonizer fixes it on v81: An enemy with no eye is looked at by its body (its transform) (checked: Automated one-player runs (2026-12-08), a copy of the friends pack + SCP-999, SCP-999...)."
   },
   {
    "id": "SolidStone/SolidLib",
@@ -46664,13 +46667,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.22",
+   "version": "0.1.23",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.22",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.22",
+   "github_tag": "v0.1.23",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.23",
    "prerelease": true,
    "last_updated": "2026-12-08",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.22/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.23/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"

@@ -68,7 +68,7 @@ namespace ModpackBuilderSmokeTest
                     var f = line.Split('|').Select(x => x.Trim()).ToArray();
                     // The round can end in the middle (an enemy killed the player and the ship left, 2026-12-05 MB-5mTest): the moon's
                     // AI nodes are gone then, so stop here and let the run finish normally instead of throwing in the next step.
-                    if (f[0] != "list" && f[0] != "probe" && RoundOver(sor) is string over)
+                    if (f[0] != "list" && f[0] != "probe" && f[0] != "prefabs" && f[0] != "spawned" && RoundOver(sor) is string over)
                     {
                         kills.AppendLine($"STOPPED before \"{line}\": {over}");
                         failed++;
@@ -78,6 +78,26 @@ namespace ModpackBuilderSmokeTest
                     {
                         case "list":
                             kills.AppendLine("ENEMIES " + string.Join(" ; ", Resources.FindObjectsOfTypeAll<EnemyType>().Select(t => $"{t.enemyName}{(t.isOutsideEnemy ? " (outside)" : "")}{(t.canDie ? "" : " [can't die]")}{(t.enemyPrefab != null && t.enemyPrefab.GetComponent<EnemyAI>() is EnemyAI ai ? $" hp={ai.enemyHP}" : "")}").Distinct().OrderBy(x => x)));
+                            break;
+                        case "prefabs":
+                            // (2026-12-08, QUEUE 5m SCP-999) enemy prefabs that would put a bad entry in RoundManager.SpawnedEnemies:
+                            // vanilla adds prefab.GetComponent<EnemyAI>() (the root only), so no EnemyAI on the root = a null entry;
+                            // a null eye breaks anything that checks line of sight to other enemies (SnowyLib TargetClosestEnemy).
+                            foreach (var t in Resources.FindObjectsOfTypeAll<EnemyType>().Where(t => t.enemyPrefab != null).GroupBy(t => t.enemyPrefab).Select(g => g.First()).OrderBy(t => t.enemyName))
+                            {
+                                var root = t.enemyPrefab.GetComponent<EnemyAI>();
+                                var child = root == null ? t.enemyPrefab.GetComponentInChildren<EnemyAI>(true) : null;
+                                if (root == null) kills.AppendLine($"PREFAB {t.enemyName} ({t.enemyPrefab.name}): no EnemyAI on the root{(child != null ? $" (one on child '{child.name}', {child.GetType().FullName}, {child.GetType().Assembly.GetName().Name})" : "")}");
+                                else if (root.eye == null) kills.AppendLine($"PREFAB {t.enemyName} ({t.enemyPrefab.name}): eye is null ({root.GetType().FullName}, {root.GetType().Assembly.GetName().Name})");
+                            }
+                            kills.AppendLine("PREFABS checked");
+                            break;
+                        case "spawned":
+                            {
+                                var list = RoundManager.Instance.SpawnedEnemies;
+                                int nul = list.Count(e => (object)e == null), gone = list.Count(e => (object)e != null && e == null), noEye = list.Count(e => e != null && e.eye == null);
+                                kills.AppendLine($"SPAWNED {list.Count}: {nul} null, {gone} destroyed, {noEye} without eye" + string.Concat(list.Where(e => e != null && e.eye == null).Select(e => $" ; no eye: {e.enemyType?.enemyName} ({e.GetType().FullName})")));
+                            }
                             break;
                         case "wait":
                             yield return new WaitForSeconds(float.Parse(f[1], System.Globalization.CultureInfo.InvariantCulture));
