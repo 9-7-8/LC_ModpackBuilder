@@ -46755,13 +46755,13 @@
    "thunderstore_tags": [],
    "title": "Blame Finder",
    "description": "Which mod is causing the red errors? Names the likely mod for every error, finds mods calling methods v81 removed, shows slow-to-load and memory-heavy mods, and writes a report for bug reports. Hides nothing.",
-   "version": "0.2.1",
+   "version": "0.2.2",
    "github_repo": "9-7-8/LC_BlameFinder",
-   "github_tag": "v0.2.1",
-   "github_url": "https://github.com/9-7-8/LC_BlameFinder/releases/tag/v0.2.1",
+   "github_tag": "v0.2.2",
+   "github_url": "https://github.com/9-7-8/LC_BlameFinder/releases/tag/v0.2.2",
    "prerelease": true,
    "last_updated": "2026-12-08",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_BlameFinder/v0.2.1/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_BlameFinder/v0.2.2/release/icon.png",
    "section": "other",
    "kind": [
     "tweak"
