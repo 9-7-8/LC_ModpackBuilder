@@ -17681,7 +17681,7 @@
    ],
    "description": "Tame a wild pegasus and fly your scrap back to the ship. It stays where you leave it, comes when you whistle and rides home with you as a figurine. Saddlebags, hunger, a coat for every pegasus. Works with Company R&D.",
    "downloads": 45,
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-09",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-PegasusInAJar-0.1.1.png",
    "thunderstore_tags": [
     "items",
@@ -17706,13 +17706,13 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-07 (0.3.0): in-game self-tests with the Core essentials and Blame Finder (Crystallum 13 of 13, basics 55 of 55, features 169 of 169, hazards 40 of 40, leaving 36 of 36, with Company R&D 87 of 87), a copy of a real 0.2.0 save loading cleanly, and the release zip in an automated two-copy LAN run (0 differences). 0.2.0 was played by two people on 2026-12-06 (taming and the figurine worked; the Crystallum bug they found is fixed in 0.3.0)."
+    "how": "2026-12-08 (0.4.0, public API, wild pegasi on every moon): in-game self-tests with the Core essentials and Blame Finder (features 191 of 191 with the API checks, basics 55 of 55, leaving 36 of 36) and the release zip in an automated two-copy LAN run (0 differences). 2026-12-07 (0.3.0): in-game self-tests with the Core essentials and Blame Finder (Crystallum 13 of 13, basics 55 of 55, features 169 of 169, hazards 40 of 40, leaving 36 of 36, with Company R&D 87 of 87), a copy of a real 0.2.0 save loading cleanly, and the release zip in an automated two-copy LAN run (0 differences). 0.2.0 was played by two people on 2026-12-06 (taming and the figurine worked; the Crystallum bug they found is fixed in 0.3.0)."
    },
    "title": "Pegasus",
-   "version": "0.3.1",
+   "version": "0.4.0",
    "github_repo": "9-7-8/LC_Pegasus",
-   "github_tag": "v0.3.1",
-   "github_url": "https://github.com/9-7-8/LC_Pegasus/releases/tag/v0.3.1",
+   "github_tag": "v0.4.0",
+   "github_url": "https://github.com/9-7-8/LC_Pegasus/releases/tag/v0.4.0",
    "prerelease": true,
    "on_thunderstore": "",
    "live_tested": {
