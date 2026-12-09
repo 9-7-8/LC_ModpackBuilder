@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 551,
+   "downloads": 562,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -50018,6 +50018,44 @@
    ],
    "tags": [
     "content",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/No_Deadly_Jumps",
+   "namespace": "9_7_8",
+   "name": "No_Deadly_Jumps",
+   "notes": "",
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "No Deadly Jumps",
+   "description": "Takes deadly jumping puzzles and unguarded deadly drops out of interiors (Facility, Liminal Pools, Tomb and more); another tile is built in their place. Pick your own on the settings page. Everyone needs it.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_NoDeadlyJumps",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_NoDeadlyJumps/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-09",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_NoDeadlyJumps/v0.1.0/release/icon.png",
+   "section": "interior-fixes",
+   "why_here": "Takes deadly jumping puzzles and unguarded deadly drops out of interiors (another room is built instead); a switch per room, any room by name, and a settings editor with pictures; everyone needs it.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-09 (0.1.0): automated one-player game test on Experimentation with the Core essentials and Blame Finder (six Facility rooms taken out, none built; all loaded layouts checked) and a two-copy LAN run (the client used the host's list, same interior, 0 differences). Modded interiors' rooms not built in a test yet.  Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
     "new",
     "mine"
    ]
