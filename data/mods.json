@@ -18001,7 +18001,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 456,
+   "downloads": 458,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18052,7 +18052,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 545,
+   "downloads": 549,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -49619,13 +49619,13 @@
    "thunderstore_tags": [],
    "title": "Trail Lines",
    "description": "Scan to see glowing dotted lines on the ground showing the way back: inside to the main entrance (green), then on to the ship (blue); outside straight to the ship. Fire exits (red) optional. Lines avoid quicksand and deep water.",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "github_repo": "9-7-8/LC_TrailLines",
-   "github_tag": "v0.2.0",
-   "github_url": "https://github.com/9-7-8/LC_TrailLines/releases/tag/v0.2.0",
+   "github_tag": "v0.3.0",
+   "github_url": "https://github.com/9-7-8/LC_TrailLines/releases/tag/v0.3.0",
    "prerelease": true,
-   "last_updated": "2026-12-08",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_TrailLines/v0.2.0/release/icon.png",
+   "last_updated": "2026-12-09",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_TrailLines/v0.3.0/release/icon.png",
    "section": "hud",
    "why_here": "Scan to see glowing lines showing the way back: to the main entrance (green) and on to the ship (blue); fire exit lines (red) optional; the ship's monitor shows the ways to the ship and the fire exits; replaces exit-line mods.",
    "ours_mod": true,
