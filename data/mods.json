@@ -17810,13 +17810,13 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-09 (0.12.0, Wider Ship / 2 Story Ship fix and an item API for other mods): in-game self-test 233 of 233 with the Core essentials and Blame Finder, again with Wider Ship and 2 Story Ship installed, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.11.0, unlocked gear in the game's store, even scrap spread): in-game self-test 225 of 225 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.10.0, CRD SCRAP): in-game self-test 216 of 216 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.9.0, set packed-up traps back down): in-game self-test 202 of 202 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.8.0, weapons research and the mines fix): in-game self-tests with the Core essentials and Blame Finder (full 187 of 187, weapons 16 of 16 and 28 of 28 with WiseWeapons and SCPWeapons, three landings in the mines) and the release zip in an automated two-copy LAN run (0 differences). 2026-12-06 (0.6.0): in-game self-test 174 of 174 with the Core essentials and Blame Finder, and an automated two-copy LAN run at the Company (a guest hands scrap to the robot and confirms the finished research; host 12 of 12, guest 10 of 10, 0 differences). Nobody has played it with a second player yet."
+    "how": "2026-12-09 (0.13.0, research with levels for other mods): in-game self-test 233 of 233 with the Core essentials and Blame Finder; the new API also ran in Company Armor's self-test and two-copy LAN run. 2026-12-09 (0.12.0, Wider Ship / 2 Story Ship fix and an item API for other mods): in-game self-test 233 of 233 with the Core essentials and Blame Finder, again with Wider Ship and 2 Story Ship installed, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.11.0, unlocked gear in the game's store, even scrap spread): in-game self-test 225 of 225 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.10.0, CRD SCRAP): in-game self-test 216 of 216 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.9.0, set packed-up traps back down): in-game self-test 202 of 202 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.8.0, weapons research and the mines fix): in-game self-tests with the Core essentials and Blame Finder (full 187 of 187, weapons 16 of 16 and 28 of 28 with WiseWeapons and SCPWeapons, three landings in the mines) and the release zip in an automated two-copy LAN run (0 differences). 2026-12-06 (0.6.0): in-game self-test 174 of 174 with the Core essentials and Blame Finder, and an automated two-copy LAN run at the Company (a guest hands scrap to the robot and confirms the finished research; host 12 of 12, guest 10 of 10, 0 differences). Nobody has played it with a second player yet."
    },
    "title": "Company R&D",
-   "version": "0.12.0",
+   "version": "0.13.0",
    "github_repo": "9-7-8/company-rnd",
-   "github_tag": "v0.12.0",
-   "github_url": "https://github.com/9-7-8/company-rnd/releases/tag/v0.12.0",
+   "github_tag": "v0.13.0",
+   "github_url": "https://github.com/9-7-8/company-rnd/releases/tag/v0.13.0",
    "prerelease": true,
    "on_thunderstore": "",
    "patched_by": "9_7_8/Modpack_Harmonizer",
@@ -18000,7 +18000,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 461,
+   "downloads": 472,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 562,
+   "downloads": 580,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -50058,6 +50058,40 @@
     "tweak",
     "new",
     "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/Company_Armor",
+   "namespace": "9_7_8",
+   "name": "Company_Armor",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Company Armor",
+   "description": "Armor you wear, researched with Company R&D: eight tiers from leather to unobtanium, drawn on your body, pieces against knockback, lifting, head grabs and webs, and wards that make every one-shot kill take more tries.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_CompanyArmor",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_CompanyArmor/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-09",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_CompanyArmor/v0.1.0/release/icon.png",
+   "section": "gear",
+   "why_here": "Armor you wear, researched with Company R&D and bought per player: eight tiers drawn on your body, pieces against knockback, lifting, head grabs and webs, and wards against one-shot kills; needs Company R&D.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-09 (0.1.0): in-game self-test on Experimentation with Company R&D 0.13.0, the Core essentials and Blame Finder (98 of 98: every tier, piece and ward, wear, breaking, saving, the HUD, armor drawn on the body) and an automated two-copy LAN run (host 8 of 8, guest 12 of 12: each saw the other's armor, wear and breaking stayed in step; 0 differences). Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "content"
    ]
   }
  ],
