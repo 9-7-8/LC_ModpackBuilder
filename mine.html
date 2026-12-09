@@ -191,9 +191,13 @@ fetch("data/mods.json").then(r => r.json()).then(d => {
   byId = Object.fromEntries(d.mods.map(m => [m.id, m]));
   const ours = d.mods.filter(m => m.ours_mod);
   const kinds = m => m.kind || [];
+  // Fixes (her ask, 2026-12-09: "a separate section called fixes, where stuff like the collider and the blame finder go,
+  // since those aren't really gameplay tweaks"): mods that fix errors, load times, memory or mods clashing, not gameplay
+  const FIXES = new Set(["9_7_8/ColliderFix", "9_7_8/BlameFinder", "9_7_8/LazyMoons", "9_7_8/LazyCosmetics", "9_7_8/Modpack_Harmonizer"]);
   const groups = [
-    ["Content", ours.filter(m => !isFork(m) && kinds(m).includes("content"))],
-    ["Tweaks", ours.filter(m => !isFork(m) && !kinds(m).includes("content"))],
+    ["Content", ours.filter(m => !isFork(m) && !FIXES.has(m.id) && kinds(m).includes("content"))],
+    ["Tweaks", ours.filter(m => !isFork(m) && !FIXES.has(m.id) && !kinds(m).includes("content"))],
+    ["Fixes", ours.filter(m => !isFork(m) && FIXES.has(m.id))],
     ["Forks", ours.filter(isFork)],
   ];
   document.getElementById("out").innerHTML = groups.map(([name, list]) =>
