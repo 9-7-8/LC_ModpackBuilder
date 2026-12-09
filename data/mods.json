@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 580,
+   "downloads": 582,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -50065,33 +50065,37 @@
    "namespace": "9_7_8",
    "name": "Company_Armor",
    "notes": "",
-   "test_flags": [],
    "sources": [
     "ours"
    ],
    "thunderstore_tags": [],
    "title": "Company Armor",
-   "description": "Armor you wear, researched with Company R&D: eight tiers from leather to unobtanium, drawn on your body, pieces against knockback, lifting, head grabs and webs, and wards that make every one-shot kill take more tries.",
-   "version": "0.1.0",
+   "description": "Armor you wear, from the store or researched with Company R&D: eight tiers from leather to unobtanium, drawn on your body, pieces against knockback, lifting, head grabs and webs, and wards that make every one-shot kill take more tries.",
+   "version": "0.2.0",
    "github_repo": "9-7-8/LC_CompanyArmor",
-   "github_tag": "v0.1.0",
-   "github_url": "https://github.com/9-7-8/LC_CompanyArmor/releases/tag/v0.1.0",
+   "github_tag": "v0.2.0",
+   "github_url": "https://github.com/9-7-8/LC_CompanyArmor/releases/tag/v0.2.0",
    "prerelease": true,
    "last_updated": "2026-12-09",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_CompanyArmor/v0.1.0/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_CompanyArmor/v0.2.0/release/icon.png",
    "section": "gear",
-   "why_here": "Armor you wear, researched with Company R&D and bought per player: eight tiers drawn on your body, pieces against knockback, lifting, head grabs and webs, and wards against one-shot kills; needs Company R&D.",
+   "why_here": "Armor you wear, bought per player from the store (its own section) or researched with Company R&D: eight tiers drawn on your body, pieces against knockback, lifting, head grabs and webs, and wards against one-shot kills (with Company R&D).",
    "ours_mod": true,
    "pre_v81": false,
    "status": "testing",
    "tested": {
     "level": "lan",
-    "how": "2026-12-09 (0.1.0): in-game self-test on Experimentation with Company R&D 0.13.0, the Core essentials and Blame Finder (98 of 98: every tier, piece and ward, wear, breaking, saving, the HUD, armor drawn on the body) and an automated two-copy LAN run (host 8 of 8, guest 12 of 12: each saw the other's armor, wear and breaking stayed in step; 0 differences). Nobody has played it with a second player yet."
+    "how": "2026-12-09 (0.2.0, Company R&D optional; the game's store without it): in-game self-tests on Experimentation with the Core essentials and Blame Finder, without Company R&D (31 of 31: the store section, BUY, the dropship, putting it on, no wards) and with it (98 of 98). 2026-12-09 (0.1.0): in-game self-test on Experimentation with Company R&D 0.13.0, the Core essentials and Blame Finder (98 of 98: every tier, piece and ward, wear, breaking, saving, the HUD, armor drawn on the body) and an automated two-copy LAN run (host 8 of 8, guest 12 of 12: each saw the other's armor, wear and breaking stayed in step; 0 differences). Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
    "kind": [
     "content"
+   ],
+   "tags": [
+    "content",
+    "new",
+    "mine"
    ]
   }
  ],
