@@ -18001,7 +18001,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 447,
+   "downloads": 456,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18052,7 +18052,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 542,
+   "downloads": 545,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -49981,6 +49981,44 @@
    ],
    "tags": [
     "tweak",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/Swimming_Lessons",
+   "namespace": "9_7_8",
+   "name": "Swimming_Lessons",
+   "notes": "",
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Swimming Lessons",
+   "description": "Swim in water and climb out of ditches: hold Jump to rise and float, swim faster than wading, climb out onto banks. Buy Swimming Lessons in the store first, or make it free in the settings.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_SwimmingLessons",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_SwimmingLessons/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-09",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_SwimmingLessons/v0.1.0/release/icon.png",
+   "section": "gear",
+   "why_here": "Swim in water, climb out of ditches and float up out of quicksand, once the crew buys Swimming Lessons and Sand Lessons (store or Lategame Upgrades' menu).",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-08 (0.1.0): automated one-player runs on March (Rainy) with the Core essentials and Blame Finder, with and without Lategame Upgrades (all 17 and 21 checks), with Company R&D and Modpack Harmonizer in each of its three swimming choices, and a two-copy LAN run where the guest buys and floats; 0 differences, nothing from it in Blame Finder's report. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "content"
+   ],
+   "tags": [
+    "content",
     "new",
     "mine"
    ]
