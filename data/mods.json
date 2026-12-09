@@ -10759,7 +10759,6 @@
     "content",
     "immersive",
     "pop-culture",
-    "new",
     "lll"
    ],
    "kind": [
@@ -18001,7 +18000,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 460,
+   "downloads": 461,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -46689,13 +46688,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.24",
+   "version": "0.1.25",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.24",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.24",
+   "github_tag": "v0.1.25",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.25",
    "prerelease": true,
    "last_updated": "2026-12-09",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.24/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.25/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -47739,21 +47738,21 @@
    "thunderstore_tags": [],
    "title": "No Unfair Traps",
    "description": "Switch off any trap. Turrets and spike roof traps are off by default; landmines and other mods' traps have their own switches. Also stops their events in Brutal Company Minus and Emergency Dice. Host only.",
-   "version": "0.4.0",
+   "version": "0.4.1",
    "github_repo": "9-7-8/LC_NoUnfairTraps",
-   "github_tag": "v0.4.0",
-   "github_url": "https://github.com/9-7-8/LC_NoUnfairTraps/releases/tag/v0.4.0",
+   "github_tag": "v0.4.1",
+   "github_url": "https://github.com/9-7-8/LC_NoUnfairTraps/releases/tag/v0.4.1",
    "prerelease": true,
    "last_updated": "2026-12-09",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_NoUnfairTraps/v0.4.0/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_NoUnfairTraps/v0.4.1/release/icon.png",
    "section": "interior-fixes",
    "why_here": "An on/off switch for every trap (turrets and spike roof traps off by default); host only.",
    "ours_mod": true,
    "pre_v81": false,
    "status": "testing",
    "tested": {
-    "level": "none",
-    "how": "2026-12-04: built and checked against decompiled code (the game, Brutal Company Minus, Emergency Dice, LethalLevelLoader, DawnLib and the trap mods it hooks) only; not run in the game yet. Nobody has played it with a second player yet."
+    "level": "lan",
+    "how": "2026-12-09 (0.4.1): automated solo runs on Titan with the Core essentials and Blame Finder, without Company R&D on the default modes (turrets and spike traps off, the rest as in the game), and a two-copy LAN run (0 differences). 2026-12-08 (0.4.0): solo runs on Titan and Artifice, with Company R&D, and a two-copy LAN run, all checks passing.  Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
@@ -50368,6 +50367,7 @@
  ],
  "neither_popular_nor_new": [
   "DemonMae/Kaleidos_moon",
+  "DemonMae/DOM_Condemned_Moon",
   "DemonMae/CTF_Face_Moon",
   "RosiePies/576_Soreal",
   "RosiePies/707_Idiosyn",
