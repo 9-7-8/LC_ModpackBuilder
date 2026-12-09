@@ -46689,13 +46689,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.23",
+   "version": "0.1.24",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.23",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.23",
+   "github_tag": "v0.1.24",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.24",
    "prerelease": true,
-   "last_updated": "2026-12-08",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.23/release/icon.png",
+   "last_updated": "2026-12-09",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.24/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
