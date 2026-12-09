@@ -37,14 +37,25 @@ def missing(prof):
     dirs = set(os.listdir(plugins)) if os.path.isdir(plugins) else set()
     out = []
     for ident in core():
-        if ident in have or ident in dirs: continue
-        if ident in GITHUB and glob.glob(os.path.join(plugins, "**", GITHUB[ident][0]), recursive=True): continue
+        if ident in GITHUB:
+            if glob.glob(os.path.join(plugins, "**", GITHUB[ident][0]), recursive=True) and not stale(plugins, ident): continue
+        elif ident in have or ident in dirs: continue
         out.append(ident)
     return out
 
 
 def vkey(path):
     return [int(x) for x in re.findall(r"\d+", os.path.basename(path))]
+
+
+def stale(plugins, ident):
+    """True when the profile's copy (its manifest.json) is older than the newest release zip: always test the newest
+    version (her rule, 2026-12-05). A self-test profile kept Modpack Harmonizer 0.1.20 after 0.1.24 was out (2026-12-08)."""
+    man = os.path.join(plugins, ident, "manifest.json")
+    zips = sorted(glob.glob(os.path.join(GITHUB[ident][1], "*.zip")), key=vkey)
+    if not os.path.exists(man) or not zips: return False
+    have = json.load(open(man, encoding="utf-8-sig")).get("version_number", "0")
+    return [int(x) for x in re.findall(r"\d+", have)] < vkey(zips[-1])
 
 
 def install_github(prof, ident):
