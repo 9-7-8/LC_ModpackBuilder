@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 593,
+   "downloads": 598,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -46688,13 +46688,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.25",
+   "version": "0.1.26",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.25",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.25",
+   "github_tag": "v0.1.26",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.26",
    "prerelease": true,
-   "last_updated": "2026-12-09",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.25/release/icon.png",
+   "last_updated": "2026-12-10",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.26/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -50103,7 +50103,6 @@
    "namespace": "9_7_8",
    "name": "Extermination_Crew",
    "notes": "",
-   "test_flags": [],
    "sources": [
     "ours"
    ],
@@ -50130,6 +50129,11 @@
    "on_thunderstore": "",
    "kind": [
     "content"
+   ],
+   "tags": [
+    "content",
+    "new",
+    "mine"
    ]
   },
   {
@@ -50137,7 +50141,6 @@
    "namespace": "9_7_8",
    "name": "Lategame_Research",
    "notes": "",
-   "test_flags": [],
    "sources": [
     "ours"
    ],
@@ -50164,6 +50167,11 @@
    "on_thunderstore": "",
    "kind": [
     "content"
+   ],
+   "tags": [
+    "content",
+    "new",
+    "mine"
    ]
   }
  ],
