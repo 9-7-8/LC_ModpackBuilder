@@ -18000,7 +18000,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 472,
+   "downloads": 477,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 582,
+   "downloads": 587,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -50096,6 +50096,40 @@
     "content",
     "new",
     "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/Extermination_Crew",
+   "namespace": "9_7_8",
+   "name": "Extermination_Crew",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Extermination Crew",
+   "description": "Hunt monsters for scrap: every kill drops vanilla scrap, half the floor scrap, monsters stop spawning at 10 PM, and a crew that clears a moon gets a reward by dropship at the Company. Terminal count, API.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_ExterminationCrew",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_ExterminationCrew/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-10",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ExterminationCrew/v0.1.0/release/icon.png",
+   "section": "kill-monsters",
+   "why_here": "Kill monsters for scrap: every kill drops vanilla scrap, half the floor scrap, monsters stop spawning at 10 PM, and clearing a moon earns a reward by dropship at the Company; `monsters` on the terminal.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-09 (0.1.0): in-game self-tests with the Core essentials, Blame Finder and EverythingCanDie Alternative (the Friends Pack's monster settings): Experimentation 63 of 63 (which monsters can hurt, kills and drops, the lists, the 10 PM cut-off, clearing the moon, the terminal page, the end-of-day line, the reward saved), the Company 6 of 6 (the reward on the dropship), and an automated two-copy LAN run (12 of 12: the joiner saw the count, the drop's value and the end-of-day line; 0 differences). Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "content"
    ]
   }
  ],
