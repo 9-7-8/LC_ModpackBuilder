@@ -17783,7 +17783,7 @@
    ],
    "description": "Late-game progression: upgrade every item in the game by hunting the right scrap. Research robots at the Company turn it into upgrades, new gear and weapons. Works with modded scrap and moons.",
    "downloads": 461,
-   "last_updated": "2026-12-09",
+   "last_updated": "2026-12-10",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-CompanyRnD-0.5.4.png",
    "thunderstore_tags": [
     "equipment",
@@ -17810,13 +17810,13 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-09 (0.13.0, research with levels for other mods): in-game self-test 233 of 233 with the Core essentials and Blame Finder; the new API also ran in Company Armor's self-test and two-copy LAN run. 2026-12-09 (0.12.0, Wider Ship / 2 Story Ship fix and an item API for other mods): in-game self-test 233 of 233 with the Core essentials and Blame Finder, again with Wider Ship and 2 Story Ship installed, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.11.0, unlocked gear in the game's store, even scrap spread): in-game self-test 225 of 225 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.10.0, CRD SCRAP): in-game self-test 216 of 216 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.9.0, set packed-up traps back down): in-game self-test 202 of 202 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.8.0, weapons research and the mines fix): in-game self-tests with the Core essentials and Blame Finder (full 187 of 187, weapons 16 of 16 and 28 of 28 with WiseWeapons and SCPWeapons, three landings in the mines) and the release zip in an automated two-copy LAN run (0 differences). 2026-12-06 (0.6.0): in-game self-test 174 of 174 with the Core essentials and Blame Finder, and an automated two-copy LAN run at the Company (a guest hands scrap to the robot and confirms the finished research; host 12 of 12, guest 10 of 10, 0 differences). Nobody has played it with a second player yet."
+    "how": "2026-12-09 (0.14.0, more API for other mods and a scrap share for projects with no recipe): in-game self-test 233 of 233 with the Core essentials and Blame Finder; the new API ran in Lategame Research's self-test (34 of 34) and two-copy LAN run (0 differences). 2026-12-09 (0.13.0, research with levels for other mods): in-game self-test 233 of 233 with the Core essentials and Blame Finder; the new API also ran in Company Armor's self-test and two-copy LAN run. 2026-12-09 (0.12.0, Wider Ship / 2 Story Ship fix and an item API for other mods): in-game self-test 233 of 233 with the Core essentials and Blame Finder, again with Wider Ship and 2 Story Ship installed, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.11.0, unlocked gear in the game's store, even scrap spread): in-game self-test 225 of 225 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.10.0, CRD SCRAP): in-game self-test 216 of 216 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.9.0, set packed-up traps back down): in-game self-test 202 of 202 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.8.0, weapons research and the mines fix): in-game self-tests with the Core essentials and Blame Finder (full 187 of 187, weapons 16 of 16 and 28 of 28 with WiseWeapons and SCPWeapons, three landings in the mines) and the release zip in an automated two-copy LAN run (0 differences). 2026-12-06 (0.6.0): in-game self-test 174 of 174 with the Core essentials and Blame Finder, and an automated two-copy LAN run at the Company (a guest hands scrap to the robot and confirms the finished research; host 12 of 12, guest 10 of 10, 0 differences). Nobody has played it with a second player yet."
    },
    "title": "Company R&D",
-   "version": "0.13.0",
+   "version": "0.14.0",
    "github_repo": "9-7-8/company-rnd",
-   "github_tag": "v0.13.0",
-   "github_url": "https://github.com/9-7-8/company-rnd/releases/tag/v0.13.0",
+   "github_tag": "v0.14.0",
+   "github_url": "https://github.com/9-7-8/company-rnd/releases/tag/v0.14.0",
    "prerelease": true,
    "on_thunderstore": "",
    "patched_by": "9_7_8/Modpack_Harmonizer",
@@ -18000,7 +18000,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 477,
+   "downloads": 478,
    "last_updated": "2026-12-06",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 587,
+   "downloads": 593,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -50125,6 +50125,40 @@
    "tested": {
     "level": "lan",
     "how": "2026-12-09 (0.1.0): in-game self-tests with the Core essentials, Blame Finder and EverythingCanDie Alternative (the Friends Pack's monster settings): Experimentation 63 of 63 (which monsters can hurt, kills and drops, the lists, the 10 PM cut-off, clearing the moon, the terminal page, the end-of-day line, the reward saved), the Company 6 of 6 (the reward on the dropship), and an automated two-copy LAN run (12 of 12: the joiner saw the count, the drop's value and the end-of-day line; 0 differences). Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "content"
+   ]
+  },
+  {
+   "id": "9_7_8/Lategame_Research",
+   "namespace": "9_7_8",
+   "name": "Lategame_Research",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Lategame Research",
+   "description": "Every Lategame Upgrades upgrade becomes a Company R&D research project: research it with scrap instead of buying it, past its level cap. Overlapping R&D projects hidden. API.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_LategameResearch",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_LategameResearch/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-10",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_LategameResearch/v0.1.0/release/icon.png",
+   "section": "late-game",
+   "why_here": "Every Lategame Upgrades upgrade becomes a Company R&D research project: research it with scrap instead of buying it, with no level cap; Company R&D projects a Lategame Upgrade does the same as are hidden.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-09 (0.1.0): in-game self-test with the Core essentials (Lategame Upgrades 3.14.3), Blame Finder and Company R&D 0.14.0: 34 of 34 (all 63 upgrades are projects with scrap, the hidden pairs, both cap modes, the lgu store refusing to sell them, research levelling Stimpack past its cap with the health, a kept cap, a one-time upgrade, Lategame Upgrades' save), and an automated two-copy LAN run (9 of 9: the joiner got the levels and the health; 0 differences). Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
