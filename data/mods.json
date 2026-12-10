@@ -18000,7 +18000,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 483,
+   "downloads": 485,
    "last_updated": "2026-12-10",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18026,13 +18026,13 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-03: 0.3.0 in automated host + client runs (its own self-test, with and without MoreCompany); 0.3.1's menu checks and 0.3.2 in the friends pack run, one player. Nobody has played it with a second player yet."
+    "how": "2026-12-10 (0.5.0, add-on tabs): main-menu test 17 of 17 with Armor Tailor's tab added, and Armor Tailor's self-tests with and without MoreCompany and over LAN. 2026-12-03: 0.3.0 in automated host + client runs (its own self-test, with and without MoreCompany); 0.3.1's menu checks and 0.3.2 in the friends pack run, one player. Nobody has played it with a second player yet."
    },
    "title": "Suit Tailor",
-   "version": "0.4.1",
+   "version": "0.5.0",
    "github_repo": "9-7-8/LC_SuitTailor",
-   "github_tag": "v0.4.1",
-   "github_url": "https://github.com/9-7-8/LC_SuitTailor/releases/tag/v0.4.1",
+   "github_tag": "v0.5.0",
+   "github_url": "https://github.com/9-7-8/LC_SuitTailor/releases/tag/v0.5.0",
    "prerelease": true,
    "on_thunderstore": "https://thunderstore.io/c/lethal-company/p/9_7_8/SuitTailor/",
    "live_tested": {
@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 621,
+   "downloads": 626,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -50071,13 +50071,13 @@
    "thunderstore_tags": [],
    "title": "Company Armor",
    "description": "Armor you wear, from the store or researched with Company R&D: eight tiers from leather to unobtanium, drawn on your body, pieces against knockback, lifting, head grabs and webs, and wards that make every one-shot kill take more tries.",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "github_repo": "9-7-8/LC_CompanyArmor",
-   "github_tag": "v0.2.0",
-   "github_url": "https://github.com/9-7-8/LC_CompanyArmor/releases/tag/v0.2.0",
+   "github_tag": "v0.3.0",
+   "github_url": "https://github.com/9-7-8/LC_CompanyArmor/releases/tag/v0.3.0",
    "prerelease": true,
-   "last_updated": "2026-12-09",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_CompanyArmor/v0.2.0/release/icon.png",
+   "last_updated": "2026-12-10",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_CompanyArmor/v0.3.0/release/icon.png",
    "section": "gear",
    "why_here": "Armor you wear, bought per player from the store (its own section) or researched with Company R&D: eight tiers drawn on your body, pieces against knockback, lifting, head grabs and webs, and wards against one-shot kills (with Company R&D).",
    "ours_mod": true,
@@ -50085,7 +50085,7 @@
    "status": "testing",
    "tested": {
     "level": "lan",
-    "how": "2026-12-09 (0.2.0, Company R&D optional; the game's store without it): in-game self-tests on Experimentation with the Core essentials and Blame Finder, without Company R&D (31 of 31: the store section, BUY, the dropship, putting it on, no wards) and with it (98 of 98). 2026-12-09 (0.1.0): in-game self-test on Experimentation with Company R&D 0.13.0, the Core essentials and Blame Finder (98 of 98: every tier, piece and ward, wear, breaking, saving, the HUD, armor drawn on the body) and an automated two-copy LAN run (host 8 of 8, guest 12 of 12: each saw the other's armor, wear and breaking stayed in step; 0 differences). Nobody has played it with a second player yet."
+    "how": "2026-12-10 (0.3.0, look API for Armor Tailor): ran in Armor Tailor's self-tests (27, 27 and 25 + 25 of the same, 0 fail). 2026-12-09 (0.2.0, Company R&D optional; the game's store without it): in-game self-tests on Experimentation with the Core essentials and Blame Finder, without Company R&D (31 of 31: the store section, BUY, the dropship, putting it on, no wards) and with it (98 of 98). 2026-12-09 (0.1.0): in-game self-test on Experimentation with Company R&D 0.13.0, the Core essentials and Blame Finder (98 of 98: every tier, piece and ward, wear, breaking, saving, the HUD, armor drawn on the body) and an automated two-copy LAN run (host 8 of 8, guest 12 of 12: each saw the other's armor, wear and breaking stayed in step; 0 differences). Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
@@ -50172,6 +50172,40 @@
     "content",
     "new",
     "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/Armor_Tailor",
+   "namespace": "9_7_8",
+   "name": "Armor_Tailor",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Armor Tailor",
+   "description": "Recolour Company Armor's armor like Suit Tailor's suits: an Armor tab with main and trim colours, stripes, checks, textures, glow and rainbow for every armor piece, or Match my suit. Everyone sees your looks.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_ArmorTailor",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_ArmorTailor/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-10",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ArmorTailor/v0.1.0/release/icon.png",
+   "section": "cosmetics-suits",
+   "why_here": "Recolour Company Armor's armor like Suit Tailor's suits: an Armor tab next to Suits with main and trim colours, patterns, glow and Match my suit; everyone sees your looks. Needs Suit Tailor and Company Armor.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-10 (0.1.0): in-game self-tests on Experimentation with the Core essentials and Blame Finder, with MoreCompany (27 of 27) and without (27 of 27: the Armor tab in Suit Tailor's own screen), and an automated two-copy LAN run (25 of 25 on each side: each saw the other's armor in their look; 0 differences). Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "content"
    ]
   }
  ],
