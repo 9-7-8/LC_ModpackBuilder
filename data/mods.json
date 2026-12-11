@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 626,
+   "downloads": 628,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -47676,58 +47676,6 @@
    }
   },
   {
-   "id": "9_7_8/SellBodiesFixed_v81_Fork",
-   "namespace": "9_7_8",
-   "name": "SellBodiesFixed_v81_Fork",
-   "notes": "",
-   "sources": [
-    "ours"
-   ],
-   "thunderstore_tags": [],
-   "title": "Sell Bodies v81 Fork",
-   "description": "Entity378's Sell Bodies, with a much lighter asset bundle: less memory and a faster start, same gameplay. Removed at once if the creator asks.",
-   "version": "81.1.1",
-   "github_repo": "9-7-8/LC_ModForks",
-   "github_tag": "SellBodiesFixed_v81_Fork-v81.1.1",
-   "github_url": "https://github.com/9-7-8/LC_ModForks/releases/tag/SellBodiesFixed_v81_Fork-v81.1.1",
-   "prerelease": true,
-   "last_updated": "2026-12-05",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModForks/SellBodiesFixed_v81_Fork-v81.1.1/SellBodiesFixed/thunderstore/icon.png",
-   "section": "kill-monsters",
-   "why_here": "A lighter Sell Bodies (same gameplay): about 100 MB less texture data and no 200 MB unpack at startup. Use it instead of the original, not with it.",
-   "ours_mod": true,
-   "pre_v81": false,
-   "status": "testing",
-   "tested": {
-    "level": "solo",
-    "how": "2026-12-04: an automated one-player run (4 kills gave 4 bodies with prices, no mod errors); memory not measured yet. Nobody has played it with a second player yet."
-   },
-   "downloads": 0,
-   "on_thunderstore": "",
-   "kind": [
-    "content",
-    "tweak"
-   ],
-   "tags": [
-    "content",
-    "tweak",
-    "immersive",
-    "new",
-    "mine"
-   ],
-   "fork_why": "Kept for: selling the bodies of monsters you kill (in the friends pack). Not broken on v81: made as a lighter build (about 100 MB less texture data, no 200 MB unpack at startup).",
-   "fork_original": "Entity378/SellBodiesFixed",
-   "live_tested": {
-    "versions": "81.0.0",
-    "date": "2026-12-04"
-   },
-   "vibe": [
-    "immersive"
-   ],
-   "audited": "2026-12-05: Kill monsters section (QUEUE 5bp)",
-   "unique": "Our fork of Sell Bodies Fixed: the same gameplay with a much lighter asset bundle (less memory, faster start)."
-  },
-  {
    "id": "9_7_8/No_Unfair_Traps",
    "namespace": "9_7_8",
    "name": "No_Unfair_Traps",
@@ -50109,21 +50057,21 @@
    "thunderstore_tags": [],
    "title": "Extermination Crew",
    "description": "Hunt monsters for scrap: every kill drops vanilla scrap, half the floor scrap, monsters stop spawning at 10 PM, and a crew that clears a moon gets a reward by dropship at the Company. Terminal count, API.",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "github_repo": "9-7-8/LC_ExterminationCrew",
-   "github_tag": "v0.1.0",
-   "github_url": "https://github.com/9-7-8/LC_ExterminationCrew/releases/tag/v0.1.0",
+   "github_tag": "v0.2.0",
+   "github_url": "https://github.com/9-7-8/LC_ExterminationCrew/releases/tag/v0.2.0",
    "prerelease": true,
-   "last_updated": "2026-12-10",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ExterminationCrew/v0.1.0/release/icon.png",
+   "last_updated": "2026-12-11",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ExterminationCrew/v0.2.0/release/icon.png",
    "section": "kill-monsters",
-   "why_here": "Kill monsters for scrap: every kill drops vanilla scrap, half the floor scrap, monsters stop spawning at 10 PM, and clearing a moon earns a reward by dropship at the Company; `monsters` on the terminal.",
+   "why_here": "Kill monsters for scrap: every kill drops vanilla scrap and leaves a body to sell, half the floor scrap, monsters stop spawning at 10 PM, and clearing a moon earns a reward by dropship at the Company; `monsters` on the terminal.",
    "ours_mod": true,
    "pre_v81": false,
    "status": "testing",
    "tested": {
     "level": "lan",
-    "how": "2026-12-09 (0.1.0): in-game self-tests with the Core essentials, Blame Finder and EverythingCanDie Alternative (the Friends Pack's monster settings): Experimentation 63 of 63 (which monsters can hurt, kills and drops, the lists, the 10 PM cut-off, clearing the moon, the terminal page, the end-of-day line, the reward saved), the Company 6 of 6 (the reward on the dropship), and an automated two-copy LAN run (12 of 12: the joiner saw the count, the drop's value and the end-of-day line; 0 differences). Nobody has played it with a second player yet."
+    "how": "2026-12-10 (0.2.0, monster bodies; takes over the Sell Bodies v81 Fork): in-game self-test 78 of 78 with the Core essentials, Blame Finder and EverythingCanDie Alternative, and an automated two-copy LAN run (host 3 of 3, joiner 8 of 8: the joiner builds the same body with the host's value; 0 differences). 2026-12-09 (0.1.0): in-game self-tests with the Core essentials, Blame Finder and EverythingCanDie Alternative (the Friends Pack's monster settings): Experimentation 63 of 63 (which monsters can hurt, kills and drops, the lists, the 10 PM cut-off, clearing the moon, the terminal page, the end-of-day line, the reward saved), the Company 6 of 6 (the reward on the dropship), and an automated two-copy LAN run (12 of 12: the joiner saw the count, the drop's value and the end-of-day line; 0 differences). Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
@@ -50516,6 +50464,12 @@
    "id": "woah25/UpdatedEscape",
    "why": "The first upload of the LethalEscape fork by the same author (0.8.6, 2024-09-02), deprecated on Thunderstore; LethalEscapeUpdated is the maintained one.",
    "replaced_by": "woah25/LethalEscapeUpdated"
+  },
+  {
+   "id": "9_7_8/SellBodiesFixed_v81_Fork",
+   "why": "Retired 2026-12-10: our Extermination Crew 0.2.0 leaves a body for every kill (made from the monster's own model). For Sell Bodies itself, use Entity378's maintained original.",
+   "replaced_by": "9_7_8/Extermination_Crew",
+   "github_repo": "9-7-8/LC_ModForks"
   },
   {
    "id": "9_7_8/No_Turrets",

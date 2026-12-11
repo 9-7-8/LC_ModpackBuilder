@@ -45,7 +45,7 @@ OURS = {
     "9_7_8/Armor_Tailor": ("9-7-8/LC_ArmorTailor", "v", "Armor Tailor", "cosmetics-suits", ["content"],
         "Recolour Company Armor's armor like Suit Tailor's suits: an Armor tab next to Suits with main and trim colours, patterns, glow and Match my suit; everyone sees your looks. Needs Suit Tailor and Company Armor.", "release/icon.png"),
     "9_7_8/Extermination_Crew": ("9-7-8/LC_ExterminationCrew", "v", "Extermination Crew", "kill-monsters", ["content"],
-        "Kill monsters for scrap: every kill drops vanilla scrap, half the floor scrap, monsters stop spawning at 10 PM, and clearing a moon earns a reward by dropship at the Company; `monsters` on the terminal.", "release/icon.png"),
+        "Kill monsters for scrap: every kill drops vanilla scrap and leaves a body to sell, half the floor scrap, monsters stop spawning at 10 PM, and clearing a moon earns a reward by dropship at the Company; `monsters` on the terminal.", "release/icon.png"),
     "9_7_8/Lategame_Research": ("9-7-8/LC_LategameResearch", "v", "Lategame Research", "late-game", ["content"],
         "Every Lategame Upgrades upgrade becomes a Company R&D research project: research it with scrap instead of buying it, with no level cap; Company R&D projects a Lategame Upgrade does the same as are hidden.", "release/icon.png"),
     "9_7_8/Swimming_Lessons": ("9-7-8/LC_SwimmingLessons", "v", "Swimming Lessons", "gear", ["content"],
@@ -60,8 +60,6 @@ OURS = {
         "Installed instead of Skull Enemy, which can't kill on v81.", "SkullEnemy/thunderstore/icon.png"),
     "9_7_8/HoarderBugUseItems_v81_Patch": ("9-7-8/LC_ModForks", "HoarderBugUseItems_v81_Patch-v", "HoarderBugUseItems v81 Patch", "library", ["tweak"],
         "Added automatically when you pick HoarderBugUseItems.", "HoarderBugUseItems/thunderstore/icon.png"),
-    "9_7_8/SellBodiesFixed_v81_Fork": ("9-7-8/LC_ModForks", "SellBodiesFixed_v81_Fork-v", "Sell Bodies v81 Fork", "kill-monsters", ["content"],
-        "A lighter Sell Bodies (same gameplay): about 100 MB less texture data and no 200 MB unpack at startup. Use it instead of the original, not with it.", "SellBodiesFixed/thunderstore/icon.png"),
     "9_7_8/Diversity_v81_Patch": ("9-7-8/LC_ModForks", "Diversity_v81_Patch-v", "Diversity v81 Patch", "library", ["tweak"],
         "Added automatically when you pick Diversity.", "Diversity/thunderstore/icon.png"),
     "9_7_8/LCSoundTool_v81_Fork": ("9-7-8/LC_ModForks", "LCSoundTool_v81_Fork-v", "LCSoundTool v81 Fork", "library", ["tweak"],
@@ -81,7 +79,6 @@ FORK_WHY = {
     "9_7_8/VileVendingMachine_v81_Fork": "Kept for: the Vile Vending Machine monster (in the friends pack). On v81 the original never finished setting up.",
     "9_7_8/SkullEnemy_v81_Fork": "Kept for: the Skull Enemy monster (in the friends pack). On v81 the original threw an error every frame it touched a player and never killed anyone.",
     "9_7_8/HoarderBugUseItems_v81_Patch": "Kept for: hoarding bugs that use the items they pick up (in the friends pack). On v81 a bug holding a walkie-talkie threw an error every frame and its AI stopped.",
-    "9_7_8/SellBodiesFixed_v81_Fork": "Kept for: selling the bodies of monsters you kill (in the friends pack). Not broken on v81: made as a lighter build (about 100 MB less texture data, no 200 MB unpack at startup).",
     "9_7_8/Diversity_v81_Patch": "Kept for: Diversity: Remastered's monsters and reworks (Walker, Watcher, the Void, revamped Bracken and more), one of the most downloaded mods. On v81 the original does nothing at all.",
     "9_7_8/LCSoundTool_v81_Fork": "Needed by: Creepy Girl and Freddy Bracken Sounds (in the friends pack), CustomSounds and 24 more sound mods on the list. The original still works on v81 but is deprecated.",
     "9_7_8/CustomSounds_v81_Fork": "Needed by: Creepy Girl and Freddy Bracken Sounds (in the friends pack) and 23 more sound packs on the list. The original still works on v81 but is deprecated; ours also wins over old copies bundled inside sound packs.",
@@ -101,7 +98,6 @@ FORK_ORIGINAL = {
     "9_7_8/VileVendingMachine_v81_Fork": "MeatBallDemon/VileVendingMachine",
     "9_7_8/SkullEnemy_v81_Fork": "Mikusch/SkullEnemy",
     "9_7_8/HoarderBugUseItems_v81_Patch": "mattplays/HoarderBugUseItems",
-    "9_7_8/SellBodiesFixed_v81_Fork": "Entity378/SellBodiesFixed",
 }
 for _mid in OURS:
     if re.search(r"_v81_(Fork|Patch)$", _mid) and _mid not in FORK_WHY: sys.exit(f"{_mid} is a fork but has no FORK_WHY line")
@@ -115,7 +111,7 @@ LIVE = {
     "9_7_8/ShipPainter": "0.1.0", "9_7_8/BlameFinder": "0.2.0", "9_7_8/Modpack_Harmonizer": "0.1.3, 0.1.4",
     "9_7_8/No_Unfair_Traps": "0.2.0 (as No Turrets)", "9_7_8/CustomSounds_v81_Fork": "81.1.0",
     "9_7_8/LCSoundTool_v81_Fork": "81.1.0", "9_7_8/HoarderBugUseItems_v81_Patch": "81.0.0",
-    "9_7_8/SellBodiesFixed_v81_Fork": "81.0.0", "9_7_8/SkullEnemy_v81_Fork": "81.0.0",
+    "9_7_8/SkullEnemy_v81_Fork": "81.0.0",
     "9_7_8/VileVendingMachine_v81_Fork": "81.0.0", "9_7_8/VoodooEnemy_v81_Patch": "81.0.0",
 }
 LIVE_DATE = "2026-12-04"
@@ -135,7 +131,7 @@ TESTED = {
     "9_7_8/No_Deadly_Jumps": ("lan", "2026-12-09 (0.1.0): automated one-player game test on Experimentation with the Core essentials and Blame Finder (six Facility rooms taken out, none built; all loaded layouts checked) and a two-copy LAN run (the client used the host's list, same interior, 0 differences). Modded interiors' rooms not built in a test yet. " + NOBODY),
     "9_7_8/Death_Notice": ("lan", "2026-12-08 (0.1.0): automated two-copy LAN runs on Experimentation with Coroner, the Core essentials and Blame Finder: the living host and the spectating dead client both showed the pop-up with the same Coroner line (pictures checked); with NeedsSignalTranslator on, no pop-up without the translator and a pop-up once it was bought; 0 differences, nothing from it in Blame Finder's report." + NOBODY),
     "9_7_8/Lategame_Research": ("lan", "2026-12-09 (0.1.0): in-game self-test with the Core essentials (Lategame Upgrades 3.14.3), Blame Finder and Company R&D 0.14.0: 34 of 34 (all 63 upgrades are projects with scrap, the hidden pairs, both cap modes, the lgu store refusing to sell them, research levelling Stimpack past its cap with the health, a kept cap, a one-time upgrade, Lategame Upgrades' save), and an automated two-copy LAN run (9 of 9: the joiner got the levels and the health; 0 differences)." + NOBODY),
-    "9_7_8/Extermination_Crew": ("lan", "2026-12-09 (0.1.0): in-game self-tests with the Core essentials, Blame Finder and EverythingCanDie Alternative (the Friends Pack's monster settings): Experimentation 63 of 63 (which monsters can hurt, kills and drops, the lists, the 10 PM cut-off, clearing the moon, the terminal page, the end-of-day line, the reward saved), the Company 6 of 6 (the reward on the dropship), and an automated two-copy LAN run (12 of 12: the joiner saw the count, the drop's value and the end-of-day line; 0 differences)." + NOBODY),
+    "9_7_8/Extermination_Crew": ("lan", "2026-12-10 (0.2.0, monster bodies; takes over the Sell Bodies v81 Fork): in-game self-test 78 of 78 with the Core essentials, Blame Finder and EverythingCanDie Alternative, and an automated two-copy LAN run (host 3 of 3, joiner 8 of 8: the joiner builds the same body with the host's value; 0 differences). 2026-12-09 (0.1.0): in-game self-tests with the Core essentials, Blame Finder and EverythingCanDie Alternative (the Friends Pack's monster settings): Experimentation 63 of 63 (which monsters can hurt, kills and drops, the lists, the 10 PM cut-off, clearing the moon, the terminal page, the end-of-day line, the reward saved), the Company 6 of 6 (the reward on the dropship), and an automated two-copy LAN run (12 of 12: the joiner saw the count, the drop's value and the end-of-day line; 0 differences)." + NOBODY),
     "9_7_8/Armor_Tailor": ("lan", "2026-12-10 (0.1.0): in-game self-tests on Experimentation with the Core essentials and Blame Finder, with MoreCompany (27 of 27) and without (27 of 27: the Armor tab in Suit Tailor's own screen), and an automated two-copy LAN run (25 of 25 on each side: each saw the other's armor in their look; 0 differences)." + NOBODY),
     "9_7_8/Company_Armor": ("lan", "2026-12-10 (0.3.0, look API for Armor Tailor): ran in Armor Tailor's self-tests (27, 27 and 25 + 25 of the same, 0 fail). 2026-12-09 (0.2.0, Company R&D optional; the game's store without it): in-game self-tests on Experimentation with the Core essentials and Blame Finder, without Company R&D (31 of 31: the store section, BUY, the dropship, putting it on, no wards) and with it (98 of 98). 2026-12-09 (0.1.0): in-game self-test on Experimentation with Company R&D 0.13.0, the Core essentials and Blame Finder (98 of 98: every tier, piece and ward, wear, breaking, saving, the HUD, armor drawn on the body) and an automated two-copy LAN run (host 8 of 8, guest 12 of 12: each saw the other's armor, wear and breaking stayed in step; 0 differences)." + NOBODY),
     "9_7_8/Swimming_Lessons": ("lan", "2026-12-08 (0.1.0): automated one-player runs on March (Rainy) with the Core essentials and Blame Finder, with and without Lategame Upgrades (all 17 and 21 checks), with Company R&D and Modpack Harmonizer in each of its three swimming choices, and a two-copy LAN run where the guest buys and floats; 0 differences, nothing from it in Blame Finder's report." + NOBODY),
@@ -146,7 +142,6 @@ TESTED = {
     "9_7_8/VileVendingMachine_v81_Fork": ("lan", "2026-12-04: automated one-player runs alone and in the ~145-mod friends pack, and two automated host + client runs; trading and the grab weren't exercised." + NOBODY),
     "9_7_8/SkullEnemy_v81_Fork": ("lan", "2026-12-04: automated one-player runs alone and with Coroner, LethalConfig and FixPluginTypesSerialization (the Skull killed the player; Coroner named it), and a host + client run." + NOBODY),
     "9_7_8/HoarderBugUseItems_v81_Patch": ("lan", "2026-12-04: automated one-player runs (a hoarding bug used a walkie, 0 errors; shot the player, Coroner named it) and a host + client run." + NOBODY),
-    "9_7_8/SellBodiesFixed_v81_Fork": ("solo", "2026-12-04: an automated one-player run (4 kills gave 4 bodies with prices, no mod errors); memory not measured yet." + NOBODY),
     "9_7_8/Diversity_v81_Patch": ("lan", "2026-12-02: automated host + client runs (two game copies on one PC; the client saw one more Floppy Disk than the host); one-player runs alone and in a 70-mod pack." + NOBODY),
     "9_7_8/LCSoundTool_v81_Fork": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and in a large pack." + NOBODY),
     "9_7_8/CustomSounds_v81_Fork": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone, with the original and in a large pack." + NOBODY),
@@ -155,6 +150,8 @@ TESTED = {
 }
 # ours, but not listed any more: why, what replaces it (pack codes that name it tick that instead), its GitHub repo
 RETIRED = {
+    "9_7_8/SellBodiesFixed_v81_Fork": ("Retired 2026-12-10: our Extermination Crew 0.2.0 leaves a body for every kill (made from the monster's own model). For Sell Bodies itself, use Entity378's maintained original.",
+        "9_7_8/Extermination_Crew", "9-7-8/LC_ModForks"),
     "9_7_8/No_Turrets": ("Renamed 2026-12-04 to No Unfair Traps (same GitHub repo, now LC_NoUnfairTraps).",
         "9_7_8/No_Unfair_Traps", "9-7-8/LC_NoUnfairTraps"),
     "9_7_8/Firing_And_Team_Wipe_Patcher": ("Deprecated 2026-12-03: merged into our Modpack Harmonizer (its firing and team wipes part); its GitHub repo is archived.",
