@@ -194,9 +194,14 @@ fetch("data/mods.json").then(r => r.json()).then(d => {
   // Fixes (her ask, 2026-12-09: "a separate section called fixes, where stuff like the collider and the blame finder go,
   // since those aren't really gameplay tweaks"): mods that fix errors, load times, memory or mods clashing, not gameplay
   const FIXES = new Set(["9_7_8/ColliderFix", "9_7_8/BlameFinder", "9_7_8/LazyMoons", "9_7_8/LazyCosmetics", "9_7_8/Modpack_Harmonizer"]);
+  // Monsters (her ask, 2026-12-11: "under \"our mods\", we're gonna create a new section just for monsters"): the Monster
+  // Framework and every monster mod built on it. Add each new monster mod's id here
+  const MONSTERS = new Set(["9_7_8/Monster_Framework"]);
+  const own = m => !isFork(m) && !FIXES.has(m.id) && !MONSTERS.has(m.id);
   const groups = [
-    ["Content", ours.filter(m => !isFork(m) && !FIXES.has(m.id) && kinds(m).includes("content"))],
-    ["Tweaks", ours.filter(m => !isFork(m) && !FIXES.has(m.id) && !kinds(m).includes("content"))],
+    ["Content", ours.filter(m => own(m) && kinds(m).includes("content"))],
+    ["Monsters", ours.filter(m => MONSTERS.has(m.id))],
+    ["Tweaks", ours.filter(m => own(m) && !kinds(m).includes("content"))],
     ["Fixes", ours.filter(m => !isFork(m) && FIXES.has(m.id))],
     ["Forks", ours.filter(isFork)],
   ];

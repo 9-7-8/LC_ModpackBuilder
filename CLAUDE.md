@@ -9,7 +9,7 @@ A hand-tested honors list of Lethal Company mods for v81, sorted into her sectio
 | Path | What's in it |
 |---|---|
 | `index.html` | The whole site; loads `data/mods.json` (house style inlined) |
-| `mine.html` | Unlinked "Our mods" page (her ask, 2026-12-04): our mods in Content / Tweaks / Fixes / Forks with icon (Fixes = the `FIXES` set in the page: errors, load times, memory, mods clashing; her ask 2026-12-09), GitHub, release and Thunderstore links, one-sentence description, read live from `data/mods.json`. **Standing rule: every new repo or fork gets added in the same push** (add it to `tools/add-our-mods.py` OURS and re-run). Never link it from `index.html` |
+| `mine.html` | Unlinked "Our mods" page (her ask, 2026-12-04): our mods in Content / Monsters / Tweaks / Fixes / Forks (Monsters = the `MONSTERS` set in the page: Monster Framework and each monster mod built on it; her ask 2026-12-11; add every new monster mod there) with icon (Fixes = the `FIXES` set in the page: errors, load times, memory, mods clashing; her ask 2026-12-09), GitHub, release and Thunderstore links, one-sentence description, read live from `data/mods.json`. **Standing rule: every new repo or fork gets added in the same push** (add it to `tools/add-our-mods.py` OURS and re-run). Never link it from `index.html` |
 | `data/mods.json` | Every listed mod: `section`, `status`, `notes`, `why_here`, Thunderstore stats |
 | `tools/fetch-top.py` | Downloads Thunderstore's most-downloaded listing (cyberstorm API) to a JSON file |
 | `tools/categories-first-pass.py` | The 2026-12-01 first pass: top 100 → `data/mods.json`. **Re-running it wipes statuses and notes** |
