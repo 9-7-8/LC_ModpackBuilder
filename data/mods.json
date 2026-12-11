@@ -18000,7 +18000,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 485,
+   "downloads": 488,
    "last_updated": "2026-12-10",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 628,
+   "downloads": 638,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -50149,6 +50149,40 @@
    "tested": {
     "level": "lan",
     "how": "2026-12-10 (0.1.0): in-game self-tests on Experimentation with the Core essentials and Blame Finder, with MoreCompany (27 of 27) and without (27 of 27: the Armor tab in Suit Tailor's own screen), and an automated two-copy LAN run (25 of 25 on each side: each saw the other's armor in their look; 0 differences). Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "content"
+   ]
+  },
+  {
+   "id": "9_7_8/Monster_Framework",
+   "namespace": "9_7_8",
+   "name": "Monster_Framework",
+   "notes": "",
+   "test_flags": [],
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Monster Framework",
+   "description": "A base for monster mods: rigged models move without animations, shared health and damage with a public API, per-monster settings, LethalConfig, Coroner and Extermination Crew support. Adds no monsters on its own.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_MonsterFramework",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_MonsterFramework/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-11",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_MonsterFramework/v0.1.0/release/icon.png",
+   "section": "library",
+   "why_here": "A base for monster mods: rigged models move without animations, shared health and damage with a public API, per-monster settings, Coroner and Extermination Crew support. Adds no monsters on its own.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-10 (0.1.0): in-game self-test 63 of 63 with the Core essentials, Blame Finder, Coroner, Extermination Crew and EverythingCanDie Alternative, with three monsters on rigged models; an automated host + client run (two game copies on one PC) passed. Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
