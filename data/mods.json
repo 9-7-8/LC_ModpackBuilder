@@ -17948,7 +17948,7 @@
    ],
    "description": "Find the dead bodies of earlier crews, with their gear, letters and lore. Sell them and their families write to you, unless a mimic raises them first. Supports modded moons, suits, MoreCompany cosmetics, Mirage and Remnants. Very configurable.",
    "downloads": 286,
-   "last_updated": "2026-12-10",
+   "last_updated": "2026-12-12",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-CrewExpendable-0.1.2.png",
    "thunderstore_tags": [
     "items",
@@ -17975,13 +17975,13 @@
    ],
    "tested": {
     "level": "lan",
-    "how": "2026-12-06 (0.2.0): in-game self-test 79 of 79 with the Core essentials, Suit Tailor and Blame Finder, and the release build in an automated two-copy LAN run with them (0 host/client differences, no errors from the mod). Nobody has played it with a second player yet."
+    "how": "2026-12-12 (0.3.0): in-game self-test 82 of 82 with the Core essentials, Suit Tailor, Modpack Harmonizer and Blame Finder, incl. the new gear-weight API checks. 2026-12-06 (0.2.0): in-game self-test 79 of 79 with the Core essentials, Suit Tailor and Blame Finder, and the release build in an automated two-copy LAN run with them (0 host/client differences, no errors from the mod). Nobody has played it with a second player yet."
    },
    "title": "Crew Expendable",
-   "version": "0.2.2",
+   "version": "0.3.0",
    "github_repo": "9-7-8/LC_CrewExpendable",
-   "github_tag": "v0.2.2",
-   "github_url": "https://github.com/9-7-8/LC_CrewExpendable/releases/tag/v0.2.2",
+   "github_tag": "v0.3.0",
+   "github_url": "https://github.com/9-7-8/LC_CrewExpendable/releases/tag/v0.3.0",
    "prerelease": true,
    "on_thunderstore": "",
    "live_tested": {
