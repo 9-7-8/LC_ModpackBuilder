@@ -82,6 +82,8 @@ OURS = {
         "When you're dead you can spectate the crew's bodies, not only the living.", "release/icon.png"),
     "9_7_8/Store_Sections": ("9-7-8/LC_StoreSections", "v", "Store Sections", "hud", ["tweak"],
         "The terminal store sorted into sections, weapons on top.", "release/icon.png"),
+    "9_7_8/Silver_Bars": ("9-7-8/LC_SilverBars", "v", "Silver Bars", "scrap", ["content"],
+        "Silver bars worth $1 to $10,000 that always keep their value; mods pay out in bars (delivered at the Company) and the store sells them at face value.", "release/icon.png"),
 }
 # Why we made each fork (her ask, 2026-12-04): the mods that need it, or the feature we like, plus what v81 broke.
 # Shown under each fork on mine.html. Every fork in OURS (id ending _v81_Fork / _v81_Patch) needs a line here.
@@ -153,6 +155,7 @@ TESTED = {
     "9_7_8/No_Locked_Doors": ("group", "2026-12-12 (0.1.1): automated full-pack solo run (D24) with Blame Finder: 3 doors the game would have locked stayed unlocked on Experimentation; lockpicker research and Lategame Upgrades lock upgrades hidden. Not played by people."),
     "9_7_8/Spectate_Bodies": ("group", "2026-12-12 (0.1.0): loads in an automated full-pack solo run (D24) with Blame Finder; no errors from it. Not checked by hand yet."),
     "9_7_8/Store_Sections": ("group", "2026-12-12 (0.1.0): loads in an automated full-pack solo run (D24) with Blame Finder; the store page wasn't opened in that run."),
+    "9_7_8/Silver_Bars": ("group", "2026-12-13 (0.1.0): not run in game yet."),
     "9_7_8/Trail_Lines": ("lan", "2026-12-12 (0.4.0): solo self-test on Titan (24 of 24): markers off the ground 752 -> 6 of 5,021, metres of very steep slope on the lines 225 -> 1.8; arrows checked in pictures inside and outside. 2026-12-08 (0.2.0): the lines on the ship's monitor, solo on March (19 of 19, twice) and a two-copy LAN run on Vow (monitor checks passed on both sides; client 19 of 19, host 17 of 19 because the smoke test took the host back to the ship mid-test). 2026-12-06 (0.1.1): new default lines and colours, solo on March in rain (15 of 15, a 0.1.0 settings file moved to the new defaults) and a two-copy LAN run on Vow (15 of 15 each side, 0 differences). (0.1.0): in-game self-tests with the Core essentials and Blame Finder, solo on March and Vow in rain and on Experimentation (all checks passed; plain paths' metres in hazards cut from 2,677 to 653 on March and 440 to 21 on Vow), and an automated two-copy LAN run on Vow (15 of 15 each side, 0 differences); a client without it was refused." + NOBODY),
     "9_7_8/BlameFinder": ("group", "2026-12-04: three automated one-player runs with mod lists; it now runs in every multi-mod smoke test here." + NOBODY),
     "9_7_8/loaforcsSoundAPI_LethalCompany_v81_Fork": ("lan", "2026-12-02: an automated host + client run (two game copies on one PC); one-player runs alone and with LETHALRESONANCE." + NOBODY),
