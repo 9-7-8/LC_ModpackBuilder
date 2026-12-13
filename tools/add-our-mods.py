@@ -75,7 +75,7 @@ OURS = {
     "9_7_8/LethalExpansionCore_v81_Fork": ("9-7-8/LC_ModForks", "LethalExpansionCore_v81_Fork-v", "LethalExpansionCore v81 Fork", "library", ["tweak"],
         "Installed instead of LethalExpansionCore, which fails on v81.", "LethalExpansion/Core/thunderstore/icon.png"),
     "9_7_8/CosmeticsAsScrap": ("9-7-8/LC_CosmeticsAsScrap", "v", "Cosmetics As Scrap", "cosmetics-suits", ["content"],
-        "MoreCompany cosmetics turn up as scrap you find on moons; add the piece to the save's closet at the suit rack, then wear it from there.", "main:release/icon.png"),
+        "MoreCompany cosmetics turn up as scrap you find on moons; add the piece to the save's closet at the suit rack, then wear it from there.", "release/icon.png"),
     "9_7_8/No_Locked_Doors": ("9-7-8/LC_NoLockedDoors", "v", "No Locked Doors", "interior-fixes", ["tweak"],
         "No locked doors inside the facility, so no keys or lockpickers needed; lock upgrades and research are hidden. Every player needs it.", "release/icon.png"),
     "9_7_8/Spectate_Bodies": ("9-7-8/LC_SpectateBodies", "v", "Spectate Bodies", "hud", ["tweak"],
