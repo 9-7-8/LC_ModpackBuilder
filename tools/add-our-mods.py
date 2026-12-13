@@ -75,7 +75,7 @@ OURS = {
     "9_7_8/LethalExpansionCore_v81_Fork": ("9-7-8/LC_ModForks", "LethalExpansionCore_v81_Fork-v", "LethalExpansionCore v81 Fork", "library", ["tweak"],
         "Installed instead of LethalExpansionCore, which fails on v81.", "LethalExpansion/Core/thunderstore/icon.png"),
     "9_7_8/CosmeticsAsScrap": ("9-7-8/LC_CosmeticsAsScrap", "v", "Cosmetics As Scrap", "cosmetics-suits", ["content"],
-        "MoreCompany cosmetics turn up as scrap you find on moons and add to a closet on the ship.", None),
+        "MoreCompany cosmetics turn up as scrap you find on moons; add the piece to the save's closet at the suit rack, then wear it from there.", "main:release/icon.png"),
     "9_7_8/No_Locked_Doors": ("9-7-8/LC_NoLockedDoors", "v", "No Locked Doors", "interior-fixes", ["tweak"],
         "No locked doors inside the facility, so no keys or lockpickers needed; lock upgrades and research are hidden. Every player needs it.", "release/icon.png"),
     "9_7_8/Spectate_Bodies": ("9-7-8/LC_SpectateBodies", "v", "Spectate Bodies", "hud", ["tweak"],
@@ -216,7 +216,9 @@ for mid, (repo, prefix, title, section, kind, why, icon_path) in OURS.items():
     if man["name"] != nm: sys.exit(f"{mid}: the release's manifest says {man['name']}")
     key = f"{ns}-{nm}"
     ts = ts_json(f"https://thunderstore.io/api/experimental/package/{ns}/{nm}/")
-    icon = ts["latest"]["icon"] if ts else f"https://raw.githubusercontent.com/{repo}/{tag}/{icon_path}"
+    # an icon path starting with "main:" is read from the main branch (CAS v0.1.2's tag points at an old draft commit without the icon)
+    ref, path = ("main", icon_path[5:]) if icon_path and icon_path.startswith("main:") else (tag, icon_path)
+    icon = ts["latest"]["icon"] if ts else f"https://raw.githubusercontent.com/{repo}/{ref}/{path}"
     lr = listed.get(nm)
     m = have.get(mid)
     if not m:
