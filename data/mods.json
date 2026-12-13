@@ -17680,7 +17680,7 @@
    ],
    "description": "Tame a wild pegasus and fly your scrap back to the ship. It stays where you leave it, comes when you whistle and rides home with you as a figurine. Saddlebags, hunger, a coat for every pegasus. Works with Company R&D.",
    "downloads": 45,
-   "last_updated": "2026-12-12",
+   "last_updated": "2026-12-13",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-PegasusInAJar-0.1.1.png",
    "thunderstore_tags": [
     "items",
@@ -17708,10 +17708,10 @@
     "how": "2026-12-09 (0.5.0, the haynet calls wild pegasi): in-game self-tests with the Core essentials and Blame Finder (features 197 of 197, plain 55 of 55) and the release zip in an automated two-copy LAN run (0 differences). 2026-12-08 (0.4.0, public API, wild pegasi on every moon): in-game self-tests with the Core essentials and Blame Finder (features 191 of 191 with the API checks, basics 55 of 55, leaving 36 of 36) and the release zip in an automated two-copy LAN run (0 differences). 2026-12-07 (0.3.0): in-game self-tests with the Core essentials and Blame Finder (Crystallum 13 of 13, basics 55 of 55, features 169 of 169, hazards 40 of 40, leaving 36 of 36, with Company R&D 87 of 87), a copy of a real 0.2.0 save loading cleanly, and the release zip in an automated two-copy LAN run (0 differences). 0.2.0 was played by two people on 2026-12-06 (taming and the figurine worked; the Crystallum bug they found is fixed in 0.3.0)."
    },
    "title": "Pegasus",
-   "version": "0.6.2",
+   "version": "0.6.3",
    "github_repo": "9-7-8/LC_Pegasus",
-   "github_tag": "v0.6.2",
-   "github_url": "https://github.com/9-7-8/LC_Pegasus/releases/tag/v0.6.2",
+   "github_tag": "v0.6.3",
+   "github_url": "https://github.com/9-7-8/LC_Pegasus/releases/tag/v0.6.3",
    "prerelease": true,
    "on_thunderstore": "",
    "live_tested": {
@@ -17783,7 +17783,7 @@
    ],
    "description": "Late-game progression: upgrade every item in the game by hunting the right scrap. Research robots at the Company turn it into upgrades, new gear and weapons. Works with modded scrap and moons.",
    "downloads": 461,
-   "last_updated": "2026-12-12",
+   "last_updated": "2026-12-13",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-CompanyRnD-0.5.4.png",
    "thunderstore_tags": [
     "equipment",
@@ -17813,10 +17813,10 @@
     "how": "2026-12-09 (0.14.0, more API for other mods and a scrap share for projects with no recipe): in-game self-test 233 of 233 with the Core essentials and Blame Finder; the new API ran in Lategame Research's self-test (34 of 34) and two-copy LAN run (0 differences). 2026-12-09 (0.13.0, research with levels for other mods): in-game self-test 233 of 233 with the Core essentials and Blame Finder; the new API also ran in Company Armor's self-test and two-copy LAN run. 2026-12-09 (0.12.0, Wider Ship / 2 Story Ship fix and an item API for other mods): in-game self-test 233 of 233 with the Core essentials and Blame Finder, again with Wider Ship and 2 Story Ship installed, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.11.0, unlocked gear in the game's store, even scrap spread): in-game self-test 225 of 225 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.10.0, CRD SCRAP): in-game self-test 216 of 216 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.9.0, set packed-up traps back down): in-game self-test 202 of 202 with the Core essentials and Blame Finder, and the release zip in an automated two-copy LAN run (0 differences). 2026-12-09 (0.8.0, weapons research and the mines fix): in-game self-tests with the Core essentials and Blame Finder (full 187 of 187, weapons 16 of 16 and 28 of 28 with WiseWeapons and SCPWeapons, three landings in the mines) and the release zip in an automated two-copy LAN run (0 differences). 2026-12-06 (0.6.0): in-game self-test 174 of 174 with the Core essentials and Blame Finder, and an automated two-copy LAN run at the Company (a guest hands scrap to the robot and confirms the finished research; host 12 of 12, guest 10 of 10, 0 differences). Nobody has played it with a second player yet."
    },
    "title": "Company R&D",
-   "version": "0.18.1",
+   "version": "0.19.4",
    "github_repo": "9-7-8/company-rnd",
-   "github_tag": "v0.18.1",
-   "github_url": "https://github.com/9-7-8/company-rnd/releases/tag/v0.18.1",
+   "github_tag": "v0.19.4",
+   "github_url": "https://github.com/9-7-8/company-rnd/releases/tag/v0.19.4",
    "prerelease": true,
    "on_thunderstore": "",
    "patched_by": "9_7_8/Modpack_Harmonizer",
@@ -18000,7 +18000,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 526,
+   "downloads": 533,
    "last_updated": "2026-12-10",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 745,
+   "downloads": 758,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -46688,13 +46688,13 @@
    "thunderstore_tags": [],
    "title": "Modpack Harmonizer",
    "description": "For modpacks: makes firing and team-wipe mods, kill-enemy mods and small tweak mods work together, and gives everyone the same suit IDs with More Suits. Does nothing on its own. Replaces our three older harmonizers.",
-   "version": "0.1.30",
+   "version": "0.1.35",
    "github_repo": "9-7-8/LC_ModpackHarmonizer",
-   "github_tag": "v0.1.30",
-   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.30",
+   "github_tag": "v0.1.35",
+   "github_url": "https://github.com/9-7-8/LC_ModpackHarmonizer/releases/tag/v0.1.35",
    "prerelease": true,
-   "last_updated": "2026-12-12",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.30/release/icon.png",
+   "last_updated": "2026-12-13",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ModpackHarmonizer/v0.1.35/release/icon.png",
    "section": "core",
    "kind": [
     "tweak"
@@ -47686,13 +47686,13 @@
    "thunderstore_tags": [],
    "title": "No Unfair Traps",
    "description": "Switch off any trap. Turrets and spike roof traps are off by default; landmines and other mods' traps have their own switches. Also stops their events in Brutal Company Minus and Emergency Dice. Host only.",
-   "version": "0.4.2",
+   "version": "0.4.3",
    "github_repo": "9-7-8/LC_NoUnfairTraps",
-   "github_tag": "v0.4.2",
-   "github_url": "https://github.com/9-7-8/LC_NoUnfairTraps/releases/tag/v0.4.2",
+   "github_tag": "v0.4.3",
+   "github_url": "https://github.com/9-7-8/LC_NoUnfairTraps/releases/tag/v0.4.3",
    "prerelease": true,
-   "last_updated": "2026-12-10",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_NoUnfairTraps/v0.4.2/release/icon.png",
+   "last_updated": "2026-12-13",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_NoUnfairTraps/v0.4.3/release/icon.png",
    "section": "interior-fixes",
    "why_here": "An on/off switch for every trap (turrets and spike roof traps off by default); host only.",
    "ours_mod": true,
@@ -49566,13 +49566,13 @@
    "thunderstore_tags": [],
    "title": "Trail Lines",
    "description": "Scan to see glowing dotted lines on the ground showing the way back: inside to the main entrance (green), then on to the ship (blue); outside straight to the ship. Fire exits (red) optional. Lines avoid quicksand and deep water.",
-   "version": "0.4.0",
+   "version": "0.4.4",
    "github_repo": "9-7-8/LC_TrailLines",
-   "github_tag": "v0.4.0",
-   "github_url": "https://github.com/9-7-8/LC_TrailLines/releases/tag/v0.4.0",
+   "github_tag": "v0.4.4",
+   "github_url": "https://github.com/9-7-8/LC_TrailLines/releases/tag/v0.4.4",
    "prerelease": true,
-   "last_updated": "2026-12-12",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_TrailLines/v0.4.0/release/icon.png",
+   "last_updated": "2026-12-13",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_TrailLines/v0.4.4/release/icon.png",
    "section": "hud",
    "why_here": "Scan to see glowing arrows on the ground showing the way back: to the main entrance (green) and on to the ship (blue); fire exit lines (red) optional; the ship's monitor shows the ways to the ship and the fire exits; lines avoid very steep slopes; replaces exit-line mods.",
    "ours_mod": true,
@@ -49962,10 +49962,10 @@
    "downloads": 0,
    "on_thunderstore": "",
    "kind": [
-    "content"
+    "tweak"
    ],
    "tags": [
-    "content",
+    "tweak",
     "new",
     "mine"
    ]
@@ -49981,13 +49981,13 @@
    "thunderstore_tags": [],
    "title": "No Deadly Jumps",
    "description": "Takes deadly jumping puzzles and unguarded deadly drops out of interiors (Facility, Liminal Pools, Tomb and more); another tile is built in their place. Pick your own on the settings page. Everyone needs it.",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "github_repo": "9-7-8/LC_NoDeadlyJumps",
-   "github_tag": "v0.1.0",
-   "github_url": "https://github.com/9-7-8/LC_NoDeadlyJumps/releases/tag/v0.1.0",
+   "github_tag": "v0.1.1",
+   "github_url": "https://github.com/9-7-8/LC_NoDeadlyJumps/releases/tag/v0.1.1",
    "prerelease": true,
-   "last_updated": "2026-12-09",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_NoDeadlyJumps/v0.1.0/release/icon.png",
+   "last_updated": "2026-12-13",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_NoDeadlyJumps/v0.1.1/release/icon.png",
    "section": "interior-fixes",
    "why_here": "Takes deadly jumping puzzles and unguarded deadly drops out of interiors (another room is built instead); a switch per room, any room by name, and a settings editor with pictures; everyone needs it.",
    "ours_mod": true,
@@ -50038,10 +50038,10 @@
    "downloads": 0,
    "on_thunderstore": "",
    "kind": [
-    "content"
+    "tweak"
    ],
    "tags": [
-    "content",
+    "tweak",
     "new",
     "mine"
    ]
@@ -50057,13 +50057,13 @@
    "thunderstore_tags": [],
    "title": "Extermination Crew",
    "description": "Hunt monsters for scrap: every kill drops vanilla scrap, half the floor scrap, monsters stop spawning at 10 PM, and a crew that clears a moon gets a reward by dropship at the Company. Terminal count, API.",
-   "version": "0.4.7",
+   "version": "0.4.13",
    "github_repo": "9-7-8/LC_ExterminationCrew",
-   "github_tag": "v0.4.7",
-   "github_url": "https://github.com/9-7-8/LC_ExterminationCrew/releases/tag/v0.4.7",
+   "github_tag": "v0.4.13",
+   "github_url": "https://github.com/9-7-8/LC_ExterminationCrew/releases/tag/v0.4.13",
    "prerelease": true,
    "last_updated": "2026-12-13",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ExterminationCrew/v0.4.7/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ExterminationCrew/v0.4.13/release/icon.png",
    "section": "kill-monsters",
    "why_here": "Kill monsters for scrap: every kill drops vanilla scrap and leaves a body to sell, half the floor scrap, monsters stop spawning at 10 PM, and clearing a moon earns a reward by dropship at the Company; `monsters` on the terminal.",
    "ours_mod": true,
@@ -50076,10 +50076,10 @@
    "downloads": 0,
    "on_thunderstore": "",
    "kind": [
-    "content"
+    "tweak"
    ],
    "tags": [
-    "content",
+    "tweak",
     "new",
     "mine"
    ]
@@ -50095,13 +50095,13 @@
    "thunderstore_tags": [],
    "title": "Lategame Research",
    "description": "Every Lategame Upgrades upgrade becomes a Company R&D research project: research it with scrap instead of buying it, past its level cap. Overlapping R&D projects hidden. API.",
-   "version": "0.1.1",
+   "version": "0.1.3",
    "github_repo": "9-7-8/LC_LategameResearch",
-   "github_tag": "v0.1.1",
-   "github_url": "https://github.com/9-7-8/LC_LategameResearch/releases/tag/v0.1.1",
+   "github_tag": "v0.1.3",
+   "github_url": "https://github.com/9-7-8/LC_LategameResearch/releases/tag/v0.1.3",
    "prerelease": true,
-   "last_updated": "2026-12-12",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_LategameResearch/v0.1.1/release/icon.png",
+   "last_updated": "2026-12-13",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_LategameResearch/v0.1.3/release/icon.png",
    "section": "late-game",
    "why_here": "Every Lategame Upgrades upgrade becomes a Company R&D research project: research it with scrap instead of buying it, with no level cap; Company R&D projects a Lategame Upgrade does the same as are hidden.",
    "ours_mod": true,
@@ -50114,10 +50114,12 @@
    "downloads": 0,
    "on_thunderstore": "",
    "kind": [
-    "content"
+    "content",
+    "tweak"
    ],
    "tags": [
     "content",
+    "tweak",
     "new",
     "mine"
    ]
@@ -50190,10 +50192,10 @@
    "downloads": 0,
    "on_thunderstore": "",
    "kind": [
-    "content"
+    "tweak"
    ],
    "tags": [
-    "content",
+    "tweak",
     "new",
     "mine"
    ]
@@ -50209,13 +50211,13 @@
    "thunderstore_tags": [],
    "title": "Host Lifeline",
    "description": "Keeps the lobby together when the host's game freezes for a while: everyone stays connected longer, friends see a warning, the host gets a low-memory warning, and freezes are recorded. Install on every player.",
-   "version": "0.2.1",
+   "version": "0.2.2",
    "github_repo": "9-7-8/LC_HostLifeline",
-   "github_tag": "v0.2.1",
-   "github_url": "https://github.com/9-7-8/LC_HostLifeline/releases/tag/v0.2.1",
+   "github_tag": "v0.2.2",
+   "github_url": "https://github.com/9-7-8/LC_HostLifeline/releases/tag/v0.2.2",
    "prerelease": true,
-   "last_updated": "2026-12-12",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_HostLifeline/v0.2.1/release/icon.png",
+   "last_updated": "2026-12-13",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_HostLifeline/v0.2.2/release/icon.png",
    "section": "other",
    "why_here": "A frozen host no longer kicks the whole lobby: everyone stays connected up to 60 s, guests see a 'host not responding' pop-up, low-memory warning and clean-up in orbit, freeze recorder. Install on every player.",
    "ours_mod": true,
@@ -50224,6 +50226,158 @@
    "tested": {
     "level": "lan",
     "how": "2026-12-12 (0.1.0): automated two-copy LAN runs on Experimentation with the Core essentials and Blame Finder, host frozen 40 s: the guest stayed connected and saw 'host not responding' then 'host is back', the freeze was recorded, the low-memory pop-up and clean-up in orbit worked (all checks passed on both sides); a control run with the game's own 30 s wait kicked the guest. Not tested over Steam or with a real out-of-memory freeze. Nobody has played it with a second player yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/CosmeticsAsScrap",
+   "namespace": "9_7_8",
+   "name": "CosmeticsAsScrap",
+   "notes": "",
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Cosmetics As Scrap",
+   "description": "MoreCompany cosmetics become scrap. Find Cosmetic pieces on moons, bring them to the suit rack, and add them to your closet for that save.",
+   "version": "0.1.1",
+   "github_repo": "9-7-8/LC_CosmeticsAsScrap",
+   "github_tag": "v0.1.1",
+   "github_url": "https://github.com/9-7-8/LC_CosmeticsAsScrap/releases/tag/v0.1.1",
+   "prerelease": true,
+   "last_updated": "2026-12-12",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_CosmeticsAsScrap/v0.1.1/None",
+   "section": "cosmetics-suits",
+   "why_here": "MoreCompany cosmetics turn up as scrap you find on moons and add to a closet on the ship.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-12 (0.1.1): loads in an automated full-pack solo run (Extermination Company Modpack D24) with Blame Finder; no errors from it. Not played by people."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "content"
+   ],
+   "tags": [
+    "content",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/No_Locked_Doors",
+   "namespace": "9_7_8",
+   "name": "No_Locked_Doors",
+   "notes": "",
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "No Locked Doors",
+   "description": "No locked doors inside the facility: the doors the game would lock stay unlocked. No keys in the scrap, no lockpickers in the store, no lock research (Company R&D, Lategame Research). Every player needs it.",
+   "version": "0.1.1",
+   "github_repo": "9-7-8/LC_NoLockedDoors",
+   "github_tag": "v0.1.1",
+   "github_url": "https://github.com/9-7-8/LC_NoLockedDoors/releases/tag/v0.1.1",
+   "prerelease": true,
+   "last_updated": "2026-12-13",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_NoLockedDoors/v0.1.1/release/icon.png",
+   "section": "interior-fixes",
+   "why_here": "No locked doors inside the facility, so no keys or lockpickers needed; lock upgrades and research are hidden. Every player needs it.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-12 (0.1.1): automated full-pack solo run (D24) with Blame Finder: 3 doors the game would have locked stayed unlocked on Experimentation; lockpicker research and Lategame Upgrades lock upgrades hidden. Not played by people."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/Spectate_Bodies",
+   "namespace": "9_7_8",
+   "name": "Spectate_Bodies",
+   "notes": "",
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Spectate Bodies",
+   "description": "Dead players can spectate bodies: your own first, then the crew's, in the same cycle as the living players. Works next to Spectate Enemies. Client-side.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_SpectateBodies",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_SpectateBodies/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-13",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_SpectateBodies/v0.1.0/release/icon.png",
+   "section": "hud",
+   "why_here": "When you're dead you can spectate the crew's bodies, not only the living.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-12 (0.1.0): loads in an automated full-pack solo run (D24) with Blame Finder; no errors from it. Not checked by hand yet."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "tweak"
+   ],
+   "tags": [
+    "tweak",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/Store_Sections",
+   "namespace": "9_7_8",
+   "name": "Store_Sections",
+   "notes": "",
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Store Sections",
+   "description": "The terminal store in headed sections: WEAPONS first, then TOOLS, LIGHTS, UTILITY and FUN, with OTHER last. Modded items too. Buy words, prices and sales work as before. Only your own terminal; nobody else needs it.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_StoreSections",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_StoreSections/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-13",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_StoreSections/v0.1.0/release/icon.png",
+   "section": "hud",
+   "why_here": "The terminal store sorted into sections, weapons on top.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "group",
+    "how": "2026-12-12 (0.1.0): loads in an automated full-pack solo run (D24) with Blame Finder; the store page wasn't opened in that run."
    },
    "downloads": 0,
    "on_thunderstore": "",
