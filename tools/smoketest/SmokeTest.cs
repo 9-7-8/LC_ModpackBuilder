@@ -274,7 +274,8 @@ namespace ModpackBuilderSmokeTest
                 for (float t = 0; t < 180 && !sor.inShipPhase; t += 1f) yield return new WaitForSecondsRealtime(1f);
                 Step(sor.inShipPhase, "ship took off, back in orbit");
                 phase = "in orbit";
-                yield return new WaitForSecondsRealtime(20f);
+                // --mb-orbit=<seconds>: stay longer in orbit before quitting (default 20), for test plugins that run after the return
+                yield return new WaitForSecondsRealtime(float.TryParse(Arg("--mb-orbit="), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var orbitWait) && orbitWait > 0 ? orbitWait : 20f);
                 Step(sor.localPlayerController != null && !sor.localPlayerController.isPlayerDead, "alive again in orbit");
                 Finish(sor.inShipPhase ? "DONE" : "INCOMPLETE");
             }
