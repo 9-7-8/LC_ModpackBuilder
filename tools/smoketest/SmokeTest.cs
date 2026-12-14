@@ -57,7 +57,7 @@ namespace ModpackBuilderSmokeTest
         internal partial class Driver : MonoBehaviour
         {
             const string SaveName = "MBSmokeTest";
-            static float GiveUpAfter => KillTestsWanted ? 2400f : Arg("--mb-moons=") != null ? 1750f : Environment.GetCommandLineArgs().Contains("--mb-late-join") ? 1500f : 900f;
+            static float GiveUpAfter => LanScenario ? 1500f : KillTestsWanted ? 2400f : Arg("--mb-moons=") != null ? 1750f : Environment.GetCommandLineArgs().Contains("--mb-late-join") ? 1500f : 900f;
             readonly StringBuilder steps = new StringBuilder(), errors = new StringBuilder();
             string phase = "loading";
             int errorCount, exceptionCount;
@@ -75,6 +75,7 @@ namespace ModpackBuilderSmokeTest
             void Awake()
             {
                 OwnHarmonyLog();
+                WatchScenarioLogs();
                 Application.logMessageReceivedThreaded += OnLog;
                 BepInEx.Logging.Logger.Listeners.Add(new BepListener(this));
                 try { ReadEarlyErrors(); } catch (Exception e) { early.AppendLine($"couldn't read the errors logged before the smoke test loaded: {e.GetType().Name}: {e.Message}"); }
@@ -341,12 +342,18 @@ namespace ModpackBuilderSmokeTest
                 if (quitting) return;
                 quitting = true;
                 phase = "quitting";
-                string body;
-                lock (errors) body = $"{how}\n{exceptionCount} exceptions, {errorCount} errors\n{early}\n{steps}{(facts.Length > 0 ? "\n--- facts ---\n" + facts : "")}{(kills.Length > 0 ? "\n--- kill tests ---\n" + kills : "")}\n--- errors and exceptions ---\n{errors}";
-                File.WriteAllText(Out, body);
+                WriteOut(how);
                 Application.quitting += DeleteSave;
                 DeleteSave();
                 Application.Quit();
+            }
+
+            /// <summary>Writes mb-smoke.txt (also before a planned crash, LanScenarios.cs, so the killed copy leaves its lines).</summary>
+            void WriteOut(string how)
+            {
+                string body;
+                lock (errors) body = $"{how}\n{exceptionCount} exceptions, {errorCount} errors\n{early}\n{steps}{(facts.Length > 0 ? "\n--- facts ---\n" + facts : "")}{(kills.Length > 0 ? "\n--- kill tests ---\n" + kills : "")}\n--- errors and exceptions ---\n{errors}";
+                File.WriteAllText(Out, body);
             }
         }
     }

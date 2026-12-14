@@ -17,6 +17,17 @@
       --mb-late-join (2026-12-06; the profile needs a late-join mod, e.g. VeryLateCompany): the client copy is started only once
       the host has landed and its heartbeat says "waiting for the late joiner"; the client joins mid-round, checks it is in the
       round (same seed, scrap, weather, quota, ship landed) and takes off with the host.
+      Two-copy scenarios (2026-12-13, queue item 33; LanScenarios.cs; lines "MBL FACT|PASS|FAIL|SKIP ..." and "MBL RESULT ..." on
+      each side, in the logs and mb-smoke.txt). Each replaces the usual run:
+        --mb-lan-guest-crash   after landing the client logs "ready to be killed" (heartbeat); lan.py kills its PID (taskkill /F) and
+                               writes the time to the host's BepInEx/mb-guest-killed.txt; the host times how long the guest stays in the
+                               lobby (about 10 s with Host Lifeline 0.2.2). The killed copy's files are kept as client1-*.
+        --mb-lan-rejoin        the same, then the host takes off and waits ("waiting for the rejoiner"); lan.py starts a fresh client copy
+                               (--mb-lan-second) that joins the same lobby: no "error while joining" (Modpack Harmonizer 0.1.35).
+        --mb-lan-desk-leaver   at the Company (Gordion unless --mb-moon= says otherwise): the client puts the host's item on the sell
+                               desk, drops the sale message and leaves; the host's desk must still finish the sale, paid once (Harmonizer 0.1.35).
+        --mb-lan-teamwipe      needs KeepScrap: scrap, Extermination Crew bodies, a Smart Cupboard item (SelfSortingStorage) and a Ship
+                               Inventory item are counted before and after both players die (missing mods are skipped with a line).
       MB_LAN_BUDGET=<seconds>: return after that long even if the games are still running (they keep running; their PIDs are in
       <output dir>/lan-state.json), so each call stays short (LAN runs go in foreground calls under 10 minutes, her pick 2026-12-06).
   python -I tools/smoketest/lan.py resume <output dir>
@@ -224,8 +235,9 @@ def run(profile, out, extra):
         if os.path.exists(bf_rep): os.remove(bf_rep)
         res = os.path.join(d, "BepInEx", "mb-smoke.txt")
         if os.path.exists(res): os.remove(res)
-        hb = os.path.join(d, "BepInEx", "mb-heartbeat.txt")
-        if os.path.exists(hb): os.remove(hb)
+        for f in ("mb-heartbeat.txt", "mb-guest-killed.txt", "mb-killed-at.txt"):   # the last two: --mb-lan-guest-crash
+            hb = os.path.join(d, "BepInEx", f)
+            if os.path.exists(hb): os.remove(hb)
         for f in [f for f in os.listdir(os.path.join(d, "BepInEx")) if f.startswith("mb-prefabs-")]: os.remove(os.path.join(d, "BepInEx", f))
         results[side] = res
     os.makedirs(out, exist_ok=True)
@@ -234,7 +246,9 @@ def run(profile, out, extra):
         guard, problem = save_guard.begin(os.getpid())
         if problem: sys.exit("save_guard: " + problem + ": not starting.")
     state = {"guard": guard, "profile": profile, "host_dir": host_dir, "client_dir": client_dir, "results": results, "extra": extra,
-             "late": "--mb-late-join" in extra, "pids": {}, "t0": time.time(), "host_end": None, "frozen": {}}
+             "late": "--mb-late-join" in extra, "pids": {}, "t0": time.time(), "host_end": None, "frozen": {},
+             "rejoin": "--mb-lan-rejoin" in extra, "crash": "--mb-lan-guest-crash" in extra or "--mb-lan-rejoin" in extra,
+             "killed": None, "second": False}
     start_side(state, "host")
     if not state["late"]:
         time.sleep(25); start_side(state, "client")
@@ -242,11 +256,11 @@ def run(profile, out, extra):
     wait_and_collect(out, state)
 
 
-def start_side(state, side):
+def start_side(state, side, second=False):
     d = state["host_dir"] if side == "host" else state["client_dir"]
     args = [GAME, "--doorstop-enabled", "true", "--doorstop-target-assembly", os.path.join(d, "BepInEx", "core", "BepInEx.Preloader.dll"),
             "--mb-smoke", "--mb-lan-" + ("host" if side == "host" else "join"),
-            "-screen-fullscreen", "0", "-screen-width", "960", "-screen-height", "540"] + state["extra"]
+            "-screen-fullscreen", "0", "-screen-width", "960", "-screen-height", "540"] + state["extra"] + (["--mb-lan-second"] if second else [])
     p = subprocess.Popen(args, cwd=os.path.dirname(GAME), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     state["pids"][side] = p.pid; print(f"started {side} (PID {p.pid})", flush=True)
 
@@ -257,6 +271,41 @@ def save_state(out, state):
 
 def alive(pid):
     return pid is not None and pid in lc_pids()
+
+
+def crash_step(out, state):
+    """--mb-lan-guest-crash / --mb-lan-rejoin: kill the client once its heartbeat says "ready to be killed" and tell the host when;
+    with --mb-lan-rejoin, start a fresh client copy once the host waits for it."""
+    host_bep, client_bep = os.path.join(state["host_dir"], "BepInEx"), os.path.join(state["client_dir"], "BepInEx")
+    def beat(bep):
+        try: return open(os.path.join(bep, "mb-heartbeat.txt"), encoding="utf-8", errors="replace").read()
+        except OSError: return ""
+    pid = state["pids"].get("client")
+    if state["killed"] is None and pid is not None:
+        killed_at = None
+        if "ready to be killed" in beat(client_bep) and alive(pid):
+            subprocess.run(["taskkill", "/PID", str(pid), "/T", "/F"], capture_output=True)
+            killed_at = time.time()
+            print(f"guest crash: killed the client (PID {pid}) at {killed_at:.3f}", flush=True)
+        elif not alive(pid):   # it crashed itself (its Environment.FailFast fallback) or died some other way
+            try: killed_at = float(open(os.path.join(client_bep, "mb-killed-at.txt"), encoding="utf-8").read().strip())
+            except (OSError, ValueError): killed_at = time.time()
+            print(f"guest crash: the client (PID {pid}) was already gone; using {killed_at:.3f}", flush=True)
+        if killed_at is not None:
+            state["killed"] = killed_at
+            open(os.path.join(host_bep, "mb-guest-killed.txt"), "w", encoding="utf-8").write(f"{killed_at:.3f}\n")
+            time.sleep(2)
+            for f in ("LogOutput.log", "mb-smoke.txt", "BlameFinder-report.txt"):
+                src = os.path.join(client_bep, f)
+                if os.path.exists(src): shutil.copy2(src, os.path.join(out, "client1-" + f))
+            save_state(out, state)
+    if state.get("rejoin") and state["killed"] is not None and not state["second"] and "waiting for the rejoiner" in beat(host_bep):
+        for f in ("mb-smoke.txt", "mb-heartbeat.txt", "mb-killed-at.txt", "BlameFinder-report.txt"):
+            p = os.path.join(client_bep, f)
+            if os.path.exists(p): os.remove(p)
+        open(os.path.join(client_bep, "mb-smoke.txt"), "w", encoding="utf-8").write("RUNNING\n")
+        print(f"rejoin: the host waits in orbit ({time.time() - state['t0']:.0f} s): starting a fresh client copy", flush=True)
+        start_side(state, "client", second=True); state["second"] = True; save_state(out, state)
 
 
 def resume(out):
@@ -290,7 +339,7 @@ def wait_and_collect(out, state):
             print(f"host landed and waiting ({time.time() - state['t0']:.0f} s): starting the late joiner", flush=True)
             free = free_mb(); print("Memory available:", free, "MB")
             start_side(state, "client"); save_state(out, state)
-    procs = [(side, state["pids"].get(side)) for side in ("host", "client")]
+    def procs(): return [(side, state["pids"].get(side)) for side in ("host", "client")]
 
     def done(side): return done_file(results[side])
     # FROZE: a running side whose heartbeat (written every 2 s from the test plugin's Update) is older than MB_FROZE_AFTER seconds
@@ -302,21 +351,22 @@ def wait_and_collect(out, state):
         try: return time.time() - os.path.getmtime(f), open(f, encoding="utf-8", errors="replace").read().strip()
         except (FileNotFoundError, OSError): return None, ""
     t0 = state["t0"]
-    while time.time() - t0 < 1500 + (900 if state["late"] else 0):
-        for side, pid in procs:
+    while time.time() - t0 < 1500 + (900 if state["late"] else 0) + (600 if state.get("rejoin") else 0):
+        if state.get("crash"): crash_step(out, state)
+        for side, pid in procs():
             if side in frozen or not alive(pid) or done(side): continue
             age, last = heartbeat(side)
             if age is not None and age > froze_after:
                 frozen[side] = last
                 print(f"FROZE: {side} (PID {pid}) has not ticked for {age:.0f} s; last heartbeat: {last}; closing PID {pid}")
                 subprocess.run(["taskkill", "/PID", str(pid), "/T", "/F"], capture_output=True)
-        if all(done(s) or not alive(pid) for s, pid in procs): break
-        if state["host_end"] is None and (done("host") or not alive(procs[0][1])): state["host_end"] = time.time()
+        if all(done(s) or not alive(pid) for s, pid in procs()) and not (state.get("rejoin") and not state.get("second") and alive(state["pids"]["host"])): break
+        if state["host_end"] is None and (done("host") or not alive(procs()[0][1])): state["host_end"] = time.time()
         if state["host_end"] and time.time() - state["host_end"] > 120: print("the host finished 2 minutes ago: stopping the wait"); break
         if out_of_budget(): return
         time.sleep(5)
     time.sleep(20)
-    for side, pid in procs:
+    for side, pid in procs():
         if alive(pid):
             print(f"{side} still open: closing PID {pid}")
             subprocess.run(["taskkill", "/PID", str(pid), "/T", "/F"], capture_output=True)

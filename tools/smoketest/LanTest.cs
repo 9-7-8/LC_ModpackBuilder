@@ -121,6 +121,7 @@ namespace ModpackBuilderSmokeTest
                 yield return ReachMenu();
                 if (FindObjectOfType<MenuManager>() == null) { Finish("INCOMPLETE"); yield break; }
                 yield return new WaitForSecondsRealtime(15f);
+                if (LanScenario) { if (LanHost) yield return ScenarioHost(); else yield return ScenarioJoin(); yield break; }   // LanScenarios.cs
                 if (LanHost) yield return HostRun(); else yield return JoinRun();
             }
 
