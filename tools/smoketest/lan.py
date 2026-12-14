@@ -22,12 +22,14 @@
         --mb-lan-guest-crash   after landing the client logs "ready to be killed" (heartbeat); lan.py kills its PID (taskkill /F) and
                                writes the time to the host's BepInEx/mb-guest-killed.txt; the host times how long the guest stays in the
                                lobby (about 10 s with Host Lifeline 0.2.2). The killed copy's files are kept as client1-*.
-        --mb-lan-rejoin        the same, then the host takes off and waits ("waiting for the rejoiner"); lan.py starts a fresh client copy
-                               (--mb-lan-second) that joins the same lobby: no "error while joining" (Modpack Harmonizer 0.1.35).
+        --mb-lan-rejoin        the same crash, in orbit BEFORE the first landing (the game refuses joins once started), then the host
+                               waits ("waiting for the rejoiner"); lan.py starts a fresh client copy (--mb-lan-second) that joins the
+                               same lobby: no "error while joining" (Modpack Harmonizer 0.1.35). Needs LethalLevelLoader + Tomb.
         --mb-lan-desk-leaver   at the Company (Gordion unless --mb-moon= says otherwise): the client puts the host's item on the sell
                                desk, drops the sale message and leaves; the host's desk must still finish the sale, paid once (Harmonizer 0.1.35).
         --mb-lan-teamwipe      needs KeepScrap: scrap, Extermination Crew bodies, a Smart Cupboard item (SelfSortingStorage) and a Ship
-                               Inventory item are counted before and after both players die (missing mods are skipped with a line).
+                               Inventory item are counted before and after both players die (missing mods are skipped with a line);
+                               the host sets Ship Inventory's [Inventory] ClearOnWipe to false for the run (the pack's value).
       MB_LAN_BUDGET=<seconds>: return after that long even if the games are still running (they keep running; their PIDs are in
       <output dir>/lan-state.json), so each call stays short (LAN runs go in foreground calls under 10 minutes, her pick 2026-12-06).
   python -I tools/smoketest/lan.py resume <output dir>

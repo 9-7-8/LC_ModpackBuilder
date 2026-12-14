@@ -20,9 +20,11 @@ namespace ModpackBuilderSmokeTest
         ///   --mb-lan-guest-crash: after landing, the guest says "ready to be killed" (heartbeat phase); lan.py kills its PID and writes the
         ///     time into the host's BepInEx/mb-guest-killed.txt (the guest kills itself with Environment.FailFast after 45 s if lan.py
         ///     didn't). The host times how long the guest stays in the lobby: about 10 s with Host Lifeline 0.2.2 (WaitForGuestSeconds).
-        ///   --mb-lan-rejoin: the same, then the host takes off and waits in orbit ("waiting for the rejoiner"); lan.py starts a fresh copy
-        ///     of the guest's game (--mb-lan-second) that joins the same lobby. Passes if it gets in at the first try and the host logged
-        ///     no "NetworkConfig mismatch" (the game's "error while joining"; Modpack Harmonizer 0.1.35's LethalLevelLoader stand-ins).
+        ///   --mb-lan-rejoin: the same crash, but in orbit before the first landing (2026-12-13: vanilla refuses joins once the
+        ///     game has started, "Game has already started!"); then the host waits in orbit ("waiting for the rejoiner") and lan.py
+        ///     starts a fresh copy of the guest's game (--mb-lan-second) that joins the same lobby. Passes if it gets in at the first try
+        ///     and the host logged no "NetworkConfig mismatch" (the game's "error while joining"; Modpack Harmonizer 0.1.35's
+        ///     LethalLevelLoader stand-ins). Run it with LethalLevelLoader and an interior that brings its own trap copies (Tomb).
         ///   --mb-lan-desk-leaver: at the Company (Gordion unless --mb-moon says otherwise). The host spawns a marked item; the guest
         ///     puts it on the sell desk, and when the sale comes it drops the sale message (as a crash would) and leaves, so its game
         ///     never answers. Passes if the host's desk still finishes the sale and the credits rose by the pay, once (Harmonizer 0.1.35).
@@ -76,7 +78,7 @@ namespace ModpackBuilderSmokeTest
 
             // ---------------- log lines other mods write (Host Lifeline, Harmonizer, Netcode) ----------------
 
-            static readonly string[] Watched = { "Dropped silent guest", "disconnected (last heard", "NetworkConfig mismatch", "A sale at the Company desk was still waiting" };
+            static readonly string[] Watched = { "Dropped silent guest", "disconnected (last heard", "NetworkConfig mismatch", "A sale at the Company desk was still waiting", "now has an empty stand-in" };
             static readonly System.Diagnostics.Stopwatch clock = System.Diagnostics.Stopwatch.StartNew();
             readonly List<KeyValuePair<double, string>> seen = new List<KeyValuePair<double, string>>();
 
@@ -307,11 +309,14 @@ namespace ModpackBuilderSmokeTest
                 yield return new WaitForSecondsRealtime(15f);
                 RecordWorld("orbit_start", sor);
 
-                yield return Land(sor, Arg("--mb-moon=") ?? (DeskLeaver ? "CompanyBuilding" : null));
-                if (!landedOk) { MblResult("didn't land"); Finish("INCOMPLETE"); yield break; }
-                phase = "on the moon";
-                yield return new WaitForSecondsRealtime(15f);
-                RecordWorld("landed", sor);
+                if (!Rejoin)   // the rejoin stays in orbit: the game refuses joins once it has started
+                {
+                    yield return Land(sor, Arg("--mb-moon=") ?? (DeskLeaver ? "CompanyBuilding" : null));
+                    if (!landedOk) { MblResult("didn't land"); Finish("INCOMPLETE"); yield break; }
+                    phase = "on the moon";
+                    yield return new WaitForSecondsRealtime(15f);
+                    RecordWorld("landed", sor);
+                }
 
                 if (GuestCrash) yield return HostGuestCrash(sor);
                 else if (DeskLeaver) yield return HostDeskLeaver(sor);
@@ -334,11 +339,14 @@ namespace ModpackBuilderSmokeTest
                 if (sor == null) { MblResult("couldn't join"); Finish("INCOMPLETE (could not join)"); yield break; }
                 yield return new WaitForSecondsRealtime(15f);
                 RecordWorld("orbit_start", sor);
-                yield return WaitForLanding(sor);
-                if (!landedOk) { MblResult("didn't see the landing"); Finish("INCOMPLETE"); yield break; }
-                phase = "on the moon";
-                yield return new WaitForSecondsRealtime(15f);
-                RecordWorld("landed", sor);
+                if (!Rejoin)
+                {
+                    yield return WaitForLanding(sor);
+                    if (!landedOk) { MblResult("didn't see the landing"); Finish("INCOMPLETE"); yield break; }
+                    phase = "on the moon";
+                    yield return new WaitForSecondsRealtime(15f);
+                    RecordWorld("landed", sor);
+                }
 
                 if (GuestCrash) { yield return ClientCrash(sor); yield break; }
                 if (DeskLeaver) yield return ClientDeskLeaver(sor);
@@ -354,7 +362,8 @@ namespace ModpackBuilderSmokeTest
 
             IEnumerator ClientCrash(StartOfRound sor)
             {
-                MCheck(sor.shipHasLanded && Others(sor) >= 1, "landed with the host before the crash", $"on {sor.currentLevel?.PlanetName}");
+                if (Rejoin) MCheck(sor.inShipPhase && !sor.shipHasLanded && Others(sor) >= 1, "in the host's lobby in orbit, before the first landing", $"in orbit {sor.inShipPhase}");
+                else MCheck(sor.shipHasLanded && Others(sor) >= 1, "landed with the host before the crash", $"on {sor.currentLevel?.PlanetName}");
                 MblResult();
                 WriteOut("KILLED (planned guest crash: lan.py kills this copy; its partial result is above)");
                 phase = "ready to be killed";   // lan.py watches the heartbeat for this
@@ -399,11 +408,13 @@ namespace ModpackBuilderSmokeTest
                     MCheck(goneAt > 0 && secs <= 14.0, "gone within about 10 s (Host Lifeline WaitForGuestSeconds)", goneAt > 0 ? $"{secs:0.0} s" : "not gone");
                     MCheck(drop != null && drop.Contains("Dropped silent guest"), "Host Lifeline logged it as a dropped silent guest", drop ?? "no line");
                 }
-                MCheck(!sor.localPlayerController.isPlayerDead && sor.shipHasLanded, "the host carries on in the round", $"host alive {!sor.localPlayerController.isPlayerDead}, landed {sor.shipHasLanded}");
+                if (Rejoin) MCheck(!sor.localPlayerController.isPlayerDead && sor.inShipPhase && !sor.shipHasLanded, "the host carries on in orbit, game not started", $"in orbit {sor.inShipPhase}, landed {sor.shipHasLanded}");
+                else MCheck(!sor.localPlayerController.isPlayerDead && sor.shipHasLanded, "the host carries on in the round", $"host alive {!sor.localPlayerController.isPlayerDead}, landed {sor.shipHasLanded}");
 
                 if (!Rejoin) yield break;
                 MFact("rejoin.note", ModVersion(LllGuid) == null ? "LethalLevelLoader isn't loaded: the 'error while joining' it causes can't happen here; the rejoin is checked anyway"
                     : "LethalLevelLoader is loaded; the mismatch shows only with an interior that brings its own trap copies (Tomb, LiminalPools, Liminal House, the FNAF moon)");
+                MFact("rejoin.harmonizer_stand_ins", SeenCount("now has an empty stand-in") > 0 ? $"{SeenCount("now has an empty stand-in")} lines, last: {LastSeen("now has an empty stand-in")}" : "no stand-in line seen (Harmonizer logs one per deleted trap copy)");
                 if (!AtLeast(HarmonizerGuid, "0.1.35")) MFact("rejoin.harmonizer", "0.1.35 or newer isn't loaded: a mismatch here is the known bug");
                 yield return TakeOff(sor);
                 yield return new WaitForSecondsRealtime(10f);
@@ -597,6 +608,17 @@ namespace ModpackBuilderSmokeTest
                 catch { return -1; }
             }
 
+            BepInEx.Configuration.ConfigEntry<bool> siuClear;
+            bool siuOld;
+
+            /// <summary>ShipInventoryUpdated's [Inventory] ClearOnWipe, from its plugin's config.</summary>
+            static BepInEx.Configuration.ConfigEntry<bool> SiuClearOnWipe()
+            {
+                var info = Chainloader.PluginInfos.Values.FirstOrDefault(p => p.Metadata.GUID.IndexOf("shipinventoryupdated", StringComparison.OrdinalIgnoreCase) >= 0);
+                if (info?.Instance == null) return null;
+                return info.Instance.Config.TryGetEntry(new BepInEx.Configuration.ConfigDefinition("Inventory", "ClearOnWipe"), out BepInEx.Configuration.ConfigEntry<bool> e) ? e : null;
+            }
+
             IEnumerator HostTeamWipe(StartOfRound sor)
             {
                 var me = sor.localPlayerController;
@@ -692,6 +714,16 @@ namespace ModpackBuilderSmokeTest
                 else
                 {
                     phase = "team wipe: Ship Inventory";
+                    // its [Inventory] ClearOnWipe (default true) empties it on a team wipe by design; the pack sets false (2026-12-13
+                    // laptop run: 1 -> 0 with the default). Set false for this run (host's value is the synced one) and put back after.
+                    siuClear = SiuClearOnWipe();
+                    if (siuClear != null)
+                    {
+                        siuOld = siuClear.Value;
+                        siuClear.Value = false;
+                        MFact("shipinventory.clear_on_wipe", $"{siuOld} -> {siuClear.Value} for this run (the pack's setting is false)");
+                    }
+                    else MFact("shipinventory.clear_on_wipe", "couldn't read [Inventory] ClearOnWipe: with its default (true) a wipe empties Ship Inventory by design");
                     int was = InventoryCount();
                     var g = SpawnScrap(sor, sor.playerSpawnPositions[(int)me.playerClientId].position + Vector3.up, 63);
                     yield return new WaitForSecondsRealtime(1.5f);
@@ -738,7 +770,8 @@ namespace ModpackBuilderSmokeTest
                 MCheck(after.ShipScrap >= before.ShipScrap, "KeepScrap: the scrap in the ship is still there", $"{before.ShipScrap} -> {after.ShipScrap}");
                 if (bodiesOn) MCheck(after.Bodies == before.Bodies, "monster bodies are still in the ship (Extermination Crew)", $"{before.Bodies} -> {after.Bodies}; before: {before.BodyNames}; after: {after.BodyNames}");
                 if (cupboardOn) MCheck(after.Cupboard == before.Cupboard, "Smart Cupboard still has its stored items", $"{before.Cupboard} -> {after.Cupboard}");
-                if (inventoryOn) MCheck(after.Inventory == before.Inventory, "Ship Inventory still has its stored items", $"{before.Inventory} -> {after.Inventory}");
+                if (inventoryOn) MCheck(after.Inventory == before.Inventory, "Ship Inventory still has its stored items", $"{before.Inventory} -> {after.Inventory} (ClearOnWipe {(siuClear != null ? siuClear.Value.ToString() : "unknown")})");
+                if (siuClear != null) siuClear.Value = siuOld;
                 MCheck(!me.isPlayerDead, "the host is alive again in orbit");
             }
 
