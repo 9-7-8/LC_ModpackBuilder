@@ -18000,7 +18000,7 @@
     "ours"
    ],
    "description": "Custom suit maker: design your own suits with colours, stripes, textures and glow for every part. 164 presets, share codes, and your crew's saved suits on the rack. Works with or without MoreCompany.",
-   "downloads": 581,
+   "downloads": 584,
    "last_updated": "2026-12-10",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-SuitTailor-0.2.1.png",
    "thunderstore_tags": [
@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 977,
+   "downloads": 985,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -50173,13 +50173,13 @@
    "thunderstore_tags": [],
    "title": "Monster Framework",
    "description": "A base for monster mods: rigged models move without animations, shared health and damage with a public API, per-monster settings, LethalConfig, Coroner and Extermination Crew support. Adds no monsters on its own.",
-   "version": "0.1.12",
+   "version": "0.1.13",
    "github_repo": "9-7-8/LC_MonsterFramework",
-   "github_tag": "v0.1.12",
-   "github_url": "https://github.com/9-7-8/LC_MonsterFramework/releases/tag/v0.1.12",
+   "github_tag": "v0.1.13",
+   "github_url": "https://github.com/9-7-8/LC_MonsterFramework/releases/tag/v0.1.13",
    "prerelease": true,
-   "last_updated": "2026-12-14",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_MonsterFramework/v0.1.12/release/icon.png",
+   "last_updated": "2026-12-17",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_MonsterFramework/v0.1.13/release/icon.png",
    "section": "library",
    "why_here": "A base for monster mods: rigged models move without animations, shared health and damage with a public API, per-monster settings, Coroner and Extermination Crew support. Adds no monsters on its own.",
    "ours_mod": true,
@@ -50416,6 +50416,44 @@
    "tested": {
     "level": "group",
     "how": "2026-12-13 (0.1.5): solo delivery test 27/27 with Blame Finder; loads in an automated full-pack solo run (D25)."
+   },
+   "downloads": 0,
+   "on_thunderstore": "",
+   "kind": [
+    "content"
+   ],
+   "tags": [
+    "content",
+    "new",
+    "mine"
+   ]
+  },
+  {
+   "id": "9_7_8/Virox_Drone",
+   "namespace": "9_7_8",
+   "name": "Virox_Drone",
+   "notes": "",
+   "sources": [
+    "ours"
+   ],
+   "thunderstore_tags": [],
+   "title": "Virox Drone",
+   "description": "A weak glowing drone that turns every body and corpse into more drones. Swarms follow their oldest, flee what they can't beat, then hunt monsters and crews. Built on Monster Framework.",
+   "version": "0.1.0",
+   "github_repo": "9-7-8/LC_ViroxDrone",
+   "github_tag": "v0.1.0",
+   "github_url": "https://github.com/9-7-8/LC_ViroxDrone/releases/tag/v0.1.0",
+   "prerelease": true,
+   "last_updated": "2026-12-17",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_ViroxDrone/v0.1.0/release/icon.png",
+   "section": "new-monsters",
+   "why_here": "A weak glowing drone that turns every body and corpse into more drones; swarms follow their oldest, flee what they can't beat, then hunt monsters and crews. Built on Monster Framework.",
+   "ours_mod": true,
+   "pre_v81": false,
+   "status": "testing",
+   "tested": {
+    "level": "lan",
+    "how": "2026-12-17 (0.1.0): solo design suite 97 of 97 (bodies, corpses, swarm, flee, killable rule, 30-drone stress at 60 fps) and an automated host + client run (two game copies on one PC) 12/12 and 14/14 with the Core essentials, Blame Finder, Monster Framework, Extermination Crew and Crew Expendable. Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
