@@ -196,7 +196,7 @@ fetch("data/mods.json").then(r => r.json()).then(d => {
   const FIXES = new Set(["9_7_8/ColliderFix", "9_7_8/BlameFinder", "9_7_8/LazyMoons", "9_7_8/LazyCosmetics", "9_7_8/Modpack_Harmonizer"]);
   // Monsters (her ask, 2026-12-11: "under \"our mods\", we're gonna create a new section just for monsters"): the Monster
   // Framework and every monster mod built on it. Add each new monster mod's id here
-  const MONSTERS = new Set(["9_7_8/Monster_Framework", "9_7_8/Virox_Drone"]);
+  const MONSTERS = new Set(["9_7_8/Monster_Framework", "9_7_8/Virox_Drone", "9_7_8/Goss_Whale"]);
   const own = m => !isFork(m) && !FIXES.has(m.id) && !MONSTERS.has(m.id);
   const groups = [
     ["Content", ours.filter(m => own(m) && kinds(m).includes("content"))],
