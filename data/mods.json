@@ -18051,7 +18051,7 @@
     "ours"
    ],
    "description": "Less RAM on the first launch after adding or updating custom moons: LethalLevelLoader no longer loads every new moon at startup. Moons load when you route to them. Performance and memory fix for moon modpacks.",
-   "downloads": 996,
+   "downloads": 1000,
    "last_updated": "2026-11-28",
    "icon": "https://ccdn.thunderstore.io/live/repository/icons/9_7_8-LazyMoons-0.1.0.png",
    "thunderstore_tags": [
@@ -50478,21 +50478,21 @@
    "thunderstore_tags": [],
    "title": "Goss Whale",
    "description": "A huge glowing whale drifts over the moons and rests on the ground now and then. It leaves everyone alone, and fights back only against whoever hurts it, Old Birds included. Built on Monster Framework.",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "github_repo": "9-7-8/LC_GossWhale",
-   "github_tag": "v0.1.1",
-   "github_url": "https://github.com/9-7-8/LC_GossWhale/releases/tag/v0.1.1",
+   "github_tag": "v0.1.2",
+   "github_url": "https://github.com/9-7-8/LC_GossWhale/releases/tag/v0.1.2",
    "prerelease": true,
    "last_updated": "2026-12-18",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_GossWhale/v0.1.1/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_GossWhale/v0.1.2/release/icon.png",
    "section": "new-monsters",
    "why_here": "A huge glowing whale drifts over the moons and rests on the ground now and then. It leaves everyone alone, and fights back only against whoever hurts it, Old Birds included. Built on Monster Framework.",
    "ours_mod": true,
    "pre_v81": false,
    "status": "testing",
    "tested": {
-    "level": "solo",
-    "how": "2026-12-17 (0.1.1, with sounds): solo self-test 19 of 19 on Experimentation with the Core essentials and Blame Finder (size against the ship, flying height, colour-cycling glow, leaves players alone, blast damage and blame, chases and hits only the player who hurt it, dies and falls). Not yet over LAN; the Old Bird check was skipped (none spawned). Nobody has played it with a second player yet."
+    "level": "lan",
+    "how": "2026-12-17 (0.1.2): automated host + client run (two game copies on one PC) 8 of 8 + 9 of 9 (same size, height and glow colour on both; a joiner's hit makes it go after the joiner only); solo self-test 19 of 19 on Experimentation with the Core essentials and Blame Finder (size against the ship, flying height, colour-cycling glow, leaves players alone, blast damage and blame, chases and hits only the player who hurt it, dies and falls). Not yet over LAN; the Old Bird check was skipped (none spawned). Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
