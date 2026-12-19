@@ -73,6 +73,52 @@ namespace ModpackBuilderSmokeTest
                 if (GameNetworkManager.Instance != null) Fact("game_version", GameNetworkManager.Instance.gameVersionNum);
             }
 
+            static string SuitName(StartOfRound sor, int id) => id >= 0 && id < sor.unlockablesList.unlockables.Count ? sor.unlockablesList.unlockables[id].unlockableName : "?";
+
+            /// <summary>--mb-rehost (2026-12-19): the host leaves its first lobby for the main menu and hosts again before the client
+            /// joins, to catch mods that keep objects of the first lobby (LethalHands, SnowyLib).</summary>
+            IEnumerator LeaveAndHostAgain(GameNetworkManager gnm)
+            {
+                phase = "hosting again";
+                yield return new WaitForSecondsRealtime(10f);
+                Debug.Log("MB REHOST: leaving the first lobby");
+                gnm.Disconnect();
+                MenuManager menu = null;
+                for (float t = 0; t < 120; t += 0.5f)
+                {
+                    menu = FindObjectOfType<MenuManager>();
+                    if (StartOfRound.Instance == null && menu != null && !menu.isInitScene && !NetworkManager.Singleton.IsListening) break;
+                    menu = null;
+                    yield return new WaitForSecondsRealtime(0.5f);
+                }
+                Step(menu != null, "left the first lobby, back at the main menu");
+                yield return new WaitForSecondsRealtime(8f);
+                Debug.Log("MB REHOST: hosting the second lobby");
+                if (Transport != null) { Transport.SetConnectionData("127.0.0.1", LanPort); Transport.ConnectionData.ServerListenAddress = "127.0.0.1"; }
+                gnm.currentSaveFileName = SaveName;
+                gnm.lobbyHostSettings = new HostSettings("MB LAN test 2", false);
+                gnm.StartHost();
+                for (float t = 0; t < 180; t += 0.5f)
+                {
+                    var s0 = StartOfRound.Instance;
+                    if (s0 != null && s0.localPlayerController != null && s0.inShipPhase && TimeOfDay.Instance != null) break;
+                    yield return new WaitForSecondsRealtime(0.5f);
+                }
+                Step(StartOfRound.Instance != null && StartOfRound.Instance.localPlayerController != null, "hosting the second lobby, in the ship");
+            }
+
+            /// <summary>--mb-suit-churn (2026-12-19): the host keeps changing suits while the client joins, so suit changes reach the
+            /// client before its own player is set up. Ends on the second suit, which the client must see on the host.</summary>
+            IEnumerator SuitChurn(StartOfRound sor, System.Func<bool> stop)
+            {
+                var suits = FindObjectsOfType<UnlockableSuit>().Where(s => s.IsSpawned && s.suitID >= 0).OrderBy(s => s.suitID).Take(3).ToList();
+                if (suits.Count < 2) { Step(false, "suit churn: fewer than two suits on the rack"); yield break; }
+                int n = 0;
+                for (float t = 0; t < 420 && !stop(); t += 0.1f) { suits[n++ % suits.Count].SwitchSuitToThis(sor.localPlayerController); yield return new WaitForSecondsRealtime(0.1f); }
+                suits[1].SwitchSuitToThis(sor.localPlayerController);
+                Debug.Log($"MB SUITS: host changed suit {n} times while the client joined; ends on #{suits[1].suitID}");
+            }
+
             /// <summary>What both sides record at the same moments.</summary>
             void RecordWorld(string when, StartOfRound sor)
             {
@@ -87,6 +133,8 @@ namespace ModpackBuilderSmokeTest
                 Fact($"{when}.scrap_in_ship", scrap.Count(g => g.isInShipRoom));
                 Fact($"{when}.items_total", items.Count);
                 Fact($"{when}.item_names", string.Join(", ", items.GroupBy(g => g.itemProperties.itemName).OrderBy(x => x.Key).Select(x => $"{x.Key} x{x.Count()}")));
+                // who wears what, on this side (2026-12-19: suits that reset after joining)
+                Fact($"{when}.suits", string.Join(", ", sor.allPlayerScripts.Where(p => p.isPlayerControlled).Select(p => $"#{p.playerClientId} {p.currentSuitID} {SuitName(sor, p.currentSuitID)} / {(p.thisPlayerModel != null && p.thisPlayerModel.sharedMaterial != null ? p.thisPlayerModel.sharedMaterial.name.Replace(" (Instance)", "") : "?")}")));
                 Fact($"{when}.enemies", FindObjectsOfType<EnemyAI>().Count(e => !e.isEnemyDead));
                 Fact($"{when}.credits", FindObjectOfType<Terminal>()?.groupCredits);
                 // added 2026-12-06 for late joins: what a mid-round joiner must also agree on (weather, quota, ship state), and doors/power as info
@@ -145,6 +193,12 @@ namespace ModpackBuilderSmokeTest
                 var sor = StartOfRound.Instance;
                 Step(sor != null && sor.localPlayerController != null, "hosting a LAN lobby on 127.0.0.1, in the ship");
                 if (sor == null || sor.localPlayerController == null) { Finish("INCOMPLETE"); yield break; }
+                if (HasArg("--mb-rehost"))
+                {
+                    yield return LeaveAndHostAgain(gnm);
+                    sor = StartOfRound.Instance;
+                    if (sor == null || sor.localPlayerController == null) { Finish("INCOMPLETE"); yield break; }
+                }
 
                 yield return new WaitForSecondsRealtime(10f);
                 // When a client joins, Netcode sends every spawned object, and for each spawned root object with children it also sends
@@ -164,6 +218,7 @@ namespace ModpackBuilderSmokeTest
                 if (!LateJoin)
                 {
                     phase = "waiting for the client";
+                    if (HasArg("--mb-suit-churn")) StartCoroutine(SuitChurn(sor, () => joined));
                     for (float t = 0; t < 420 && !joined; t += 1f)
                     {
                         joined = sor.connectedPlayersAmount >= 1 && sor.allPlayerScripts.Count(p => p.isPlayerControlled) >= 2;
