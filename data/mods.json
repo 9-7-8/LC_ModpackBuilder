@@ -35260,37 +35260,6 @@
    ]
   },
   {
-   "id": "Scoops/LethalSponge",
-   "namespace": "Scoops",
-   "name": "LethalSponge",
-   "description": "A performance and diagnosis suite focused on rendering and memory.",
-   "downloads": 652709,
-   "last_updated": "2026-04-11",
-   "icon": "https://ccdn.thunderstore.io/live/repository/icons/Scoops-LethalSponge-1.4.3.png",
-   "thunderstore_tags": [
-    "tools",
-    "clientside",
-    "bug-fixes",
-    "performance",
-    "tweaks-and-quality-of-life"
-   ],
-   "sources": [
-    "morebrutal-pack"
-   ],
-   "section": "performance",
-   "why_here": "",
-   "status": "untested",
-   "notes": "",
-   "pre_v81": false,
-   "kind": [
-    "tweak"
-   ],
-   "tags": [
-    "tweak",
-    "popular"
-   ]
-  },
-  {
    "id": "HQ_Team/abandonedcompanyassetsfork",
    "namespace": "HQ_Team",
    "name": "abandonedcompanyassetsfork",
@@ -50860,6 +50829,10 @@
    "why": "Deprecated 2026-12-03: merged into our Modpack Harmonizer (its firing and team wipes part); its GitHub repo is archived.",
    "replaced_by": "9_7_8/Modpack_Harmonizer",
    "github_repo": "9-7-8/LC_FiringAndTeamWipePatcher"
+  },
+  {
+   "id": "Scoops/LethalSponge",
+   "why": "Removed 2026-12-24 (her call): measured on a 379-mod pack with it taken out for a run, it made no difference to memory, frame rate or start-up, and it logs two errors per landing. Its orbit clean-up freed nothing; its dedupe saved 0.1 to 0.26 GB and logged an error."
   }
  ],
  "section_rules": {
