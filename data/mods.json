@@ -50512,13 +50512,13 @@
    "thunderstore_tags": [],
    "title": "978's Performance Fixes",
    "description": "Memory and freeze fixes other performance mods don't cover: suit pictures load only when seen or worn, no long freeze and 1.5 GB jump on Vow with Universal Radar, and an optional texture cap.",
-   "version": "0.3.1",
+   "version": "0.3.2",
    "github_repo": "9-7-8/LC_PerformanceFixes",
-   "github_tag": "v0.3.1",
-   "github_url": "https://github.com/9-7-8/LC_PerformanceFixes/releases/tag/v0.3.1",
+   "github_tag": "v0.3.2",
+   "github_url": "https://github.com/9-7-8/LC_PerformanceFixes/releases/tag/v0.3.2",
    "prerelease": true,
    "last_updated": "2026-12-24",
-   "icon": "https://raw.githubusercontent.com/9-7-8/LC_PerformanceFixes/v0.3.1/release/icon.png",
+   "icon": "https://raw.githubusercontent.com/9-7-8/LC_PerformanceFixes/v0.3.2/release/icon.png",
    "section": "performance",
    "why_here": "Memory and freeze fixes the other performance mods don't cover: Universal Radar's terrain rebuild on moons like Vow (10.7 s and +1.5 GB down to 1.2 s and +54 MB) suit pictures that load only when seen or worn (0.7 GB less with 136 suits), and an optional texture cap, off by default. Each player chooses for themselves.",
    "ours_mod": true,
@@ -50526,7 +50526,7 @@
    "status": "testing",
    "tested": {
     "level": "lan",
-    "how": "2026-12-24 (0.3.1): two-copy LAN runs on one PC with a small pack (a Vow landing, suit changes while the client joins): same state on both sides, no errors from it. Also measured one-player runs on a 379-mod pack with Blame Finder, one landing on Vow each: without the mod, terrain detail Medium, texture cap Off and Half, lazy suits off and on, and a scripted suit-rack test on a copy of a real save (four pages, a suit change); 0.3.0: texture cap Max1024, Half and Quarter with pictures on a fixed map seed, fast type lookups off against on, the loading banner with the Esc menu opened; no errors from it, Universal Radar, TerraMesh or More Suits. Nobody has played it with a second player yet."
+    "how": "2026-12-24 (0.3.2; LAN runs on 0.3.1): two-copy LAN runs on one PC with a small pack (a Vow landing, suit changes while the client joins): same state on both sides, no errors from it. Also measured one-player runs on a 379-mod pack with Blame Finder, one landing on Vow each: without the mod, terrain detail Medium, texture cap Off and Half, lazy suits off and on, and a scripted suit-rack test on a copy of a real save (four pages, a suit change); 0.3.0: texture cap Max1024, Half and Quarter with pictures on a fixed map seed, fast type lookups off against on, the loading banner with the Esc menu opened; no errors from it, Universal Radar, TerraMesh or More Suits. Nobody has played it with a second player yet."
    },
    "downloads": 0,
    "on_thunderstore": "",
