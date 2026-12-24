@@ -135,6 +135,18 @@ namespace ModpackBuilderSmokeTest
                 Fact($"{when}.item_names", string.Join(", ", items.GroupBy(g => g.itemProperties.itemName).OrderBy(x => x.Key).Select(x => $"{x.Key} x{x.Count()}")));
                 // who wears what, on this side (2026-12-19: suits that reset after joining)
                 Fact($"{when}.suits", string.Join(", ", sor.allPlayerScripts.Where(p => p.isPlayerControlled).Select(p => $"#{p.playerClientId} {p.currentSuitID} {SuitName(sor, p.currentSuitID)} / {(p.thisPlayerModel != null && p.thisPlayerModel.sharedMaterial != null ? p.thisPlayerModel.sharedMaterial.name.Replace(" (Instance)", "") : "?")}")));
+                // the picture on each worn suit, on this side (2026-12-24, for mods that load suit pictures late: a suit somebody
+                // wears must not still be a tiny stand-in picture once the ship has landed)
+                try
+                {
+                    var worn = sor.allPlayerScripts.Where(p => p.isPlayerControlled && p.thisPlayerModel != null && p.thisPlayerModel.sharedMaterial != null)
+                        .Select(p => (p.playerClientId, tex: p.thisPlayerModel.sharedMaterial.mainTexture)).ToList();
+                    Fact($"{when}.suit_pictures", string.Join(", ", worn.Select(w => $"#{w.playerClientId} {(w.tex != null ? $"{w.tex.width}x{w.tex.height}" : "none")}")));
+                    if (when == "landed")
+                        foreach (var w in worn)
+                            Step(w.tex != null && w.tex.width > 16, $"suit picture on player #{w.playerClientId} is a real picture ({(w.tex != null ? $"{w.tex.width}x{w.tex.height}" : "none")})");
+                }
+                catch (Exception e) { Fact($"{when}.suit_pictures", $"couldn't read: {e.GetType().Name}"); }
                 Fact($"{when}.enemies", FindObjectsOfType<EnemyAI>().Count(e => !e.isEnemyDead));
                 Fact($"{when}.credits", FindObjectOfType<Terminal>()?.groupCredits);
                 // added 2026-12-06 for late joins: what a mid-round joiner must also agree on (weather, quota, ship state), and doors/power as info
