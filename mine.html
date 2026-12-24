@@ -193,14 +193,24 @@ fetch("data/mods.json").then(r => r.json()).then(d => {
   const kinds = m => m.kind || [];
   // Fixes (her ask, 2026-12-09: "a separate section called fixes, where stuff like the collider and the blame finder go,
   // since those aren't really gameplay tweaks"): mods that fix errors, load times, memory or mods clashing, not gameplay
-  const FIXES = new Set(["9_7_8/ColliderFix", "9_7_8/BlameFinder", "9_7_8/LazyMoons", "9_7_8/LazyCosmetics", "9_7_8/Modpack_Harmonizer"]);
+  const FIXES = new Set(["9_7_8/ColliderFix", "9_7_8/BlameFinder", "9_7_8/LazyMoons", "9_7_8/LazyCosmetics", "9_7_8/Modpack_Harmonizer", "9_7_8/Host_Lifeline"]);
+  // Her sorting, 2026-12-23: "company armor shouldn't be tweaks, that's a content mod. Extermination Crew is an overhaul
+  // mod. Host lifeline is fixes. We also need a cosmetics section ... Easy Mode is a new category"
+  const OVERHAUL = new Set(["9_7_8/Extermination_Crew"]);
+  const CONTENT = new Set(["9_7_8/Company_Armor"]);
+  const COSMETICS = new Set(["9_7_8/ShipPainter", "9_7_8/Armor_Tailor", "9_7_8/SuitTailor"]);
+  const EASY = new Set(["9_7_8/Trail_Lines", "9_7_8/Swimming_Lessons", "9_7_8/No_Locked_Doors", "9_7_8/No_Deadly_Jumps", "9_7_8/No_Unfair_Traps"]);
   // Monsters (her ask, 2026-12-11: "under \"our mods\", we're gonna create a new section just for monsters"): the Monster
   // Framework and every monster mod built on it. Add each new monster mod's id here
   const MONSTERS = new Set(["9_7_8/Monster_Framework", "9_7_8/Virox_Drone", "9_7_8/Goss_Whale"]);
-  const own = m => !isFork(m) && !FIXES.has(m.id) && !MONSTERS.has(m.id);
+  const placed = [FIXES, MONSTERS, OVERHAUL, CONTENT, COSMETICS, EASY];
+  const own = m => !isFork(m) && !placed.some(set => set.has(m.id));
   const groups = [
-    ["Content", ours.filter(m => own(m) && kinds(m).includes("content"))],
+    ["Overhaul", ours.filter(m => !isFork(m) && OVERHAUL.has(m.id))],
+    ["Content", ours.filter(m => !isFork(m) && (CONTENT.has(m.id) || (own(m) && kinds(m).includes("content"))))],
     ["Monsters", ours.filter(m => MONSTERS.has(m.id))],
+    ["Easy Mode", ours.filter(m => !isFork(m) && EASY.has(m.id))],
+    ["Cosmetics", ours.filter(m => !isFork(m) && COSMETICS.has(m.id))],
     ["Tweaks", ours.filter(m => own(m) && !kinds(m).includes("content"))],
     ["Fixes", ours.filter(m => !isFork(m) && FIXES.has(m.id))],
     ["Forks", ours.filter(isFork)],
