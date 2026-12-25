@@ -4,7 +4,7 @@
       Lists the Core essentials (data/mods.json, section core) the profile is missing. Exit 0 when it has them all, 1 if not.
   python -I tools/smoketest/core.py ensure <profile name or folder>
       Adds whatever is missing, so a test can't run without them: the Thunderstore ones at their latest version with their
-      dependencies (lethal-company/tools/add_to_profile.py), Modpack Harmonizer (GitHub only) from the newest release zip in the
+      dependencies (company-rnd/tools/add_to_profile.py), Modpack Harmonizer (GitHub only) from the newest release zip in the
       sibling modpack-harmonizer/release folder. Does nothing when the profile already has them all.
       MB_NO_CORE=1 skips it, only for a deliberately bare control run (e.g. "only this mod and what it needs"); it says so loudly.
 
@@ -92,7 +92,7 @@ def main():
         tmp = os.environ.get("TEMP", ".")
         lst = os.path.join(tmp, f"{name}-core.txt")
         open(lst, "w", encoding="utf-8").write("\n".join(ts) + "\n")
-        r = subprocess.run([sys.executable, "-I", os.path.join(WORK, "lethal-company", "tools", "add_to_profile.py"), name, lst,
+        r = subprocess.run([sys.executable, "-I", os.path.join(WORK, "company-rnd", "tools", "add_to_profile.py"), name, lst,
                             os.path.join(tmp, "mb-dl")], capture_output=True, text=True)
         print(r.stdout.strip()[-1500:])
         if r.returncode != 0: errors.append("add_to_profile.py failed: " + r.stderr.strip()[-300:])

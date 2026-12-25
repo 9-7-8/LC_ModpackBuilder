@@ -14,7 +14,7 @@ LIST="$HERE/oldest$L.txt"
 # Thunderstore rate-limits (HTTP 429): rebuild from scratch after a pause, up to 4 tries; never run with mods missing
 for TRY in 1 2 3 4; do
   [ -d "$ROOT/$P" ] && break
-  python -I "$REPO/../lethal-company/tools/build_profile.py" "$P" "$LIST" "$DL" > "$DL.build.txt" 2>&1
+  python -I "$REPO/../company-rnd/tools/build_profile.py" "$P" "$LIST" "$DL" > "$DL.build.txt" 2>&1
   grep -E "^(RESOLVED|DONE)" "$DL.build.txt"
   grep -q "^DONE .*, 0 failed" "$DL.build.txt" && break
   echo "build try $TRY had failures; waiting 90 s"; rm -rf "$ROOT/$P"; sleep 90

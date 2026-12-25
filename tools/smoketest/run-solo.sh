@@ -9,7 +9,7 @@ for MOD in "$@"; do
   NAME="${MOD#*-}"; P="MB-Solo-$NAME"
   if [ ! -d "$ROOT/$P" ]; then
     echo "$MOD" > "$HERE/solo.txt"
-    python -I "$REPO/../lethal-company/tools/build_profile.py" "$P" "$HERE/solo.txt" "$DL" | grep -E "^(RESOLVED|DONE|FAIL)"
+    python -I "$REPO/../company-rnd/tools/build_profile.py" "$P" "$HERE/solo.txt" "$DL" | grep -E "^(RESOLVED|DONE|FAIL)"
   fi
   echo "== $MOD"
   MB_NO_CORE=1 sh "$HERE/run.sh" "$P"   # a broken-on-v81 check is the mod + its dependencies only (no Core essentials)

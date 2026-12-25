@@ -2,7 +2,7 @@
 
   python -I tools/smoketest/lan.py build MP-<Mod> <release.zip> [more.zip ...] [--also Ns-Name ...]
       Builds a fresh profile: the BepInExPack base and the zips' Thunderstore dependencies (latest, via
-      lethal-company/tools/build_profile.py), then the local release zips themselves, and any --also mods from Thunderstore.
+      company-rnd/tools/build_profile.py), then the local release zips themselves, and any --also mods from Thunderstore.
       The Core essentials (section core in data/mods.json; every test of our mods runs with them, her rule 2026-12-05) are
       always added (since 2026-12-07; --core is still accepted); --no-core leaves them out, only for a bare control run.
       Modpack Harmonizer is GitHub-only: pass its release zip, or tools/smoketest/core.py adds the newest one from
@@ -132,7 +132,7 @@ def build(profile, args):
     deps += [a for a in also if a not in deps]
     lst = os.path.join(os.environ.get("TEMP", "."), f"{profile}-mods.txt")
     open(lst, "w", encoding="utf-8").write("\n".join(deps) + "\n")
-    r = subprocess.run([sys.executable, "-I", os.path.join(REPO, "..", "lethal-company", "tools", "build_profile.py"), profile, lst,
+    r = subprocess.run([sys.executable, "-I", os.path.join(REPO, "..", "company-rnd", "tools", "build_profile.py"), profile, lst,
                         os.path.join(os.environ.get("TEMP", "."), "mb-dl")], capture_output=True, text=True)
     print(r.stdout.strip()); print(r.stderr.strip()[-500:])
     if r.returncode != 0: sys.exit("build_profile failed")
@@ -406,7 +406,7 @@ if __name__ == "__main__":
             if a.lower().endswith(".zip"): install_zip(os.path.join(ROOT, sys.argv[2]), a)
             else:
                 ns, nm = a.split("-", 1)
-                r = subprocess.run([sys.executable, "-I", os.path.join(REPO, "..", "lethal-company", "tools", "add_mod.py"), ns, nm,
+                r = subprocess.run([sys.executable, "-I", os.path.join(REPO, "..", "company-rnd", "tools", "add_mod.py"), ns, nm,
                                     os.path.join(os.environ.get("TEMP", "."), "mb-dl")], env=dict(os.environ, RND_PROFILE=sys.argv[2]), capture_output=True, text=True)
                 print(r.stdout.strip() or r.stderr.strip()[-300:])
     else: sys.exit(__doc__)
