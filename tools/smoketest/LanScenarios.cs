@@ -563,15 +563,19 @@ namespace ModpackBuilderSmokeTest
 
             static readonly Dictionary<string, Type> modTypes = new Dictionary<string, Type>();
 
-            /// <summary>Another mod's type by full name, or null. AccessTools.TypeByName lists every type of every loaded mod on
-            /// each call (about 0.4 s in a full pack, unless the fast-lookup patcher is in the profile), and these are read
-            /// again and again, so a type found is kept; one not found is looked for again, as before.</summary>
+            /// <summary>Another mod's type by full name, or null. Each loaded assembly is asked for that one name, and a type
+            /// found is kept; one not found is looked for again. (This was AccessTools.TypeByName on every read: it lists every
+            /// type of every loaded mod each time, about 0.4 s in a full pack without the fast-lookup patcher.)</summary>
             static Type ModType(string fullName)
             {
                 if (modTypes.TryGetValue(fullName, out var t)) return t;
-                t = AccessTools.TypeByName(fullName);
-                if (t != null) modTypes[fullName] = t;
-                return t;
+                foreach (var assembly in AppDomain.CurrentDomain.GetAssemblies())
+                {
+                    try { t = assembly.GetType(fullName, false); }
+                    catch (Exception) { /* this assembly can't load it (a missing dependency): the same as not having it */ }
+                    if (t != null) return modTypes[fullName] = t;
+                }
+                return null;
             }
 
             static bool InShip(GrabbableObject g) => g != null && !g.isHeld && !g.isPocketed && (g.isInShipRoom || g.isInElevator) && g.NetworkObject != null && g.NetworkObject.IsSpawned;
