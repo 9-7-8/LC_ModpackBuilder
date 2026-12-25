@@ -56,6 +56,20 @@ OURS = {
         "A weak glowing drone that turns every body and corpse into more drones; swarms follow their oldest, flee what they can't beat, then hunt monsters and crews. Built on Monster Framework.", "release/icon.png"),
     "9_7_8/Goss_Whale": ("9-7-8/LC_GossWhale", "v", "Goss Whale", "new-monsters", ["content"],
         "A huge glowing whale drifts over the moons and rests on the ground now and then. It leaves everyone alone, and fights back only against whoever hurts it, Old Birds included. Built on Monster Framework.", "release/icon.png"),
+    "9_7_8/Goss_Eel": ("9-7-8/LC_MonsterFramework", "Goss_Eel-v", "Goss Eel", "new-monsters", ["content"],
+        "A truck-length eel that swims through the air: it circles above the edge of the map and dives on baboon hawks, manticoils and tulip snakes. It leaves the crew alone unless they crowd its prey, hit it, or it has gone hungry. Built on Monster Framework.", "monsters/GossEel/release/icon.png"),
+    "9_7_8/Ship_Arcade": ("9-7-8/LC_ShipArcade", "v", "Ship Arcade", "ship-looks", ["content"],
+        "A Game Boy arcade cabinet on the ship: a free game comes with it, your own ROMs stay on your PC, and the crew shares high scores.", "release/icon.png"),
+    "9_7_8/Ship_Trampoline": ("9-7-8/LC_ShipTrampoline", "v", "Ship Trampoline", "ship-looks", ["content"],
+        "A trampoline as ship furniture: hold jump to bounce higher, up to the ceiling.", "release/icon.png"),
+    "9_7_8/Penny_Slot": ("9-7-8/LC_PennySlot", "v", "Penny Slot", "other", ["content"],
+        "One LethalCasino slot machine on the ship: it takes credits and pays in silver bars. Needs LethalCasino and Silver Bars.", "release/icon.png"),
+    "9_7_8/Quiet_Logs": ("9-7-8/LC_QuietLogs", "v", "Quiet Logs", "other", ["tweak"],
+        "Mutes the game's own puma and hoarding bug debug lines (over 140,000 lines in ten minutes in one session); never hides warnings, errors or other mods' lines.", "release/icon.png"),
+    "9_7_8/Unstuck": ("9-7-8/LC_Unstuck", "v", "Unstuck", "other", ["tweak"],
+        "A /stuck chat command that moves you to the nearest solid ground you can walk from; the host checks it and it has a cooldown.", "release/icon.png"),
+    "9_7_8/VileVendingAtCompany": ("9-7-8/LC_ModForks", "VileVendingAtCompany-v", "Vile Vending At The Company", "other", ["tweak"],
+        "The Vile Vending Machine never spawns on moons; exactly one stands at the Company each time the ship lands there. Our own add-on for the Vile Vending Machine v81 Fork.", "VileVendingAtCompany/thunderstore/icon.png"),
     "9_7_8/Lategame_Research": ("9-7-8/LC_LategameResearch", "v", "Lategame Research", "late-game", ["content"],
         "Every Lategame Upgrades upgrade becomes a Company R&D research project: research it with scrap instead of buying it, with no level cap; Company R&D projects a Lategame Upgrade does the same as are hidden.", "release/icon.png"),
     "9_7_8/Swimming_Lessons": ("9-7-8/LC_SwimmingLessons", "v", "Swimming Lessons", "gear", ["content"],
@@ -161,6 +175,13 @@ TESTED = {
     "9_7_8/978s_Performance_Fixes": ("lan", "2026-12-24 (0.3.2; LAN runs on 0.3.1): two-copy LAN runs on one PC with a small pack (a Vow landing, suit changes while the client joins): same state on both sides, no errors from it. Also measured one-player runs on a 379-mod pack with Blame Finder, one landing on Vow each: without the mod, terrain detail Medium, texture cap Off and Half, lazy suits off and on, and a scripted suit-rack test on a copy of a real save (four pages, a suit change); 0.3.0: texture cap Max1024, Half and Quarter with pictures on a fixed map seed, fast type lookups off against on, the loading banner with the Esc menu opened; no errors from it, Universal Radar, TerraMesh or More Suits." + NOBODY),
     "9_7_8/Host_Lifeline": ("lan", "2026-12-12 (0.1.0): automated two-copy LAN runs on Experimentation with the Core essentials and Blame Finder, host frozen 40 s: the guest stayed connected and saw 'host not responding' then 'host is back', the freeze was recorded, the low-memory pop-up and clean-up in orbit worked (all checks passed on both sides); a control run with the game's own 30 s wait kicked the guest. Not tested over Steam or with a real out-of-memory freeze." + NOBODY),
     "9_7_8/CosmeticsAsScrap": ("group", "2026-12-12 (0.1.1): loads in an automated full-pack solo run (Extermination Company Modpack D24) with Blame Finder; no errors from it. Not played by people."),
+    "9_7_8/Goss_Eel": ("group", "2026-12-25 (0.1.1): loaded in automated full-pack solo runs (379 mods) with Blame Finder, with no error of its own; the eel itself was not watched in those runs. Not played by people."),
+    "9_7_8/Ship_Arcade": ("group", "2026-12-25 (0.2.0): loaded in automated full-pack solo runs (379 mods) with Blame Finder; one error line per run from DawnLib about the cabinet (\"Parenting of object: ShipArcade(Clone) failed\"); the cabinet was not played in those runs. Not played by people."),
+    "9_7_8/Ship_Trampoline": ("group", "2026-12-25: loaded in automated full-pack solo runs (379 mods) with Blame Finder, with no error of its own; its features were not exercised in those runs. Not played by people."),
+    "9_7_8/Penny_Slot": ("group", "2026-12-25: loaded in automated full-pack solo runs (379 mods) with Blame Finder, with no error of its own; its features were not exercised in those runs. Not played by people."),
+    "9_7_8/Quiet_Logs": ("group", "2026-12-25: loaded in automated full-pack solo runs (379 mods) with Blame Finder, with no error of its own; its features were not exercised in those runs. Not played by people."),
+    "9_7_8/Unstuck": ("group", "2026-12-25: loaded in automated full-pack solo runs (379 mods) with Blame Finder, with no error of its own; its features were not exercised in those runs. Not played by people."),
+    "9_7_8/VileVendingAtCompany": ("group", "2026-12-25: loaded in automated full-pack solo runs (379 mods) with Blame Finder, with no error of its own; its features were not exercised in those runs. Not played by people."),
     "9_7_8/No_Locked_Doors": ("group", "2026-12-12 (0.1.1): automated full-pack solo run (D24) with Blame Finder: 3 doors the game would have locked stayed unlocked on Experimentation; lockpicker research and Lategame Upgrades lock upgrades hidden. Not played by people."),
     "9_7_8/Spectate_Bodies": ("group", "2026-12-12 (0.1.0): loads in an automated full-pack solo run (D24) with Blame Finder; no errors from it. Not checked by hand yet."),
     "9_7_8/Store_Sections": ("group", "2026-12-12 (0.1.0): loads in an automated full-pack solo run (D24) with Blame Finder; the store page wasn't opened in that run."),
@@ -223,6 +244,7 @@ for mid, (repo, prefix, title, section, kind, why, icon_path) in OURS.items():
     gh("release", "download", tag, "-R", repo, "-p", z["name"], "-D", tmp, "--clobber")
     with zipfile.ZipFile(out) as zf:
         man = json.loads(zf.read("manifest.json").decode("utf-8-sig"))
+        icon_bytes = zf.read("icon.png") if "icon.png" in zf.namelist() else None
     os.remove(out)
     ns, nm = mid.split("/")
     if man["name"] != nm: sys.exit(f"{mid}: the release's manifest says {man['name']}")
@@ -231,6 +253,13 @@ for mid, (repo, prefix, title, section, kind, why, icon_path) in OURS.items():
     # an icon path starting with "main:" is read from the main branch (CAS v0.1.2's tag points at an old draft commit without the icon)
     ref, path = ("main", icon_path[5:]) if icon_path and icon_path.startswith("main:") else (tag, icon_path)
     icon = ts["latest"]["icon"] if ts else f"https://raw.githubusercontent.com/{repo}/{ref}/{path}"
+    # 2026-12-25: raw.githubusercontent.com answers "503 Backend.max_conn reached" to about half of a page's icon requests
+    # (her phone showed many missing pictures), so a mod that isn't on Thunderstore gets its icon from its release zip,
+    # kept in data/icons/ and served by this site
+    if not ts and icon_bytes:
+        os.makedirs("data/icons", exist_ok=True)
+        with open(f"data/icons/{key}.png", "wb") as f: f.write(icon_bytes)
+        icon = f"data/icons/{key}.png"
     lr = listed.get(nm)
     m = have.get(mid)
     if not m:
