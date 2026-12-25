@@ -285,7 +285,7 @@ namespace ModpackBuilderSmokeTest
             {
                 foreach (var (guid, name) in new[] { (HostLifelineGuid, "host_lifeline"), (HarmonizerGuid, "harmonizer"), (LllGuid, "lethallevelloader"), (EcGuid, "extermination_crew"), (KeepScrapGuid, "keepscrap"), (SssGuid, "selfsortingstorage") })
                     MFact($"mod.{name}", ModVersion(guid) ?? "not loaded");
-                MFact("mod.shipinventory", AccessTools.TypeByName("ShipInventoryUpdated.Scripts.Inventory") != null ? "loaded" : "not loaded");
+                MFact("mod.shipinventory", ModType("ShipInventoryUpdated.Scripts.Inventory") != null ? "loaded" : "not loaded");
             }
 
             IEnumerator ScenarioHost()
@@ -557,9 +557,22 @@ namespace ModpackBuilderSmokeTest
 
             class Tally { internal int ShipScrap, Bodies = -1, Cupboard = -1, Inventory = -1; internal string BodyNames = ""; public override string ToString() => $"ship scrap {ShipScrap}, bodies {Bodies} ({BodyNames}), Smart Cupboard {Cupboard}, Ship Inventory {Inventory}"; }
 
-            static Type BodyType => AccessTools.TypeByName("ExterminationCrew.MonsterBody");
-            static Type CupboardType => AccessTools.TypeByName("SelfSortingStorage.Cupboard.SmartCupboard");
-            static Type InventoryType => AccessTools.TypeByName("ShipInventoryUpdated.Scripts.Inventory");
+            static Type BodyType => ModType("ExterminationCrew.MonsterBody");
+            static Type CupboardType => ModType("SelfSortingStorage.Cupboard.SmartCupboard");
+            static Type InventoryType => ModType("ShipInventoryUpdated.Scripts.Inventory");
+
+            static readonly Dictionary<string, Type> modTypes = new Dictionary<string, Type>();
+
+            /// <summary>Another mod's type by full name, or null. AccessTools.TypeByName lists every type of every loaded mod on
+            /// each call (about 0.4 s in a full pack, unless the fast-lookup patcher is in the profile), and these are read
+            /// again and again, so a type found is kept; one not found is looked for again, as before.</summary>
+            static Type ModType(string fullName)
+            {
+                if (modTypes.TryGetValue(fullName, out var t)) return t;
+                t = AccessTools.TypeByName(fullName);
+                if (t != null) modTypes[fullName] = t;
+                return t;
+            }
 
             static bool InShip(GrabbableObject g) => g != null && !g.isHeld && !g.isPocketed && (g.isInShipRoom || g.isInElevator) && g.NetworkObject != null && g.NetworkObject.IsSpawned;
 
@@ -584,7 +597,7 @@ namespace ModpackBuilderSmokeTest
             {
                 try
                 {
-                    var memT = AccessTools.TypeByName("SelfSortingStorage.Cupboard.SmartMemory");
+                    var memT = ModType("SelfSortingStorage.Cupboard.SmartMemory");
                     var mem = memT != null ? AccessTools.Field(memT, "Instance")?.GetValue(null) : null;
                     if (mem == null) return -1;
                     var rows = AccessTools.Field(memT, "ItemList").GetValue(mem) as IEnumerable;
@@ -708,7 +721,7 @@ namespace ModpackBuilderSmokeTest
 
                 // Ship Inventory: one item stored as its chute stores it (the item's data into the list, the item removed)
                 var invT = InventoryType;
-                var dataT = AccessTools.TypeByName("ShipInventoryUpdated.Objects.ItemData");
+                var dataT = ModType("ShipInventoryUpdated.Objects.ItemData");
                 if (invT == null || dataT == null) MSkip("Ship Inventory", "ShipInventoryUpdated isn't loaded");
                 else if (FindObjectOfType(invT) == null) MSkip("Ship Inventory", "loaded, but its inventory isn't in the game");
                 else

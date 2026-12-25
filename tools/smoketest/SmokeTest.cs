@@ -125,29 +125,55 @@ namespace ModpackBuilderSmokeTest
                 if (!disk.WriteFromUnityLog) early.AppendLine("BepInEx.cfg WriteUnityLog is off: Unity errors logged before the smoke test loaded aren't counted");
                 disk.LogWriter.Flush();
                 string path = LogFileOf(disk.LogWriter) ?? Path.Combine(Paths.BepInExRootPath, "LogOutput.log");
-                string text;
-                using (var fs = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
-                using (var r = new StreamReader(fs)) text = r.ReadToEnd();
                 var entry = new System.Text.RegularExpressions.Regex(@"^\[(Error|Fatal) *: *([^\]]*?)\] ?(.*)$");
-                var lines = text.Replace("\r", "").Split('\n');
                 int found = 0;
-                for (int i = 0; i < lines.Length; i++)
+                // The log is read a line at a time, keeping only the entry being put together. Reading it whole (then a copy
+                // without '\r', then every line as a string) took about 6 times its size on disk, 6 to 30 MB for a 1 to 5 MB log,
+                // and Mono rarely gives a heap's high-water mark back: every commit figure of the run read higher for it.
+                System.Text.RegularExpressions.Match open = null;   // the Error/Fatal entry whose lines are being gathered
+                var body = new StringBuilder();
+                void Close()
                 {
-                    var m = entry.Match(lines[i]);
-                    if (!m.Success) continue;
-                    var body = new StringBuilder(m.Groups[3].Value);
-                    int j = i + 1;
-                    for (; j < lines.Length && !lines[j].StartsWith("["); j++) body.Append('\n').Append(lines[j]);
+                    if (open == null) return;
                     string msg = body.ToString().TrimEnd(), stack = "";
                     int st = msg.IndexOf("\nStack trace:\n", StringComparison.Ordinal);
                     if (st >= 0) { stack = msg.Substring(st + 14); msg = msg.Substring(0, st); }
-                    string source = m.Groups[2].Value.Trim();
+                    string source = open.Groups[2].Value.Trim();
                     bool unity = source == "Unity Log";
-                    Count("before the smoke test loaded", unity && st >= 0, unity ? (st >= 0 ? "Exception" : "Error") : $"{m.Groups[1].Value} from {source}", msg, stack);
+                    Count("before the smoke test loaded", unity && st >= 0, unity ? (st >= 0 ? "Exception" : "Error") : $"{open.Groups[1].Value} from {source}", msg, stack);
                     found++;
-                    i = j - 1;
+                    open = null;
                 }
+                using (var fs = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
+                using (var r = new StreamReader(fs))
+                    foreach (var line in LinesOf(r))
+                    {
+                        // an entry runs on until the next line that starts a log entry
+                        if (open != null && !line.StartsWith("[")) { body.Append('\n').Append(line); continue; }
+                        Close();
+                        var m = entry.Match(line);
+                        if (!m.Success) continue;
+                        open = m;
+                        body.Clear().Append(m.Groups[3].Value);
+                    }
+                Close();
                 early.AppendLine($"{found} error(s) logged before the smoke test loaded (read from {Path.GetFileName(path)})");
+            }
+
+            /// <summary>A text's lines one at a time, split at '\n' with every '\r' dropped, and a last line (empty after a final
+            /// line break): what Replace("\r", "").Split('\n') gives, without holding the text.</summary>
+            static System.Collections.Generic.IEnumerable<string> LinesOf(TextReader r)
+            {
+                var line = new StringBuilder();
+                var buffer = new char[4096];
+                int n;
+                while ((n = r.Read(buffer, 0, buffer.Length)) > 0)
+                    for (int i = 0; i < n; i++)
+                    {
+                        if (buffer[i] == '\n') { yield return line.ToString(); line.Clear(); }
+                        else if (buffer[i] != '\r') line.Append(buffer[i]);
+                    }
+                yield return line.ToString();
             }
 
             /// <summary>The file BepInEx's disk log writes to: LogOutput.log, or LogOutput.log.1... when another game
@@ -260,6 +286,9 @@ namespace ModpackBuilderSmokeTest
                 yield return new WaitForSecondsRealtime(float.TryParse(Arg("--mb-stay="), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var stay) && stay > 0 ? stay : 20f);
                 if (find != null)
                 {
+                    // Not for memory runs: this makes a managed object for every GameObject loaded, prefabs included (tens of MB
+                    // of garbage in a full pack) between commit readings. Walking the loaded scenes' roots would be lighter, but
+                    // isn't known to find the same objects (DontDestroyOnLoad, hidden ones), so the check is left as it is.
                     var hits = Resources.FindObjectsOfTypeAll<GameObject>().Where(g => g.scene.IsValid() && g.name.IndexOf(find, StringComparison.OrdinalIgnoreCase) >= 0).ToList();
                     Step(hits.Count > 0, $"objects named *{find}* in the world: {hits.Count} ({string.Join(", ", hits.Select(h => h.name).Distinct().Take(8))})");
                 }
@@ -281,6 +310,9 @@ namespace ModpackBuilderSmokeTest
                 Finish(sor.inShipPhase ? "DONE" : "INCOMPLETE");
             }
 
+            /// <summary>The game's commit (private bytes) this instant: no settling time and no collection first, so a figure
+            /// read as the ship lands or reaches orbit includes loading peaks and garbage not yet collected, and differs from run
+            /// to run. For a memory measurement, wait a fixed few seconds and read it twice.</summary>
             static string Commit() { try { return $"{System.Diagnostics.Process.GetCurrentProcess().PrivateMemorySize64 / 1048576:N0} MB"; } catch { return "?"; } }
 
             /// <summary>--mb-moons: for each moon, route there, land, check the interior was built, stay a few seconds

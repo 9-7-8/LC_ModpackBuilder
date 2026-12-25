@@ -159,7 +159,7 @@ namespace ModpackBuilderSmokeTest
                 var breaker = FindObjectOfType<BreakerBox>();
                 Fact($"{when}.facility_power", breaker != null ? breaker.isPowerOn.ToString() : "(no breaker)");
                 string find = Arg("--mb-find=");
-                if (find != null)
+                if (find != null)   // not for memory runs: every GameObject loaded is listed, once per word (see SmokeTest.cs)
                     foreach (var word in find.Split(','))
                         Fact($"{when}.objects[{word}]", Resources.FindObjectsOfTypeAll<GameObject>().Count(g => g.scene.IsValid() && g.activeInHierarchy && g.name.IndexOf(word, StringComparison.OrdinalIgnoreCase) >= 0));
             }
