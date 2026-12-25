@@ -198,18 +198,23 @@ fetch("data/mods.json").then(r => r.json()).then(d => {
   // mod. Host lifeline is fixes. We also need a cosmetics section ... Easy Mode is a new category"
   // 2026-12-25, her words: "Company r&d is an overhaul mod, for the our mods list"
   const OVERHAUL = new Set(["9_7_8/Extermination_Crew", "9_7_8/CompanyRnD"]);
-  const CONTENT = new Set(["9_7_8/Company_Armor", "9_7_8/Ship_Arcade", "9_7_8/Ship_Trampoline", "9_7_8/Penny_Slot"]);   // the last three: my sorting, 2026-12-25 (Claude)
+  const CONTENT = new Set(["9_7_8/Company_Armor", "9_7_8/Ship_Arcade", "9_7_8/Ship_Trampoline"]);   // the last two: my sorting, 2026-12-25 (Claude)
   const COSMETICS = new Set(["9_7_8/ShipPainter", "9_7_8/Armor_Tailor", "9_7_8/SuitTailor"]);
   const EASY = new Set(["9_7_8/Trail_Lines", "9_7_8/Swimming_Lessons", "9_7_8/No_Locked_Doors", "9_7_8/No_Deadly_Jumps", "9_7_8/No_Unfair_Traps", "9_7_8/Unstuck"]);
   // Monsters (her ask, 2026-12-11: "under \"our mods\", we're gonna create a new section just for monsters"): the Monster
   // Framework and every monster mod built on it. Add each new monster mod's id here
   const MONSTERS = new Set(["9_7_8/Monster_Framework", "9_7_8/Virox_Drone", "9_7_8/Goss_Whale", "9_7_8/Goss_Eel"]);
-  const placed = [FIXES, MONSTERS, OVERHAUL, CONTENT, COSMETICS, EASY];
+  // Add-ons (her ask, 2026-12-25: "Create an \"add ons\" section of Our Mods which is just our mods that are add ons to
+  // others, like penny slots or late game research"): each only makes sense with another mod it builds on. Penny Slot
+  // and Lategame Research are hers; the other two are my sorting (Claude)
+  const ADDONS = new Set(["9_7_8/Penny_Slot", "9_7_8/Lategame_Research", "9_7_8/VileVendingAtCompany", "9_7_8/CosmeticsAsScrap"]);
+  const placed = [FIXES, MONSTERS, OVERHAUL, CONTENT, COSMETICS, EASY, ADDONS];
   const own = m => !isFork(m) && !placed.some(set => set.has(m.id));
   const groups = [
     ["Overhaul", ours.filter(m => !isFork(m) && OVERHAUL.has(m.id))],
     ["Content", ours.filter(m => !isFork(m) && (CONTENT.has(m.id) || (own(m) && kinds(m).includes("content"))))],
     ["Monsters", ours.filter(m => MONSTERS.has(m.id))],
+    ["Add-ons", ours.filter(m => !isFork(m) && ADDONS.has(m.id))],
     ["Easy Mode", ours.filter(m => !isFork(m) && EASY.has(m.id))],
     ["Cosmetics", ours.filter(m => !isFork(m) && COSMETICS.has(m.id))],
     ["Tweaks", ours.filter(m => own(m) && !kinds(m).includes("content"))],
