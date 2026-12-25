@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>978's Performance Modpack</title>
+<style>
+/* theme.css, from SmallPages <https://github.com/9-7-8/SmallPages>
+   Copyright (C) 2026 9-7-8. SPDX-License-Identifier: GPL-3.0-or-later */
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@200;300;400;500;600&display=swap");
+:root{
+  --sat:0;--h:288;
+  --s-accent:calc(var(--sat)*100%);--s-deep:calc(var(--sat)*85%);--s-line:calc(var(--sat)*45%);--s-ink:calc(var(--sat)*18%);
+  --l-neon:calc(68% + (1 - var(--sat))*30%);--l-hot:calc(80% + (1 - var(--sat))*20%);
+  --l-deep:calc(46% + (1 - var(--sat))*16%);--l-glow:calc(62% + (1 - var(--sat))*38%);
+  --tint:var(--h) var(--s-accent) var(--l-glow);
+  --bg:#000000;--raised:hsl(var(--h) var(--s-line) 6%);--sunken:hsl(var(--h) var(--s-line) 3%);
+  --neon:hsl(var(--h) var(--s-accent) var(--l-neon));--neon-hot:hsl(var(--h) var(--s-accent) var(--l-hot));
+  --neon-deep:hsl(var(--h) var(--s-deep) var(--l-deep));
+  --glow:0 0 14px hsl(var(--tint)/.40);--glow-soft:0 0 8px hsl(var(--tint)/.22);--text-glow:0 0 10px hsl(var(--tint)/.45);
+  --text:hsl(var(--h) var(--s-ink) 94%);--text-dim:hsl(var(--h) var(--s-ink) 58%);--text-faint:hsl(var(--h) var(--s-ink) 38%);
+  --line:hsl(var(--h) var(--s-line) 22%);--line-soft:hsl(var(--h) var(--s-line) 14%);
+  --sans:"Lexend Deca","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:dark;accent-color:var(--neon);
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;font-size:15px;line-height:1.6;letter-spacing:.005em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:hsl(var(--tint)/.28);color:#fff}
+:focus-visible{outline:1px solid var(--neon);outline-offset:2px}
+*{scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+h1{font-weight:200;font-size:1.9rem;letter-spacing:.02em;color:var(--neon);text-shadow:var(--text-glow);margin:0 0 .3rem}
+button{display:inline-block;font-family:var(--sans);font-weight:400;font-size:13px;letter-spacing:.04em;background:transparent;color:var(--text-dim);border:1px solid var(--line);border-radius:0;padding:.3rem .7rem;cursor:pointer;transition:color .15s ease,border-color .15s ease,background .15s ease,box-shadow .15s ease}
+button:hover{color:var(--neon-hot);border-color:var(--neon);background:hsl(var(--tint)/.07);box-shadow:var(--glow)}
+button[aria-pressed=true]{color:var(--neon);border-color:var(--neon);box-shadow:var(--glow-soft)}
+input[type=search]{font-family:var(--sans);font-weight:300;background:var(--sunken);color:var(--text);border:1px solid var(--line);border-radius:0;padding:.5rem .6rem;font-size:15px;width:100%;max-width:360px}
+input[type=search]:focus{border-color:var(--neon);box-shadow:var(--glow-soft);outline:none}
+a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--line)}
+a:hover{color:var(--neon-hot);border-color:var(--neon)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* page-specific */
+main{max-width:1000px;margin:0 auto;padding:28px 16px 60px}
+p.sub{color:var(--text-dim);margin:0 0 22px;max-width:62ch}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+nav.toc{display:flex;flex-wrap:wrap;gap:4px 14px;margin:14px 0 26px;font-size:13px}
+nav.toc a{border:0;color:var(--text-dim)}
+nav.toc a:hover{color:var(--neon)}
+nav.toc .n{color:var(--text-faint);margin-left:4px}
+section{margin-top:34px}
+h2{font-weight:300;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;color:var(--neon);margin:0 0 4px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3.sub{font-weight:400;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase;color:var(--text-dim);margin:18px 0 0;padding-bottom:4px;border-bottom:1px dashed var(--line)}
+h3.sub .n{color:var(--text-faint);font-size:.75rem;margin-left:6px}
+h2 .fold{cursor:pointer;user-select:none}
+h2 .fold::before{content:"▾";display:inline-block;width:1.1em;color:var(--text-faint);transition:transform .15s ease}
+section.closed h2 .fold::before{transform:rotate(-90deg)}
+section.closed > :not(h2){display:none}
+section.group{border:1px solid var(--line-soft);padding:0 14px 10px;margin-top:34px}
+section.group > h2{border-bottom:0;margin-top:10px}
+section.group section{margin-top:22px}
+section.group section h2{font-size:1rem}
+h2 .n{color:var(--text-faint);font-size:.8rem;margin-left:8px;letter-spacing:.02em}
+.blurb{color:var(--text-faint);font-size:13px;margin:4px 0 8px}
+.mod{display:grid;grid-template-columns:48px 1fr auto;gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--line-soft)}
+.mod img{width:48px;height:48px;background:var(--sunken)}
+.mod .title{font-weight:400}
+.mod .by{color:var(--text-faint);font-size:13px;margin-left:6px}
+.mod .desc{color:var(--text-dim);font-size:14px}
+.mod .why{color:var(--text-faint);font-size:13px;font-style:italic}
+.mod .notes{font-size:14px;border-left:2px solid var(--neon);padding-left:.5rem;margin-top:4px}
+.mod .meta{text-align:right;font-size:12px;color:var(--text-faint);font-variant-numeric:tabular-nums;white-space:nowrap}
+.status{display:inline-block;border:1px solid var(--line);padding:0 7px;font-size:12px;letter-spacing:.04em;color:var(--text-dim)}
+.status.in-pack{color:var(--neon);border-color:var(--neon);text-shadow:var(--text-glow)}
+.status.partial{color:var(--text);border-color:var(--text-dim);border-style:dashed}
+.status.works{color:#7fc98f;border-color:#7fc98f}
+.status.broken{color:#e06c6c;border-color:#e06c6c}
+.level{display:inline-block;margin-top:3px;font-size:11px;color:var(--text-dim);cursor:help}
+.status.rejected{color:var(--text-faint);text-decoration:line-through}
+.mod.rejected{opacity:.55}
+.tag{display:inline-block;border:1px solid var(--c);color:var(--c);padding:0 6px;font-size:11px;letter-spacing:.04em;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.pick{grid-row:span 2;align-self:start;margin-top:14px;width:18px;height:18px;cursor:pointer}
+.mod{grid-template-columns:22px 48px 1fr auto}
+.mod.picked{background:hsl(var(--tint)/.05)}
+.mod.hl-yellow{background:rgba(255,210,63,.12);box-shadow:inset 3px 0 0 #ffd23f}
+.mod.hl-yellow .title{color:#ffd23f}
+.mod .patch{font-size:13px;color:#ffd23f;margin-top:4px}
+#tray .rec{color:#ffd23f}
+.mod.broken{background:rgba(224,108,108,.13);box-shadow:inset 3px 0 0 #e06c6c}
+.mod.broken.picked{background:rgba(224,108,108,.22)}
+.mod .via{font-size:13px;color:#e06c6c;margin-top:4px}
+.mod .fork{font-size:13px;color:#7fc98f;border-left:2px solid #7fc98f;padding-left:.5rem;margin-top:4px}
+.mod .fork a{color:#7fc98f;border-color:#7fc98f}
+.mod .auto{font-size:13px;color:var(--text-dim);margin-top:4px}
+dialog{background:#000;color:var(--text);border:1px solid var(--neon);border-radius:0;max-width:46rem;width:92%;padding:1.2rem}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog textarea{width:100%;box-sizing:border-box;background:#000;color:var(--text);border:1px solid var(--line);border-radius:0;font:12px/1.4 monospace;padding:.5rem;word-break:break-all}
+dialog .row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem}
+button.big{font-size:16px;padding:.7rem 1.6rem;color:var(--neon);border-color:var(--neon)}
+.secbtns{float:right;display:flex;gap:6px;text-transform:none}
+.secbtns button{font-size:11px;padding:.15rem .5rem}
+#tray{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0;margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
+#tray b{font-weight:500;color:var(--neon);text-shadow:var(--text-glow)}
+#tray .muted{color:var(--text-faint);font-size:12px}
+.flag{font-size:13px;color:var(--text);border-left:2px dashed var(--text-dim);padding-left:.5rem;margin-top:4px}
+.empty{color:var(--text-faint);font-size:13px;padding:10px 0}
+footer{margin-top:50px;color:var(--text-faint);font-size:12px}
+@media (max-width:560px){.mod{grid-template-columns:22px 40px 1fr}.mod img{width:40px;height:40px}.mod .meta{grid-column:3;text-align:left}}
+</style>
+<style>
+.mine{max-width:980px;margin:0 auto;padding:24px 16px 60px}
+.mine h1{margin:0 0 4px}
+.mine .sub{opacity:.7;margin:0 0 24px}
+.mine h2{margin:32px 0 12px;border-bottom:1px solid var(--neon-deep);padding-bottom:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{display:flex;gap:12px;background:var(--raised);border:1px solid var(--neon-deep);padding:12px}
+.card img{width:72px;height:72px;flex:none;object-fit:cover;background:var(--sunken)}
+.card .t{font-weight:500;margin:0 0 4px}
+.card .v{opacity:.6;font-size:.85em;font-weight:300}
+.card p{margin:0 0 8px;font-size:.92em;font-weight:300}
+.card .links a{margin-right:12px;font-size:.88em}
+.card .pre{font-size:.75em;opacity:.7;border:1px solid var(--neon-deep);padding:0 4px;margin-left:6px}
+.card .forkwhy{margin:0 0 8px;font-size:.88em;font-weight:300;color:#7fc98f;border-left:2px solid #7fc98f;padding-left:.5rem;overflow-wrap:anywhere}
+.card .forkwhy b{font-weight:400}
+.card .orig{margin:0 0 8px;font-size:.85em;font-weight:300;color:#b9b9b9;overflow-wrap:anywhere}
+.card .orig b{font-weight:400}
+.card .orig a{color:inherit}
+.card .tests{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.card .tt{font-size:.78em;font-weight:400;padding:2px 6px;border:1px solid currentColor;letter-spacing:.02em}
+.card .tt.live{color:#7fc98f}.card .tt.auto{color:#e0c060}.card .tt.none{color:#e07070}
+</style>
+<style>
+.tabs{display:flex;gap:6px;margin:0 0 22px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.tabs button{font-size:14px;padding:.4rem 1rem}
+.panel[hidden]{display:none}
+.draft{display:inline-block;font-size:12px;letter-spacing:.04em;color:#e0c060;border:1px solid #e0c060;padding:0 7px;margin-left:8px;vertical-align:4px}
+.md{max-width:76ch}
+.md h1{font-size:1.6rem}
+.md h2{margin:30px 0 10px}
+.md p,.md li{color:var(--text)}
+.md code{font-family:var(--mono);font-size:.88em;background:var(--sunken);border:1px solid var(--line-soft);padding:0 4px}
+.md table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px;display:block;overflow-x:auto}
+.md th,.md td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
+.md th{color:var(--neon);font-weight:400}
+.md hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+.md details{border:1px solid var(--line-soft);padding:6px 10px;margin:10px 0}
+.card .measured{margin:0 0 6px;font-size:.88em;font-weight:300;color:#7fc98f;border-left:2px solid #7fc98f;padding-left:.5rem}
+.card .measured b,.card .setting b{font-weight:400}
+.card .setting{margin:0 0 8px;font-size:.85em;font-weight:300;color:var(--text-dim)}
+.card.out{opacity:.7}
+.card.out .why{margin:0;font-size:.88em;font-weight:300;color:var(--text-dim);border-left:2px solid var(--line);padding-left:.5rem}
+</style>
+</head>
+<body>
+<main class="mine">
+<h1>978's Performance Modpack <span class="draft">draft, not on Thunderstore yet</span></h1>
+<p class="sub">The performance mods that measurably helped a 379-mod pack, set up, and nothing else.</p>
+<nav class="tabs" role="tablist">
+  <button data-tab="readme">README</button>
+  <button data-tab="mods">Mods</button>
+  <button data-tab="changelog">Changelog</button>
+</nav>
+<section class="panel md" id="tab-readme">Loading…</section>
+<section class="panel" id="tab-mods" hidden>Loading…</section>
+<section class="panel md" id="tab-changelog" hidden>Loading…</section>
+</main>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// a small Markdown reader for what these two files use: headings, paragraphs, lists, tables, rules, bold, code, links
+function inline(s) {
+  return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
+    .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+}
+function md(text) {
+  const out = []; let para = [], list = null, table = null;
+  const flush = () => {
+    if (para.length) { out.push("<p>" + inline(para.join(" ")) + "</p>"); para = []; }
+    if (list) { out.push("<ul>" + list.map(l => "<li>" + inline(l) + "</li>").join("") + "</ul>"); list = null; }
+    if (table) {
+      const cells = r => r.replace(/^\||\|$/g, "").split("|").map(c => c.trim());
+      const [head, , ...rows] = table;
+      out.push("<table><tr>" + cells(head).map(c => "<th>" + inline(c) + "</th>").join("") + "</tr>" +
+        rows.map(r => "<tr>" + cells(r).map(c => "<td>" + inline(c) + "</td>").join("") + "</tr>").join("") + "</table>");
+      table = null;
+    }
+  };
+  for (const line of text.split("\n")) {
+    let m;
+    if (/^\s*$/.test(line)) { flush(); continue; }
+    if (/^\|/.test(line)) { if (!table) flush(); (table = table || []).push(line); continue; }
+    if ((m = line.match(/^(#{1,4})\s+(.*)/))) { flush(); out.push(`<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`); continue; }
+    if (/^---+\s*$/.test(line)) { flush(); out.push("<hr>"); continue; }
+    if ((m = line.match(/^\s*[-*]\s+(.*)/))) { if (para.length || table) flush(); (list = list || []).push(m[1]); continue; }
+    if (list && /^\s{2,}\S/.test(line)) { list[list.length - 1] += " " + line.trim(); continue; }
+    para.push(line.trim());
+  }
+  flush();
+  return out.join("\n");
+}
+const load = (file, el) => fetch(file).then(r => r.text()).then(t => { document.getElementById(el).innerHTML = md(t); })
+  .catch(e => { document.getElementById(el).textContent = "Couldn't load " + file + ": " + e; });
+load("performance/README.md", "tab-readme");
+load("performance/CHANGELOG.md", "tab-changelog");
+
+// mods: the same cards as Our mods, filled from data/mods.json where the mod is listed there
+const ts = id => "https://thunderstore.io/c/lethal-company/p/" + id.split("/").map(encodeURIComponent).join("/") + "/";
+function card(p, m) {
+  m = m || {};
+  const title = p.title || m.title || (p.id ? p.id.split("/")[1] : "");
+  const links = [];
+  if (m.github_repo) links.push(`<a href="https://github.com/${esc(m.github_repo)}" target="_blank" rel="noopener">GitHub</a>`);
+  if (m.ours_mod && m.github_url) links.push(`<a href="${esc(m.github_url)}" target="_blank" rel="noopener">Release</a>`);
+  if (m.on_thunderstore) links.push(`<a href="${esc(m.on_thunderstore)}" target="_blank" rel="noopener">Thunderstore</a>`);
+  else if (p.id && !m.ours_mod) links.push(`<a href="${esc(ts(p.id))}" target="_blank" rel="noopener">Thunderstore</a>`);
+  const by = p.id ? p.id.split("/")[0] : "";
+  const img = m.icon ? `<img src="${esc(m.icon)}" alt="" loading="lazy">` : `<img alt="">`;
+  if (p.why !== undefined) return `<div class="card out">${img}<div><div class="t">${esc(title)}${by ? ` <span class="v">by ${esc(by)}</span>` : ""}</div><p class="why">${esc(p.why)}</p>${links.length ? `<div class="links">${links.join("")}</div>` : ""}</div></div>`;
+  return `<div class="card">${img}<div><div class="t">${esc(title)} <span class="v">${m.ours_mod ? esc(m.version || "") : "by " + esc(by)}</span>${m.prerelease ? '<span class="pre">pre-release</span>' : ""}</div>
+    <p>${esc(p.does)}</p><p class="measured"><b>Measured:</b> ${esc(p.measured)}</p><p class="setting"><b>Setting the pack ships:</b> ${esc(p.setting)}</p><div class="links">${links.join("")}</div></div></div>`;
+}
+Promise.all([fetch("performance/mods.json").then(r => r.json()), fetch("data/mods.json").then(r => r.json())]).then(([pack, all]) => {
+  const byId = Object.fromEntries(all.mods.map(m => [m.id, m]));
+  document.getElementById("tab-mods").innerHTML =
+    `<h2>In the pack (${pack.in.length})</h2><div class="cards">${pack.in.map(p => card(p, byId[p.id])).join("")}</div>` +
+    `<h2>Left out, and why (${pack.out.length})</h2><div class="cards">${pack.out.map(p => card(p, byId[p.id])).join("")}</div>`;
+}).catch(e => { document.getElementById("tab-mods").textContent = "Couldn't load the list: " + e; });
+
+// tabs, kept in the address (#readme, #mods, #changelog) so a link can open one
+function show(tab) {
+  if (!document.getElementById("tab-" + tab)) tab = "readme";
+  document.querySelectorAll(".panel").forEach(p => p.hidden = p.id !== "tab-" + tab);
+  document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === tab));
+}
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { history.replaceState(null, "", "#" + b.dataset.tab); show(b.dataset.tab); });
+window.addEventListener("hashchange", () => show(location.hash.slice(1)));
+show(location.hash.slice(1));
+</script>
+</body>
+</html>

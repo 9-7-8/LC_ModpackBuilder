@@ -1,0 +1,22 @@
+{
+ "pack": "9_7_8/978s_Performance_Modpack",
+ "updated": "2026-12-25",
+ "in": [
+  {"id": "9_7_8/978s_Performance_Fixes", "does": "Stops Universal Radar's landing freeze, loads suit pictures only when needed, shrinks oversized textures, moves the loading banner out of the way, speeds up start-up.", "measured": "Vow landing: 10.7 s freeze to 1.2 s, +1,511 MB to +54 MB. Suits: 0.7 GB less. Texture cap: 0.8 GB less at the default, 2.3 GB at Half. Main menu about 25 s sooner.", "setting": "texture cap Half; everything else at its defaults (all on)"},
+  {"id": "baconya/BaconMemory", "does": "Keeps long sounds compressed or streamed.", "measured": "0.5 GB less in the ship and 0.75 GB less landed (one run with it off).", "setting": "defaults"},
+  {"id": "9_7_8/LazyCosmetics", "does": "MoreCompany cosmetics load when somebody wears them.", "measured": "About 475 MB less at the menu (its own tests, 2026-12-06).", "setting": "defaults"},
+  {"id": "9_7_8/LazyMoons", "does": "New moons don't all load on the first launch.", "measured": "Its own tests.", "setting": "defaults"},
+  {"id": "DiFFoZ/BepInEx_Faster_Load_AssetBundles_Patcher", "title": "Faster Load AssetBundles Patcher", "does": "Keeps unpacked copies of mod files.", "measured": "0.3 to 0.4 GB less memory in three runs. Start-up was about 11 s slower in our pack, so it is here for memory, not speed.", "setting": "defaults"},
+  {"id": "DiFFoZ/LethalPerformance", "title": "LethalPerformance", "does": "Many small speed-ups.", "measured": "82 to 100 fps with it against 66 to 85 without (two runs); slow frames 11 to 14 ms against 17 to 25 ms; lobby 13 s sooner.", "setting": "defaults"},
+  {"id": "flerouwu/LC_FastStartup", "title": "FastStartup", "does": "Skips the start-up splash screens.", "measured": "Main menu about 5 s sooner (two comparisons).", "setting": "defaults"},
+  {"id": "9_7_8/Host_Lifeline", "does": "Keeps the lobby together when the host freezes for a long moment.", "measured": "Stability, not speed: its orbit clean-up freed nothing in our runs, so the pack turns that part off.", "setting": "FreeMemoryInOrbit = false"}
+ ],
+ "out": [
+  {"id": "", "title": "LethalSponge", "why": "Removed for a run: memory, frame rate and start-up the same within our noise, two fewer errors per landing. Its texture resize overlaps with the texture cap."},
+  {"id": "fumiko/CullFactory", "title": "CullFactory", "why": "Three comparisons in two interiors showed no gain on our test laptop. It may help on a weaker graphics card; we could not show that."},
+  {"id": "Zaggy1024/PathfindingLagFix", "title": "PathfindingLagFix", "why": "One comparison with 40 monsters, on a busy machine: nothing clear. Out until a repeat shows a gain."},
+  {"id": "", "title": "SmartEnemyPathfinding", "why": "A feature mod (masked use elevators), not a performance mod."},
+  {"id": "", "title": "Matty's Fixes", "why": "Fixes, not performance; it adds memory."},
+  {"id": "", "title": "Universal Radar", "why": "Not installed by this pack. The radar fix only acts if you have it."}
+ ]
+}
